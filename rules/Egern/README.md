@@ -4,7 +4,7 @@
 
 - 原始地址前缀：`https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/`
 - 国内镜像（jsDelivr）：`https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@main/rules/Egern/`
-- 规则数：**1141** · 总行数：**991944**
+- 规则数：**1186** · 总行数：**1002982**
 
 ## 常用规则（可直接复制）
 
@@ -53,10 +53,10 @@ rules:
     update_interval: 86400
 ```
 
-## 全部规则（1141）
+## 全部规则（1186）
 
 <details>
-<summary>展开全部 1141 条</summary>
+<summary>展开全部 1186 条</summary>
 
 | 规则 | 说明 | 条数 | 更新时间 | 原始链接 |
 | --- | --- | ---: | --- | --- |
@@ -65,6 +65,7 @@ rules:
 | 17173 | 17173 | 57 | 2026-11-27T09:54:53+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/17173.yaml) |
 | 178 | 178游戏网 | 22 | 2026-11-27T09:54:45+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/178.yaml) |
 | 17zuoye | 一起作业 | 33 | 2026-11-27T09:54:43+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/17zuoye.yaml) |
+| 1Password | 1Password密码管理 | 15 | 2026-11-27T09:33:35+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/1Password.yaml) |
 | 2KGames | 2K Games游戏 | 6 | 2026-11-27T09:28:35+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/2KGames.yaml) |
 | 360 | 奇虎360 | 259 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/360.yaml) |
 | 360Cloud | 360云计算 | 30 | 2026-11-27T09:54:43+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/360Cloud.yaml) |
@@ -103,6 +104,7 @@ rules:
 | AdobeActivation | Adobe激活验证 | 134 | 2026-11-27T09:35:33+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/AdobeActivation.yaml) |
 | Advertising | 去广告 | 228499 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Advertising.yaml) |
 | AdvertisingLite | 去广告精简版 | 196085 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/AdvertisingLite.yaml) |
+| AdvertisingMiTV | 小米电视广告 | 1775 | 2026-11-27T09:55:20+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/AdvertisingMiTV.yaml) |
 | Aerogard | Aerogard驱蚊 | 3 | 2026-11-27T09:33:02+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Aerogard.yaml) |
 | Agora | 声网 | 5 | 2026-11-27T09:54:24+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Agora.yaml) |
 | AiQiCha | 爱企查 | 3 | 2026-11-27T09:54:32+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/AiQiCha.yaml) |
@@ -128,6 +130,7 @@ rules:
 | Anaconda | Anaconda Python 数据科学平台 | 4 | 2026-11-27T09:35:28+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Anaconda.yaml) |
 | AnandTech | AnandTech科技 | 1 | 2026-11-27T09:27:43+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/AnandTech.yaml) |
 | Android | Android | 4 | 2026-11-27T09:55:09+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Android.yaml) |
+| AndroidDownload | Android 应用下载 | 11 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/AndroidDownload.yaml) |
 | Anexia | Anexia云 | 33 | 2026-11-27T09:36:59+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Anexia.yaml) |
 | Anime | 动漫媒体 | 21 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Anime.yaml) |
 | Anjuke | 安居客 | 8 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Anjuke.yaml) |
@@ -138,6 +141,7 @@ rules:
 | ApiFox | Apifox | 2 | 2026-11-27T09:55:05+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ApiFox.yaml) |
 | ApiPost | ApiPost | 2 | 2026-11-27T09:54:39+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ApiPost.yaml) |
 | Apkpure | APKPure | 6 | 2026-11-27T09:54:20+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Apkpure.yaml) |
+| AppStore | App Store | 2 | 2026-11-27T09:54:38+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/AppStore.yaml) |
 | Apple | Apple | 1923 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Apple.yaml) |
 | Apple APNs | Apple APNs | 12 | 2026-11-27T09:55:10+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Apple APNs.yaml) |
 | AppleCDN | Apple CDN | 36 | 2026-11-27T09:54:40+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/AppleCDN.yaml) |
@@ -160,6 +164,7 @@ rules:
 | Arphic | 文鼎科技 | 4 | 2026-11-27T09:30:31+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Arphic.yaml) |
 | ArtStation | ArtStation | 2 | 2026-11-27T09:36:44+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ArtStation.yaml) |
 | Asahi | 朝日新闻 | 7 | 2026-11-27T09:34:22+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Asahi.yaml) |
+| AsianMedia | 亚洲媒体 | 19 | 2026-11-27T09:54:43+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/AsianMedia.yaml) |
 | Asobo | Asobo游戏工作室 | 3 | 2026-11-27T09:32:07+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Asobo.yaml) |
 | Assassin'sCreed-Odyssey | 刺客教条 奥德赛 | 15 | 2026-11-27T09:55:12+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Assassin'sCreed-Odyssey.yaml) |
 | Assassin'sCreed-Origins | 刺客教条 起源 | 16 | 2026-11-27T09:54:44+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Assassin'sCreed-Origins.yaml) |
@@ -185,11 +190,13 @@ rules:
 | Beats | Beats | 717 | 2026-11-27T09:54:10+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Beats.yaml) |
 | Beget | Beget托管 | 14 | 2026-11-27T09:30:36+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Beget.yaml) |
 | Beisen | 北森 | 8 | 2026-11-27T09:55:14+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Beisen.yaml) |
+| BestTV | 百视通 | 7 | 2026-11-27T09:54:26+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/BestTV.yaml) |
 | Bestbuy | 百思买 | 82 | 2026-11-27T09:54:35+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Bestbuy.yaml) |
 | Bethesda | Bethesda游戏 | 6 | 2026-11-27T09:33:39+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Bethesda.yaml) |
 | BetterExplained | BetterExplained数学编程 | 1 | 2026-11-27T09:36:56+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/BetterExplained.yaml) |
 | BianFeng | 边锋网络 | 100 | 2026-11-27T09:54:45+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/BianFeng.yaml) |
 | BiliBili | 哔哩哔哩 | 125 | 2026-11-27T09:55:01+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/BiliBili.yaml) |
+| BiliBiliGame | B站游戏平台 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/BiliBiliGame.yaml) |
 | Binance | 币安交易所 | 48 | 2026-11-27T09:54:31+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Binance.yaml) |
 | Bing | 必应 | 41 | 2026-11-27T09:54:21+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Bing.yaml) |
 | BitAuto | 易车 | 5 | 2026-11-27T09:54:13+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/BitAuto.yaml) |
@@ -208,14 +215,17 @@ rules:
 | Booking | Booking预订 | 3 | 2026-11-27T09:28:27+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Booking.yaml) |
 | Books | 博客来 | 2 | 2026-11-27T09:35:55+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Books.yaml) |
 | Bootcss | BootCDN | 3 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Bootcss.yaml) |
+| Brave | Brave 浏览器 | 6 | 2026-11-27T09:54:36+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Brave.yaml) |
 | Bridgestone | 普利司通轮胎 | 98 | 2026-11-27T09:35:53+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Bridgestone.yaml) |
 | BrightCove | BrightCove | 17 | 2026-11-27T09:54:34+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/BrightCove.yaml) |
 | Brilliant | Brilliant 在线学习 | 1 | 2026-11-27T09:54:25+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Brilliant.yaml) |
+| BuBeiDanCi | 不背单词 | 3 | 2026-11-27T09:54:40+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/BuBeiDanCi.yaml) |
 | Bushiroad | Bushiroad娱乐 | 32 | 2026-11-27T09:34:02+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Bushiroad.yaml) |
 | BuyMeACoffee | Buy Me a Coffee | 2 | 2026-11-27T09:33:46+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/BuyMeACoffee.yaml) |
 | Buypass | Buypass | 5 | 2026-11-27T09:55:04+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Buypass.yaml) |
 | Bybit | Bybit交易所 | 16 | 2026-11-27T09:29:31+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Bybit.yaml) |
 | ByteDance | 字节跳动 | 979 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ByteDance.yaml) |
+| ByteDanceAI | 字节跳动国际 AI | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ByteDanceAI.yaml) |
 | CAS | CA证书机构 | 3 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/CAS.yaml) |
 | CBS | CBS | 40 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/CBS.yaml) |
 | CCB | 建设银行 | 18 | 2026-11-27T09:55:04+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/CCB.yaml) |
@@ -235,6 +245,7 @@ rules:
 | CNN | CNN | 6 | 2026-11-27T09:55:06+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/CNN.yaml) |
 | CNNIC | 中国互联网络信息中心 | 50 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/CNNIC.yaml) |
 | CSDN | CSDN | 23 | 2026-11-27T09:54:47+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/CSDN.yaml) |
+| CSPAN | C-SPAN国会 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/CSPAN.yaml) |
 | CTYun | 天翼云 | 67 | 2026-11-27T09:24:26+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/CTYun.yaml) |
 | CUHK | 香港中文大学 | 8 | 2026-11-27T09:25:46+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/CUHK.yaml) |
 | CWSeed | CW Seed | 5 | 2026-11-27T09:55:09+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/CWSeed.yaml) |
@@ -255,7 +266,9 @@ rules:
 | China | 中国 | 12755 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/China.yaml) |
 | ChinaASN | 中国ASN | 5076 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ChinaASN.yaml) |
 | ChinaBroadnet | 中国广电 | 9 | 2026-11-27T09:54:27+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ChinaBroadnet.yaml) |
-| ChinaIPs | 中国IP | 18124 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ChinaIPs.yaml) |
+| ChinaGame | 中国游戏 | 314 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ChinaGame.yaml) |
+| ChinaIPTV | IPTV中国大陆地区 | 2297 | 2026-11-27T09:55:13+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ChinaIPTV.yaml) |
+| ChinaIPs | 中国IP | 18116 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ChinaIPs.yaml) |
 | ChinaMedia | 中国媒体 | 239 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ChinaMedia.yaml) |
 | ChinaMobile | 中国移动 | 56 | 2026-11-27T09:54:42+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ChinaMobile.yaml) |
 | ChinaNews | 中国新闻网 | 4 | 2026-11-27T09:55:03+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ChinaNews.yaml) |
@@ -268,6 +281,7 @@ rules:
 | ChuangKeTie | 创客贴 | 5 | 2026-11-27T09:54:26+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ChuangKeTie.yaml) |
 | ChunYou | 纯游 | 40 | 2026-11-27T09:54:22+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ChunYou.yaml) |
 | Cisco | 思科 | 123 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Cisco.yaml) |
+| CityUHK | 香港城市大学 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/CityUHK.yaml) |
 | Clarivate | 科睿唯安 | 5 | 2026-11-27T09:37:15+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Clarivate.yaml) |
 | Clearasil | Clearasil护肤 | 3 | 2026-11-27T09:29:00+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Clearasil.yaml) |
 | CloudCone | CloudCone VPS | 4 | 2026-11-27T09:30:50+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/CloudCone.yaml) |
@@ -340,6 +354,7 @@ rules:
 | DigiCert | DigiCert | 75 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/DigiCert.yaml) |
 | DigitalOcean | DigitalOcean | 6 | 2026-11-27T09:54:18+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/DigitalOcean.yaml) |
 | DingDaTech | 丁丁地图 | 5 | 2026-11-27T09:31:27+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/DingDaTech.yaml) |
+| DingDong | 叮咚买菜 | 9 | 2026-11-27T09:54:44+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/DingDong.yaml) |
 | DingTalk | 钉钉 | 14 | 2026-11-27T09:54:11+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/DingTalk.yaml) |
 | DingXiangYuan | 丁香园 | 16 | 2026-11-27T09:54:14+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/DingXiangYuan.yaml) |
 | Direct | 直连 | 271 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Direct.yaml) |
@@ -349,6 +364,7 @@ rules:
 | Discuz | Discuz论坛 | 3 | 2026-11-27T09:25:13+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Discuz.yaml) |
 | Disney | Disney | 248 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Disney.yaml) |
 | Disqus | Disqus | 4 | 2026-11-27T09:54:35+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Disqus.yaml) |
+| DoH | 加密 DNS | 127 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/DoH.yaml) |
 | Docker | Docker | 10 | 2026-11-27T09:54:49+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Docker.yaml) |
 | Domob | 多盟 | 26 | 2026-11-27T09:54:35+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Domob.yaml) |
 | DongCheDi | 懂车帝 | 8 | 2026-11-27T09:28:19+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/DongCheDi.yaml) |
@@ -372,6 +388,7 @@ rules:
 | DynDNS | DynDNS | 8 | 2026-11-27T09:55:00+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/DynDNS.yaml) |
 | Dynu | Dynu | 23 | 2026-11-27T09:54:14+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Dynu.yaml) |
 | EA | EA | 173 | 2026-11-27T09:54:18+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/EA.yaml) |
+| ECommerce | 电子商务 | 1331 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ECommerce.yaml) |
 | ESET | ESET杀毒 | 9 | 2026-11-27T09:28:01+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ESET.yaml) |
 | EastMoney | 东方财富 | 33 | 2026-11-27T09:55:14+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/EastMoney.yaml) |
 | Ebuyer | Ebuyer电子 | 1 | 2026-11-27T09:36:03+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Ebuyer.yaml) |
@@ -454,6 +471,7 @@ rules:
 | GateIO | Gate.io交易所 | 8 | 2026-11-27T09:34:52+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GateIO.yaml) |
 | GeeTest | 极验验证 | 2 | 2026-11-27T09:34:36+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GeeTest.yaml) |
 | Geely | 吉利 | 50 | 2026-11-27T09:54:39+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Geely.yaml) |
+| Gemini | Gemini | 50 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Gemini.yaml) |
 | Gettyimages | Getty Images | 25 | 2026-11-27T09:54:42+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Gettyimages.yaml) |
 | Getui | 个推 | 7 | 2026-11-27T09:54:22+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Getui.yaml) |
 | Gigabyte | 技嘉 | 10 | 2026-11-27T09:54:23+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Gigabyte.yaml) |
@@ -464,8 +482,13 @@ rules:
 | Gitee | Gitee 码云 | 2 | 2026-11-27T09:54:21+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Gitee.yaml) |
 | Global | 全球 | 32480 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Global.yaml) |
 | GlobalAI | 全球AI | 416 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GlobalAI.yaml) |
+| GlobalCDN | 全球CDN服务 | 197 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GlobalCDN.yaml) |
 | GlobalCloud | 全球云计算 | 7654 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GlobalCloud.yaml) |
+| GlobalGame | 全球游戏 | 886 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GlobalGame.yaml) |
+| GlobalIPTV | IPTV全球 | 2814 | 2026-11-27T09:55:07+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GlobalIPTV.yaml) |
 | GlobalMedia | 全球媒体 | 1683 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GlobalMedia.yaml) |
+| GlobalNetDisk | 全球网盘服务 | 59 | 2026-11-27T09:26:26+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GlobalNetDisk.yaml) |
+| GlobalScholar | 全球学术 | 320 | 2026-11-27T09:55:05+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GlobalScholar.yaml) |
 | GlobalSign | Globalsign | 21 | 2026-11-27T09:54:46+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GlobalSign.yaml) |
 | Globo | Globo传媒 | 40 | 2026-11-27T09:27:18+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Globo.yaml) |
 | Glyphs | Glyphs字体 | 1 | 2026-11-27T09:26:10+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Glyphs.yaml) |
@@ -474,13 +497,16 @@ rules:
 | Golang | Go编程语言 | 8 | 2026-11-27T09:31:06+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Golang.yaml) |
 | Goodreads | Goodreads | 2 | 2026-11-27T09:26:58+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Goodreads.yaml) |
 | Google | Google | 1382 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Google.yaml) |
+| GoogleDeepMind | Google DeepMind | 50 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GoogleDeepMind.yaml) |
 | GoogleEarth | Google Earth | 16 | 2026-11-27T09:54:42+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GoogleEarth.yaml) |
 | GoogleFCM | 谷歌推送 | 50 | 2026-11-27T09:54:12+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GoogleFCM.yaml) |
 | GooglePlay | Google Play 商店 | 8 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GooglePlay.yaml) |
 | GoogleRegistry | Google 域名注册服务 | 13 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GoogleRegistry.yaml) |
+| GoogleVoice | Google Voice | 1 | 2026-11-27T09:55:13+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GoogleVoice.yaml) |
 | GovCN | GovernmentCN | 16 | 2026-11-27T09:54:44+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GovCN.yaml) |
 | Gracg | Gracg插画 | 2 | 2026-11-27T09:32:42+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Gracg.yaml) |
 | GrapheneOS | GrapheneOS | 16 | 2026-11-27T09:36:40+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GrapheneOS.yaml) |
+| Grok | Grok AI | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Grok.yaml) |
 | Groq | Groq AI | 1 | 2026-11-27T09:24:24+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Groq.yaml) |
 | Gucci | 古驰 | 7 | 2026-11-27T09:54:29+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Gucci.yaml) |
 | GuiGuDongLi | 硅谷动力 | 11 | 2026-11-27T09:54:40+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/GuiGuDongLi.yaml) |
@@ -492,6 +518,7 @@ rules:
 | HKBN | 香港宽频 | 6 | 2026-11-27T09:54:56+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/HKBN.yaml) |
 | HKBU | 香港浸会大学 | 3 | 2026-11-27T09:34:48+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/HKBU.yaml) |
 | HKETGroup | 香港经济日报 | 13 | 2026-11-27T09:29:51+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/HKETGroup.yaml) |
+| HKOpenTV | 香港开电视 | 2 | 2026-11-27T09:27:55+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/HKOpenTV.yaml) |
 | HKU | 香港大学 | 4 | 2026-11-27T09:26:47+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/HKU.yaml) |
 | HKUST | 香港科技大学 | 4 | 2026-11-27T09:26:52+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/HKUST.yaml) |
 | HKedcity | 香港教育城 | 3 | 2026-11-27T09:54:58+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/HKedcity.yaml) |
@@ -570,6 +597,7 @@ rules:
 | JOOX | JOOX | 4 | 2026-11-27T09:54:57+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/JOOX.yaml) |
 | JTExpress | 极兔速递 | 22 | 2026-11-27T09:33:20+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/JTExpress.yaml) |
 | Japonx | Japonx | 14 | 2026-11-27T09:54:57+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Japonx.yaml) |
+| JetBrainsAI | JetBrains AI | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/JetBrainsAI.yaml) |
 | Jetbrains | JetBrains | 26 | 2026-11-27T09:54:22+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Jetbrains.yaml) |
 | Jfrog | JFrog | 4 | 2026-11-27T09:54:34+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Jfrog.yaml) |
 | JiBenCaoZuo | 基本操作 | 3 | 2026-11-27T09:27:40+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/JiBenCaoZuo.yaml) |
@@ -651,6 +679,7 @@ rules:
 | LouisVuitton | 路易威登 | 3 | 2026-11-27T09:32:27+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/LouisVuitton.yaml) |
 | Lowiro | Lowiro Arcaea | 1 | 2026-11-27T09:29:17+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Lowiro.yaml) |
 | LuDaShi | 鲁大师 | 17 | 2026-11-27T09:54:45+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/LuDaShi.yaml) |
+| LuckinCoffee | 瑞幸咖啡 | 3 | 2026-11-27T09:54:20+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/LuckinCoffee.yaml) |
 | Lumion | Lumion渲染 | 6 | 2026-11-27T09:35:47+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Lumion.yaml) |
 | LvMiLianChuang | 绿米联创 | 6 | 2026-11-27T09:54:37+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/LvMiLianChuang.yaml) |
 | Lysol | 来苏尔 | 9 | 2026-11-27T09:27:42+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Lysol.yaml) |
@@ -689,6 +718,7 @@ rules:
 | MiWu | 米物 | 3 | 2026-11-27T09:55:09+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/MiWu.yaml) |
 | Microsoft | Microsoft | 962 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Microsoft.yaml) |
 | MicrosoftDev | Microsoft 开发服务 | 80 | 2026-11-27T09:54:08+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/MicrosoftDev.yaml) |
+| MicrosoftEdge | Microsoft Edge | 4 | 2026-11-27T09:54:24+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/MicrosoftEdge.yaml) |
 | MicrosoftPKI | 微软证书 | 6 | 2026-11-27T09:32:45+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/MicrosoftPKI.yaml) |
 | MicrosoftProxy | Microsoft 代理 | 83 | 2026-11-27T09:54:25+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/MicrosoftProxy.yaml) |
 | Midea | 美的 | 10 | 2026-11-27T09:54:48+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Midea.yaml) |
@@ -722,6 +752,8 @@ rules:
 | NGA | NGA | 4 | 2026-11-27T09:54:14+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/NGA.yaml) |
 | NGAA | 新流云 | 29 | 2026-11-27T09:54:45+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/NGAA.yaml) |
 | NHK | 日本放送协会 | 4 | 2026-11-27T09:37:42+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/NHK.yaml) |
+| NICru | RU域名注册 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/NICru.yaml) |
+| NPM | NPM 包管理 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/NPM.yaml) |
 | NTPService | NTP服务 | 86 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/NTPService.yaml) |
 | NYPost | 纽约邮报 | 3 | 2026-11-27T09:54:24+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/NYPost.yaml) |
 | NYTimes | 纽约时报 | 16 | 2026-11-27T09:54:28+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/NYTimes.yaml) |
@@ -750,6 +782,7 @@ rules:
 | Notion | Notion | 7 | 2026-11-27T09:55:19+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Notion.yaml) |
 | Novel | 网络小说 | 3 | 2026-11-27T09:54:22+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Novel.yaml) |
 | NowCoder | 牛客网 | 4 | 2026-11-27T09:27:01+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/NowCoder.yaml) |
+| NowTV | Now TV | 6 | 2026-11-27T09:26:43+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/NowTV.yaml) |
 | Nurofen | Nurofen布洛芬 | 28 | 2026-11-27T09:30:37+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Nurofen.yaml) |
 | Nvidia | 英伟达 | 68 | 2026-11-27T09:54:39+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Nvidia.yaml) |
 | OKAApps | OKA Apps | 1 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/OKAApps.yaml) |
@@ -789,6 +822,7 @@ rules:
 | PageCDN | PageCDN | 2 | 2026-11-27T09:32:58+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/PageCDN.yaml) |
 | Pandora | Pandora | 3 | 2026-11-27T09:55:06+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Pandora.yaml) |
 | PandoraTV | Pandora TV | 2 | 2026-11-27T09:54:14+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/PandoraTV.yaml) |
+| PasswordManager | 密码管理 | 17 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/PasswordManager.yaml) |
 | Pastebin | Pastebin文本分享 | 1 | 2026-11-27T09:36:54+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Pastebin.yaml) |
 | Patreon | Patreon创作者赞助 | 4 | 2026-11-27T09:27:04+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Patreon.yaml) |
 | Pawchive | Pawchive图片 | 2 | 2026-11-27T09:31:14+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Pawchive.yaml) |
@@ -842,6 +876,7 @@ rules:
 | Qt | Qt跨平台框架 | 2 | 2026-11-27T09:26:05+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Qt.yaml) |
 | Qualcomm | 高通 | 50 | 2026-11-27T09:55:15+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Qualcomm.yaml) |
 | Quantil | Quantil CDN | 1 | 2026-11-27T09:27:36+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Quantil.yaml) |
+| QuickConnect | QuickConnect | 6 | 2026-11-27T09:54:08+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/QuickConnect.yaml) |
 | Quora | Quora | 6 | 2026-11-27T09:54:49+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Quora.yaml) |
 | Qwant | Qwant搜索 | 4 | 2026-11-27T09:33:10+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Qwant.yaml) |
 | RB | 利洁时 | 457 | 2026-11-27T09:27:58+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/RB.yaml) |
@@ -911,8 +946,11 @@ rules:
 | ShiNongZhiKe | 识农智能科技 | 3 | 2026-11-27T09:54:41+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ShiNongZhiKe.yaml) |
 | Shopee | Shopee | 21 | 2026-11-27T09:54:59+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Shopee.yaml) |
 | Shopify | Shopify | 8 | 2026-11-27T09:55:09+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Shopify.yaml) |
+| Showtime | Showtime流媒体 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Showtime.yaml) |
 | Signal | Signal | 8 | 2026-11-27T09:54:07+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Signal.yaml) |
 | Sina | 新浪 | 141 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Sina.yaml) |
+| SingTaoNews | 星岛日报 | 18 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/SingTaoNews.yaml) |
+| Siri | Siri | 2 | 2026-11-27T09:54:41+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Siri.yaml) |
 | SitePoint | SitePoint | 1 | 2026-11-27T09:24:30+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/SitePoint.yaml) |
 | Skillshare | Skillshare | 1 | 2026-11-27T09:25:49+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Skillshare.yaml) |
 | Sky | Sky | 13 | 2026-11-27T09:29:09+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Sky.yaml) |
@@ -921,6 +959,7 @@ rules:
 | Sling | Sling TV | 5 | 2026-11-27T09:55:15+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Sling.yaml) |
 | SmarTone | 数码通 | 15 | 2026-11-27T09:55:22+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/SmarTone.yaml) |
 | Snap | Snapchat | 9 | 2026-11-27T09:55:15+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Snap.yaml) |
+| SocialMediaGlobal | 全球社交媒体 | 627 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/SocialMediaGlobal.yaml) |
 | SoftBank | 软银 | 20 | 2026-11-27T09:54:38+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/SoftBank.yaml) |
 | Sogou | 搜狗 | 40 | 2026-11-27T09:55:09+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Sogou.yaml) |
 | Sohu | 搜狐 | 83 | 2026-11-27T09:54:53+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Sohu.yaml) |
@@ -1002,6 +1041,7 @@ rules:
 | TeraBox | TeraBox | 7 | 2026-11-27T09:54:28+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/TeraBox.yaml) |
 | Termux | Termux终端 | 3 | 2026-11-27T09:28:31+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Termux.yaml) |
 | Tesla | 特斯拉 | 13 | 2026-11-27T09:55:15+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Tesla.yaml) |
+| TestFlight | TestFlight | 2 | 2026-11-27T09:54:07+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/TestFlight.yaml) |
 | TheGuardian | 卫报 | 9 | 2026-11-27T09:32:47+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/TheGuardian.yaml) |
 | TheLinuxFoundation | Linux基金会 | 17 | 2026-11-27T09:31:48+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/TheLinuxFoundation.yaml) |
 | TheSun | 太阳报 | 7 | 2026-11-27T09:36:53+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/TheSun.yaml) |
@@ -1041,6 +1081,7 @@ rules:
 | UCloud | 优刻得 | 59 | 2026-11-27T09:55:07+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/UCloud.yaml) |
 | UOLiv | 利物浦大学 | 4 | 2026-11-27T09:30:00+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/UOLiv.yaml) |
 | UPYun | 又拍云 | 16 | 2026-11-27T09:54:52+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/UPYun.yaml) |
+| URLShortener | URL 短链接 | 1 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/URLShortener.yaml) |
 | UUChat | UU游戏语音 | 22 | 2026-11-27T09:35:36+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/UUChat.yaml) |
 | Uber | Uber | 3 | 2026-11-27T09:54:21+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Uber.yaml) |
 | Ubisoft | 育碧游戏 | 31 | 2026-11-27T09:33:30+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Ubisoft.yaml) |
@@ -1075,6 +1116,7 @@ rules:
 | Viu | Viu视频 | 6 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Viu.yaml) |
 | ViuTV | ViuTV | 12 | 2026-11-27T09:54:54+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ViuTV.yaml) |
 | Vivo | vivo | 17 | 2026-11-27T09:54:23+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Vivo.yaml) |
+| VoIP | VoIP 通信 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/VoIP.yaml) |
 | Volcengine | 火山引擎 | 279 | 2026-11-27T09:33:26+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Volcengine.yaml) |
 | Voxmedia | Vox Media | 16 | 2026-11-27T09:54:28+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Voxmedia.yaml) |
 | Vultr | Vultr云服务器 | 1 | 2026-11-27T09:33:56+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Vultr.yaml) |
@@ -1100,10 +1142,12 @@ rules:
 | WebType | WebType字体 | 1 | 2026-11-27T09:35:13+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/WebType.yaml) |
 | WeiPhone | 威锋网 | 4 | 2026-11-27T09:54:34+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/WeiPhone.yaml) |
 | WeiZhiYunDong | 微至云动 | 4 | 2026-11-27T09:55:14+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/WeiZhiYunDong.yaml) |
+| Weibo | 微博 | 4 | 2026-11-27T09:55:14+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Weibo.yaml) |
 | WenJuanXing | 问卷星 | 4 | 2026-11-27T09:55:05+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/WenJuanXing.yaml) |
 | WenShuShu | 文叔叔传输 | 12 | 2026-11-27T09:33:13+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/WenShuShu.yaml) |
 | Westerndigital | 西部数据 | 23 | 2026-11-27T09:55:03+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Westerndigital.yaml) |
 | Whatsapp | WhatsApp | 30 | 2026-11-27T09:54:42+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Whatsapp.yaml) |
+| WholeFoods | Whole Foods | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/WholeFoods.yaml) |
 | Whoosh | Whoosh出行 | 2 | 2026-11-27T09:26:41+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Whoosh.yaml) |
 | WiFiMaster | WiFi万能钥匙 | 62 | 2026-11-27T09:54:35+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/WiFiMaster.yaml) |
 | WikiCN | 中文百科 | 15 | 2026-11-27T09:55:04+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/WikiCN.yaml) |
@@ -1164,6 +1208,7 @@ rules:
 | YuanBei | 圆贝信息 | 5 | 2026-11-27T09:33:59+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/YuanBei.yaml) |
 | YuanFuDao | 猿辅导 | 92 | 2026-11-27T09:54:22+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/YuanFuDao.yaml) |
 | YunFanJiaSu | 云帆加速 | 32 | 2026-11-27T09:55:01+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/YunFanJiaSu.yaml) |
+| YundaExpress | 韵达快递 | 9 | 2026-11-27T09:25:18+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/YundaExpress.yaml) |
 | ZB | 直播吧 | 4 | 2026-11-27T09:36:04+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ZB.yaml) |
 | ZDNS | 国家工程研究中心 | 12 | 2026-11-27T09:54:41+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ZDNS.yaml) |
 | ZTE | 中兴通讯 | 7 | 2026-11-27T09:55:20+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/ZTE.yaml) |

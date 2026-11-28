@@ -4,7 +4,7 @@
 
 - 原始地址前缀：`https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/`
 - 国内镜像（jsDelivr）：`https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@main/rules/Loon/`
-- 规则数：**1141** · 总行数：**991265**
+- 规则数：**1186** · 总行数：**1002303**
 
 ## 常用规则（可直接复制）
 
@@ -27,10 +27,10 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Steam.list,PROXY
 ```
 
-## 全部规则（1141）
+## 全部规则（1186）
 
 <details>
-<summary>展开全部 1141 条</summary>
+<summary>展开全部 1186 条</summary>
 
 | 规则 | 说明 | 条数 | 更新时间 | 原始链接 |
 | --- | --- | ---: | --- | --- |
@@ -39,6 +39,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | 17173 | 17173 | 57 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/17173.list) |
 | 178 | 178游戏网 | 22 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/178.list) |
 | 17zuoye | 一起作业 | 33 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/17zuoye.list) |
+| 1Password | 1Password密码管理 | 15 | 2026-11-27T09:33:36+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/1Password.list) |
 | 2KGames | 2K Games游戏 | 6 | 2026-11-27T09:28:36+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/2KGames.list) |
 | 360 | 奇虎360 | 259 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/360.list) |
 | 360Cloud | 360云计算 | 30 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/360Cloud.list) |
@@ -77,6 +78,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | AdobeActivation | Adobe激活验证 | 134 | 2026-11-27T09:35:34+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/AdobeActivation.list) |
 | Advertising | 去广告 | 228477 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Advertising.list) |
 | AdvertisingLite | 去广告精简版 | 196070 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/AdvertisingLite.list) |
+| AdvertisingMiTV | 小米电视广告 | 1775 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/AdvertisingMiTV.list) |
 | Aerogard | Aerogard驱蚊 | 3 | 2026-11-27T09:33:03+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Aerogard.list) |
 | Agora | 声网 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Agora.list) |
 | AiQiCha | 爱企查 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/AiQiCha.list) |
@@ -102,6 +104,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | Anaconda | Anaconda Python 数据科学平台 | 4 | 2026-11-27T09:35:30+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Anaconda.list) |
 | AnandTech | AnandTech科技 | 1 | 2026-11-27T09:27:44+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/AnandTech.list) |
 | Android | Android | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Android.list) |
+| AndroidDownload | Android 应用下载 | 11 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/AndroidDownload.list) |
 | Anexia | Anexia云 | 33 | 2026-11-27T09:37:00+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Anexia.list) |
 | Anime | 动漫媒体 | 21 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Anime.list) |
 | Anjuke | 安居客 | 8 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Anjuke.list) |
@@ -112,6 +115,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | ApiFox | Apifox | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ApiFox.list) |
 | ApiPost | ApiPost | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ApiPost.list) |
 | Apkpure | APKPure | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Apkpure.list) |
+| AppStore | App Store | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/AppStore.list) |
 | Apple | Apple | 1916 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Apple.list) |
 | Apple APNs | Apple APNs | 12 | 2026-11-27T09:55:11+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Apple APNs.list) |
 | AppleCDN | Apple CDN | 36 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/AppleCDN.list) |
@@ -134,6 +138,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | Arphic | 文鼎科技 | 4 | 2026-11-27T09:30:32+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Arphic.list) |
 | ArtStation | ArtStation | 2 | 2026-11-27T09:36:45+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ArtStation.list) |
 | Asahi | 朝日新闻 | 7 | 2026-11-27T09:34:24+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Asahi.list) |
+| AsianMedia | 亚洲媒体 | 19 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/AsianMedia.list) |
 | Asobo | Asobo游戏工作室 | 3 | 2026-11-27T09:32:08+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Asobo.list) |
 | Assassin'sCreed-Odyssey | 刺客教条 奥德赛 | 15 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Assassin'sCreed-Odyssey.list) |
 | Assassin'sCreed-Origins | 刺客教条 起源 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Assassin'sCreed-Origins.list) |
@@ -159,11 +164,13 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | Beats | Beats | 717 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Beats.list) |
 | Beget | Beget托管 | 14 | 2026-11-27T09:30:37+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Beget.list) |
 | Beisen | 北森 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Beisen.list) |
+| BestTV | 百视通 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/BestTV.list) |
 | Bestbuy | 百思买 | 82 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Bestbuy.list) |
 | Bethesda | Bethesda游戏 | 6 | 2026-11-27T09:33:41+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Bethesda.list) |
 | BetterExplained | BetterExplained数学编程 | 1 | 2026-11-27T09:36:57+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/BetterExplained.list) |
 | BianFeng | 边锋网络 | 100 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/BianFeng.list) |
 | BiliBili | 哔哩哔哩 | 127 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/BiliBili.list) |
+| BiliBiliGame | B站游戏平台 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/BiliBiliGame.list) |
 | Binance | 币安交易所 | 48 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Binance.list) |
 | Bing | 必应 | 41 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Bing.list) |
 | BitAuto | 易车 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/BitAuto.list) |
@@ -182,14 +189,17 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | Booking | Booking预订 | 3 | 2026-11-27T09:28:29+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Booking.list) |
 | Books | 博客来 | 2 | 2026-11-27T09:35:56+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Books.list) |
 | Bootcss | BootCDN | 3 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Bootcss.list) |
+| Brave | Brave 浏览器 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Brave.list) |
 | Bridgestone | 普利司通轮胎 | 98 | 2026-11-27T09:35:55+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Bridgestone.list) |
 | BrightCove | BrightCove | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/BrightCove.list) |
 | Brilliant | Brilliant 在线学习 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Brilliant.list) |
+| BuBeiDanCi | 不背单词 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/BuBeiDanCi.list) |
 | Bushiroad | Bushiroad娱乐 | 32 | 2026-11-27T09:34:03+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Bushiroad.list) |
 | BuyMeACoffee | Buy Me a Coffee | 2 | 2026-11-27T09:33:47+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/BuyMeACoffee.list) |
 | Buypass | Buypass | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Buypass.list) |
 | Bybit | Bybit交易所 | 16 | 2026-11-27T09:29:32+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Bybit.list) |
 | ByteDance | 字节跳动 | 980 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ByteDance.list) |
+| ByteDanceAI | 字节跳动国际 AI | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ByteDanceAI.list) |
 | CAS | CA证书机构 | 3 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/CAS.list) |
 | CBS | CBS | 42 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/CBS.list) |
 | CCB | 建设银行 | 18 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/CCB.list) |
@@ -209,6 +219,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | CNN | CNN | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/CNN.list) |
 | CNNIC | 中国互联网络信息中心 | 50 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/CNNIC.list) |
 | CSDN | CSDN | 23 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/CSDN.list) |
+| CSPAN | C-SPAN国会 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/CSPAN.list) |
 | CTYun | 天翼云 | 67 | 2026-11-27T09:24:27+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/CTYun.list) |
 | CUHK | 香港中文大学 | 8 | 2026-11-27T09:25:47+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/CUHK.list) |
 | CWSeed | CW Seed | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/CWSeed.list) |
@@ -229,7 +240,9 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | China | 中国 | 12753 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/China.list) |
 | ChinaASN | 中国ASN | 5076 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ChinaASN.list) |
 | ChinaBroadnet | 中国广电 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ChinaBroadnet.list) |
-| ChinaIPs | 中国IP | 18124 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ChinaIPs.list) |
+| ChinaGame | 中国游戏 | 314 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ChinaGame.list) |
+| ChinaIPTV | IPTV中国大陆地区 | 2297 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ChinaIPTV.list) |
+| ChinaIPs | 中国IP | 18116 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ChinaIPs.list) |
 | ChinaMedia | 中国媒体 | 239 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ChinaMedia.list) |
 | ChinaMobile | 中国移动 | 56 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ChinaMobile.list) |
 | ChinaNews | 中国新闻网 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ChinaNews.list) |
@@ -242,6 +255,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | ChuangKeTie | 创客贴 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ChuangKeTie.list) |
 | ChunYou | 纯游 | 40 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ChunYou.list) |
 | Cisco | 思科 | 123 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Cisco.list) |
+| CityUHK | 香港城市大学 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/CityUHK.list) |
 | Clarivate | 科睿唯安 | 5 | 2026-11-27T09:37:16+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Clarivate.list) |
 | Clearasil | Clearasil护肤 | 3 | 2026-11-27T09:29:01+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Clearasil.list) |
 | CloudCone | CloudCone VPS | 4 | 2026-11-27T09:30:51+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/CloudCone.list) |
@@ -314,6 +328,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | DigiCert | DigiCert | 75 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/DigiCert.list) |
 | DigitalOcean | DigitalOcean | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/DigitalOcean.list) |
 | DingDaTech | 丁丁地图 | 5 | 2026-11-27T09:31:28+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/DingDaTech.list) |
+| DingDong | 叮咚买菜 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/DingDong.list) |
 | DingTalk | 钉钉 | 14 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/DingTalk.list) |
 | DingXiangYuan | 丁香园 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/DingXiangYuan.list) |
 | Direct | 直连 | 307 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Direct.list) |
@@ -323,6 +338,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | Discuz | Discuz论坛 | 3 | 2026-11-27T09:25:15+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Discuz.list) |
 | Disney | Disney | 250 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Disney.list) |
 | Disqus | Disqus | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Disqus.list) |
+| DoH | 加密 DNS | 127 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/DoH.list) |
 | Docker | Docker | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Docker.list) |
 | Domob | 多盟 | 26 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Domob.list) |
 | DongCheDi | 懂车帝 | 8 | 2026-11-27T09:28:20+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/DongCheDi.list) |
@@ -346,6 +362,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | DynDNS | DynDNS | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/DynDNS.list) |
 | Dynu | Dynu | 23 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Dynu.list) |
 | EA | EA | 173 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/EA.list) |
+| ECommerce | 电子商务 | 1331 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ECommerce.list) |
 | ESET | ESET杀毒 | 9 | 2026-11-27T09:28:02+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ESET.list) |
 | EastMoney | 东方财富 | 33 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/EastMoney.list) |
 | Ebuyer | Ebuyer电子 | 1 | 2026-11-27T09:36:04+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Ebuyer.list) |
@@ -428,6 +445,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | GateIO | Gate.io交易所 | 8 | 2026-11-27T09:34:53+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GateIO.list) |
 | GeeTest | 极验验证 | 2 | 2026-11-27T09:34:37+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GeeTest.list) |
 | Geely | 吉利 | 50 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Geely.list) |
+| Gemini | Gemini | 50 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Gemini.list) |
 | Gettyimages | Getty Images | 25 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Gettyimages.list) |
 | Getui | 个推 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Getui.list) |
 | Gigabyte | 技嘉 | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Gigabyte.list) |
@@ -438,8 +456,13 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | Gitee | Gitee 码云 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Gitee.list) |
 | Global | 全球 | 32427 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Global.list) |
 | GlobalAI | 全球AI | 439 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GlobalAI.list) |
+| GlobalCDN | 全球CDN服务 | 197 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GlobalCDN.list) |
 | GlobalCloud | 全球云计算 | 7654 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GlobalCloud.list) |
+| GlobalGame | 全球游戏 | 886 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GlobalGame.list) |
+| GlobalIPTV | IPTV全球 | 2814 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GlobalIPTV.list) |
 | GlobalMedia | 全球媒体 | 1679 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GlobalMedia.list) |
+| GlobalNetDisk | 全球网盘服务 | 59 | 2026-11-27T09:26:27+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GlobalNetDisk.list) |
+| GlobalScholar | 全球学术 | 320 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GlobalScholar.list) |
 | GlobalSign | Globalsign | 21 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GlobalSign.list) |
 | Globo | Globo传媒 | 40 | 2026-11-27T09:27:19+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Globo.list) |
 | Glyphs | Glyphs字体 | 1 | 2026-11-27T09:26:11+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Glyphs.list) |
@@ -448,13 +471,16 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | Golang | Go编程语言 | 8 | 2026-11-27T09:31:07+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Golang.list) |
 | Goodreads | Goodreads | 2 | 2026-11-27T09:26:59+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Goodreads.list) |
 | Google | Google | 1389 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Google.list) |
+| GoogleDeepMind | Google DeepMind | 50 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GoogleDeepMind.list) |
 | GoogleEarth | Google Earth | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GoogleEarth.list) |
 | GoogleFCM | 谷歌推送 | 50 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GoogleFCM.list) |
 | GooglePlay | Google Play 商店 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GooglePlay.list) |
 | GoogleRegistry | Google 域名注册服务 | 13 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GoogleRegistry.list) |
+| GoogleVoice | Google Voice | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GoogleVoice.list) |
 | GovCN | GovernmentCN | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GovCN.list) |
 | Gracg | Gracg插画 | 2 | 2026-11-27T09:32:43+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Gracg.list) |
 | GrapheneOS | GrapheneOS | 16 | 2026-11-27T09:36:41+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GrapheneOS.list) |
+| Grok | Grok AI | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Grok.list) |
 | Groq | Groq AI | 1 | 2026-11-27T09:24:26+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Groq.list) |
 | Gucci | 古驰 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Gucci.list) |
 | GuiGuDongLi | 硅谷动力 | 11 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/GuiGuDongLi.list) |
@@ -466,6 +492,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | HKBN | 香港宽频 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/HKBN.list) |
 | HKBU | 香港浸会大学 | 3 | 2026-11-27T09:34:50+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/HKBU.list) |
 | HKETGroup | 香港经济日报 | 13 | 2026-11-27T09:29:52+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/HKETGroup.list) |
+| HKOpenTV | 香港开电视 | 2 | 2026-11-27T09:27:56+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/HKOpenTV.list) |
 | HKU | 香港大学 | 4 | 2026-11-27T09:26:48+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/HKU.list) |
 | HKUST | 香港科技大学 | 4 | 2026-11-27T09:26:53+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/HKUST.list) |
 | HKedcity | 香港教育城 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/HKedcity.list) |
@@ -544,6 +571,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | JOOX | JOOX | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/JOOX.list) |
 | JTExpress | 极兔速递 | 22 | 2026-11-27T09:33:21+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/JTExpress.list) |
 | Japonx | Japonx | 14 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Japonx.list) |
+| JetBrainsAI | JetBrains AI | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/JetBrainsAI.list) |
 | Jetbrains | JetBrains | 26 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Jetbrains.list) |
 | Jfrog | JFrog | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Jfrog.list) |
 | JiBenCaoZuo | 基本操作 | 3 | 2026-11-27T09:27:42+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/JiBenCaoZuo.list) |
@@ -625,6 +653,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | LouisVuitton | 路易威登 | 3 | 2026-11-27T09:32:28+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/LouisVuitton.list) |
 | Lowiro | Lowiro Arcaea | 1 | 2026-11-27T09:29:18+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Lowiro.list) |
 | LuDaShi | 鲁大师 | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/LuDaShi.list) |
+| LuckinCoffee | 瑞幸咖啡 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/LuckinCoffee.list) |
 | Lumion | Lumion渲染 | 6 | 2026-11-27T09:35:48+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Lumion.list) |
 | LvMiLianChuang | 绿米联创 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/LvMiLianChuang.list) |
 | Lysol | 来苏尔 | 9 | 2026-11-27T09:27:43+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Lysol.list) |
@@ -663,6 +692,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | MiWu | 米物 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/MiWu.list) |
 | Microsoft | Microsoft | 961 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Microsoft.list) |
 | MicrosoftDev | Microsoft 开发服务 | 80 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/MicrosoftDev.list) |
+| MicrosoftEdge | Microsoft Edge | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/MicrosoftEdge.list) |
 | MicrosoftPKI | 微软证书 | 6 | 2026-11-27T09:32:46+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/MicrosoftPKI.list) |
 | MicrosoftProxy | Microsoft 代理 | 83 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/MicrosoftProxy.list) |
 | Midea | 美的 | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Midea.list) |
@@ -696,6 +726,8 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | NGA | NGA | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/NGA.list) |
 | NGAA | 新流云 | 29 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/NGAA.list) |
 | NHK | 日本放送协会 | 4 | 2026-11-27T09:37:43+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/NHK.list) |
+| NICru | RU域名注册 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/NICru.list) |
+| NPM | NPM 包管理 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/NPM.list) |
 | NTPService | NTP服务 | 86 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/NTPService.list) |
 | NYPost | 纽约邮报 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/NYPost.list) |
 | NYTimes | 纽约时报 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/NYTimes.list) |
@@ -724,6 +756,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | Notion | Notion | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Notion.list) |
 | Novel | 网络小说 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Novel.list) |
 | NowCoder | 牛客网 | 4 | 2026-11-27T09:27:02+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/NowCoder.list) |
+| NowTV | Now TV | 6 | 2026-11-27T09:26:44+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/NowTV.list) |
 | Nurofen | Nurofen布洛芬 | 28 | 2026-11-27T09:30:38+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Nurofen.list) |
 | Nvidia | 英伟达 | 68 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Nvidia.list) |
 | OKAApps | OKA Apps | 1 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/OKAApps.list) |
@@ -763,6 +796,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | PageCDN | PageCDN | 2 | 2026-11-27T09:32:59+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/PageCDN.list) |
 | Pandora | Pandora | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Pandora.list) |
 | PandoraTV | Pandora TV | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/PandoraTV.list) |
+| PasswordManager | 密码管理 | 17 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/PasswordManager.list) |
 | Pastebin | Pastebin文本分享 | 1 | 2026-11-27T09:36:55+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Pastebin.list) |
 | Patreon | Patreon创作者赞助 | 4 | 2026-11-27T09:27:05+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Patreon.list) |
 | Pawchive | Pawchive图片 | 2 | 2026-11-27T09:31:15+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Pawchive.list) |
@@ -816,6 +850,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | Qt | Qt跨平台框架 | 2 | 2026-11-27T09:26:06+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Qt.list) |
 | Qualcomm | 高通 | 50 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Qualcomm.list) |
 | Quantil | Quantil CDN | 1 | 2026-11-27T09:27:37+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Quantil.list) |
+| QuickConnect | QuickConnect | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/QuickConnect.list) |
 | Quora | Quora | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Quora.list) |
 | Qwant | Qwant搜索 | 4 | 2026-11-27T09:33:11+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Qwant.list) |
 | RB | 利洁时 | 457 | 2026-11-27T09:27:59+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/RB.list) |
@@ -885,8 +920,11 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | ShiNongZhiKe | 识农智能科技 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ShiNongZhiKe.list) |
 | Shopee | Shopee | 21 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Shopee.list) |
 | Shopify | Shopify | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Shopify.list) |
+| Showtime | Showtime流媒体 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Showtime.list) |
 | Signal | Signal | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Signal.list) |
 | Sina | 新浪 | 141 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Sina.list) |
+| SingTaoNews | 星岛日报 | 18 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/SingTaoNews.list) |
+| Siri | Siri | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Siri.list) |
 | SitePoint | SitePoint | 1 | 2026-11-27T09:24:31+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/SitePoint.list) |
 | Skillshare | Skillshare | 1 | 2026-11-27T09:25:50+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Skillshare.list) |
 | Sky | Sky | 13 | 2026-11-27T09:29:10+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Sky.list) |
@@ -895,6 +933,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | Sling | Sling TV | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Sling.list) |
 | SmarTone | 数码通 | 15 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/SmarTone.list) |
 | Snap | Snapchat | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Snap.list) |
+| SocialMediaGlobal | 全球社交媒体 | 627 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/SocialMediaGlobal.list) |
 | SoftBank | 软银 | 20 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/SoftBank.list) |
 | Sogou | 搜狗 | 40 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Sogou.list) |
 | Sohu | 搜狐 | 83 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Sohu.list) |
@@ -976,6 +1015,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | TeraBox | TeraBox | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/TeraBox.list) |
 | Termux | Termux终端 | 3 | 2026-11-27T09:28:32+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Termux.list) |
 | Tesla | 特斯拉 | 13 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Tesla.list) |
+| TestFlight | TestFlight | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/TestFlight.list) |
 | TheGuardian | 卫报 | 9 | 2026-11-27T09:32:48+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/TheGuardian.list) |
 | TheLinuxFoundation | Linux基金会 | 17 | 2026-11-27T09:31:49+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/TheLinuxFoundation.list) |
 | TheSun | 太阳报 | 7 | 2026-11-27T09:36:54+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/TheSun.list) |
@@ -1015,6 +1055,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | UCloud | 优刻得 | 59 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/UCloud.list) |
 | UOLiv | 利物浦大学 | 4 | 2026-11-27T09:30:01+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/UOLiv.list) |
 | UPYun | 又拍云 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/UPYun.list) |
+| URLShortener | URL 短链接 | 1 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/URLShortener.list) |
 | UUChat | UU游戏语音 | 22 | 2026-11-27T09:35:37+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/UUChat.list) |
 | Uber | Uber | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Uber.list) |
 | Ubisoft | 育碧游戏 | 31 | 2026-11-27T09:33:32+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Ubisoft.list) |
@@ -1049,6 +1090,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | Viu | Viu视频 | 6 | 2026-11-27T09:24:35+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Viu.list) |
 | ViuTV | ViuTV | 15 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ViuTV.list) |
 | Vivo | vivo | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Vivo.list) |
+| VoIP | VoIP 通信 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/VoIP.list) |
 | Volcengine | 火山引擎 | 279 | 2026-11-27T09:33:27+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Volcengine.list) |
 | Voxmedia | Vox Media | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Voxmedia.list) |
 | Vultr | Vultr云服务器 | 1 | 2026-11-27T09:33:57+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Vultr.list) |
@@ -1074,10 +1116,12 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | WebType | WebType字体 | 1 | 2026-11-27T09:35:14+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/WebType.list) |
 | WeiPhone | 威锋网 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/WeiPhone.list) |
 | WeiZhiYunDong | 微至云动 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/WeiZhiYunDong.list) |
+| Weibo | 微博 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Weibo.list) |
 | WenJuanXing | 问卷星 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/WenJuanXing.list) |
 | WenShuShu | 文叔叔传输 | 12 | 2026-11-27T09:33:15+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/WenShuShu.list) |
 | Westerndigital | 西部数据 | 23 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Westerndigital.list) |
 | Whatsapp | WhatsApp | 30 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Whatsapp.list) |
+| WholeFoods | Whole Foods | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/WholeFoods.list) |
 | Whoosh | Whoosh出行 | 2 | 2026-11-27T09:26:42+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/Whoosh.list) |
 | WiFiMaster | WiFi万能钥匙 | 62 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/WiFiMaster.list) |
 | WikiCN | 中文百科 | 15 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/WikiCN.list) |
@@ -1138,6 +1182,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 | YuanBei | 圆贝信息 | 5 | 2026-11-27T09:34:00+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/YuanBei.list) |
 | YuanFuDao | 猿辅导 | 92 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/YuanFuDao.list) |
 | YunFanJiaSu | 云帆加速 | 32 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/YunFanJiaSu.list) |
+| YundaExpress | 韵达快递 | 9 | 2026-11-27T09:25:19+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/YundaExpress.list) |
 | ZB | 直播吧 | 4 | 2026-11-27T09:36:05+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ZB.list) |
 | ZDNS | 国家工程研究中心 | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ZDNS.list) |
 | ZTE | 中兴通讯 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Loon/ZTE.list) |

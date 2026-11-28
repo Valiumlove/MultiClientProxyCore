@@ -1,7 +1,7 @@
 # NAME: Gemini
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:55:01
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 17:11:07
 domain_set:
   - ai.google.dev
   - alkalicore-pa.clients6.google.com
@@ -16,7 +16,6 @@ domain_set:
   - daily-cloudcode-pa.googleapis.com
   - geminiweb-pa.clients.google.com
   - geminiweb-pa.clients6.google.com
-  - makersuite.google.com
   - notebooklm-pa.googleapis.com
   - notebooklm.googleapis.com
   - webchannel-alkalimakersuite-pa.clients6.google.com
@@ -28,7 +27,6 @@ domain_suffix_set:
   - aistudio.google.com
   - antigravity-unleash.goog
   - antigravity.google
-  - apis.google.com
   - bard.google.com
   - deepmind.com
   - deepmind.google
@@ -56,7 +54,3 @@ domain_suffix_set:
   - proactivebackend-pa.googleapis.com
   - robinfrontend-pa.googleapis.com
   - stitch.withgoogle.com
-domain_keyword_set:
-  - colab
-  - developerprofiles
-  - generativelanguage

@@ -4,7 +4,7 @@
 
 - 原始地址前缀：`https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/`
 - 国内镜像（jsDelivr）：`https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@main/rules/QuantumultX/`
-- 规则数：**1141** · 总行数：**991910**
+- 规则数：**1186** · 总行数：**1002948**
 
 ## 常用规则（可直接复制）
 
@@ -27,10 +27,10 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Steam.list, tag=Steam, force-policy=proxy, update-interval=86400
 ```
 
-## 全部规则（1141）
+## 全部规则（1186）
 
 <details>
-<summary>展开全部 1141 条</summary>
+<summary>展开全部 1186 条</summary>
 
 | 规则 | 说明 | 条数 | 更新时间 | 原始链接 |
 | --- | --- | ---: | --- | --- |
@@ -39,6 +39,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | 17173 | 17173 | 57 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/17173.list) |
 | 178 | 178游戏网 | 22 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/178.list) |
 | 17zuoye | 一起作业 | 33 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/17zuoye.list) |
+| 1Password | 1Password密码管理 | 15 | 2026-11-27T09:33:35+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/1Password.list) |
 | 2KGames | 2K Games游戏 | 6 | 2026-11-27T09:28:36+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/2KGames.list) |
 | 360 | 奇虎360 | 259 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/360.list) |
 | 360Cloud | 360云计算 | 30 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/360Cloud.list) |
@@ -77,6 +78,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | AdobeActivation | Adobe激活验证 | 134 | 2026-11-27T09:35:33+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AdobeActivation.list) |
 | Advertising | 去广告 | 228483 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Advertising.list) |
 | AdvertisingLite | 去广告精简版 | 196081 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AdvertisingLite.list) |
+| AdvertisingMiTV | 小米电视广告 | 1775 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AdvertisingMiTV.list) |
 | Aerogard | Aerogard驱蚊 | 3 | 2026-11-27T09:33:03+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Aerogard.list) |
 | Agora | 声网 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Agora.list) |
 | AiQiCha | 爱企查 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AiQiCha.list) |
@@ -102,6 +104,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | Anaconda | Anaconda Python 数据科学平台 | 4 | 2026-11-27T09:35:29+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Anaconda.list) |
 | AnandTech | AnandTech科技 | 1 | 2026-11-27T09:27:44+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AnandTech.list) |
 | Android | Android | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Android.list) |
+| AndroidDownload | Android 应用下载 | 11 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AndroidDownload.list) |
 | Anexia | Anexia云 | 33 | 2026-11-27T09:36:59+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Anexia.list) |
 | Anime | 动漫媒体 | 21 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Anime.list) |
 | Anjuke | 安居客 | 8 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Anjuke.list) |
@@ -112,6 +115,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | ApiFox | Apifox | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ApiFox.list) |
 | ApiPost | ApiPost | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ApiPost.list) |
 | Apkpure | APKPure | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Apkpure.list) |
+| AppStore | App Store | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AppStore.list) |
 | Apple | Apple | 1923 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Apple.list) |
 | Apple APNs | Apple APNs | 12 | 2026-11-27T09:55:10+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Apple APNs.list) |
 | AppleCDN | Apple CDN | 36 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AppleCDN.list) |
@@ -134,6 +138,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | Arphic | 文鼎科技 | 4 | 2026-11-27T09:30:31+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Arphic.list) |
 | ArtStation | ArtStation | 2 | 2026-11-27T09:36:44+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ArtStation.list) |
 | Asahi | 朝日新闻 | 7 | 2026-11-27T09:34:23+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Asahi.list) |
+| AsianMedia | 亚洲媒体 | 19 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AsianMedia.list) |
 | Asobo | Asobo游戏工作室 | 3 | 2026-11-27T09:32:07+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Asobo.list) |
 | Assassin'sCreed-Odyssey | 刺客教条 奥德赛 | 15 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Assassin'sCreed-Odyssey.list) |
 | Assassin'sCreed-Origins | 刺客教条 起源 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Assassin'sCreed-Origins.list) |
@@ -159,11 +164,13 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | Beats | Beats | 717 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Beats.list) |
 | Beget | Beget托管 | 14 | 2026-11-27T09:30:36+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Beget.list) |
 | Beisen | 北森 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Beisen.list) |
+| BestTV | 百视通 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/BestTV.list) |
 | Bestbuy | 百思买 | 82 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Bestbuy.list) |
 | Bethesda | Bethesda游戏 | 6 | 2026-11-27T09:33:40+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Bethesda.list) |
 | BetterExplained | BetterExplained数学编程 | 1 | 2026-11-27T09:36:56+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/BetterExplained.list) |
 | BianFeng | 边锋网络 | 100 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/BianFeng.list) |
 | BiliBili | 哔哩哔哩 | 125 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/BiliBili.list) |
+| BiliBiliGame | B站游戏平台 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/BiliBiliGame.list) |
 | Binance | 币安交易所 | 48 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Binance.list) |
 | Bing | 必应 | 41 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Bing.list) |
 | BitAuto | 易车 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/BitAuto.list) |
@@ -182,14 +189,17 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | Booking | Booking预订 | 3 | 2026-11-27T09:28:28+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Booking.list) |
 | Books | 博客来 | 2 | 2026-11-27T09:35:55+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Books.list) |
 | Bootcss | BootCDN | 3 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Bootcss.list) |
+| Brave | Brave 浏览器 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Brave.list) |
 | Bridgestone | 普利司通轮胎 | 98 | 2026-11-27T09:35:54+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Bridgestone.list) |
 | BrightCove | BrightCove | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/BrightCove.list) |
 | Brilliant | Brilliant 在线学习 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Brilliant.list) |
+| BuBeiDanCi | 不背单词 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/BuBeiDanCi.list) |
 | Bushiroad | Bushiroad娱乐 | 32 | 2026-11-27T09:34:02+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Bushiroad.list) |
 | BuyMeACoffee | Buy Me a Coffee | 2 | 2026-11-27T09:33:46+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/BuyMeACoffee.list) |
 | Buypass | Buypass | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Buypass.list) |
 | Bybit | Bybit交易所 | 16 | 2026-11-27T09:29:31+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Bybit.list) |
 | ByteDance | 字节跳动 | 979 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ByteDance.list) |
+| ByteDanceAI | 字节跳动国际 AI | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ByteDanceAI.list) |
 | CAS | CA证书机构 | 3 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/CAS.list) |
 | CBS | CBS | 40 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/CBS.list) |
 | CCB | 建设银行 | 18 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/CCB.list) |
@@ -209,6 +219,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | CNN | CNN | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/CNN.list) |
 | CNNIC | 中国互联网络信息中心 | 50 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/CNNIC.list) |
 | CSDN | CSDN | 23 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/CSDN.list) |
+| CSPAN | C-SPAN国会 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/CSPAN.list) |
 | CTYun | 天翼云 | 67 | 2026-11-27T09:24:27+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/CTYun.list) |
 | CUHK | 香港中文大学 | 8 | 2026-11-27T09:25:46+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/CUHK.list) |
 | CWSeed | CW Seed | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/CWSeed.list) |
@@ -229,7 +240,9 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | China | 中国 | 12755 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/China.list) |
 | ChinaASN | 中国ASN | 5076 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ChinaASN.list) |
 | ChinaBroadnet | 中国广电 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ChinaBroadnet.list) |
-| ChinaIPs | 中国IP | 18124 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ChinaIPs.list) |
+| ChinaGame | 中国游戏 | 314 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ChinaGame.list) |
+| ChinaIPTV | IPTV中国大陆地区 | 2297 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ChinaIPTV.list) |
+| ChinaIPs | 中国IP | 18116 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ChinaIPs.list) |
 | ChinaMedia | 中国媒体 | 239 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ChinaMedia.list) |
 | ChinaMobile | 中国移动 | 56 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ChinaMobile.list) |
 | ChinaNews | 中国新闻网 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ChinaNews.list) |
@@ -242,6 +255,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | ChuangKeTie | 创客贴 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ChuangKeTie.list) |
 | ChunYou | 纯游 | 40 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ChunYou.list) |
 | Cisco | 思科 | 123 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Cisco.list) |
+| CityUHK | 香港城市大学 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/CityUHK.list) |
 | Clarivate | 科睿唯安 | 5 | 2026-11-27T09:37:15+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Clarivate.list) |
 | Clearasil | Clearasil护肤 | 3 | 2026-11-27T09:29:00+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Clearasil.list) |
 | CloudCone | CloudCone VPS | 4 | 2026-11-27T09:30:50+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/CloudCone.list) |
@@ -314,6 +328,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | DigiCert | DigiCert | 75 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/DigiCert.list) |
 | DigitalOcean | DigitalOcean | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/DigitalOcean.list) |
 | DingDaTech | 丁丁地图 | 5 | 2026-11-27T09:31:27+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/DingDaTech.list) |
+| DingDong | 叮咚买菜 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/DingDong.list) |
 | DingTalk | 钉钉 | 14 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/DingTalk.list) |
 | DingXiangYuan | 丁香园 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/DingXiangYuan.list) |
 | Direct | 直连 | 269 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Direct.list) |
@@ -323,6 +338,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | Discuz | Discuz论坛 | 3 | 2026-11-27T09:25:14+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Discuz.list) |
 | Disney | Disney | 248 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Disney.list) |
 | Disqus | Disqus | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Disqus.list) |
+| DoH | 加密 DNS | 127 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/DoH.list) |
 | Docker | Docker | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Docker.list) |
 | Domob | 多盟 | 26 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Domob.list) |
 | DongCheDi | 懂车帝 | 8 | 2026-11-27T09:28:19+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/DongCheDi.list) |
@@ -346,6 +362,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | DynDNS | DynDNS | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/DynDNS.list) |
 | Dynu | Dynu | 23 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Dynu.list) |
 | EA | EA | 173 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/EA.list) |
+| ECommerce | 电子商务 | 1331 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ECommerce.list) |
 | ESET | ESET杀毒 | 9 | 2026-11-27T09:28:01+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ESET.list) |
 | EastMoney | 东方财富 | 33 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/EastMoney.list) |
 | Ebuyer | Ebuyer电子 | 1 | 2026-11-27T09:36:03+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Ebuyer.list) |
@@ -428,6 +445,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | GateIO | Gate.io交易所 | 8 | 2026-11-27T09:34:52+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GateIO.list) |
 | GeeTest | 极验验证 | 2 | 2026-11-27T09:34:36+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GeeTest.list) |
 | Geely | 吉利 | 50 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Geely.list) |
+| Gemini | Gemini | 50 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Gemini.list) |
 | Gettyimages | Getty Images | 25 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Gettyimages.list) |
 | Getui | 个推 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Getui.list) |
 | Gigabyte | 技嘉 | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Gigabyte.list) |
@@ -438,8 +456,13 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | Gitee | Gitee 码云 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Gitee.list) |
 | Global | 全球 | 32480 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Global.list) |
 | GlobalAI | 全球AI | 415 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GlobalAI.list) |
+| GlobalCDN | 全球CDN服务 | 197 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GlobalCDN.list) |
 | GlobalCloud | 全球云计算 | 7654 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GlobalCloud.list) |
+| GlobalGame | 全球游戏 | 886 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GlobalGame.list) |
+| GlobalIPTV | IPTV全球 | 2814 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GlobalIPTV.list) |
 | GlobalMedia | 全球媒体 | 1682 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GlobalMedia.list) |
+| GlobalNetDisk | 全球网盘服务 | 59 | 2026-11-27T09:26:26+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GlobalNetDisk.list) |
+| GlobalScholar | 全球学术 | 320 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GlobalScholar.list) |
 | GlobalSign | Globalsign | 21 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GlobalSign.list) |
 | Globo | Globo传媒 | 40 | 2026-11-27T09:27:18+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Globo.list) |
 | Glyphs | Glyphs字体 | 1 | 2026-11-27T09:26:10+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Glyphs.list) |
@@ -448,13 +471,16 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | Golang | Go编程语言 | 8 | 2026-11-27T09:31:07+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Golang.list) |
 | Goodreads | Goodreads | 2 | 2026-11-27T09:26:58+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Goodreads.list) |
 | Google | Google | 1382 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Google.list) |
+| GoogleDeepMind | Google DeepMind | 50 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GoogleDeepMind.list) |
 | GoogleEarth | Google Earth | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GoogleEarth.list) |
 | GoogleFCM | 谷歌推送 | 50 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GoogleFCM.list) |
 | GooglePlay | Google Play 商店 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GooglePlay.list) |
 | GoogleRegistry | Google 域名注册服务 | 13 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GoogleRegistry.list) |
+| GoogleVoice | Google Voice | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GoogleVoice.list) |
 | GovCN | GovernmentCN | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GovCN.list) |
 | Gracg | Gracg插画 | 2 | 2026-11-27T09:32:42+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Gracg.list) |
 | GrapheneOS | GrapheneOS | 16 | 2026-11-27T09:36:40+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GrapheneOS.list) |
+| Grok | Grok AI | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Grok.list) |
 | Groq | Groq AI | 1 | 2026-11-27T09:24:25+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Groq.list) |
 | Gucci | 古驰 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Gucci.list) |
 | GuiGuDongLi | 硅谷动力 | 11 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/GuiGuDongLi.list) |
@@ -466,6 +492,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | HKBN | 香港宽频 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/HKBN.list) |
 | HKBU | 香港浸会大学 | 3 | 2026-11-27T09:34:49+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/HKBU.list) |
 | HKETGroup | 香港经济日报 | 13 | 2026-11-27T09:29:51+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/HKETGroup.list) |
+| HKOpenTV | 香港开电视 | 2 | 2026-11-27T09:27:56+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/HKOpenTV.list) |
 | HKU | 香港大学 | 4 | 2026-11-27T09:26:48+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/HKU.list) |
 | HKUST | 香港科技大学 | 4 | 2026-11-27T09:26:52+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/HKUST.list) |
 | HKedcity | 香港教育城 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/HKedcity.list) |
@@ -544,6 +571,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | JOOX | JOOX | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/JOOX.list) |
 | JTExpress | 极兔速递 | 22 | 2026-11-27T09:33:20+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/JTExpress.list) |
 | Japonx | Japonx | 14 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Japonx.list) |
+| JetBrainsAI | JetBrains AI | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/JetBrainsAI.list) |
 | Jetbrains | JetBrains | 26 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Jetbrains.list) |
 | Jfrog | JFrog | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Jfrog.list) |
 | JiBenCaoZuo | 基本操作 | 3 | 2026-11-27T09:27:41+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/JiBenCaoZuo.list) |
@@ -625,6 +653,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | LouisVuitton | 路易威登 | 3 | 2026-11-27T09:32:28+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/LouisVuitton.list) |
 | Lowiro | Lowiro Arcaea | 1 | 2026-11-27T09:29:17+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Lowiro.list) |
 | LuDaShi | 鲁大师 | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/LuDaShi.list) |
+| LuckinCoffee | 瑞幸咖啡 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/LuckinCoffee.list) |
 | Lumion | Lumion渲染 | 6 | 2026-11-27T09:35:47+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Lumion.list) |
 | LvMiLianChuang | 绿米联创 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/LvMiLianChuang.list) |
 | Lysol | 来苏尔 | 9 | 2026-11-27T09:27:42+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Lysol.list) |
@@ -663,6 +692,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | MiWu | 米物 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/MiWu.list) |
 | Microsoft | Microsoft | 962 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Microsoft.list) |
 | MicrosoftDev | Microsoft 开发服务 | 80 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/MicrosoftDev.list) |
+| MicrosoftEdge | Microsoft Edge | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/MicrosoftEdge.list) |
 | MicrosoftPKI | 微软证书 | 6 | 2026-11-27T09:32:45+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/MicrosoftPKI.list) |
 | MicrosoftProxy | Microsoft 代理 | 83 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/MicrosoftProxy.list) |
 | Midea | 美的 | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Midea.list) |
@@ -696,6 +726,8 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | NGA | NGA | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/NGA.list) |
 | NGAA | 新流云 | 29 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/NGAA.list) |
 | NHK | 日本放送协会 | 4 | 2026-11-27T09:37:42+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/NHK.list) |
+| NICru | RU域名注册 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/NICru.list) |
+| NPM | NPM 包管理 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/NPM.list) |
 | NTPService | NTP服务 | 86 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/NTPService.list) |
 | NYPost | 纽约邮报 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/NYPost.list) |
 | NYTimes | 纽约时报 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/NYTimes.list) |
@@ -724,6 +756,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | Notion | Notion | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Notion.list) |
 | Novel | 网络小说 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Novel.list) |
 | NowCoder | 牛客网 | 4 | 2026-11-27T09:27:01+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/NowCoder.list) |
+| NowTV | Now TV | 6 | 2026-11-27T09:26:43+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/NowTV.list) |
 | Nurofen | Nurofen布洛芬 | 28 | 2026-11-27T09:30:38+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Nurofen.list) |
 | Nvidia | 英伟达 | 68 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Nvidia.list) |
 | OKAApps | OKA Apps | 1 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/OKAApps.list) |
@@ -763,6 +796,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | PageCDN | PageCDN | 2 | 2026-11-27T09:32:59+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/PageCDN.list) |
 | Pandora | Pandora | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Pandora.list) |
 | PandoraTV | Pandora TV | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/PandoraTV.list) |
+| PasswordManager | 密码管理 | 17 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/PasswordManager.list) |
 | Pastebin | Pastebin文本分享 | 1 | 2026-11-27T09:36:55+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Pastebin.list) |
 | Patreon | Patreon创作者赞助 | 4 | 2026-11-27T09:27:04+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Patreon.list) |
 | Pawchive | Pawchive图片 | 2 | 2026-11-27T09:31:15+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Pawchive.list) |
@@ -816,6 +850,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | Qt | Qt跨平台框架 | 2 | 2026-11-27T09:26:06+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Qt.list) |
 | Qualcomm | 高通 | 50 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Qualcomm.list) |
 | Quantil | Quantil CDN | 1 | 2026-11-27T09:27:36+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Quantil.list) |
+| QuickConnect | QuickConnect | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/QuickConnect.list) |
 | Quora | Quora | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Quora.list) |
 | Qwant | Qwant搜索 | 4 | 2026-11-27T09:33:11+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Qwant.list) |
 | RB | 利洁时 | 457 | 2026-11-27T09:27:58+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/RB.list) |
@@ -885,8 +920,11 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | ShiNongZhiKe | 识农智能科技 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ShiNongZhiKe.list) |
 | Shopee | Shopee | 21 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Shopee.list) |
 | Shopify | Shopify | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Shopify.list) |
+| Showtime | Showtime流媒体 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Showtime.list) |
 | Signal | Signal | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Signal.list) |
 | Sina | 新浪 | 141 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Sina.list) |
+| SingTaoNews | 星岛日报 | 18 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/SingTaoNews.list) |
+| Siri | Siri | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Siri.list) |
 | SitePoint | SitePoint | 1 | 2026-11-27T09:24:30+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/SitePoint.list) |
 | Skillshare | Skillshare | 1 | 2026-11-27T09:25:50+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Skillshare.list) |
 | Sky | Sky | 13 | 2026-11-27T09:29:09+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Sky.list) |
@@ -895,6 +933,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | Sling | Sling TV | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Sling.list) |
 | SmarTone | 数码通 | 15 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/SmarTone.list) |
 | Snap | Snapchat | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Snap.list) |
+| SocialMediaGlobal | 全球社交媒体 | 627 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/SocialMediaGlobal.list) |
 | SoftBank | 软银 | 20 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/SoftBank.list) |
 | Sogou | 搜狗 | 40 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Sogou.list) |
 | Sohu | 搜狐 | 83 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Sohu.list) |
@@ -976,6 +1015,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | TeraBox | TeraBox | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/TeraBox.list) |
 | Termux | Termux终端 | 3 | 2026-11-27T09:28:31+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Termux.list) |
 | Tesla | 特斯拉 | 13 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Tesla.list) |
+| TestFlight | TestFlight | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/TestFlight.list) |
 | TheGuardian | 卫报 | 9 | 2026-11-27T09:32:47+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/TheGuardian.list) |
 | TheLinuxFoundation | Linux基金会 | 17 | 2026-11-27T09:31:48+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/TheLinuxFoundation.list) |
 | TheSun | 太阳报 | 7 | 2026-11-27T09:36:53+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/TheSun.list) |
@@ -1015,6 +1055,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | UCloud | 优刻得 | 59 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/UCloud.list) |
 | UOLiv | 利物浦大学 | 4 | 2026-11-27T09:30:00+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/UOLiv.list) |
 | UPYun | 又拍云 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/UPYun.list) |
+| URLShortener | URL 短链接 | 1 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/URLShortener.list) |
 | UUChat | UU游戏语音 | 22 | 2026-11-27T09:35:36+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/UUChat.list) |
 | Uber | Uber | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Uber.list) |
 | Ubisoft | 育碧游戏 | 31 | 2026-11-27T09:33:31+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Ubisoft.list) |
@@ -1049,6 +1090,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | Viu | Viu视频 | 6 | 2026-11-27T09:24:34+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Viu.list) |
 | ViuTV | ViuTV | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ViuTV.list) |
 | Vivo | vivo | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Vivo.list) |
+| VoIP | VoIP 通信 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/VoIP.list) |
 | Volcengine | 火山引擎 | 279 | 2026-11-27T09:33:26+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Volcengine.list) |
 | Voxmedia | Vox Media | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Voxmedia.list) |
 | Vultr | Vultr云服务器 | 1 | 2026-11-27T09:33:56+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Vultr.list) |
@@ -1074,10 +1116,12 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | WebType | WebType字体 | 1 | 2026-11-27T09:35:13+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/WebType.list) |
 | WeiPhone | 威锋网 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/WeiPhone.list) |
 | WeiZhiYunDong | 微至云动 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/WeiZhiYunDong.list) |
+| Weibo | 微博 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Weibo.list) |
 | WenJuanXing | 问卷星 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/WenJuanXing.list) |
 | WenShuShu | 文叔叔传输 | 12 | 2026-11-27T09:33:14+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/WenShuShu.list) |
 | Westerndigital | 西部数据 | 23 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Westerndigital.list) |
 | Whatsapp | WhatsApp | 30 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Whatsapp.list) |
+| WholeFoods | Whole Foods | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/WholeFoods.list) |
 | Whoosh | Whoosh出行 | 2 | 2026-11-27T09:26:41+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Whoosh.list) |
 | WiFiMaster | WiFi万能钥匙 | 62 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/WiFiMaster.list) |
 | WikiCN | 中文百科 | 15 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/WikiCN.list) |
@@ -1138,6 +1182,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | YuanBei | 圆贝信息 | 5 | 2026-11-27T09:33:59+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/YuanBei.list) |
 | YuanFuDao | 猿辅导 | 92 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/YuanFuDao.list) |
 | YunFanJiaSu | 云帆加速 | 32 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/YunFanJiaSu.list) |
+| YundaExpress | 韵达快递 | 9 | 2026-11-27T09:25:18+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/YundaExpress.list) |
 | ZB | 直播吧 | 4 | 2026-11-27T09:36:04+08:00 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ZB.list) |
 | ZDNS | 国家工程研究中心 | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ZDNS.list) |
 | ZTE | 中兴通讯 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/ZTE.list) |

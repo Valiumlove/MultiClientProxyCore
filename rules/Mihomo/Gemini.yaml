@@ -1,11 +1,10 @@
 # NAME: Gemini
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-10-29 11:12:50
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 17:10:59
 # BEHAVIOR: classical
-# DOMAIN: 17
+# DOMAIN: 16
 # DOMAIN-SUFFIX: 34
-# DOMAIN-KEYWORD: 3
 
 payload:
 - 'DOMAIN,ai.google.dev'
@@ -21,7 +20,6 @@ payload:
 - 'DOMAIN,daily-cloudcode-pa.googleapis.com'
 - 'DOMAIN,geminiweb-pa.clients.google.com'
 - 'DOMAIN,geminiweb-pa.clients6.google.com'
-- 'DOMAIN,makersuite.google.com'
 - 'DOMAIN,notebooklm-pa.googleapis.com'
 - 'DOMAIN,notebooklm.googleapis.com'
 - 'DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com'
@@ -32,7 +30,6 @@ payload:
 - 'DOMAIN-SUFFIX,aistudio.google.com'
 - 'DOMAIN-SUFFIX,antigravity-unleash.goog'
 - 'DOMAIN-SUFFIX,antigravity.google'
-- 'DOMAIN-SUFFIX,apis.google.com'
 - 'DOMAIN-SUFFIX,bard.google.com'
 - 'DOMAIN-SUFFIX,deepmind.com'
 - 'DOMAIN-SUFFIX,deepmind.google'
@@ -42,6 +39,7 @@ payload:
 - 'DOMAIN-SUFFIX,gemini.google'
 - 'DOMAIN-SUFFIX,gemini.google.com'
 - 'DOMAIN-SUFFIX,gemini.gstatic.com'
+- 'DOMAIN-SUFFIX,gemma.ai'
 - 'DOMAIN-SUFFIX,generativeai.google'
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com'
 - 'DOMAIN-SUFFIX,jules.google'
@@ -59,6 +57,3 @@ payload:
 - 'DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com'
 - 'DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com'
 - 'DOMAIN-SUFFIX,stitch.withgoogle.com'
-- 'DOMAIN-KEYWORD,colab'
-- 'DOMAIN-KEYWORD,developerprofiles'
-- 'DOMAIN-KEYWORD,generativelanguage'

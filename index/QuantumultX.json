@@ -2,7 +2,7 @@
   "client": "QuantumultX",
   "rule_file_extension": "list",
   "rule_count": 1186,
-  "total_line_count": 1002965,
+  "total_line_count": 1002948,
   "rules": [
     {
       "name": "115",
@@ -1009,10 +1009,10 @@
       ],
       "type_counts": {
         "HOST": 1,
-        "HOST-SUFFIX": 14
+        "HOST-SUFFIX": 10
       },
-      "total_line_count": 15,
-      "rule_updated_at": null,
+      "total_line_count": 11,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/QuantumultX/AndroidDownload.list"
     },
     {
@@ -1950,7 +1950,7 @@
         "HOST-SUFFIX": 6
       },
       "total_line_count": 6,
-      "rule_updated_at": "2026-11-27T09:31:05+08:00",
+      "rule_updated_at": null,
       "file": "rules/QuantumultX/BiliBiliGame.list"
     },
     {
@@ -2611,7 +2611,7 @@
         "HOST-SUFFIX": 2
       },
       "total_line_count": 2,
-      "rule_updated_at": "2026-11-27T09:33:00+08:00",
+      "rule_updated_at": null,
       "file": "rules/QuantumultX/CSPAN.list"
     },
     {
@@ -2897,10 +2897,10 @@
       ],
       "type_counts": {
         "HOST": 2,
-        "HOST-SUFFIX": 296
+        "HOST-SUFFIX": 312
       },
-      "total_line_count": 298,
-      "rule_updated_at": null,
+      "total_line_count": 314,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/QuantumultX/ChinaGame.list"
     },
     {
@@ -2926,10 +2926,10 @@
         "IP6-CIDR"
       ],
       "type_counts": {
-        "IP-CIDR": 12683,
+        "IP-CIDR": 12675,
         "IP6-CIDR": 5441
       },
-      "total_line_count": 18124,
+      "total_line_count": 18116,
       "rule_updated_at": "2026-11-28",
       "file": "rules/QuantumultX/ChinaIPs.list"
     },
@@ -3115,7 +3115,7 @@
         "HOST-SUFFIX": 4
       },
       "total_line_count": 4,
-      "rule_updated_at": "2026-11-27T09:35:15+08:00",
+      "rule_updated_at": null,
       "file": "rules/QuantumultX/CityUHK.list"
     },
     {
@@ -4572,7 +4572,7 @@
         "HOST-SUFFIX": 1292
       },
       "total_line_count": 1331,
-      "rule_updated_at": null,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/QuantumultX/ECommerce.list"
     },
     {
@@ -5690,16 +5690,14 @@
       "chinese_name": "Gemini",
       "types": [
         "HOST",
-        "HOST-KEYWORD",
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST": 17,
-        "HOST-KEYWORD": 3,
-        "HOST-SUFFIX": 35
+        "HOST": 16,
+        "HOST-SUFFIX": 34
       },
-      "total_line_count": 55,
-      "rule_updated_at": null,
+      "total_line_count": 50,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/QuantumultX/Gemini.list"
     },
     {
@@ -5870,7 +5868,7 @@
         "HOST-SUFFIX": 197
       },
       "total_line_count": 197,
-      "rule_updated_at": "2026-11-27T09:30:53+08:00",
+      "rule_updated_at": null,
       "file": "rules/QuantumultX/GlobalCDN.list"
     },
     {
@@ -5899,10 +5897,10 @@
       ],
       "type_counts": {
         "HOST": 97,
-        "HOST-SUFFIX": 786
+        "HOST-SUFFIX": 789
       },
-      "total_line_count": 883,
-      "rule_updated_at": null,
+      "total_line_count": 886,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/QuantumultX/GlobalGame.list"
     },
     {
@@ -9556,7 +9554,7 @@
         "HOST-SUFFIX": 4
       },
       "total_line_count": 4,
-      "rule_updated_at": "2026-11-27T09:35:03+08:00",
+      "rule_updated_at": null,
       "file": "rules/QuantumultX/NICru.list"
     },
     {
@@ -10538,15 +10536,13 @@
       "name": "PasswordManager",
       "chinese_name": "密码管理",
       "types": [
-        "HOST",
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST": 1,
-        "HOST-SUFFIX": 31
+        "HOST-SUFFIX": 17
       },
-      "total_line_count": 32,
-      "rule_updated_at": null,
+      "total_line_count": 17,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/QuantumultX/PasswordManager.list"
     },
     {
@@ -12206,7 +12202,7 @@
         "HOST-SUFFIX": 2
       },
       "total_line_count": 2,
-      "rule_updated_at": "2026-11-27T09:37:25+08:00",
+      "rule_updated_at": null,
       "file": "rules/QuantumultX/Showtime.list"
     },
     {
@@ -12245,7 +12241,7 @@
         "HOST-SUFFIX": 18
       },
       "total_line_count": 18,
-      "rule_updated_at": "2026-11-27T09:35:59+08:00",
+      "rule_updated_at": null,
       "file": "rules/QuantumultX/SingTaoNews.list"
     },
     {
@@ -14062,10 +14058,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 5
+        "HOST-SUFFIX": 1
       },
-      "total_line_count": 5,
-      "rule_updated_at": null,
+      "total_line_count": 1,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/QuantumultX/URLShortener.list"
     },
     {
@@ -14945,7 +14941,7 @@
         "HOST-SUFFIX": 7
       },
       "total_line_count": 7,
-      "rule_updated_at": "2026-11-27T09:26:40+08:00",
+      "rule_updated_at": null,
       "file": "rules/QuantumultX/WholeFoods.list"
     },
     {

@@ -1,11 +1,10 @@
 # NAME: GlobalGame
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-17 19:01:03
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 17:11:05
 # BEHAVIOR: classical
 # DOMAIN: 97
-# DOMAIN-SUFFIX: 786
-# DOMAIN-REGEX: 3
+# DOMAIN-SUFFIX: 789
 
 payload:
 - 'DOMAIN,a.ppy.sh'
@@ -292,6 +291,7 @@ payload:
 - 'DOMAIN-SUFFIX,faceit-cdn.net'
 - 'DOMAIN-SUFFIX,faceit.com'
 - 'DOMAIN-SUFFIX,fanatical.com'
+- 'DOMAIN-SUFFIX,fce.gg'
 - 'DOMAIN-SUFFIX,ficgs.com'
 - 'DOMAIN-SUFFIX,fifastreet.com'
 - 'DOMAIN-SUFFIX,fifastreet3.com'
@@ -876,6 +876,8 @@ payload:
 - 'DOMAIN-SUFFIX,xbx.lv'
 - 'DOMAIN-SUFFIX,xdsummit.com'
 - 'DOMAIN-SUFFIX,xenoblade.com'
+- 'DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn'
+- 'DOMAIN-SUFFIX,xn--mts47c3w9b1qr.net # 神奇宝贝.net'
 - 'DOMAIN-SUFFIX,ylands.com'
 - 'DOMAIN-SUFFIX,ynoproject.net'
 - 'DOMAIN-SUFFIX,yo-star.com'
@@ -891,6 +893,3 @@ payload:
 - 'DOMAIN-SUFFIX,zynga.com'
 - 'DOMAIN-SUFFIX,zyngaplayersupport.com'
 - 'DOMAIN-SUFFIX,zyngapoker.com'
-- 'DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$'
-- 'DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$'
-- 'DOMAIN-REGEX,^epicgames-download\d\.akamaized\.net$'

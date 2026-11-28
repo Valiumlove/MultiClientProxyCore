@@ -2,7 +2,7 @@
   "client": "Mihomo",
   "rule_file_extension": "yaml",
   "rule_count": 1186,
-  "total_line_count": 1002820,
+  "total_line_count": 1002803,
   "rules": [
     {
       "name": "115",
@@ -997,10 +997,10 @@
       ],
       "type_counts": {
         "DOMAIN": 1,
-        "DOMAIN-SUFFIX": 14
+        "DOMAIN-SUFFIX": 10
       },
-      "total_line_count": 15,
-      "rule_updated_at": null,
+      "total_line_count": 11,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/Mihomo/AndroidDownload.yaml"
     },
     {
@@ -1930,7 +1930,7 @@
         "DOMAIN-SUFFIX": 6
       },
       "total_line_count": 6,
-      "rule_updated_at": "2026-11-27T09:31:06+08:00",
+      "rule_updated_at": null,
       "file": "rules/Mihomo/BiliBiliGame.yaml"
     },
     {
@@ -2587,7 +2587,7 @@
         "DOMAIN-SUFFIX": 2
       },
       "total_line_count": 2,
-      "rule_updated_at": "2026-11-27T09:33:00+08:00",
+      "rule_updated_at": null,
       "file": "rules/Mihomo/CSPAN.yaml"
     },
     {
@@ -2871,10 +2871,10 @@
       ],
       "type_counts": {
         "DOMAIN": 2,
-        "DOMAIN-SUFFIX": 296
+        "DOMAIN-SUFFIX": 312
       },
-      "total_line_count": 298,
-      "rule_updated_at": null,
+      "total_line_count": 314,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/Mihomo/ChinaGame.yaml"
     },
     {
@@ -2900,10 +2900,10 @@
         "IP-CIDR6"
       ],
       "type_counts": {
-        "IP-CIDR": 12683,
+        "IP-CIDR": 12675,
         "IP-CIDR6": 5441
       },
-      "total_line_count": 18124,
+      "total_line_count": 18116,
       "rule_updated_at": "2026-11-28",
       "file": "rules/Mihomo/ChinaIPs.yaml"
     },
@@ -3087,7 +3087,7 @@
         "DOMAIN-SUFFIX": 4
       },
       "total_line_count": 4,
-      "rule_updated_at": "2026-11-27T09:35:15+08:00",
+      "rule_updated_at": null,
       "file": "rules/Mihomo/CityUHK.yaml"
     },
     {
@@ -4536,7 +4536,7 @@
         "DOMAIN-SUFFIX": 1292
       },
       "total_line_count": 1331,
-      "rule_updated_at": null,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/Mihomo/ECommerce.yaml"
     },
     {
@@ -5652,16 +5652,14 @@
       "chinese_name": "Gemini",
       "types": [
         "DOMAIN",
-        "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN": 17,
-        "DOMAIN-KEYWORD": 3,
-        "DOMAIN-SUFFIX": 35
+        "DOMAIN": 16,
+        "DOMAIN-SUFFIX": 34
       },
-      "total_line_count": 55,
-      "rule_updated_at": null,
+      "total_line_count": 50,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/Mihomo/Gemini.yaml"
     },
     {
@@ -5830,7 +5828,7 @@
         "DOMAIN-SUFFIX": 197
       },
       "total_line_count": 197,
-      "rule_updated_at": "2026-11-27T09:30:53+08:00",
+      "rule_updated_at": null,
       "file": "rules/Mihomo/GlobalCDN.yaml"
     },
     {
@@ -5859,10 +5857,10 @@
       ],
       "type_counts": {
         "DOMAIN": 97,
-        "DOMAIN-SUFFIX": 786
+        "DOMAIN-SUFFIX": 789
       },
-      "total_line_count": 883,
-      "rule_updated_at": null,
+      "total_line_count": 886,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/Mihomo/GlobalGame.yaml"
     },
     {
@@ -9490,7 +9488,7 @@
         "DOMAIN-SUFFIX": 4
       },
       "total_line_count": 4,
-      "rule_updated_at": "2026-11-27T09:35:03+08:00",
+      "rule_updated_at": null,
       "file": "rules/Mihomo/NICru.yaml"
     },
     {
@@ -10458,15 +10456,13 @@
       "name": "PasswordManager",
       "chinese_name": "密码管理",
       "types": [
-        "DOMAIN",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN": 1,
-        "DOMAIN-SUFFIX": 31
+        "DOMAIN-SUFFIX": 17
       },
-      "total_line_count": 32,
-      "rule_updated_at": null,
+      "total_line_count": 17,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/Mihomo/PasswordManager.yaml"
     },
     {
@@ -12124,7 +12120,7 @@
         "DOMAIN-SUFFIX": 2
       },
       "total_line_count": 2,
-      "rule_updated_at": "2026-11-27T09:37:26+08:00",
+      "rule_updated_at": null,
       "file": "rules/Mihomo/Showtime.yaml"
     },
     {
@@ -12163,7 +12159,7 @@
         "DOMAIN-SUFFIX": 18
       },
       "total_line_count": 18,
-      "rule_updated_at": "2026-11-27T09:35:59+08:00",
+      "rule_updated_at": null,
       "file": "rules/Mihomo/SingTaoNews.yaml"
     },
     {
@@ -13960,10 +13956,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 5
+        "DOMAIN-SUFFIX": 1
       },
-      "total_line_count": 5,
-      "rule_updated_at": null,
+      "total_line_count": 1,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/Mihomo/URLShortener.yaml"
     },
     {
@@ -14843,7 +14839,7 @@
         "DOMAIN-SUFFIX": 7
       },
       "total_line_count": 7,
-      "rule_updated_at": "2026-11-27T09:26:40+08:00",
+      "rule_updated_at": null,
       "file": "rules/Mihomo/WholeFoods.yaml"
     },
     {

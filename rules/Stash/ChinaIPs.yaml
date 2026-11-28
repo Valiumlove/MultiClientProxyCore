@@ -1,9 +1,9 @@
 # NAME: ChinaIPs
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
-# UPDATED: 2026-11-28 16:51:10
+# UPDATED: 2026-11-28 17:11:04
 # BEHAVIOR: classical
-# IP-CIDR: 12683
+# IP-CIDR: 12675
 # IP-CIDR6: 5441
 
 payload:
@@ -8870,14 +8870,6 @@ payload:
 - 'IP-CIDR,203.208.0.0/20,no-resolve'
 - 'IP-CIDR,203.208.16.0/22,no-resolve'
 - 'IP-CIDR,203.208.32.0/19,no-resolve'
-- 'IP-CIDR,203.208.32.0/23,no-resolve'
-- 'IP-CIDR,203.208.39.0/24,no-resolve'
-- 'IP-CIDR,203.208.40.0/24,no-resolve'
-- 'IP-CIDR,203.208.42.0/23,no-resolve'
-- 'IP-CIDR,203.208.46.0/23,no-resolve'
-- 'IP-CIDR,203.208.48.0/22,no-resolve'
-- 'IP-CIDR,203.208.52.0/24,no-resolve'
-- 'IP-CIDR,203.208.57.0/24,no-resolve'
 - 'IP-CIDR,203.209.224.0/19,no-resolve'
 - 'IP-CIDR,203.21.0.0/23,no-resolve'
 - 'IP-CIDR,203.21.10.0/24,no-resolve'

@@ -2,7 +2,7 @@
   "client": "SingBox",
   "rule_file_extension": "json",
   "rule_count": 1186,
-  "total_line_count": 997068,
+  "total_line_count": 997055,
   "rules": [
     {
       "name": "115",
@@ -985,10 +985,10 @@
       ],
       "type_counts": {
         "domain": 1,
-        "domain_suffix": 14
+        "domain_suffix": 10
       },
-      "total_line_count": 15,
-      "rule_updated_at": null,
+      "total_line_count": 11,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/SingBox/AndroidDownload.json"
     },
     {
@@ -2853,14 +2853,16 @@
       "chinese_name": "中国游戏",
       "types": [
         "domain",
+        "domain_regex",
         "domain_suffix"
       ],
       "type_counts": {
         "domain": 2,
-        "domain_suffix": 296
+        "domain_regex": 1,
+        "domain_suffix": 312
       },
-      "total_line_count": 298,
-      "rule_updated_at": null,
+      "total_line_count": 315,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/SingBox/ChinaGame.json"
     },
     {
@@ -2885,9 +2887,9 @@
         "ip_cidr"
       ],
       "type_counts": {
-        "ip_cidr": 18124
+        "ip_cidr": 18116
       },
-      "total_line_count": 18124,
+      "total_line_count": 18116,
       "rule_updated_at": "2026-11-28",
       "file": "rules/SingBox/ChinaIPs.json"
     },
@@ -4526,7 +4528,7 @@
         "domain_suffix": 1292
       },
       "total_line_count": 1331,
-      "rule_updated_at": null,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/SingBox/ECommerce.json"
     },
     {
@@ -5642,16 +5644,14 @@
       "chinese_name": "Gemini",
       "types": [
         "domain",
-        "domain_keyword",
         "domain_suffix"
       ],
       "type_counts": {
-        "domain": 17,
-        "domain_keyword": 3,
-        "domain_suffix": 35
+        "domain": 16,
+        "domain_suffix": 34
       },
-      "total_line_count": 55,
-      "rule_updated_at": null,
+      "total_line_count": 50,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/SingBox/Gemini.json"
     },
     {
@@ -5841,14 +5841,16 @@
       "chinese_name": "全球游戏",
       "types": [
         "domain",
+        "domain_regex",
         "domain_suffix"
       ],
       "type_counts": {
         "domain": 97,
-        "domain_suffix": 786
+        "domain_regex": 3,
+        "domain_suffix": 789
       },
-      "total_line_count": 883,
-      "rule_updated_at": null,
+      "total_line_count": 889,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/SingBox/GlobalGame.json"
     },
     {
@@ -10456,15 +10458,13 @@
       "name": "PasswordManager",
       "chinese_name": "密码管理",
       "types": [
-        "domain",
         "domain_suffix"
       ],
       "type_counts": {
-        "domain": 1,
-        "domain_suffix": 31
+        "domain_suffix": 17
       },
-      "total_line_count": 32,
-      "rule_updated_at": null,
+      "total_line_count": 17,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/SingBox/PasswordManager.json"
     },
     {
@@ -13960,10 +13960,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 5
+        "domain_suffix": 1
       },
-      "total_line_count": 5,
-      "rule_updated_at": null,
+      "total_line_count": 1,
+      "rule_updated_at": "2026-11-28",
       "file": "rules/SingBox/URLShortener.json"
     },
     {
