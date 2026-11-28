@@ -1,0 +1,412 @@
+// build.mjs — MultiClientProxyCore 自建规则流水线（零依赖，Node 20+）
+// 不再依赖 magicrule.pages.dev：按 config/providers.json 的种子表，
+// 直接抓取各规则的原始上游（v2fly / LM-Firefly / ACL4SSR / Sukka 等 34 个来源），
+// 解析 6 种语法为统一规则模型，再按 8 个客户端各自的语法输出。
+// 用法：node scripts/build.mjs [--only Surge] [--rules 115,Apple] [--out <dir>]
+import { mkdir, writeFile, readFile, access } from "node:fs/promises";
+import { join, dirname } from "node:path";
+import { createHash } from "node:crypto";
+
+const ROOT = process.cwd();
+const args = process.argv.slice(2);
+const opt = (name) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : null; };
+const ONLY_CLIENT = opt("--only");
+const ONLY_RULES = opt("--rules") ? opt("--rules").split(",") : null;
+const OUT = opt("--out") || ROOT;
+
+const CLIENTS = ["Surge", "Mihomo", "QuantumultX", "Loon", "Shadowrocket", "Stash", "SingBox", "Egern"];
+const EXT = { Surge: "list", Loon: "list", Shadowrocket: "list", QuantumultX: "list", Stash: "yaml", Mihomo: "yaml", Egern: "yaml", SingBox: "json" };
+const AUTHOR = "MultiClientProxyCore";
+const REPO_URL = "https://github.com/Valiumlove/MultiClientProxyCore";
+
+// 统一模型的类型与基准顺序
+const TYPE_ORDER = ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD", "DOMAIN-REGEX", "USER-AGENT", "URL-REGEX", "IP-CIDR", "IP-CIDR6", "IP-ASN", "PROCESS-NAME"];
+const IP_TYPES = new Set(["IP-CIDR", "IP-CIDR6", "IP-ASN"]);
+
+// ---------- 抓取（带缓存与重试） ----------
+const cache = new Map();
+function mirrorOf(url) {
+  const m = url.match(/^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\/(.+)$/);
+  return m ? `https://cdn.jsdelivr.net/gh/${m[1]}/${m[2]}@${m[3]}/${m[4]}` : null;
+}
+async function fetchText(url, tries = 3) {
+  if (cache.has(url)) return cache.get(url);
+  const candidates = [url, mirrorOf(url)].filter(Boolean);
+  let last;
+  for (let i = 0; i < tries; i++) {
+    for (const u of candidates) {
+      try {
+        const res = await fetch(u, {
+          signal: AbortSignal.timeout(45000),
+          headers: { "User-Agent": "MultiClientProxyCore-build/1.0" },
+          redirect: "follow",
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const text = await res.text();
+        cache.set(url, text);
+        return text;
+      } catch (e) { last = e; }
+    }
+    await new Promise((r) => setTimeout(r, 800 * (i + 1)));
+  }
+  throw last;
+}
+async function mapPool(items, size, fn) {
+  const out = [];
+  for (let i = 0; i < items.length; i += size) out.push(...await Promise.all(items.slice(i, i + size).map(fn)));
+  return out;
+}
+
+// ---------- 解析器：各家语法 → [{type, value}] ----------
+const MODEL_TYPES = new Set(TYPE_ORDER);
+function normDomain(v) { return v.trim().toLowerCase().replace(/\.$/, ""); }
+function pushEntry(out, type, value) {
+  if (!MODEL_TYPES.has(type) || !value) return;
+  if (String(value).includes("5ukk4w.skk.moe")) return; // Sukka 防抓取金丝雀域名，上游成品里没有
+  if (type.startsWith("DOMAIN") && type !== "DOMAIN-REGEX" && type !== "DOMAIN-KEYWORD") value = normDomain(value);
+  if (type === "DOMAIN" || type === "DOMAIN-SUFFIX" || type === "DOMAIN-WILDCARD") value = normDomain(value);
+  out.push({ type, value: String(value).trim() });
+}
+
+// Surge 系行规则（LM-Firefly / Hackl0us / Loyalsoldier / ACL4SSR .list / Sukka non_ip）
+function parseSurgeList(text, out = []) {
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim().replace(/\s+\/\/.*$/, "");
+    if (!line || line.startsWith("#") || line.startsWith("//") || line.startsWith(";")) continue;
+    const parts = line.split(",");
+    const type = (parts[0] || "").trim().toUpperCase();
+    if (MODEL_TYPES.has(type) && parts[1] !== undefined) {
+      pushEntry(out, type, parts[1]);
+    } else if (!line.includes(",") || parts.length === 1) {
+      const v = line.replace(/,$/, "");
+      if (/^\d+\.\d+\.\d+\.\d+\/\d+$/.test(v)) pushEntry(out, "IP-CIDR", v);
+      else if (/^[0-9a-fA-F:]+\/\d+$/.test(v) && v.includes(":")) pushEntry(out, "IP-CIDR6", v);
+      else if (/^[a-zA-Z0-9.*-]+(\.[a-zA-Z0-9-]+)+$/.test(v)) pushEntry(out, "DOMAIN-SUFFIX", v);
+    }
+  }
+  return out;
+}
+
+// Clash YAML（payload 列表）：classical 是逗号行规则；domain 行为是 +.后缀 / 裸域名 / *.通配
+function parseClashYaml(text, out = []) {
+  for (const raw of text.split(/\r?\n/)) {
+    const m = raw.match(/^\s*-\s*(?:'([^']*)'|"([^"]*)"|(\S.*))$/);
+    if (!m) continue;
+    const item = (m[1] ?? m[2] ?? m[3] ?? "").trim();
+    if (!item) continue;
+    if (item.includes(",")) { parseSurgeList(item, out); continue; }
+    if (item.startsWith("+.")) pushEntry(out, "DOMAIN-SUFFIX", item.slice(2));
+    else if (item.includes("*")) pushEntry(out, "DOMAIN-WILDCARD", item);
+    else if (/^\d+\.\d+\.\d+\.\d+\/\d+$/.test(item)) pushEntry(out, "IP-CIDR", item);
+    else if (/^[0-9a-fA-F:]+\/\d+$/.test(item) && item.includes(":")) pushEntry(out, "IP-CIDR6", item);
+    else pushEntry(out, "DOMAIN", item);
+  }
+  return out;
+}
+
+// Quantumult X filter → 模型（剥掉行尾策略）
+const QX_MAP = { "HOST": "DOMAIN", "HOST-SUFFIX": "DOMAIN-SUFFIX", "HOST-KEYWORD": "DOMAIN-KEYWORD", "HOST-WILDCARD": "DOMAIN-WILDCARD", "IP-CIDR": "IP-CIDR", "IP6-CIDR": "IP-CIDR6", "USER-AGENT": "USER-AGENT", "IP-ASN": "IP-ASN" };
+function parseQX(text, out = []) {
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line || line.startsWith("#") || line.startsWith(";")) continue;
+    const parts = line.split(",");
+    const t = QX_MAP[(parts[0] || "").trim().toUpperCase()];
+    if (t && parts[1] !== undefined) pushEntry(out, t, parts[1]);
+  }
+  return out;
+}
+
+// Sukka domainset：.foo = 后缀，裸域名 = 精确，含 * = 通配
+function parseSukkaDomainset(text, out = []) {
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line || line.startsWith("#")) continue;
+    if (line.startsWith("+.")) pushEntry(out, "DOMAIN-SUFFIX", line.slice(2));
+    else if (line.startsWith(".")) pushEntry(out, "DOMAIN-SUFFIX", line.slice(1));
+    else if (line.includes("*")) pushEntry(out, "DOMAIN-WILDCARD", line);
+    else pushEntry(out, "DOMAIN", line);
+  }
+  return out;
+}
+
+// AdGuard DNS 语法：||domain^ 为拦截（→后缀），@@ 为例外（跳过），/.../ 正则跳过
+function parseAdGuard(text, out = []) {
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line || line.startsWith("!") || line.startsWith("@@")) continue;
+    const m = line.match(/^\|\|([a-zA-Z0-9.*-]+)\^/);
+    if (m) {
+      if (/^\d+\.\d+\.\d+\.\d+$/.test(m[1])) pushEntry(out, "IP-CIDR", `${m[1]}/32`);
+      else if (m[1].includes("*")) pushEntry(out, "DOMAIN-WILDCARD", m[1]);
+      else pushEntry(out, "DOMAIN", m[1]);
+    }
+  }
+  return out;
+}
+
+// v2fly DLC：include 递归展开；plain=后缀 full:=精确 keyword:=关键词 regexp:=正则(→DOMAIN-REGEX)
+const dlcCache = new Map();
+let dlcFileSet = null;
+async function dlcCategoryText(cat) {
+  if (dlcCache.has(cat)) return dlcCache.get(cat);
+  const text = await fetchText(`https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/${cat}`);
+  dlcCache.set(cat, text);
+  return text;
+}
+async function parseDLC(cat, out = [], depth = 0, seen = new Set()) {
+  if (depth > 6 || seen.has(cat)) return out;
+  seen.add(cat);
+  let text;
+  try { text = await dlcCategoryText(cat); } catch { return out; }
+  for (const raw of text.split(/\r?\n/)) {
+    let line = raw.trim();
+    if (!line || line.startsWith("#")) continue;
+    line = line.replace(/\s+@\S+.*$/, ""); // 属性先整体保留条目、去掉标记
+    if (line.startsWith("include:")) { await parseDLC(line.slice(8).trim(), out, depth + 1, seen); continue; }
+    if (line.startsWith("full:")) pushEntry(out, "DOMAIN", line.slice(5));
+    else if (line.startsWith("keyword:")) pushEntry(out, "DOMAIN-KEYWORD", line.slice(8));
+    else if (line.startsWith("regexp:")) pushEntry(out, "DOMAIN-REGEX", line.slice(7));
+    else if (line.startsWith("domain:")) pushEntry(out, "DOMAIN-KEYWORD", line.slice(7));
+    else pushEntry(out, "DOMAIN-SUFFIX", line);
+  }
+  return out;
+}
+function kebab(name) {
+  return name.replace(/([a-z0-9])([A-Z])/g, "$1-$2").replace(/([A-Z]+)([A-Z][a-z])/g, "$1-$2").toLowerCase();
+}
+const DLC_OVERRIDES = { China: "geolocation-cn", Game: "category-games", Developer: "category-dev" };
+async function resolveDlcCategory(ruleName) {
+  if (!dlcFileSet) {
+    const tree = JSON.parse(await fetchText("https://api.github.com/repos/v2fly/domain-list-community/git/trees/master?recursive=1"));
+    dlcFileSet = new Set(tree.tree.filter((t) => t.path.startsWith("data/") && t.type === "blob").map((t) => t.path.slice(5)));
+  }
+  if (DLC_OVERRIDES[ruleName] && dlcFileSet.has(DLC_OVERRIDES[ruleName])) return DLC_OVERRIDES[ruleName];
+  const k = kebab(ruleName);
+  for (const cand of [ruleName.toLowerCase(), k, `category-${k}`, `category-${k}s`, `geolocation-${k}`]) {
+    if (dlcFileSet.has(cand)) return cand;
+  }
+  return null;
+}
+
+// 按 URL 特征选解析器
+async function fetchProvider(url, ruleName) {
+  if (url === "https://github.com/v2fly/domain-list-community") {
+    const cat = await resolveDlcCategory(ruleName);
+    if (!cat) return [];
+    return parseDLC(cat);
+  }
+  const text = await fetchText(url);
+  if (url.includes("ruleset.skk.moe") && url.includes("/domainset/")) return parseSukkaDomainset(text);
+  if (url.includes("adguardteam.github.io")) return parseAdGuard(text);
+  if (/^\s*payload:/m.test(text)) return parseClashYaml(text);
+  const lines = text.split(/\r?\n/).filter((l) => l.trim() && !l.startsWith("#"));
+  const qxHits = lines.filter((l) => /^(host|host-suffix|host-keyword|host-wildcard|ip6-cidr),/i.test(l)).length;
+  if (qxHits >= 2) return parseQX(text);
+  return parseSurgeList(text);
+}
+
+// ---------- 输出器：统一模型 → 各客户端语法 ----------
+function sortedModel(entries) {
+  const model = new Map();
+  for (const { type, value } of entries) {
+    if (!model.has(type)) model.set(type, new Set());
+    model.get(type).add(value);
+  }
+  for (const [t, set] of model) model.set(t, [...set].sort());
+  return model;
+}
+function ts() {
+  const d = new Date();
+  const p = (n) => String(n).padStart(2, "0");
+  return `${d.getUTCFullYear()}-${p(d.getUTCMonth() + 1)}-${p(d.getUTCDate())} ${p(d.getUTCHours())}:${p(d.getUTCMinutes())}:${p(d.getUTCSeconds())}`;
+}
+function header(name, counts, extra = []) {
+  const lines = [`# NAME: ${name}`, `# AUTHOR: ${AUTHOR}`, `# REPO: ${REPO_URL}`, `# UPDATED: ${ts()}`, ...extra];
+  for (const [t, n] of counts) lines.push(`# ${t}: ${n}`);
+  return lines;
+}
+const pick = (model, types) => types.filter((t) => model.has(t)).map((t) => [t, model.get(t)]);
+
+function emitSurgeLike(name, model) {
+  const order = ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "USER-AGENT", "URL-REGEX", "IP-CIDR", "IP-CIDR6", "IP-ASN", "PROCESS-NAME"];
+  const groups = pick(model, order);
+  const counts = groups.map(([t, v]) => [t, v.length]);
+  const head = header(name, counts);
+  if (model.has("URL-REGEX")) head.push("# DESC: 包含URL-REGEX规则，建议搭配MITM模块使用");
+  const body = [];
+  for (const [t, vals] of groups) for (const v of vals) body.push(IP_TYPES.has(t) ? `${t},${v},no-resolve` : `${t},${v}`);
+  return { text: [...head, "", ...body, ""].join("\n"), counts: Object.fromEntries(counts), lines: body.length };
+}
+
+const QX_ORDER = [["DOMAIN", "HOST"], ["DOMAIN-SUFFIX", "HOST-SUFFIX"], ["DOMAIN-WILDCARD", "HOST-WILDCARD"], ["DOMAIN-KEYWORD", "HOST-KEYWORD"], ["USER-AGENT", "USER-AGENT"], ["IP-CIDR", "IP-CIDR"], ["IP-CIDR6", "IP6-CIDR"], ["IP-ASN", "IP-ASN"]];
+function emitQX(name, model) {
+  const groups = QX_ORDER.filter(([m]) => model.has(m)).map(([m, q]) => [q, model.get(m)]);
+  const counts = groups.map(([t, v]) => [t, v.length]);
+  const body = [];
+  for (const [t, vals] of groups) for (const v of vals) body.push(`${t},${v},${name}`);
+  return { text: [...header(name, counts), "", ...body, ""].join("\n"), counts: Object.fromEntries(counts), lines: body.length };
+}
+
+function emitClash(name, model, keepUA) {
+  const order = ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6", "IP-ASN", ...(keepUA ? ["USER-AGENT"] : [])];
+  const groups = pick(model, order);
+  const counts = groups.map(([t, v]) => [t, v.length]);
+  const body = [];
+  for (const [t, vals] of groups) for (const v of vals) body.push(IP_TYPES.has(t) ? `${t},${v},no-resolve` : `${t},${v}`);
+  const payload = body.map((l) => `- '${l.replace(/'/g, "''")}'`);
+  return { text: [...header(name, counts, ["# BEHAVIOR: classical"]), "", "payload:", ...payload, ""].join("\n"), counts: Object.fromEntries(counts), lines: body.length };
+}
+
+const EGERN_SETS = [["DOMAIN", "domain_set"], ["DOMAIN-SUFFIX", "domain_suffix_set"], ["DOMAIN-KEYWORD", "domain_keyword_set"], ["DOMAIN-WILDCARD", "domain_wildcard_set"], ["IP-CIDR", "ip_cidr_set"], ["IP-CIDR6", "ip_cidr6_set"], ["IP-ASN", "asn_set"], ["URL-REGEX", "url_regex_set"], ["USER-AGENT", "user_agent_set"]];
+function yamlQuote(v, setName) {
+  const need = setName === "ip_cidr6_set" || setName === "url_regex_set" || v.includes("*");
+  return need ? `"${v.replace(/\\/g, "\\\\").replace(/"/g, '\\"')}"` : v;
+}
+function emitEgern(name, model) {
+  const groups = EGERN_SETS.filter(([m]) => model.has(m)).map(([m, s]) => [s, model.get(m)]);
+  const lines = [`# NAME: ${name}`, `# AUTHOR: ${AUTHOR}`, `# REPO: ${REPO_URL}`, `# UPDATED: ${ts()}`];
+  if (model.has("IP-CIDR") || model.has("IP-CIDR6")) lines.push("no_resolve: true");
+  let total = 0;
+  const counts = {};
+  for (const [s, vals] of groups) {
+    lines.push(`${s}:`);
+    for (const v of vals) lines.push(`  - ${yamlQuote(v, s)}`);
+    counts[s] = vals.length; total += vals.length;
+  }
+  lines.push("");
+  return { text: lines.join("\n"), counts, lines: total };
+}
+
+function emitSingBox(name, model) {
+  const rule = {};
+  const counts = {};
+  const add = (key, vals) => { if (vals?.length) { rule[key] = vals; counts[key] = vals.length; } };
+  add("domain", model.get("DOMAIN"));
+  add("domain_suffix", model.get("DOMAIN-SUFFIX"));
+  add("domain_keyword", model.get("DOMAIN-KEYWORD"));
+  add("domain_regex", model.get("DOMAIN-REGEX"));
+  const ips = [...(model.get("IP-CIDR") || []), ...(model.get("IP-CIDR6") || [])].sort();
+  add("ip_cidr", ips);
+  add("process_name", model.get("PROCESS-NAME"));
+  const total = Object.values(counts).reduce((a, b) => a + b, 0);
+  return { text: JSON.stringify({ version: 5, rules: [rule] }, null, 2) + "\n", counts, lines: total };
+}
+
+const EMITTERS = {
+  Surge: emitSurgeLike, Loon: emitSurgeLike, Shadowrocket: emitSurgeLike,
+  QuantumultX: emitQX,
+  Stash: (n, m) => emitClash(n, m, true),
+  Mihomo: (n, m) => emitClash(n, m, false),
+  Egern: emitEgern, SingBox: emitSingBox,
+};
+
+// ---------- 主流程 ----------
+const seed = JSON.parse(await readFile(join(ROOT, "config", "providers.json"), "utf-8"));
+const ruleNames = Object.keys(seed).filter((n) => !ONLY_RULES || ONLY_RULES.includes(n));
+const clients = CLIENTS.filter((c) => !ONLY_CLIENT || c === ONLY_CLIENT);
+console.log(`规则 ${ruleNames.length} 条，客户端 ${clients.join("/")}`);
+
+const models = new Map();
+const failedRules = [];
+await mapPool(ruleNames, 6, async (name) => {
+  const providers = seed[name].providers || [];
+  const entries = [];
+  let okProviders = 0;
+  for (const url of providers) {
+    try { const got = await fetchProvider(url, name); for (const e of got) entries.push(e); okProviders++; }
+    catch (e) { console.error(`  provider 失败 ${name}: ${url} (${e.message})`); }
+  }
+  if (!providers.length || okProviders === 0 || entries.length === 0) { failedRules.push(name); return; }
+  models.set(name, sortedModel(entries));
+});
+console.log(`模型建成 ${models.size} 条，失败 ${failedRules.length} 条`);
+if (failedRules.length) console.log("失败规则:", failedRules.join(", "));
+if (failedRules.length / ruleNames.length > 0.05 && !args.includes("--force")) { console.error("失败率超过 5%，中止（不写任何文件）"); process.exit(1); }
+
+const sha = (s) => createHash("sha256").update(s).digest("hex");
+const nowIso = new Date().toISOString();
+const today = nowIso.slice(0, 10);
+const semanticOf = (text) => sha(text.split("\n").filter((l) => !l.startsWith("#")).join("\n"));
+let prevState = null;
+try { prevState = JSON.parse(await readFile(join(OUT, "state.json"), "utf-8")); } catch {}
+const state = { version: 1, clients: {} };
+const summary = { upstream: REPO_URL, clients: [] };
+
+const RAW_BASE = "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main";
+const POPULAR = [["Advertising", "REJECT"], ["AdvertisingLite", "REJECT"], ["Privacy", "REJECT"], ["Direct", "DIRECT"], ["China", "DIRECT"], ["Global", "DIRECT"], ["Lan", "DIRECT"], ["YouTube", "PROXY"], ["Netflix", "PROXY"], ["Telegram", "PROXY"], ["OpenAI", "PROXY"], ["Spotify", "PROXY"], ["Steam", "PROXY"]];
+function snippetFor(client, ext) {
+  const url = (n) => `${RAW_BASE}/rules/${client}/${n}.${ext}`;
+  if (client === "Surge" || client === "Loon" || client === "Shadowrocket")
+    return "```ini\n[Rule]\n" + POPULAR.map(([n, p]) => `RULE-SET,${url(n)},${p}`).join("\n") + "\n```";
+  if (client === "QuantumultX")
+    return "```ini\n[filter_remote]\n" + POPULAR.map(([n, p]) => `${url(n)}, tag=${n}, force-policy=${p.toLowerCase()}, update-interval=86400`).join("\n") + "\n```";
+  if (client === "Mihomo" || client === "Stash")
+    return "```yaml\nrule-providers:\n" + POPULAR.map(([n]) => `  ${n.toLowerCase()}:\n    type: http\n    behavior: classical\n    url: "${url(n)}"\n    path: ./ruleset/${n.toLowerCase()}.yaml\n    interval: 86400`).join("\n") + "\n```";
+  if (client === "SingBox")
+    return "```json\n{\n  \"rule_set\": [\n" + POPULAR.map(([n]) => `  {\n    "type": "remote",\n    "tag": "${n.toLowerCase()}",\n    "format": "source",\n    "url": "${url(n)}",\n    "download_detour": "direct"\n  }`).join(",\n") + "\n  ]\n}\n```";
+  // Egern
+  const cap = (p) => p[0] + p.slice(1).toLowerCase();
+  return "```yaml\nrules:\n" + POPULAR.map(([n, p]) => `  - rule_set: "${url(n)}"\n    policy: ${cap(p)}\n    update_interval: 86400`).join("\n") + "\n```";
+}
+function readmeFor(client, ext, indexRules, totalLines) {
+  const rows = indexRules.map((r) => `| ${r.name} | ${r.chinese_name} | ${r.total_line_count} | ${r.rule_updated_at ?? ""} | [raw](${RAW_BASE}/${r.file}) |`);
+  return [
+    `# ${client} 规则目录`, "",
+    `> 上游：各原始规则源（v2fly / LM-Firefly / ACL4SSR / Sukka 等，见 [config/providers.json](../../config/providers.json)） · 本目录每天自动更新 · 本页由 [scripts/build.mjs](../../scripts/build.mjs) 生成，请勿手动编辑。`, "",
+    `- 原始地址前缀：\`${RAW_BASE}/rules/${client}/\``,
+    `- 国内镜像（jsDelivr）：\`https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@main/rules/${client}/\``,
+    `- 规则数：**${indexRules.length}** · 总行数：**${totalLines}**`, "",
+    "## 常用规则（可直接复制）", "",
+    "> 下面的示例可直接粘贴到客户端配置里；策略名（`REJECT`/`Reject`、`DIRECT`/`Direct`、`PROXY`/`Proxy`）按客户端写法替换成你自己的策略组。", "",
+    snippetFor(client, ext), "",
+    `## 全部规则（${indexRules.length}）`, "",
+    "<details>",
+    `<summary>展开全部 ${indexRules.length} 条</summary>`, "",
+    "| 规则 | 说明 | 条数 | 更新时间 | 原始链接 |",
+    "| --- | --- | ---: | --- | --- |",
+    ...rows, "",
+    "</details>", "",
+  ].join("\n");
+}
+
+for (const client of clients) {
+  const ext = EXT[client];
+  const indexRules = [];
+  const stateRules = {};
+  let totalLines = 0, totalBytes = 0, failed = 0;
+  for (const name of ruleNames) {
+    const model = models.get(name);
+    if (!model) { failed++; continue; }
+    const { text, counts, lines } = EMITTERS[client](name, model);
+    const rel = `rules/${client}/${name}.${ext}`;
+    const p = join(OUT, rel);
+    await mkdir(dirname(p), { recursive: true });
+    const semantic = semanticOf(text);
+    let oldText = null;
+    try { oldText = await readFile(p, "utf-8"); } catch {}
+    let finalText = text, updatedAt = today;
+    if (oldText !== null && semanticOf(oldText) === semantic) {
+      finalText = oldText; // 正文不变就不重写（保留旧文件头时间戳，提交更干净）
+      updatedAt = prevState?.clients?.[client]?.rules?.[name]?.rule_updated_at ?? null;
+    } else {
+      await writeFile(p, text);
+    }
+    const types = Object.keys(counts).sort();
+    const typeCounts = {}; for (const t of types) typeCounts[t] = counts[t];
+    indexRules.push({ name, chinese_name: seed[name].chinese_name || "", types, type_counts: typeCounts, total_line_count: lines, rule_updated_at: updatedAt, file: rel });
+    stateRules[name] = { file: rel, rule_updated_at: updatedAt, bytes: Buffer.byteLength(finalText), sha256: sha(finalText), semantic_sha256: semantic };
+    totalLines += lines; totalBytes += Buffer.byteLength(finalText);
+  }
+  indexRules.sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
+  const index = { client, rule_file_extension: ext, rule_count: indexRules.length, total_line_count: totalLines, rules: indexRules };
+  await mkdir(join(OUT, "index"), { recursive: true });
+  await writeFile(join(OUT, "index", `${client}.json`), JSON.stringify(index, null, 2) + "\n");
+  await writeFile(join(OUT, "rules", client, "README.md"), readmeFor(client, ext, indexRules, totalLines));
+  state.clients[client] = { rule_count: indexRules.length, rules: stateRules };
+  summary.clients.push({ client, rule_count: indexRules.length, total_line_count: totalLines, bytes: totalBytes, failed });
+  console.log(`${client}: ${indexRules.length} 条规则，${totalLines} 行`);
+}
+await writeFile(join(OUT, "index", "summary.json"), JSON.stringify(summary, null, 2) + "\n");
+await writeFile(join(OUT, "state.json"), JSON.stringify(state, null, 2) + "\n");
+console.log("完成:", nowIso);
