@@ -1,8 +1,8 @@
 {
   "client": "SingBox",
   "rule_file_extension": "json",
-  "rule_count": 1141,
-  "total_line_count": 986013,
+  "rule_count": 1186,
+  "total_line_count": 997068,
   "rules": [
     {
       "name": "115",
@@ -70,6 +70,21 @@
       "total_line_count": 33,
       "rule_updated_at": null,
       "file": "rules/SingBox/17zuoye.json"
+    },
+    {
+      "name": "1Password",
+      "chinese_name": "1Password密码管理",
+      "types": [
+        "domain",
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain": 1,
+        "domain_suffix": 14
+      },
+      "total_line_count": 15,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/1Password.json"
     },
     {
       "name": "2KGames",
@@ -596,6 +611,19 @@
       "file": "rules/SingBox/AdvertisingLite.json"
     },
     {
+      "name": "AdvertisingMiTV",
+      "chinese_name": "小米电视广告",
+      "types": [
+        "domain"
+      ],
+      "type_counts": {
+        "domain": 1775
+      },
+      "total_line_count": 1775,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/AdvertisingMiTV.json"
+    },
+    {
       "name": "Aerogard",
       "chinese_name": "Aerogard驱蚊",
       "types": [
@@ -949,6 +977,21 @@
       "file": "rules/SingBox/Android.json"
     },
     {
+      "name": "AndroidDownload",
+      "chinese_name": "Android 应用下载",
+      "types": [
+        "domain",
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain": 1,
+        "domain_suffix": 14
+      },
+      "total_line_count": 15,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/AndroidDownload.json"
+    },
+    {
       "name": "Anexia",
       "chinese_name": "Anexia云",
       "types": [
@@ -1087,6 +1130,19 @@
       "total_line_count": 6,
       "rule_updated_at": null,
       "file": "rules/SingBox/Apkpure.json"
+    },
+    {
+      "name": "AppStore",
+      "chinese_name": "App Store",
+      "types": [
+        "domain"
+      ],
+      "type_counts": {
+        "domain": 2
+      },
+      "total_line_count": 2,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/AppStore.json"
     },
     {
       "name": "Apple",
@@ -1411,6 +1467,23 @@
       "total_line_count": 7,
       "rule_updated_at": null,
       "file": "rules/SingBox/Asahi.json"
+    },
+    {
+      "name": "AsianMedia",
+      "chinese_name": "亚洲媒体",
+      "types": [
+        "domain",
+        "domain_suffix",
+        "ip_cidr"
+      ],
+      "type_counts": {
+        "domain": 9,
+        "domain_suffix": 4,
+        "ip_cidr": 6
+      },
+      "total_line_count": 19,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/AsianMedia.json"
     },
     {
       "name": "Asobo",
@@ -1750,6 +1823,19 @@
       "file": "rules/SingBox/Beisen.json"
     },
     {
+      "name": "BestTV",
+      "chinese_name": "百视通",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 7
+      },
+      "total_line_count": 7,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/BestTV.json"
+    },
+    {
       "name": "Bestbuy",
       "chinese_name": "百思买",
       "types": [
@@ -1819,6 +1905,19 @@
       "total_line_count": 127,
       "rule_updated_at": "2026-11-28",
       "file": "rules/SingBox/BiliBili.json"
+    },
+    {
+      "name": "BiliBiliGame",
+      "chinese_name": "B站游戏平台",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 6
+      },
+      "total_line_count": 6,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/BiliBiliGame.json"
     },
     {
       "name": "Binance",
@@ -2061,6 +2160,19 @@
       "file": "rules/SingBox/Bootcss.json"
     },
     {
+      "name": "Brave",
+      "chinese_name": "Brave 浏览器",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 6
+      },
+      "total_line_count": 6,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/Brave.json"
+    },
+    {
       "name": "Bridgestone",
       "chinese_name": "普利司通轮胎",
       "types": [
@@ -2100,6 +2212,19 @@
       "total_line_count": 1,
       "rule_updated_at": null,
       "file": "rules/SingBox/Brilliant.json"
+    },
+    {
+      "name": "BuBeiDanCi",
+      "chinese_name": "不背单词",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 3
+      },
+      "total_line_count": 3,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/BuBeiDanCi.json"
     },
     {
       "name": "Bushiroad",
@@ -2175,6 +2300,19 @@
       "total_line_count": 979,
       "rule_updated_at": "2026-11-28",
       "file": "rules/SingBox/ByteDance.json"
+    },
+    {
+      "name": "ByteDanceAI",
+      "chinese_name": "字节跳动国际 AI",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 7
+      },
+      "total_line_count": 7,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/ByteDanceAI.json"
     },
     {
       "name": "CAS",
@@ -2428,6 +2566,19 @@
       "total_line_count": 23,
       "rule_updated_at": null,
       "file": "rules/SingBox/CSDN.json"
+    },
+    {
+      "name": "CSPAN",
+      "chinese_name": "C-SPAN国会",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 2
+      },
+      "total_line_count": 2,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/CSPAN.json"
     },
     {
       "name": "CTYun",
@@ -2698,6 +2849,36 @@
       "file": "rules/SingBox/ChinaBroadnet.json"
     },
     {
+      "name": "ChinaGame",
+      "chinese_name": "中国游戏",
+      "types": [
+        "domain",
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain": 2,
+        "domain_suffix": 296
+      },
+      "total_line_count": 298,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/ChinaGame.json"
+    },
+    {
+      "name": "ChinaIPTV",
+      "chinese_name": "IPTV中国大陆地区",
+      "types": [
+        "domain",
+        "ip_cidr"
+      ],
+      "type_counts": {
+        "domain": 990,
+        "ip_cidr": 1307
+      },
+      "total_line_count": 2297,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/ChinaIPTV.json"
+    },
+    {
       "name": "ChinaIPs",
       "chinese_name": "中国IP",
       "types": [
@@ -2877,6 +3058,19 @@
       "total_line_count": 123,
       "rule_updated_at": "2026-11-28",
       "file": "rules/SingBox/Cisco.json"
+    },
+    {
+      "name": "CityUHK",
+      "chinese_name": "香港城市大学",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 4
+      },
+      "total_line_count": 4,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/CityUHK.json"
     },
     {
       "name": "Clarivate",
@@ -3851,6 +4045,19 @@
       "file": "rules/SingBox/DingDaTech.json"
     },
     {
+      "name": "DingDong",
+      "chinese_name": "叮咚买菜",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 9
+      },
+      "total_line_count": 9,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/DingDong.json"
+    },
+    {
       "name": "DingTalk",
       "chinese_name": "钉钉",
       "types": [
@@ -3980,6 +4187,21 @@
       "total_line_count": 4,
       "rule_updated_at": null,
       "file": "rules/SingBox/Disqus.json"
+    },
+    {
+      "name": "DoH",
+      "chinese_name": "加密 DNS",
+      "types": [
+        "domain",
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain": 124,
+        "domain_suffix": 3
+      },
+      "total_line_count": 127,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/DoH.json"
     },
     {
       "name": "Docker",
@@ -4291,6 +4513,21 @@
       "total_line_count": 173,
       "rule_updated_at": null,
       "file": "rules/SingBox/EA.json"
+    },
+    {
+      "name": "ECommerce",
+      "chinese_name": "电子商务",
+      "types": [
+        "domain",
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain": 39,
+        "domain_suffix": 1292
+      },
+      "total_line_count": 1331,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/ECommerce.json"
     },
     {
       "name": "ESET",
@@ -5401,6 +5638,23 @@
       "file": "rules/SingBox/Geely.json"
     },
     {
+      "name": "Gemini",
+      "chinese_name": "Gemini",
+      "types": [
+        "domain",
+        "domain_keyword",
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain": 17,
+        "domain_keyword": 3,
+        "domain_suffix": 35
+      },
+      "total_line_count": 55,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/Gemini.json"
+    },
+    {
       "name": "Gettyimages",
       "chinese_name": "Getty Images",
       "types": [
@@ -5555,6 +5809,19 @@
       "file": "rules/SingBox/GlobalAI.json"
     },
     {
+      "name": "GlobalCDN",
+      "chinese_name": "全球CDN服务",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 197
+      },
+      "total_line_count": 197,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/GlobalCDN.json"
+    },
+    {
       "name": "GlobalCloud",
       "chinese_name": "全球云计算",
       "types": [
@@ -5568,6 +5835,36 @@
       "total_line_count": 7654,
       "rule_updated_at": "2026-11-28",
       "file": "rules/SingBox/GlobalCloud.json"
+    },
+    {
+      "name": "GlobalGame",
+      "chinese_name": "全球游戏",
+      "types": [
+        "domain",
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain": 97,
+        "domain_suffix": 786
+      },
+      "total_line_count": 883,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/GlobalGame.json"
+    },
+    {
+      "name": "GlobalIPTV",
+      "chinese_name": "IPTV全球",
+      "types": [
+        "domain",
+        "ip_cidr"
+      ],
+      "type_counts": {
+        "domain": 2299,
+        "ip_cidr": 515
+      },
+      "total_line_count": 2814,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/GlobalIPTV.json"
     },
     {
       "name": "GlobalMedia",
@@ -5589,6 +5886,36 @@
       "total_line_count": 1659,
       "rule_updated_at": "2026-11-28",
       "file": "rules/SingBox/GlobalMedia.json"
+    },
+    {
+      "name": "GlobalNetDisk",
+      "chinese_name": "全球网盘服务",
+      "types": [
+        "domain",
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain": 3,
+        "domain_suffix": 56
+      },
+      "total_line_count": 59,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/GlobalNetDisk.json"
+    },
+    {
+      "name": "GlobalScholar",
+      "chinese_name": "全球学术",
+      "types": [
+        "domain",
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain": 76,
+        "domain_suffix": 244
+      },
+      "total_line_count": 320,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/GlobalScholar.json"
     },
     {
       "name": "GlobalSign",
@@ -5709,6 +6036,21 @@
       "file": "rules/SingBox/Google.json"
     },
     {
+      "name": "GoogleDeepMind",
+      "chinese_name": "Google DeepMind",
+      "types": [
+        "domain",
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain": 16,
+        "domain_suffix": 34
+      },
+      "total_line_count": 50,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/GoogleDeepMind.json"
+    },
+    {
       "name": "GoogleEarth",
       "chinese_name": "Google Earth",
       "types": [
@@ -5767,6 +6109,19 @@
       "file": "rules/SingBox/GoogleRegistry.json"
     },
     {
+      "name": "GoogleVoice",
+      "chinese_name": "Google Voice",
+      "types": [
+        "domain"
+      ],
+      "type_counts": {
+        "domain": 1
+      },
+      "total_line_count": 1,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/GoogleVoice.json"
+    },
+    {
       "name": "GovCN",
       "chinese_name": "GovernmentCN",
       "types": [
@@ -5804,6 +6159,19 @@
       "total_line_count": 16,
       "rule_updated_at": null,
       "file": "rules/SingBox/GrapheneOS.json"
+    },
+    {
+      "name": "Grok",
+      "chinese_name": "Grok AI",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 5
+      },
+      "total_line_count": 5,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/Grok.json"
     },
     {
       "name": "Groq",
@@ -5955,6 +6323,19 @@
       "total_line_count": 13,
       "rule_updated_at": null,
       "file": "rules/SingBox/HKETGroup.json"
+    },
+    {
+      "name": "HKOpenTV",
+      "chinese_name": "香港开电视",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 2
+      },
+      "total_line_count": 2,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/HKOpenTV.json"
     },
     {
       "name": "HKU",
@@ -7011,6 +7392,19 @@
       "total_line_count": 14,
       "rule_updated_at": null,
       "file": "rules/SingBox/Japonx.json"
+    },
+    {
+      "name": "JetBrainsAI",
+      "chinese_name": "JetBrains AI",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 3
+      },
+      "total_line_count": 3,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/JetBrainsAI.json"
     },
     {
       "name": "Jetbrains",
@@ -8106,6 +8500,19 @@
       "file": "rules/SingBox/LuDaShi.json"
     },
     {
+      "name": "LuckinCoffee",
+      "chinese_name": "瑞幸咖啡",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 3
+      },
+      "total_line_count": 3,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/LuckinCoffee.json"
+    },
+    {
       "name": "Lumion",
       "chinese_name": "Lumion渲染",
       "types": [
@@ -8616,6 +9023,19 @@
       "file": "rules/SingBox/MicrosoftDev.json"
     },
     {
+      "name": "MicrosoftEdge",
+      "chinese_name": "Microsoft Edge",
+      "types": [
+        "domain"
+      ],
+      "type_counts": {
+        "domain": 4
+      },
+      "total_line_count": 4,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/MicrosoftEdge.json"
+    },
+    {
       "name": "MicrosoftPKI",
       "chinese_name": "微软证书",
       "types": [
@@ -9055,6 +9475,32 @@
       "file": "rules/SingBox/NHK.json"
     },
     {
+      "name": "NICru",
+      "chinese_name": "RU域名注册",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 4
+      },
+      "total_line_count": 4,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/NICru.json"
+    },
+    {
+      "name": "NPM",
+      "chinese_name": "NPM 包管理",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 3
+      },
+      "total_line_count": 3,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/NPM.json"
+    },
+    {
       "name": "NTPService",
       "chinese_name": "NTP服务",
       "types": [
@@ -9443,6 +9889,19 @@
       "total_line_count": 4,
       "rule_updated_at": null,
       "file": "rules/SingBox/NowCoder.json"
+    },
+    {
+      "name": "NowTV",
+      "chinese_name": "Now TV",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 6
+      },
+      "total_line_count": 6,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/NowTV.json"
     },
     {
       "name": "Nurofen",
@@ -9992,6 +10451,21 @@
       "total_line_count": 2,
       "rule_updated_at": null,
       "file": "rules/SingBox/PandoraTV.json"
+    },
+    {
+      "name": "PasswordManager",
+      "chinese_name": "密码管理",
+      "types": [
+        "domain",
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain": 1,
+        "domain_suffix": 31
+      },
+      "total_line_count": 32,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/PasswordManager.json"
     },
     {
       "name": "Pastebin",
@@ -10711,6 +11185,21 @@
       "total_line_count": 1,
       "rule_updated_at": null,
       "file": "rules/SingBox/Quantil.json"
+    },
+    {
+      "name": "QuickConnect",
+      "chinese_name": "QuickConnect",
+      "types": [
+        "domain",
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain": 3,
+        "domain_suffix": 3
+      },
+      "total_line_count": 6,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/QuickConnect.json"
     },
     {
       "name": "Quora",
@@ -11626,6 +12115,19 @@
       "file": "rules/SingBox/Shopify.json"
     },
     {
+      "name": "Showtime",
+      "chinese_name": "Showtime流媒体",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 2
+      },
+      "total_line_count": 2,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/Showtime.json"
+    },
+    {
       "name": "Signal",
       "chinese_name": "Signal",
       "types": [
@@ -11650,6 +12152,34 @@
       "total_line_count": 141,
       "rule_updated_at": "2026-11-28",
       "file": "rules/SingBox/Sina.json"
+    },
+    {
+      "name": "SingTaoNews",
+      "chinese_name": "星岛日报",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 18
+      },
+      "total_line_count": 18,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/SingTaoNews.json"
+    },
+    {
+      "name": "Siri",
+      "chinese_name": "Siri",
+      "types": [
+        "domain",
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain": 1,
+        "domain_suffix": 1
+      },
+      "total_line_count": 2,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/Siri.json"
     },
     {
       "name": "SitePoint",
@@ -11760,6 +12290,21 @@
       "total_line_count": 9,
       "rule_updated_at": null,
       "file": "rules/SingBox/Snap.json"
+    },
+    {
+      "name": "SocialMediaGlobal",
+      "chinese_name": "全球社交媒体",
+      "types": [
+        "domain",
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain": 15,
+        "domain_suffix": 612
+      },
+      "total_line_count": 627,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/SocialMediaGlobal.json"
     },
     {
       "name": "SoftBank",
@@ -12867,6 +13412,21 @@
       "file": "rules/SingBox/Tesla.json"
     },
     {
+      "name": "TestFlight",
+      "chinese_name": "TestFlight",
+      "types": [
+        "domain",
+        "domain_keyword"
+      ],
+      "type_counts": {
+        "domain": 1,
+        "domain_keyword": 1
+      },
+      "total_line_count": 2,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/TestFlight.json"
+    },
+    {
       "name": "TheGuardian",
       "chinese_name": "卫报",
       "types": [
@@ -13394,6 +13954,19 @@
       "file": "rules/SingBox/UPYun.json"
     },
     {
+      "name": "URLShortener",
+      "chinese_name": "URL 短链接",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 5
+      },
+      "total_line_count": 5,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/URLShortener.json"
+    },
+    {
       "name": "UUChat",
       "chinese_name": "UU游戏语音",
       "types": [
@@ -13852,6 +14425,19 @@
       "file": "rules/SingBox/Vivo.json"
     },
     {
+      "name": "VoIP",
+      "chinese_name": "VoIP 通信",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 9
+      },
+      "total_line_count": 9,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/VoIP.json"
+    },
+    {
       "name": "Volcengine",
       "chinese_name": "火山引擎",
       "types": [
@@ -14183,6 +14769,21 @@
       "file": "rules/SingBox/WeiZhiYunDong.json"
     },
     {
+      "name": "Weibo",
+      "chinese_name": "微博",
+      "types": [
+        "domain_keyword",
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_keyword": 1,
+        "domain_suffix": 3
+      },
+      "total_line_count": 4,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/Weibo.json"
+    },
+    {
       "name": "WenJuanXing",
       "chinese_name": "问卷星",
       "types": [
@@ -14239,6 +14840,19 @@
       "total_line_count": 30,
       "rule_updated_at": null,
       "file": "rules/SingBox/Whatsapp.json"
+    },
+    {
+      "name": "WholeFoods",
+      "chinese_name": "Whole Foods",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 7
+      },
+      "total_line_count": 7,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/WholeFoods.json"
     },
     {
       "name": "Whoosh",
@@ -15049,6 +15663,19 @@
       "total_line_count": 32,
       "rule_updated_at": null,
       "file": "rules/SingBox/YunFanJiaSu.json"
+    },
+    {
+      "name": "YundaExpress",
+      "chinese_name": "韵达快递",
+      "types": [
+        "domain_suffix"
+      ],
+      "type_counts": {
+        "domain_suffix": 9
+      },
+      "total_line_count": 9,
+      "rule_updated_at": null,
+      "file": "rules/SingBox/YundaExpress.json"
     },
     {
       "name": "ZB",

@@ -1,8 +1,8 @@
 {
   "client": "Surge",
   "rule_file_extension": "list",
-  "rule_count": 1141,
-  "total_line_count": 991265,
+  "rule_count": 1186,
+  "total_line_count": 1002320,
   "rules": [
     {
       "name": "115",
@@ -70,6 +70,21 @@
       "total_line_count": 33,
       "rule_updated_at": null,
       "file": "rules/Surge/17zuoye.list"
+    },
+    {
+      "name": "1Password",
+      "chinese_name": "1Password密码管理",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 14
+      },
+      "total_line_count": 15,
+      "rule_updated_at": "2026-11-27T09:33:36+08:00",
+      "file": "rules/Surge/1Password.list"
     },
     {
       "name": "2KGames",
@@ -612,6 +627,19 @@
       "file": "rules/Surge/AdvertisingLite.list"
     },
     {
+      "name": "AdvertisingMiTV",
+      "chinese_name": "小米电视广告",
+      "types": [
+        "DOMAIN"
+      ],
+      "type_counts": {
+        "DOMAIN": 1775
+      },
+      "total_line_count": 1775,
+      "rule_updated_at": null,
+      "file": "rules/Surge/AdvertisingMiTV.list"
+    },
+    {
       "name": "Aerogard",
       "chinese_name": "Aerogard驱蚊",
       "types": [
@@ -975,6 +1003,21 @@
       "file": "rules/Surge/Android.list"
     },
     {
+      "name": "AndroidDownload",
+      "chinese_name": "Android 应用下载",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 14
+      },
+      "total_line_count": 15,
+      "rule_updated_at": null,
+      "file": "rules/Surge/AndroidDownload.list"
+    },
+    {
       "name": "Anexia",
       "chinese_name": "Anexia云",
       "types": [
@@ -1117,6 +1160,19 @@
       "total_line_count": 6,
       "rule_updated_at": null,
       "file": "rules/Surge/Apkpure.list"
+    },
+    {
+      "name": "AppStore",
+      "chinese_name": "App Store",
+      "types": [
+        "DOMAIN"
+      ],
+      "type_counts": {
+        "DOMAIN": 2
+      },
+      "total_line_count": 2,
+      "rule_updated_at": null,
+      "file": "rules/Surge/AppStore.list"
     },
     {
       "name": "Apple",
@@ -1449,6 +1505,23 @@
       "total_line_count": 7,
       "rule_updated_at": "2026-11-27T09:34:24+08:00",
       "file": "rules/Surge/Asahi.list"
+    },
+    {
+      "name": "AsianMedia",
+      "chinese_name": "亚洲媒体",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-SUFFIX",
+        "IP-CIDR"
+      ],
+      "type_counts": {
+        "DOMAIN": 9,
+        "DOMAIN-SUFFIX": 4,
+        "IP-CIDR": 6
+      },
+      "total_line_count": 19,
+      "rule_updated_at": null,
+      "file": "rules/Surge/AsianMedia.list"
     },
     {
       "name": "Asobo",
@@ -1794,6 +1867,19 @@
       "file": "rules/Surge/Beisen.list"
     },
     {
+      "name": "BestTV",
+      "chinese_name": "百视通",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 7
+      },
+      "total_line_count": 7,
+      "rule_updated_at": null,
+      "file": "rules/Surge/BestTV.list"
+    },
+    {
       "name": "Bestbuy",
       "chinese_name": "百思买",
       "types": [
@@ -1863,6 +1949,19 @@
       "total_line_count": 127,
       "rule_updated_at": null,
       "file": "rules/Surge/BiliBili.list"
+    },
+    {
+      "name": "BiliBiliGame",
+      "chinese_name": "B站游戏平台",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 6
+      },
+      "total_line_count": 6,
+      "rule_updated_at": "2026-11-27T09:31:06+08:00",
+      "file": "rules/Surge/BiliBiliGame.list"
     },
     {
       "name": "Binance",
@@ -2105,6 +2204,19 @@
       "file": "rules/Surge/Bootcss.list"
     },
     {
+      "name": "Brave",
+      "chinese_name": "Brave 浏览器",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 6
+      },
+      "total_line_count": 6,
+      "rule_updated_at": null,
+      "file": "rules/Surge/Brave.list"
+    },
+    {
       "name": "Bridgestone",
       "chinese_name": "普利司通轮胎",
       "types": [
@@ -2144,6 +2256,19 @@
       "total_line_count": 1,
       "rule_updated_at": null,
       "file": "rules/Surge/Brilliant.list"
+    },
+    {
+      "name": "BuBeiDanCi",
+      "chinese_name": "不背单词",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "total_line_count": 3,
+      "rule_updated_at": null,
+      "file": "rules/Surge/BuBeiDanCi.list"
     },
     {
       "name": "Bushiroad",
@@ -2221,6 +2346,19 @@
       "total_line_count": 980,
       "rule_updated_at": "2026-11-28",
       "file": "rules/Surge/ByteDance.list"
+    },
+    {
+      "name": "ByteDanceAI",
+      "chinese_name": "字节跳动国际 AI",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 7
+      },
+      "total_line_count": 7,
+      "rule_updated_at": null,
+      "file": "rules/Surge/ByteDanceAI.list"
     },
     {
       "name": "CAS",
@@ -2476,6 +2614,19 @@
       "total_line_count": 23,
       "rule_updated_at": null,
       "file": "rules/Surge/CSDN.list"
+    },
+    {
+      "name": "CSPAN",
+      "chinese_name": "C-SPAN国会",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "total_line_count": 2,
+      "rule_updated_at": "2026-11-27T09:33:01+08:00",
+      "file": "rules/Surge/CSPAN.list"
     },
     {
       "name": "CTYun",
@@ -2752,6 +2903,36 @@
       "file": "rules/Surge/ChinaBroadnet.list"
     },
     {
+      "name": "ChinaGame",
+      "chinese_name": "中国游戏",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN": 2,
+        "DOMAIN-SUFFIX": 296
+      },
+      "total_line_count": 298,
+      "rule_updated_at": null,
+      "file": "rules/Surge/ChinaGame.list"
+    },
+    {
+      "name": "ChinaIPTV",
+      "chinese_name": "IPTV中国大陆地区",
+      "types": [
+        "DOMAIN",
+        "IP-CIDR"
+      ],
+      "type_counts": {
+        "DOMAIN": 990,
+        "IP-CIDR": 1307
+      },
+      "total_line_count": 2297,
+      "rule_updated_at": null,
+      "file": "rules/Surge/ChinaIPTV.list"
+    },
+    {
       "name": "ChinaIPs",
       "chinese_name": "中国IP",
       "types": [
@@ -2937,6 +3118,19 @@
       "total_line_count": 123,
       "rule_updated_at": "2026-11-28",
       "file": "rules/Surge/Cisco.list"
+    },
+    {
+      "name": "CityUHK",
+      "chinese_name": "香港城市大学",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 4
+      },
+      "total_line_count": 4,
+      "rule_updated_at": "2026-11-27T09:35:16+08:00",
+      "file": "rules/Surge/CityUHK.list"
     },
     {
       "name": "Clarivate",
@@ -3917,6 +4111,19 @@
       "file": "rules/Surge/DingDaTech.list"
     },
     {
+      "name": "DingDong",
+      "chinese_name": "叮咚买菜",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 9
+      },
+      "total_line_count": 9,
+      "rule_updated_at": null,
+      "file": "rules/Surge/DingDong.list"
+    },
+    {
       "name": "DingTalk",
       "chinese_name": "钉钉",
       "types": [
@@ -4050,6 +4257,21 @@
       "total_line_count": 4,
       "rule_updated_at": null,
       "file": "rules/Surge/Disqus.list"
+    },
+    {
+      "name": "DoH",
+      "chinese_name": "加密 DNS",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN": 124,
+        "DOMAIN-SUFFIX": 3
+      },
+      "total_line_count": 127,
+      "rule_updated_at": null,
+      "file": "rules/Surge/DoH.list"
     },
     {
       "name": "Docker",
@@ -4363,6 +4585,21 @@
       "total_line_count": 173,
       "rule_updated_at": null,
       "file": "rules/Surge/EA.list"
+    },
+    {
+      "name": "ECommerce",
+      "chinese_name": "电子商务",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN": 39,
+        "DOMAIN-SUFFIX": 1292
+      },
+      "total_line_count": 1331,
+      "rule_updated_at": null,
+      "file": "rules/Surge/ECommerce.list"
     },
     {
       "name": "ESET",
@@ -5475,6 +5712,23 @@
       "file": "rules/Surge/Geely.list"
     },
     {
+      "name": "Gemini",
+      "chinese_name": "Gemini",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-KEYWORD",
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN": 17,
+        "DOMAIN-KEYWORD": 3,
+        "DOMAIN-SUFFIX": 35
+      },
+      "total_line_count": 55,
+      "rule_updated_at": null,
+      "file": "rules/Surge/Gemini.list"
+    },
+    {
       "name": "Gettyimages",
       "chinese_name": "Getty Images",
       "types": [
@@ -5637,6 +5891,19 @@
       "file": "rules/Surge/GlobalAI.list"
     },
     {
+      "name": "GlobalCDN",
+      "chinese_name": "全球CDN服务",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 197
+      },
+      "total_line_count": 197,
+      "rule_updated_at": "2026-11-27T09:30:54+08:00",
+      "file": "rules/Surge/GlobalCDN.list"
+    },
+    {
       "name": "GlobalCloud",
       "chinese_name": "全球云计算",
       "types": [
@@ -5652,6 +5919,36 @@
       "total_line_count": 7654,
       "rule_updated_at": "2026-11-28",
       "file": "rules/Surge/GlobalCloud.list"
+    },
+    {
+      "name": "GlobalGame",
+      "chinese_name": "全球游戏",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN": 97,
+        "DOMAIN-SUFFIX": 786
+      },
+      "total_line_count": 883,
+      "rule_updated_at": null,
+      "file": "rules/Surge/GlobalGame.list"
+    },
+    {
+      "name": "GlobalIPTV",
+      "chinese_name": "IPTV全球",
+      "types": [
+        "DOMAIN",
+        "IP-CIDR"
+      ],
+      "type_counts": {
+        "DOMAIN": 2299,
+        "IP-CIDR": 515
+      },
+      "total_line_count": 2814,
+      "rule_updated_at": null,
+      "file": "rules/Surge/GlobalIPTV.list"
     },
     {
       "name": "GlobalMedia",
@@ -5679,6 +5976,36 @@
       "total_line_count": 1679,
       "rule_updated_at": "2026-11-28",
       "file": "rules/Surge/GlobalMedia.list"
+    },
+    {
+      "name": "GlobalNetDisk",
+      "chinese_name": "全球网盘服务",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 56
+      },
+      "total_line_count": 59,
+      "rule_updated_at": "2026-11-27T09:26:27+08:00",
+      "file": "rules/Surge/GlobalNetDisk.list"
+    },
+    {
+      "name": "GlobalScholar",
+      "chinese_name": "全球学术",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN": 76,
+        "DOMAIN-SUFFIX": 244
+      },
+      "total_line_count": 320,
+      "rule_updated_at": null,
+      "file": "rules/Surge/GlobalScholar.list"
     },
     {
       "name": "GlobalSign",
@@ -5799,6 +6126,21 @@
       "file": "rules/Surge/Google.list"
     },
     {
+      "name": "GoogleDeepMind",
+      "chinese_name": "Google DeepMind",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN": 16,
+        "DOMAIN-SUFFIX": 34
+      },
+      "total_line_count": 50,
+      "rule_updated_at": null,
+      "file": "rules/Surge/GoogleDeepMind.list"
+    },
+    {
       "name": "GoogleEarth",
       "chinese_name": "Google Earth",
       "types": [
@@ -5855,6 +6197,19 @@
       "file": "rules/Surge/GoogleRegistry.list"
     },
     {
+      "name": "GoogleVoice",
+      "chinese_name": "Google Voice",
+      "types": [
+        "DOMAIN"
+      ],
+      "type_counts": {
+        "DOMAIN": 1
+      },
+      "total_line_count": 1,
+      "rule_updated_at": null,
+      "file": "rules/Surge/GoogleVoice.list"
+    },
+    {
       "name": "GovCN",
       "chinese_name": "GovernmentCN",
       "types": [
@@ -5892,6 +6247,19 @@
       "total_line_count": 16,
       "rule_updated_at": "2026-11-27T09:36:41+08:00",
       "file": "rules/Surge/GrapheneOS.list"
+    },
+    {
+      "name": "Grok",
+      "chinese_name": "Grok AI",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 5
+      },
+      "total_line_count": 5,
+      "rule_updated_at": null,
+      "file": "rules/Surge/Grok.list"
     },
     {
       "name": "Groq",
@@ -6049,6 +6417,19 @@
       "total_line_count": 13,
       "rule_updated_at": "2026-11-27T09:29:52+08:00",
       "file": "rules/Surge/HKETGroup.list"
+    },
+    {
+      "name": "HKOpenTV",
+      "chinese_name": "香港开电视",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "total_line_count": 2,
+      "rule_updated_at": "2026-11-27T09:27:56+08:00",
+      "file": "rules/Surge/HKOpenTV.list"
     },
     {
       "name": "HKU",
@@ -7117,6 +7498,19 @@
       "total_line_count": 14,
       "rule_updated_at": null,
       "file": "rules/Surge/Japonx.list"
+    },
+    {
+      "name": "JetBrainsAI",
+      "chinese_name": "JetBrains AI",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "total_line_count": 3,
+      "rule_updated_at": null,
+      "file": "rules/Surge/JetBrainsAI.list"
     },
     {
       "name": "Jetbrains",
@@ -8224,6 +8618,19 @@
       "file": "rules/Surge/LuDaShi.list"
     },
     {
+      "name": "LuckinCoffee",
+      "chinese_name": "瑞幸咖啡",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "total_line_count": 3,
+      "rule_updated_at": null,
+      "file": "rules/Surge/LuckinCoffee.list"
+    },
+    {
       "name": "Lumion",
       "chinese_name": "Lumion渲染",
       "types": [
@@ -8738,6 +9145,19 @@
       "file": "rules/Surge/MicrosoftDev.list"
     },
     {
+      "name": "MicrosoftEdge",
+      "chinese_name": "Microsoft Edge",
+      "types": [
+        "DOMAIN"
+      ],
+      "type_counts": {
+        "DOMAIN": 4
+      },
+      "total_line_count": 4,
+      "rule_updated_at": null,
+      "file": "rules/Surge/MicrosoftEdge.list"
+    },
+    {
       "name": "MicrosoftPKI",
       "chinese_name": "微软证书",
       "types": [
@@ -9181,6 +9601,32 @@
       "file": "rules/Surge/NHK.list"
     },
     {
+      "name": "NICru",
+      "chinese_name": "RU域名注册",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 4
+      },
+      "total_line_count": 4,
+      "rule_updated_at": "2026-11-27T09:35:04+08:00",
+      "file": "rules/Surge/NICru.list"
+    },
+    {
+      "name": "NPM",
+      "chinese_name": "NPM 包管理",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 3
+      },
+      "total_line_count": 3,
+      "rule_updated_at": null,
+      "file": "rules/Surge/NPM.list"
+    },
+    {
       "name": "NTPService",
       "chinese_name": "NTP服务",
       "types": [
@@ -9581,6 +10027,19 @@
       "total_line_count": 4,
       "rule_updated_at": "2026-11-27T09:27:02+08:00",
       "file": "rules/Surge/NowCoder.list"
+    },
+    {
+      "name": "NowTV",
+      "chinese_name": "Now TV",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 6
+      },
+      "total_line_count": 6,
+      "rule_updated_at": "2026-11-27T09:26:44+08:00",
+      "file": "rules/Surge/NowTV.list"
     },
     {
       "name": "Nurofen",
@@ -10134,6 +10593,21 @@
       "total_line_count": 2,
       "rule_updated_at": null,
       "file": "rules/Surge/PandoraTV.list"
+    },
+    {
+      "name": "PasswordManager",
+      "chinese_name": "密码管理",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 31
+      },
+      "total_line_count": 32,
+      "rule_updated_at": null,
+      "file": "rules/Surge/PasswordManager.list"
     },
     {
       "name": "Pastebin",
@@ -10855,6 +11329,21 @@
       "total_line_count": 1,
       "rule_updated_at": "2026-11-27T09:27:37+08:00",
       "file": "rules/Surge/Quantil.list"
+    },
+    {
+      "name": "QuickConnect",
+      "chinese_name": "QuickConnect",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 3
+      },
+      "total_line_count": 6,
+      "rule_updated_at": null,
+      "file": "rules/Surge/QuickConnect.list"
     },
     {
       "name": "Quora",
@@ -11770,6 +12259,19 @@
       "file": "rules/Surge/Shopify.list"
     },
     {
+      "name": "Showtime",
+      "chinese_name": "Showtime流媒体",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 2
+      },
+      "total_line_count": 2,
+      "rule_updated_at": "2026-11-27T09:37:26+08:00",
+      "file": "rules/Surge/Showtime.list"
+    },
+    {
       "name": "Signal",
       "chinese_name": "Signal",
       "types": [
@@ -11794,6 +12296,34 @@
       "total_line_count": 141,
       "rule_updated_at": "2026-11-28",
       "file": "rules/Surge/Sina.list"
+    },
+    {
+      "name": "SingTaoNews",
+      "chinese_name": "星岛日报",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 18
+      },
+      "total_line_count": 18,
+      "rule_updated_at": "2026-11-27T09:35:59+08:00",
+      "file": "rules/Surge/SingTaoNews.list"
+    },
+    {
+      "name": "Siri",
+      "chinese_name": "Siri",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 1
+      },
+      "total_line_count": 2,
+      "rule_updated_at": null,
+      "file": "rules/Surge/Siri.list"
     },
     {
       "name": "SitePoint",
@@ -11904,6 +12434,21 @@
       "total_line_count": 9,
       "rule_updated_at": null,
       "file": "rules/Surge/Snap.list"
+    },
+    {
+      "name": "SocialMediaGlobal",
+      "chinese_name": "全球社交媒体",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN": 15,
+        "DOMAIN-SUFFIX": 612
+      },
+      "total_line_count": 627,
+      "rule_updated_at": null,
+      "file": "rules/Surge/SocialMediaGlobal.list"
     },
     {
       "name": "SoftBank",
@@ -13035,6 +13580,21 @@
       "file": "rules/Surge/Tesla.list"
     },
     {
+      "name": "TestFlight",
+      "chinese_name": "TestFlight",
+      "types": [
+        "DOMAIN",
+        "DOMAIN-KEYWORD"
+      ],
+      "type_counts": {
+        "DOMAIN": 1,
+        "DOMAIN-KEYWORD": 1
+      },
+      "total_line_count": 2,
+      "rule_updated_at": null,
+      "file": "rules/Surge/TestFlight.list"
+    },
+    {
       "name": "TheGuardian",
       "chinese_name": "卫报",
       "types": [
@@ -13566,6 +14126,19 @@
       "file": "rules/Surge/UPYun.list"
     },
     {
+      "name": "URLShortener",
+      "chinese_name": "URL 短链接",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 5
+      },
+      "total_line_count": 5,
+      "rule_updated_at": null,
+      "file": "rules/Surge/URLShortener.list"
+    },
+    {
       "name": "UUChat",
       "chinese_name": "UU游戏语音",
       "types": [
@@ -14020,6 +14593,19 @@
       "file": "rules/Surge/Vivo.list"
     },
     {
+      "name": "VoIP",
+      "chinese_name": "VoIP 通信",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 9
+      },
+      "total_line_count": 9,
+      "rule_updated_at": null,
+      "file": "rules/Surge/VoIP.list"
+    },
+    {
       "name": "Volcengine",
       "chinese_name": "火山引擎",
       "types": [
@@ -14351,6 +14937,21 @@
       "file": "rules/Surge/WeiZhiYunDong.list"
     },
     {
+      "name": "Weibo",
+      "chinese_name": "微博",
+      "types": [
+        "DOMAIN-KEYWORD",
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-KEYWORD": 1,
+        "DOMAIN-SUFFIX": 3
+      },
+      "total_line_count": 4,
+      "rule_updated_at": null,
+      "file": "rules/Surge/Weibo.list"
+    },
+    {
       "name": "WenJuanXing",
       "chinese_name": "问卷星",
       "types": [
@@ -14407,6 +15008,19 @@
       "total_line_count": 30,
       "rule_updated_at": null,
       "file": "rules/Surge/Whatsapp.list"
+    },
+    {
+      "name": "WholeFoods",
+      "chinese_name": "Whole Foods",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 7
+      },
+      "total_line_count": 7,
+      "rule_updated_at": "2026-11-27T09:26:41+08:00",
+      "file": "rules/Surge/WholeFoods.list"
     },
     {
       "name": "Whoosh",
@@ -15227,6 +15841,19 @@
       "total_line_count": 32,
       "rule_updated_at": null,
       "file": "rules/Surge/YunFanJiaSu.list"
+    },
+    {
+      "name": "YundaExpress",
+      "chinese_name": "韵达快递",
+      "types": [
+        "DOMAIN-SUFFIX"
+      ],
+      "type_counts": {
+        "DOMAIN-SUFFIX": 9
+      },
+      "total_line_count": 9,
+      "rule_updated_at": "2026-11-27T09:25:19+08:00",
+      "file": "rules/Surge/YundaExpress.list"
     },
     {
       "name": "ZB",

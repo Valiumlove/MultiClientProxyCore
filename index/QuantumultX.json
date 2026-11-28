@@ -1,8 +1,8 @@
 {
   "client": "QuantumultX",
   "rule_file_extension": "list",
-  "rule_count": 1141,
-  "total_line_count": 991910,
+  "rule_count": 1186,
+  "total_line_count": 1002965,
   "rules": [
     {
       "name": "115",
@@ -70,6 +70,21 @@
       "total_line_count": 33,
       "rule_updated_at": null,
       "file": "rules/QuantumultX/17zuoye.list"
+    },
+    {
+      "name": "1Password",
+      "chinese_name": "1Password密码管理",
+      "types": [
+        "HOST",
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST": 1,
+        "HOST-SUFFIX": 14
+      },
+      "total_line_count": 15,
+      "rule_updated_at": "2026-11-27T09:33:35+08:00",
+      "file": "rules/QuantumultX/1Password.list"
     },
     {
       "name": "2KGames",
@@ -616,6 +631,19 @@
       "file": "rules/QuantumultX/AdvertisingLite.list"
     },
     {
+      "name": "AdvertisingMiTV",
+      "chinese_name": "小米电视广告",
+      "types": [
+        "HOST"
+      ],
+      "type_counts": {
+        "HOST": 1775
+      },
+      "total_line_count": 1775,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/AdvertisingMiTV.list"
+    },
+    {
       "name": "Aerogard",
       "chinese_name": "Aerogard驱蚊",
       "types": [
@@ -973,6 +1001,21 @@
       "file": "rules/QuantumultX/Android.list"
     },
     {
+      "name": "AndroidDownload",
+      "chinese_name": "Android 应用下载",
+      "types": [
+        "HOST",
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST": 1,
+        "HOST-SUFFIX": 14
+      },
+      "total_line_count": 15,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/AndroidDownload.list"
+    },
+    {
       "name": "Anexia",
       "chinese_name": "Anexia云",
       "types": [
@@ -1113,6 +1156,19 @@
       "total_line_count": 6,
       "rule_updated_at": null,
       "file": "rules/QuantumultX/Apkpure.list"
+    },
+    {
+      "name": "AppStore",
+      "chinese_name": "App Store",
+      "types": [
+        "HOST"
+      ],
+      "type_counts": {
+        "HOST": 2
+      },
+      "total_line_count": 2,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/AppStore.list"
     },
     {
       "name": "Apple",
@@ -1441,6 +1497,23 @@
       "total_line_count": 7,
       "rule_updated_at": "2026-11-27T09:34:23+08:00",
       "file": "rules/QuantumultX/Asahi.list"
+    },
+    {
+      "name": "AsianMedia",
+      "chinese_name": "亚洲媒体",
+      "types": [
+        "HOST",
+        "HOST-SUFFIX",
+        "IP-CIDR"
+      ],
+      "type_counts": {
+        "HOST": 9,
+        "HOST-SUFFIX": 4,
+        "IP-CIDR": 6
+      },
+      "total_line_count": 19,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/AsianMedia.list"
     },
     {
       "name": "Asobo",
@@ -1786,6 +1859,19 @@
       "file": "rules/QuantumultX/Beisen.list"
     },
     {
+      "name": "BestTV",
+      "chinese_name": "百视通",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 7
+      },
+      "total_line_count": 7,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/BestTV.list"
+    },
+    {
       "name": "Bestbuy",
       "chinese_name": "百思买",
       "types": [
@@ -1853,6 +1939,19 @@
       "total_line_count": 125,
       "rule_updated_at": null,
       "file": "rules/QuantumultX/BiliBili.list"
+    },
+    {
+      "name": "BiliBiliGame",
+      "chinese_name": "B站游戏平台",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 6
+      },
+      "total_line_count": 6,
+      "rule_updated_at": "2026-11-27T09:31:05+08:00",
+      "file": "rules/QuantumultX/BiliBiliGame.list"
     },
     {
       "name": "Binance",
@@ -2095,6 +2194,19 @@
       "file": "rules/QuantumultX/Bootcss.list"
     },
     {
+      "name": "Brave",
+      "chinese_name": "Brave 浏览器",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 6
+      },
+      "total_line_count": 6,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/Brave.list"
+    },
+    {
       "name": "Bridgestone",
       "chinese_name": "普利司通轮胎",
       "types": [
@@ -2134,6 +2246,19 @@
       "total_line_count": 1,
       "rule_updated_at": null,
       "file": "rules/QuantumultX/Brilliant.list"
+    },
+    {
+      "name": "BuBeiDanCi",
+      "chinese_name": "不背单词",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 3
+      },
+      "total_line_count": 3,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/BuBeiDanCi.list"
     },
     {
       "name": "Bushiroad",
@@ -2209,6 +2334,19 @@
       "total_line_count": 979,
       "rule_updated_at": "2026-11-28",
       "file": "rules/QuantumultX/ByteDance.list"
+    },
+    {
+      "name": "ByteDanceAI",
+      "chinese_name": "字节跳动国际 AI",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 7
+      },
+      "total_line_count": 7,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/ByteDanceAI.list"
     },
     {
       "name": "CAS",
@@ -2462,6 +2600,19 @@
       "total_line_count": 23,
       "rule_updated_at": null,
       "file": "rules/QuantumultX/CSDN.list"
+    },
+    {
+      "name": "CSPAN",
+      "chinese_name": "C-SPAN国会",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 2
+      },
+      "total_line_count": 2,
+      "rule_updated_at": "2026-11-27T09:33:00+08:00",
+      "file": "rules/QuantumultX/CSPAN.list"
     },
     {
       "name": "CTYun",
@@ -2738,6 +2889,36 @@
       "file": "rules/QuantumultX/ChinaBroadnet.list"
     },
     {
+      "name": "ChinaGame",
+      "chinese_name": "中国游戏",
+      "types": [
+        "HOST",
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST": 2,
+        "HOST-SUFFIX": 296
+      },
+      "total_line_count": 298,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/ChinaGame.list"
+    },
+    {
+      "name": "ChinaIPTV",
+      "chinese_name": "IPTV中国大陆地区",
+      "types": [
+        "HOST",
+        "IP-CIDR"
+      ],
+      "type_counts": {
+        "HOST": 990,
+        "IP-CIDR": 1307
+      },
+      "total_line_count": 2297,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/ChinaIPTV.list"
+    },
+    {
       "name": "ChinaIPs",
       "chinese_name": "中国IP",
       "types": [
@@ -2923,6 +3104,19 @@
       "total_line_count": 123,
       "rule_updated_at": "2026-11-28",
       "file": "rules/QuantumultX/Cisco.list"
+    },
+    {
+      "name": "CityUHK",
+      "chinese_name": "香港城市大学",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 4
+      },
+      "total_line_count": 4,
+      "rule_updated_at": "2026-11-27T09:35:15+08:00",
+      "file": "rules/QuantumultX/CityUHK.list"
     },
     {
       "name": "Clarivate",
@@ -3901,6 +4095,19 @@
       "file": "rules/QuantumultX/DingDaTech.list"
     },
     {
+      "name": "DingDong",
+      "chinese_name": "叮咚买菜",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 9
+      },
+      "total_line_count": 9,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/DingDong.list"
+    },
+    {
       "name": "DingTalk",
       "chinese_name": "钉钉",
       "types": [
@@ -4028,6 +4235,21 @@
       "total_line_count": 4,
       "rule_updated_at": null,
       "file": "rules/QuantumultX/Disqus.list"
+    },
+    {
+      "name": "DoH",
+      "chinese_name": "加密 DNS",
+      "types": [
+        "HOST",
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST": 124,
+        "HOST-SUFFIX": 3
+      },
+      "total_line_count": 127,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/DoH.list"
     },
     {
       "name": "Docker",
@@ -4337,6 +4559,21 @@
       "total_line_count": 173,
       "rule_updated_at": null,
       "file": "rules/QuantumultX/EA.list"
+    },
+    {
+      "name": "ECommerce",
+      "chinese_name": "电子商务",
+      "types": [
+        "HOST",
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST": 39,
+        "HOST-SUFFIX": 1292
+      },
+      "total_line_count": 1331,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/ECommerce.list"
     },
     {
       "name": "ESET",
@@ -5449,6 +5686,23 @@
       "file": "rules/QuantumultX/Geely.list"
     },
     {
+      "name": "Gemini",
+      "chinese_name": "Gemini",
+      "types": [
+        "HOST",
+        "HOST-KEYWORD",
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST": 17,
+        "HOST-KEYWORD": 3,
+        "HOST-SUFFIX": 35
+      },
+      "total_line_count": 55,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/Gemini.list"
+    },
+    {
       "name": "Gettyimages",
       "chinese_name": "Getty Images",
       "types": [
@@ -5607,6 +5861,19 @@
       "file": "rules/QuantumultX/GlobalAI.list"
     },
     {
+      "name": "GlobalCDN",
+      "chinese_name": "全球CDN服务",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 197
+      },
+      "total_line_count": 197,
+      "rule_updated_at": "2026-11-27T09:30:53+08:00",
+      "file": "rules/QuantumultX/GlobalCDN.list"
+    },
+    {
       "name": "GlobalCloud",
       "chinese_name": "全球云计算",
       "types": [
@@ -5622,6 +5889,36 @@
       "total_line_count": 7654,
       "rule_updated_at": "2026-11-28",
       "file": "rules/QuantumultX/GlobalCloud.list"
+    },
+    {
+      "name": "GlobalGame",
+      "chinese_name": "全球游戏",
+      "types": [
+        "HOST",
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST": 97,
+        "HOST-SUFFIX": 786
+      },
+      "total_line_count": 883,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/GlobalGame.list"
+    },
+    {
+      "name": "GlobalIPTV",
+      "chinese_name": "IPTV全球",
+      "types": [
+        "HOST",
+        "IP-CIDR"
+      ],
+      "type_counts": {
+        "HOST": 2299,
+        "IP-CIDR": 515
+      },
+      "total_line_count": 2814,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/GlobalIPTV.list"
     },
     {
       "name": "GlobalMedia",
@@ -5647,6 +5944,36 @@
       "total_line_count": 1682,
       "rule_updated_at": "2026-11-28",
       "file": "rules/QuantumultX/GlobalMedia.list"
+    },
+    {
+      "name": "GlobalNetDisk",
+      "chinese_name": "全球网盘服务",
+      "types": [
+        "HOST",
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST": 3,
+        "HOST-SUFFIX": 56
+      },
+      "total_line_count": 59,
+      "rule_updated_at": "2026-11-27T09:26:26+08:00",
+      "file": "rules/QuantumultX/GlobalNetDisk.list"
+    },
+    {
+      "name": "GlobalScholar",
+      "chinese_name": "全球学术",
+      "types": [
+        "HOST",
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST": 76,
+        "HOST-SUFFIX": 244
+      },
+      "total_line_count": 320,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/GlobalScholar.list"
     },
     {
       "name": "GlobalSign",
@@ -5765,6 +6092,21 @@
       "file": "rules/QuantumultX/Google.list"
     },
     {
+      "name": "GoogleDeepMind",
+      "chinese_name": "Google DeepMind",
+      "types": [
+        "HOST",
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST": 16,
+        "HOST-SUFFIX": 34
+      },
+      "total_line_count": 50,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/GoogleDeepMind.list"
+    },
+    {
       "name": "GoogleEarth",
       "chinese_name": "Google Earth",
       "types": [
@@ -5821,6 +6163,19 @@
       "file": "rules/QuantumultX/GoogleRegistry.list"
     },
     {
+      "name": "GoogleVoice",
+      "chinese_name": "Google Voice",
+      "types": [
+        "HOST"
+      ],
+      "type_counts": {
+        "HOST": 1
+      },
+      "total_line_count": 1,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/GoogleVoice.list"
+    },
+    {
       "name": "GovCN",
       "chinese_name": "GovernmentCN",
       "types": [
@@ -5858,6 +6213,19 @@
       "total_line_count": 16,
       "rule_updated_at": "2026-11-27T09:36:40+08:00",
       "file": "rules/QuantumultX/GrapheneOS.list"
+    },
+    {
+      "name": "Grok",
+      "chinese_name": "Grok AI",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 5
+      },
+      "total_line_count": 5,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/Grok.list"
     },
     {
       "name": "Groq",
@@ -6009,6 +6377,19 @@
       "total_line_count": 13,
       "rule_updated_at": "2026-11-27T09:29:51+08:00",
       "file": "rules/QuantumultX/HKETGroup.list"
+    },
+    {
+      "name": "HKOpenTV",
+      "chinese_name": "香港开电视",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 2
+      },
+      "total_line_count": 2,
+      "rule_updated_at": "2026-11-27T09:27:56+08:00",
+      "file": "rules/QuantumultX/HKOpenTV.list"
     },
     {
       "name": "HKU",
@@ -7069,6 +7450,19 @@
       "total_line_count": 14,
       "rule_updated_at": null,
       "file": "rules/QuantumultX/Japonx.list"
+    },
+    {
+      "name": "JetBrainsAI",
+      "chinese_name": "JetBrains AI",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 3
+      },
+      "total_line_count": 3,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/JetBrainsAI.list"
     },
     {
       "name": "Jetbrains",
@@ -8170,6 +8564,19 @@
       "file": "rules/QuantumultX/LuDaShi.list"
     },
     {
+      "name": "LuckinCoffee",
+      "chinese_name": "瑞幸咖啡",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 3
+      },
+      "total_line_count": 3,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/LuckinCoffee.list"
+    },
+    {
       "name": "Lumion",
       "chinese_name": "Lumion渲染",
       "types": [
@@ -8684,6 +9091,19 @@
       "file": "rules/QuantumultX/MicrosoftDev.list"
     },
     {
+      "name": "MicrosoftEdge",
+      "chinese_name": "Microsoft Edge",
+      "types": [
+        "HOST"
+      ],
+      "type_counts": {
+        "HOST": 4
+      },
+      "total_line_count": 4,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/MicrosoftEdge.list"
+    },
+    {
       "name": "MicrosoftPKI",
       "chinese_name": "微软证书",
       "types": [
@@ -9127,6 +9547,32 @@
       "file": "rules/QuantumultX/NHK.list"
     },
     {
+      "name": "NICru",
+      "chinese_name": "RU域名注册",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 4
+      },
+      "total_line_count": 4,
+      "rule_updated_at": "2026-11-27T09:35:03+08:00",
+      "file": "rules/QuantumultX/NICru.list"
+    },
+    {
+      "name": "NPM",
+      "chinese_name": "NPM 包管理",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 3
+      },
+      "total_line_count": 3,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/NPM.list"
+    },
+    {
       "name": "NTPService",
       "chinese_name": "NTP服务",
       "types": [
@@ -9525,6 +9971,19 @@
       "total_line_count": 4,
       "rule_updated_at": "2026-11-27T09:27:01+08:00",
       "file": "rules/QuantumultX/NowCoder.list"
+    },
+    {
+      "name": "NowTV",
+      "chinese_name": "Now TV",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 6
+      },
+      "total_line_count": 6,
+      "rule_updated_at": "2026-11-27T09:26:43+08:00",
+      "file": "rules/QuantumultX/NowTV.list"
     },
     {
       "name": "Nurofen",
@@ -10074,6 +10533,21 @@
       "total_line_count": 2,
       "rule_updated_at": null,
       "file": "rules/QuantumultX/PandoraTV.list"
+    },
+    {
+      "name": "PasswordManager",
+      "chinese_name": "密码管理",
+      "types": [
+        "HOST",
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST": 1,
+        "HOST-SUFFIX": 31
+      },
+      "total_line_count": 32,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/PasswordManager.list"
     },
     {
       "name": "Pastebin",
@@ -10797,6 +11271,21 @@
       "total_line_count": 1,
       "rule_updated_at": "2026-11-27T09:27:36+08:00",
       "file": "rules/QuantumultX/Quantil.list"
+    },
+    {
+      "name": "QuickConnect",
+      "chinese_name": "QuickConnect",
+      "types": [
+        "HOST",
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST": 3,
+        "HOST-SUFFIX": 3
+      },
+      "total_line_count": 6,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/QuickConnect.list"
     },
     {
       "name": "Quora",
@@ -11708,6 +12197,19 @@
       "file": "rules/QuantumultX/Shopify.list"
     },
     {
+      "name": "Showtime",
+      "chinese_name": "Showtime流媒体",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 2
+      },
+      "total_line_count": 2,
+      "rule_updated_at": "2026-11-27T09:37:25+08:00",
+      "file": "rules/QuantumultX/Showtime.list"
+    },
+    {
       "name": "Signal",
       "chinese_name": "Signal",
       "types": [
@@ -11732,6 +12234,34 @@
       "total_line_count": 141,
       "rule_updated_at": "2026-11-28",
       "file": "rules/QuantumultX/Sina.list"
+    },
+    {
+      "name": "SingTaoNews",
+      "chinese_name": "星岛日报",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 18
+      },
+      "total_line_count": 18,
+      "rule_updated_at": "2026-11-27T09:35:59+08:00",
+      "file": "rules/QuantumultX/SingTaoNews.list"
+    },
+    {
+      "name": "Siri",
+      "chinese_name": "Siri",
+      "types": [
+        "HOST",
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST": 1,
+        "HOST-SUFFIX": 1
+      },
+      "total_line_count": 2,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/Siri.list"
     },
     {
       "name": "SitePoint",
@@ -11842,6 +12372,21 @@
       "total_line_count": 9,
       "rule_updated_at": null,
       "file": "rules/QuantumultX/Snap.list"
+    },
+    {
+      "name": "SocialMediaGlobal",
+      "chinese_name": "全球社交媒体",
+      "types": [
+        "HOST",
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST": 15,
+        "HOST-SUFFIX": 612
+      },
+      "total_line_count": 627,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/SocialMediaGlobal.list"
     },
     {
       "name": "SoftBank",
@@ -12969,6 +13514,21 @@
       "file": "rules/QuantumultX/Tesla.list"
     },
     {
+      "name": "TestFlight",
+      "chinese_name": "TestFlight",
+      "types": [
+        "HOST",
+        "HOST-KEYWORD"
+      ],
+      "type_counts": {
+        "HOST": 1,
+        "HOST-KEYWORD": 1
+      },
+      "total_line_count": 2,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/TestFlight.list"
+    },
+    {
       "name": "TheGuardian",
       "chinese_name": "卫报",
       "types": [
@@ -13496,6 +14056,19 @@
       "file": "rules/QuantumultX/UPYun.list"
     },
     {
+      "name": "URLShortener",
+      "chinese_name": "URL 短链接",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 5
+      },
+      "total_line_count": 5,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/URLShortener.list"
+    },
+    {
       "name": "UUChat",
       "chinese_name": "UU游戏语音",
       "types": [
@@ -13948,6 +14521,19 @@
       "file": "rules/QuantumultX/Vivo.list"
     },
     {
+      "name": "VoIP",
+      "chinese_name": "VoIP 通信",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 9
+      },
+      "total_line_count": 9,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/VoIP.list"
+    },
+    {
       "name": "Volcengine",
       "chinese_name": "火山引擎",
       "types": [
@@ -14277,6 +14863,21 @@
       "file": "rules/QuantumultX/WeiZhiYunDong.list"
     },
     {
+      "name": "Weibo",
+      "chinese_name": "微博",
+      "types": [
+        "HOST-KEYWORD",
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-KEYWORD": 1,
+        "HOST-SUFFIX": 3
+      },
+      "total_line_count": 4,
+      "rule_updated_at": null,
+      "file": "rules/QuantumultX/Weibo.list"
+    },
+    {
       "name": "WenJuanXing",
       "chinese_name": "问卷星",
       "types": [
@@ -14333,6 +14934,19 @@
       "total_line_count": 30,
       "rule_updated_at": null,
       "file": "rules/QuantumultX/Whatsapp.list"
+    },
+    {
+      "name": "WholeFoods",
+      "chinese_name": "Whole Foods",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 7
+      },
+      "total_line_count": 7,
+      "rule_updated_at": "2026-11-27T09:26:40+08:00",
+      "file": "rules/QuantumultX/WholeFoods.list"
     },
     {
       "name": "Whoosh",
@@ -15151,6 +15765,19 @@
       "total_line_count": 32,
       "rule_updated_at": null,
       "file": "rules/QuantumultX/YunFanJiaSu.list"
+    },
+    {
+      "name": "YundaExpress",
+      "chinese_name": "韵达快递",
+      "types": [
+        "HOST-SUFFIX"
+      ],
+      "type_counts": {
+        "HOST-SUFFIX": 9
+      },
+      "total_line_count": 9,
+      "rule_updated_at": "2026-11-27T09:25:18+08:00",
+      "file": "rules/QuantumultX/YundaExpress.list"
     },
     {
       "name": "ZB",
