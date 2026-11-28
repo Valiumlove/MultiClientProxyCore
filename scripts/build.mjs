@@ -175,7 +175,7 @@ async function parseDLC(cat, out = [], depth = 0, seen = new Set()) {
 function kebab(name) {
   return name.replace(/([a-z0-9])([A-Z])/g, "$1-$2").replace(/([A-Z]+)([A-Z][a-z])/g, "$1-$2").toLowerCase();
 }
-const DLC_OVERRIDES = { China: "geolocation-cn", Game: "category-games", Developer: "category-dev" };
+const DLC_OVERRIDES = { China: "geolocation-cn", Game: "category-games", Developer: "category-dev", BiliBiliGame: "bilibili-game", ByteDanceAI: "bytedance-ai-!cn", CSPAN: "c-span", CityUHK: "cityu-hk", DoH: "category-doh", ECommerce: "category-ecommerce", Gemini: "google-gemini", GoogleDeepMind: "google-deepmind", JetBrainsAI: "jetbrains-ai", NICru: "nic-ru", NPM: "npmjs", Showtime: "showtimeanytime", SingTaoNews: "singtaonewscorp", VoIP: "category-voip", WholeFoods: "wholefoodsmarket", ChinaGame: "category-games-cn", GlobalGame: "category-games-!cn", GlobalCDN: "category-cdn-!cn", AndroidDownload: "category-android-app-download", PasswordManager: "category-password-management", Grok: "xai", SocialMediaGlobal: "category-social-media-!cn", URLShortener: "shorturl" };
 async function resolveDlcCategory(ruleName) {
   if (!dlcFileSet) {
     const tree = JSON.parse(await fetchText("https://api.github.com/repos/v2fly/domain-list-community/git/trees/master?recursive=1"));
@@ -322,7 +322,17 @@ await mapPool(ruleNames, 6, async (name) => {
 });
 console.log(`模型建成 ${models.size} 条，失败 ${failedRules.length} 条`);
 if (failedRules.length) console.log("失败规则:", failedRules.join(", "));
-if (failedRules.length / ruleNames.length > 0.05 && !args.includes("--force")) { console.error("失败率超过 5%，中止（不写任何文件）"); process.exit(1); }
+// 失败规则若在上次索引里有记录，则沿用旧文件与旧索引条目（不让规则从目录里消失）；
+// 真正会丢失的规则超过 5% 才中止。
+const prevIndexes = {};
+for (const c of clients) {
+  try { prevIndexes[c] = JSON.parse(await readFile(join(OUT, "index", `${c}.json`), "utf-8")); } catch { prevIndexes[c] = null; }
+}
+const prevCover = new Map();
+for (const c of clients) for (const r of prevIndexes[c]?.rules || []) if (!prevCover.has(r.name)) prevCover.set(r.name, r);
+const lostRules = failedRules.filter((n) => !prevCover.has(n));
+console.log(`其中可沿用旧版本 ${failedRules.length - lostRules.length} 条，真正丢失 ${lostRules.length} 条`);
+if (lostRules.length / ruleNames.length > 0.05 && !args.includes("--force")) { console.error("丢失率超过 5%，中止（不写任何文件）"); process.exit(1); }
 
 const sha = (s) => createHash("sha256").update(s).digest("hex");
 const nowIso = new Date().toISOString();
@@ -377,7 +387,16 @@ for (const client of clients) {
   let totalLines = 0, totalBytes = 0, failed = 0;
   for (const name of ruleNames) {
     const model = models.get(name);
-    if (!model) { failed++; continue; }
+    if (!model) {
+      const prevEntry = (prevIndexes[client]?.rules || []).find((r) => r.name === name);
+      if (prevEntry) {
+        indexRules.push(prevEntry); // 沿用旧索引条目，文件保持不动
+        const prevSt = prevState?.clients?.[client]?.rules?.[name];
+        stateRules[name] = prevSt || { file: prevEntry.file, rule_updated_at: prevEntry.rule_updated_at ?? null, bytes: 0, sha256: "", semantic_sha256: "" };
+        totalLines += prevEntry.total_line_count || 0;
+      } else failed++;
+      continue;
+    }
     const { text, counts, lines } = EMITTERS[client](name, model);
     const rel = `rules/${client}/${name}.${ext}`;
     const p = join(OUT, rel);
