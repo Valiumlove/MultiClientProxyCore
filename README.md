@@ -115,4 +115,4 @@ rules:
 
 ## 致谢
 
-规则数据来自 [MagicRule](https://magicrule.pages.dev)，以及它聚合的 [ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)、[v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)、[LM-Firefly/Rules](https://github.com/LM-Firefly/Rules)、[SukkaW/Surge](https://github.com/SukkaW/Surge) 等上游项目。
+规则数据直接抓取自 [ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)、[v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)、[LM-Firefly/Rules](https://github.com/LM-Firefly/Rules)、[SukkaW/Surge](https://github.com/SukkaW/Surge)、[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) 等上游开源项目，在此致谢。
