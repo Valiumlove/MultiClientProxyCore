@@ -1,9 +1,9 @@
 # NAME: McDonalds
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-12 19:42:58
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:06
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 45
+# DOMAIN-SUFFIX: 47
 
 payload:
 - 'DOMAIN-SUFFIX,4008-517-517.cn'
@@ -12,6 +12,7 @@ payload:
 - 'DOMAIN-SUFFIX,happymeal.com'
 - 'DOMAIN-SUFFIX,happymeal.com.au'
 - 'DOMAIN-SUFFIX,happymealdigital.com'
+- 'DOMAIN-SUFFIX,mcd'
 - 'DOMAIN-SUFFIX,mcd-holdings.co.jp'
 - 'DOMAIN-SUFFIX,mcd.cn'
 - 'DOMAIN-SUFFIX,mcd.com'
@@ -26,6 +27,7 @@ payload:
 - 'DOMAIN-SUFFIX,mcdelivery.com.tw'
 - 'DOMAIN-SUFFIX,mcdindia.com'
 - 'DOMAIN-SUFFIX,mcdindonesia.com'
+- 'DOMAIN-SUFFIX,mcdonalds'
 - 'DOMAIN-SUFFIX,mcdonalds-online.com'
 - 'DOMAIN-SUFFIX,mcdonalds.be'
 - 'DOMAIN-SUFFIX,mcdonalds.ca'

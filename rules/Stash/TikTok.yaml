@@ -1,13 +1,12 @@
 # NAME: TikTok
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-07 03:24:16
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
 # DOMAIN: 9
 # DOMAIN-SUFFIX: 52
 # DOMAIN-KEYWORD: 4
 # USER-AGENT: 1
-# PROCESS-NAME: 1
 
 payload:
 - 'DOMAIN,lf16-effectcdn.byteeffecttos-g.com'
@@ -76,4 +75,3 @@ payload:
 - 'DOMAIN-KEYWORD,tiktok'
 - 'DOMAIN-KEYWORD,tiktokcdn'
 - 'USER-AGENT,TikTok*'
-- 'PROCESS-NAME,com.zhiliaoapp.musically'

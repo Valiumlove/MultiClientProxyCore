@@ -71,6 +71,7 @@
         "aliapp.com",
         "aliapp.org",
         "aliappcdn.com",
+        "alibaba",
         "alibaba-inc.com",
         "alibaba.cn",
         "alibaba.com",
@@ -1297,6 +1298,7 @@
         "tangping.com.cn",
         "tanx.com",
         "tao123.com",
+        "taobao",
         "taobao.cn",
         "taobao.com",
         "taobao.net",
@@ -1335,6 +1337,7 @@
         "tianmao.cn",
         "tianmao.com",
         "titianshanfz.com",
+        "tmall",
         "tmall.com",
         "tmall.hk",
         "tmall.ru",
@@ -1418,10 +1421,6 @@
         "xin.xin",
         "xinlingshou.cn",
         "xixikf.cn",
-        "xn--chq7c153a6s7b.cn",
-        "xn--chq7c153a6s7b.xn--fiqs8s",
-        "xn--chqp51j.cn",
-        "xn--chqp51j.xn--fiqs8s",
         "xppgsx.com",
         "xrqorv.com",
         "xsyeli.com",
@@ -1480,7 +1479,11 @@
         "ztna-dingtalk.com",
         "zuodao.com",
         "zwmrxd.com",
-        "zwtianshangm.com"
+        "zwtianshangm.com",
+        "万网.cn",
+        "万网.中国",
+        "中国万网.cn",
+        "中国万网.中国"
       ],
       "ip_cidr": [
         "103.206.40.0/22",
@@ -1631,9 +1634,7 @@
         "72.254.0.0/16",
         "8.128.0.0/10",
         "8.208.0.0/12"
-      ]
-    },
-    {
+      ],
       "process_name": [
         "com.taobao.taobao"
       ]

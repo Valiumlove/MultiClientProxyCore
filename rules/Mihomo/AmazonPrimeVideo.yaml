@@ -1,12 +1,11 @@
 # NAME: AmazonPrimeVideo
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-08-27 09:57:58
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:06
 # BEHAVIOR: classical
 # DOMAIN: 5
 # DOMAIN-SUFFIX: 19
 # DOMAIN-KEYWORD: 1
-# PROCESS-NAME: 1
 
 payload:
 - 'DOMAIN,d1v5ir2lpwr8os.cloudfront.net'
@@ -34,4 +33,3 @@ payload:
 - 'DOMAIN-SUFFIX,primevideo.tv'
 - 'DOMAIN-SUFFIX,pv-cdn.net'
 - 'DOMAIN-KEYWORD,avoddashs'
-- 'PROCESS-NAME,com.amazon.avod.thirdpartyclient'

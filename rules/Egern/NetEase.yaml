@@ -1,7 +1,7 @@
 # NAME: NetEase
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-07 03:16:52
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:12
 no_resolve: true
 domain_set:
   - netease.ugcvideoss.ourdvs.com
@@ -121,18 +121,6 @@ domain_suffix_set:
   - static163.net
   - tx163.com
   - weiyang.cn
-  - xn--owt49tjseb46a.cn
-  - xn--owt49tjseb46a.com
-  - xn--owt49tjseb46a.net
-  - xn--owt49tjseb46a.xn--fiqs8s
-  - xn--pss230cs2tifc.cn
-  - xn--pss230cs2tifc.com
-  - xn--pss230cs2tifc.net
-  - xn--pss230cs2tifc.xn--fiqs8s
-  - xn--q35aa.cn
-  - xn--q35aa.com
-  - xn--q35aa.net
-  - xn--q35aa.xn--fiqs8s
   - yaoluu.com
   - ydshengxue.com
   - ydstatic.cn
@@ -165,6 +153,18 @@ domain_suffix_set:
   - yunxinvideo.com
   - yysls.cn
   - zhuanzfx.com
+  - 大话西游.cn
+  - 大话西游.com
+  - 大话西游.net
+  - 大话西游.中国
+  - 梦幻西游.cn
+  - 梦幻西游.com
+  - 梦幻西游.net
+  - 梦幻西游.中国
+  - 飞飞.cn
+  - 飞飞.com
+  - 飞飞.net
+  - 飞飞.中国
 ip_cidr_set:
   - 101.71.154.241/32
   - 103.126.92.132/32

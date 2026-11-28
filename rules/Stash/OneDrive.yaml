@@ -1,11 +1,10 @@
 # NAME: OneDrive
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 20:49:45
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
 # DOMAIN-SUFFIX: 19
 # DOMAIN-KEYWORD: 3
-# PROCESS-NAME: 2
 
 payload:
 - 'DOMAIN-SUFFIX,1drv.com'
@@ -30,5 +29,3 @@ payload:
 - 'DOMAIN-KEYWORD,1drv'
 - 'DOMAIN-KEYWORD,onedrive'
 - 'DOMAIN-KEYWORD,skydrive'
-- 'PROCESS-NAME,OneDrive'
-- 'PROCESS-NAME,OneDriveUpdater'

@@ -1,7 +1,7 @@
 # NAME: Alphabet
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-26 15:36:18
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:06
 # BEHAVIOR: classical
 # DOMAIN: 239
 # DOMAIN-SUFFIX: 895
@@ -940,7 +940,7 @@ payload:
 - 'DOMAIN-SUFFIX,web.dev'
 - 'DOMAIN-SUFFIX,webappfieldguide.com'
 - 'DOMAIN-SUFFIX,webmproject.org'
-- 'DOMAIN-SUFFIX,webpass.net'
+- 'DOMAIN-SUFFIX,webpass.net # https://en.wikipedia.org/wiki/google_fiber#external_links'
 - 'DOMAIN-SUFFIX,webpkgcache.com'
 - 'DOMAIN-SUFFIX,webrtc.org'
 - 'DOMAIN-SUFFIX,weltweitwachsen.de'
@@ -958,15 +958,15 @@ payload:
 - 'DOMAIN-SUFFIX,womenwill.mx'
 - 'DOMAIN-SUFFIX,x.company'
 - 'DOMAIN-SUFFIX,x.team'
-- 'DOMAIN-SUFFIX,xn--9kr7l.com'
-- 'DOMAIN-SUFFIX,xn--9trs65b.com'
+- 'DOMAIN-SUFFIX,xn--9kr7l.com       # 古博.com'
+- 'DOMAIN-SUFFIX,xn--9trs65b.com     # 咕果.com'
 - 'DOMAIN-SUFFIX,xn--flw351e'
-- 'DOMAIN-SUFFIX,xn--flw351e.com'
-- 'DOMAIN-SUFFIX,xn--ggle-55da.com'
-- 'DOMAIN-SUFFIX,xn--gogl-0nd52e.com'
-- 'DOMAIN-SUFFIX,xn--gogl-1nd42e.com'
+- 'DOMAIN-SUFFIX,xn--flw351e.com     # 谷歌.com'
+- 'DOMAIN-SUFFIX,xn--ggle-55da.com   # gооgle.com'
+- 'DOMAIN-SUFFIX,xn--gogl-0nd52e.com # gοoglе.com'
+- 'DOMAIN-SUFFIX,xn--gogl-1nd42e.com # goοglе.com'
 - 'DOMAIN-SUFFIX,xn--ngstr-lra8j.com'
-- 'DOMAIN-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c'
+- 'DOMAIN-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c # はじめよう.みんな'
 - 'DOMAIN-SUFFIX,xn--qcka1pmc'
 - 'DOMAIN-SUFFIX,xplr.co'
 - 'DOMAIN-SUFFIX,youtu.be'

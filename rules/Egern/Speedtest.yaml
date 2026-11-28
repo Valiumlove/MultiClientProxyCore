@@ -1,7 +1,7 @@
 # NAME: Speedtest
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-27 09:55:04
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:12
 domain_set:
   - 1010.hkspeedtest.com
   - 172673828273027382738738.de
@@ -10,6 +10,7 @@ domain_set:
   - 40gspeedtest.mnsi.net
   - 77.testdebit.info
   - 7facile.brsserver.com.br
+  - 7h1s_rul35et_i5_mad3_by_5ukk4w-ruleset.skk.moe
   - 7starinternet.com
   - a-speedtest.brasildigital.net.br
   - ab-jlh-ookla01.air-band.net
@@ -28,6 +29,7 @@ domain_set:
   - alzenspeedtest.duckdns.org
   - ams-eq6-tptest1.31173.se
   - ams-speedtest.isp.htb.systems
+  - ams.speedtest.rustbanned.net
   - amsspeed.sharktech.net
   - amsterdam.getstreamhosting.com
   - ant1speedtest.turktelekom.com.tr
@@ -444,6 +446,7 @@ domain_set:
   - ookla-lax.extentit.com
   - ookla-london.briantbroadband.com
   - ookla-london01.tropicalgames.net
+  - ookla-london3.tropicalhosting.net
   - ookla-lyo.services.proxad.net
   - ookla-mgw.wvnet.edu
   - ookla-mi.tech.tiscali.it
@@ -545,6 +548,7 @@ domain_set:
   - ookla.soc.atharva.co.id
   - ookla.speedking.in
   - ookla.speedtest.cnix.cn
+  - ookla.speedtest.freethought-internet.co.uk
   - ookla.surnet.com.tr
   - ookla.svw.as6453.net
   - ookla.sy1.neptune.net.au
@@ -1281,6 +1285,7 @@ domain_set:
   - speedtest-sjc.sectrify.com
   - speedtest-sjdm.newworld.ph
   - speedtest-sossano.wifiweb.it
+  - speedtest-spo.fibranort.com.br
   - speedtest-srv-a.homeworks.org
   - speedtest-srv01.tut.net
   - speedtest-stf.megafon.ru
@@ -1333,6 +1338,7 @@ domain_set:
   - speedtest-zl-1.zoominternet.net
   - speedtest.0dayhost.com
   - speedtest.100g.macarne.com
+  - speedtest.10gtelecomindia.com
   - speedtest.139play.com
   - speedtest.15.com.tw
   - speedtest.23m.com
@@ -2895,11 +2901,13 @@ domain_set:
   - sptest2.mgts-spdop.ru
   - spthc1.taiwanmobile.com
   - spthl1.taiwanmobile.com
+  - sptkh1_tc.taiwanmobile.com
   - sptkh2.taiwanmobile.com
   - sptst1.ntua.net
   - spttc2.taiwanmobile.com
   - spttn2.taiwanmobile.com
   - spttp1.taiwanmobile.com
+  - spttp1_tc.taiwanmobile.com
   - sptty1.taiwanmobile.com
   - spx.grafnet.com.br
   - spx.max3telecom.com.br
@@ -3269,6 +3277,8 @@ domain_set:
   - testvelocidadten.orange.es
   - testvelocidadval.orange.es
   - testvelocidadvld.orange.es
+  - th1s_rule5et_1s_m4d3_by_5ukk4w_ruleset.skk.moe
+  - this_ruleset_is_made_by_sukkaw.ruleset.skk.moe
   - tmas-ga-st.highlinefast.com
   - tn-speedtest.homeplus.net.tw
   - tn1.chtm.hinet.net
@@ -3410,7 +3420,7 @@ domain_suffix_set:
   - measurementlab.net
   - netspeedtestmaster.com
   - nperf.net
-  - ookla-speedtest-central.hgconair.hgc.com.hk
+  - ookla-speedtest-central.hgconair.hgc.com.hk # hgc global communications 香港環電
   - ookla-speedtest.fsr.com
   - ookla-speedtests.e2ro.com
   - ookla.bytel.fr
@@ -3530,7 +3540,5 @@ domain_suffix_set:
   - wifiman.ubncloud.com
 domain_keyword_set:
   - speedtest
-domain_regex_set:
-  - "^speed\\.(coe|open)\\.ad\\.[a-z]{2"
 user_agent_set:
   - "SpeedTest*"

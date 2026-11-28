@@ -3,11 +3,9 @@
   "rules": [
     {
       "domain": [
-        "api-glb-sea.smoot.apple.com",
         "apple-relay.apple.com",
         "apple-relay.fastly-edge.com",
         "apple.comscoreresearch.com",
-        "books.itunes.apple.com",
         "cdn.apple-cloudkit.com",
         "cvws.icloud-content.com",
         "developer.apple.com",
@@ -16,10 +14,8 @@
         "docs-assets.developer.apple.com",
         "gspe1-ssl.ls.apple.com",
         "hls-svod.itunes.apple.com",
-        "hls.itunes.apple.com",
         "itunes.apple.com",
         "js-cdn.music.apple.com",
-        "lookup-api.apple.com",
         "mask-api.fe.apple-dns.net",
         "mask-api.icloud.com",
         "mask-h2.icloud.com",
@@ -66,12 +62,9 @@
       ],
       "ip_cidr": [
         "17.0.0.0/8"
-      ]
-    },
-    {
+      ],
       "process_name": [
         "CoreLocationAgent",
-        "LookupViewService",
         "WeatherWidget",
         "apsd",
         "com.apple.Maps",

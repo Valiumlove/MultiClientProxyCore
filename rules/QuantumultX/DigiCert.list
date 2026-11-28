@@ -1,8 +1,8 @@
 # NAME: DigiCert
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-08-27 10:11:53
-# HOST-SUFFIX: 74
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:07
+# HOST-SUFFIX: 75
 
 HOST-SUFFIX,adobe-crl.verisign.com,DigiCert
 HOST-SUFFIX,certipath-aia.verisign.com,DigiCert
@@ -20,6 +20,7 @@ HOST-SUFFIX,cybertrust.co.jp,DigiCert
 HOST-SUFFIX,cybertrust.ne.jp,DigiCert
 HOST-SUFFIX,dcocsp.cn,DigiCert
 HOST-SUFFIX,digicert-cn.com,DigiCert
+HOST-SUFFIX,digicert-cn.com # not in chinese mainland,DigiCert
 HOST-SUFFIX,digicert-validation.com,DigiCert
 HOST-SUFFIX,digicert.cn,DigiCert
 HOST-SUFFIX,digicert.co.jp,DigiCert

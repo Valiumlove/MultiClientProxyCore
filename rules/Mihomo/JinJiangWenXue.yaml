@@ -1,10 +1,9 @@
 # NAME: JinJiangWenXue
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-12 19:49:00
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:06
 # BEHAVIOR: classical
 # DOMAIN-SUFFIX: 7
-# PROCESS-NAME: 1
 
 payload:
 - 'DOMAIN-SUFFIX,chaba123.com'
@@ -14,4 +13,3 @@ payload:
 - 'DOMAIN-SUFFIX,jjwxc.org'
 - 'DOMAIN-SUFFIX,jjycw.net'
 - 'DOMAIN-SUFFIX,robook.com'
-- 'PROCESS-NAME,com.jjwxc.reader'

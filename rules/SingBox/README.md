@@ -1,10 +1,10 @@
 # SingBox 规则目录
 
-> 上游：[MagicRule](https://magicrule.pages.dev) · 本目录每天自动同步 · 本页由 [scripts/sync.mjs](../../scripts/sync.mjs) 生成，请勿手动编辑。
+> 上游：各原始规则源（v2fly / LM-Firefly / ACL4SSR / Sukka 等，见 [config/providers.json](../../config/providers.json)） · 本目录每天自动更新 · 本页由 [scripts/build.mjs](../../scripts/build.mjs) 生成，请勿手动编辑。
 
 - 原始地址前缀：`https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/`
 - 国内镜像（jsDelivr）：`https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@main/rules/SingBox/`
-- 规则数：**1185** · 总行数：**798920**
+- 规则数：**1141** · 总行数：**986013**
 
 ## 常用规则（可直接复制）
 
@@ -108,10 +108,10 @@
 }
 ```
 
-## 全部规则（1185）
+## 全部规则（1141）
 
 <details>
-<summary>展开全部 1185 条</summary>
+<summary>展开全部 1141 条</summary>
 
 | 规则 | 说明 | 条数 | 更新时间 | 原始链接 |
 | --- | --- | ---: | --- | --- |
@@ -120,15 +120,14 @@
 | 17173 | 17173 | 57 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/17173.json) |
 | 178 | 178游戏网 | 22 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/178.json) |
 | 17zuoye | 一起作业 | 33 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/17zuoye.json) |
-| 1Password | 1Password密码管理 | 15 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/1Password.json) |
 | 2KGames | 2K Games游戏 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/2KGames.json) |
-| 360 | 奇虎360 | 287 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/360.json) |
+| 360 | 奇虎360 | 259 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/360.json) |
 | 360Cloud | 360云计算 | 30 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/360Cloud.json) |
 | 36kr | 36氪 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/36kr.json) |
 | 4399 | 4399小游戏 | 63 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/4399.json) |
 | 51Job | 前程无忧 | 19 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/51Job.json) |
 | 56 | 56网 | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/56.json) |
-| 58TongCheng | 58同城 | 75 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/58TongCheng.json) |
+| 58TongCheng | 58同城 | 75 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/58TongCheng.json) |
 | 6JianFang | 六间房 | 19 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/6JianFang.json) |
 | 800Best | 800best电商 | 29 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/800Best.json) |
 | 8btc | 8btc | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/8btc.json) |
@@ -145,21 +144,20 @@
 | ASUS | 华硕 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ASUS.json) |
 | ATT | AT&T | 135 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ATT.json) |
 | ATTWatchTV | AT&T WatchTV | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ATTWatchTV.json) |
-| AWS | Amazon Web Services | 77 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AWS.json) |
+| AWS | Amazon Web Services | 80 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AWS.json) |
 | AbemaTV | AbemaTV | 23 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AbemaTV.json) |
 | AcFun | AcFun弹幕视频网 | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AcFun.json) |
 | AccuWeather | AccuWeather天气 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AccuWeather.json) |
 | Acer | 宏碁 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Acer.json) |
 | Actalis | Actalis证书 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Actalis.json) |
 | AdGuard | AdGuard 广告拦截与隐私保护 | 19 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AdGuard.json) |
-| AdGuardSDNSFilter | AdGuard DNS Filter | 187 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AdGuardSDNSFilter.json) |
-| AdGuardSDNSFilterDirect | AdGuardS DNS Filter Direct | 194594 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AdGuardSDNSFilterDirect.json) |
+| AdGuardSDNSFilter | AdGuard DNS Filter | 195139 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AdGuardSDNSFilter.json) |
+| AdGuardSDNSFilterDirect | AdGuardS DNS Filter Direct | 195139 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AdGuardSDNSFilterDirect.json) |
 | Adidas | 阿迪达斯 | 90 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Adidas.json) |
 | Adobe | Adobe | 277 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Adobe.json) |
 | AdobeActivation | Adobe激活验证 | 134 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AdobeActivation.json) |
-| Advertising | 去广告 | 247301 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Advertising.json) |
-| AdvertisingLite | 去广告精简版 | 188602 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AdvertisingLite.json) |
-| AdvertisingMiTV | 小米电视广告 | 1775 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AdvertisingMiTV.json) |
+| Advertising | 去广告 | 228445 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Advertising.json) |
+| AdvertisingLite | 去广告精简版 | 196066 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AdvertisingLite.json) |
 | Aerogard | Aerogard驱蚊 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Aerogard.json) |
 | Agora | 声网 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Agora.json) |
 | AiQiCha | 爱企查 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AiQiCha.json) |
@@ -172,46 +170,44 @@
 | Akiko | Akiko服装 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Akiko.json) |
 | AlJazeera | 半岛电视台 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AlJazeera.json) |
 | AliGames | 阿里游戏 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AliGames.json) |
-| AliPay | 支付宝 | 20 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AliPay.json) |
-| Alibaba | 阿里巴巴 | 1625 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Alibaba.json) |
-| Aliyun | 阿里云 | 101 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Aliyun.json) |
+| AliPay | 支付宝 | 21 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AliPay.json) |
+| Alibaba | 阿里巴巴 | 1628 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Alibaba.json) |
+| Aliyun | 阿里云 | 89 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Aliyun.json) |
 | AliyunDrive | 阿里云盘 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AliyunDrive.json) |
 | All4 | All 4 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/All4.json) |
-| Alphabet | Alphabet 集团 | 1134 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Alphabet.json) |
-| Amazon | Amazon | 281 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Amazon.json) |
+| Alphabet | Alphabet 集团 | 1136 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Alphabet.json) |
+| Amazon | Amazon | 292 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Amazon.json) |
 | AmazonCloud | Amazon云计算 | 5157 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AmazonCloud.json) |
-| AmazonPrimeVideo | Amazon Prime Video | 26 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AmazonPrimeVideo.json) |
+| AmazonPrimeVideo | Amazon Prime Video | 26 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AmazonPrimeVideo.json) |
 | AnTianKeJi | 安天科技 | 11 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AnTianKeJi.json) |
 | Anaconda | Anaconda Python 数据科学平台 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Anaconda.json) |
 | AnandTech | AnandTech科技 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AnandTech.json) |
 | Android | Android | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Android.json) |
-| AndroidDownload | Android 应用下载 | 15 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AndroidDownload.json) |
 | Anexia | Anexia云 | 33 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Anexia.json) |
-| Anime | 动漫媒体 | 21 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Anime.json) |
-| Anjuke | 安居客 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Anjuke.json) |
+| Anime | 动漫媒体 | 21 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Anime.json) |
+| Anjuke | 安居客 | 8 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Anjuke.json) |
 | Anker | Anker | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Anker.json) |
 | AnnasArchive | Anna's Archive电子书检索 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AnnasArchive.json) |
-| Anthropic | Anthropic | 53 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Anthropic.json) |
+| Anthropic | Anthropic | 54 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Anthropic.json) |
 | Antivirus | 杀毒与安全软件 | 166 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Antivirus.json) |
 | ApiFox | Apifox | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ApiFox.json) |
 | ApiPost | ApiPost | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ApiPost.json) |
 | Apkpure | APKPure | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Apkpure.json) |
-| AppStore | App Store | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppStore.json) |
-| Apple | Apple | 1952 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Apple.json) |
-| Apple APNs | Apple APNs | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Apple%20APNs.json) |
+| Apple | Apple | 1916 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Apple.json) |
+| Apple APNs | Apple APNs | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Apple APNs.json) |
 | AppleCDN | Apple CDN | 35 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleCDN.json) |
 | AppleDev | Apple开发者 | 55 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleDev.json) |
-| AppleDirect | Apple 直连 | 35 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleDirect.json) |
-| AppleFirmware | Apple固件 | 178 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleFirmware.json) |
+| AppleDirect | Apple 直连 | 36 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleDirect.json) |
+| AppleFirmware | Apple固件 | 178 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleFirmware.json) |
 | AppleHardware | Apple硬件 | 226 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleHardware.json) |
-| AppleIntelligence | Apple 智能服务 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleIntelligence.json) |
+| AppleIntelligence | Apple 智能服务 | 5 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleIntelligence.json) |
 | AppleMedia | Apple媒体服务 | 52 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleMedia.json) |
 | AppleMusic | Apple Music | 18 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleMusic.json) |
 | AppleNews | Apple News | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleNews.json) |
 | ApplePKI | Apple证书 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ApplePKI.json) |
 | ApplePodcasts | Apple 播客 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ApplePodcasts.json) |
-| AppleProxy | Apple代理 | 68 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleProxy.json) |
-| AppleTV | Apple TV | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleTV.json) |
+| AppleProxy | Apple代理 | 63 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleProxy.json) |
+| AppleTV | Apple TV | 3 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleTV.json) |
 | AppleUpdate | Apple 更新服务 | 97 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AppleUpdate.json) |
 | ArchLinux | Arch Linux | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ArchLinux.json) |
 | ArchiveOfOurOwn | AO3同人作品存档 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ArchiveOfOurOwn.json) |
@@ -219,7 +215,6 @@
 | Arphic | 文鼎科技 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Arphic.json) |
 | ArtStation | ArtStation | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ArtStation.json) |
 | Asahi | 朝日新闻 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Asahi.json) |
-| AsianMedia | 亚洲媒体 | 19 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/AsianMedia.json) |
 | Asobo | Asobo游戏工作室 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Asobo.json) |
 | Assassin'sCreed-Odyssey | 刺客教条 奥德赛 | 15 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Assassin'sCreed-Odyssey.json) |
 | Assassin'sCreed-Origins | 刺客教条 起源 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Assassin'sCreed-Origins.json) |
@@ -227,31 +222,29 @@
 | Autodesk | Autodesk 欧特克 | 558 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Autodesk.json) |
 | Aviasales | Aviasales机票 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Aviasales.json) |
 | Azure | Microsoft Azure | 154 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Azure.json) |
-| BBC | BBC | 39 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BBC.json) |
+| BBC | BBC | 40 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BBC.json) |
 | BJYouth | 北京青年报 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BJYouth.json) |
-| BMW | 宝马 | 728 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BMW.json) |
+| BMW | 宝马 | 730 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BMW.json) |
 | BOC | 中国银行 | 22 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BOC.json) |
 | BOCOM | 交通银行 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BOCOM.json) |
 | Bahamut | 巴哈姆特 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Bahamut.json) |
 | BaiFenDian | 百分点 | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BaiFenDian.json) |
-| BaiShanYunKeJi | 白山耘科技 | 61 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BaiShanYunKeJi.json) |
-| Baidu | 百度 | 337 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Baidu.json) |
+| BaiShanYunKeJi | 白山耘科技 | 59 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BaiShanYunKeJi.json) |
+| Baidu | 百度 | 337 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Baidu.json) |
 | BaiduCloud | 百度云计算 | 141 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BaiduCloud.json) |
 | Bandcamp | Bandcamp音乐 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Bandcamp.json) |
 | Bangumi | Bangumi番组 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Bangumi.json) |
-| BaoFengYingYin | 暴风影音 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BaoFengYingYin.json) |
+| BaoFengYingYin | 暴风影音 | 16 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BaoFengYingYin.json) |
 | Barrons | 巴伦周刊 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Barrons.json) |
 | BeStore | 良品铺子 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BeStore.json) |
 | Beats | Beats | 717 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Beats.json) |
 | Beget | Beget托管 | 14 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Beget.json) |
 | Beisen | 北森 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Beisen.json) |
-| BestTV | 百视通 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BestTV.json) |
 | Bestbuy | 百思买 | 82 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Bestbuy.json) |
 | Bethesda | Bethesda游戏 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Bethesda.json) |
 | BetterExplained | BetterExplained数学编程 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BetterExplained.json) |
 | BianFeng | 边锋网络 | 100 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BianFeng.json) |
-| BiliBili | 哔哩哔哩 | 127 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BiliBili.json) |
-| BiliBiliGame | B站游戏平台 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BiliBiliGame.json) |
+| BiliBili | 哔哩哔哩 | 127 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BiliBili.json) |
 | Binance | 币安交易所 | 48 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Binance.json) |
 | Bing | 必应 | 41 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Bing.json) |
 | BitAuto | 易车 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BitAuto.json) |
@@ -269,41 +262,37 @@
 | Bohemia | Bohemia游戏 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Bohemia.json) |
 | Booking | Booking预订 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Booking.json) |
 | Books | 博客来 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Books.json) |
-| Bootcss | BootCDN | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Bootcss.json) |
-| Brave | Brave 浏览器 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Brave.json) |
+| Bootcss | BootCDN | 3 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Bootcss.json) |
 | Bridgestone | 普利司通轮胎 | 98 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Bridgestone.json) |
 | BrightCove | BrightCove | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BrightCove.json) |
 | Brilliant | Brilliant 在线学习 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Brilliant.json) |
-| BuBeiDanCi | 不背单词 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BuBeiDanCi.json) |
 | Bushiroad | Bushiroad娱乐 | 32 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Bushiroad.json) |
 | BuyMeACoffee | Buy Me a Coffee | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/BuyMeACoffee.json) |
 | Buypass | Buypass | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Buypass.json) |
 | Bybit | Bybit交易所 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Bybit.json) |
-| ByteDance | 字节跳动 | 1067 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ByteDance.json) |
-| ByteDanceAI | 字节跳动国际 AI | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ByteDanceAI.json) |
-| CAS | CA证书机构 | 259 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CAS.json) |
-| CBS | CBS | 40 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CBS.json) |
+| ByteDance | 字节跳动 | 979 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ByteDance.json) |
+| CAS | CA证书机构 | 3 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CAS.json) |
+| CBS | CBS | 41 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CBS.json) |
 | CCB | 建设银行 | 18 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CCB.json) |
-| CCTV | 央视 | 44 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CCTV.json) |
+| CCTV | 央视 | 54 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CCTV.json) |
 | CDEK | CDEK快递 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CDEK.json) |
 | CDN77 | CDN77 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CDN77.json) |
 | CEB | 光大银行 | 15 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CEB.json) |
 | CGB | 广发银行 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CGB.json) |
 | CHT | 中华电信 | 14 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CHT.json) |
 | CIBN | CIBN互联网电视 | 71 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CIBN.json) |
-| CITIC | 中信银行 | 29 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CITIC.json) |
+| CITIC | 中信银行 | 30 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CITIC.json) |
 | CKJR | 创客匠人 | 13 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CKJR.json) |
 | CMB | 招商银行 | 39 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CMB.json) |
 | CNB | CNB代码托管 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CNB.json) |
 | CNET | CNET科技 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CNET.json) |
 | CNKI | 中国知网 | 18 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CNKI.json) |
 | CNN | CNN | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CNN.json) |
-| CNNIC | 中国互联网络信息中心 | 50 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CNNIC.json) |
+| CNNIC | 中国互联网络信息中心 | 50 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CNNIC.json) |
 | CSDN | CSDN | 23 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CSDN.json) |
-| CSPAN | C-SPAN国会 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CSPAN.json) |
 | CTYun | 天翼云 | 67 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CTYun.json) |
 | CUHK | 香港中文大学 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CUHK.json) |
-| CWSeed | CW Seed | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CWSeed.json) |
+| CWSeed | CW Seed | 7 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CWSeed.json) |
 | CableTV | Cable TV | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CableTV.json) |
 | CaiNiao | 菜鸟裹裹 | 14 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CaiNiao.json) |
 | CaiXinChuanMei | 财新传媒 | 24 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CaiXinChuanMei.json) |
@@ -314,16 +303,15 @@
 | CapitalOnline | 资本在线 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CapitalOnline.json) |
 | CasImages | Casimages图片托管 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CasImages.json) |
 | Certinomis | Certinomis证书 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Certinomis.json) |
-| Certum | Certum证书 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Certum.json) |
-| ChangYou | 畅游 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChangYou.json) |
+| Certum | Certum证书 | 3 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Certum.json) |
+| ChangYou | 畅游 | 9 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChangYou.json) |
 | Chegg | Chegg学习平台 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Chegg.json) |
 | ChengTongWangPan | 城通网盘 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChengTongWangPan.json) |
-| China | 中国 | 10282 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/China.json) |
+| China | 中国 | 12725 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/China.json) |
+| ChinaASN | 中国ASN | 0 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChinaASN.json) |
 | ChinaBroadnet | 中国广电 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChinaBroadnet.json) |
-| ChinaGame | 中国游戏 | 298 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChinaGame.json) |
-| ChinaIPTV | IPTV中国大陆地区 | 2297 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChinaIPTV.json) |
-| ChinaIPs | 中国IP | 17945 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChinaIPs.json) |
-| ChinaMedia | 中国媒体 | 345 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChinaMedia.json) |
+| ChinaIPs | 中国IP | 18124 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChinaIPs.json) |
+| ChinaMedia | 中国媒体 | 226 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChinaMedia.json) |
 | ChinaMobile | 中国移动 | 56 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChinaMobile.json) |
 | ChinaNews | 中国新闻网 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChinaNews.json) |
 | ChinaPost | 中国邮政 | 19 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChinaPost.json) |
@@ -331,11 +319,10 @@
 | ChinaTelecom | 中国电信 | 92 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChinaTelecom.json) |
 | ChinaUnicom | 中国联通 | 48 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChinaUnicom.json) |
 | Chinaz | 站长之家 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Chinaz.json) |
-| ChineseAcademyOfSciences | 中国科学院文献情报中心 | 44 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChineseAcademyOfSciences.json) |
+| ChineseAcademyOfSciences | 中国科学院文献情报中心 | 43 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChineseAcademyOfSciences.json) |
 | ChuangKeTie | 创客贴 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChuangKeTie.json) |
 | ChunYou | 纯游 | 40 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ChunYou.json) |
-| Cisco | 思科 | 122 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Cisco.json) |
-| CityUHK | 香港城市大学 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CityUHK.json) |
+| Cisco | 思科 | 123 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Cisco.json) |
 | Clarivate | 科睿唯安 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Clarivate.json) |
 | Clearasil | Clearasil护肤 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Clearasil.json) |
 | CloudCone | CloudCone VPS | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CloudCone.json) |
@@ -358,11 +345,11 @@
 | Communication | 通信服务 | 160 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Communication.json) |
 | Comodo | Comodo | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Comodo.json) |
 | ComssOne | Comss资讯 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ComssOne.json) |
-| ConnectivityCheck | 网络连通检测 | 28 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ConnectivityCheck.json) |
-| Container | 容器与云原生 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Container.json) |
+| ConnectivityCheck | 网络连通检测 | 28 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ConnectivityCheck.json) |
+| Container | 容器与云原生 | 10 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Container.json) |
 | Contentful | Contentful CMS | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Contentful.json) |
 | CoolAPK | 酷安 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CoolAPK.json) |
-| Copilot | Microsoft Copilot | 409 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Copilot.json) |
+| Copilot | Microsoft Copilot | 414 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Copilot.json) |
 | CopyManga | 拷贝漫画 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/CopyManga.json) |
 | Corel | Corel软件 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Corel.json) |
 | Costco | 好市多/开市客 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Costco.json) |
@@ -398,27 +385,25 @@
 | Deppon | 德邦快递 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Deppon.json) |
 | Deribit | Deribit期权 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Deribit.json) |
 | Dettol | 滴露 | 35 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Dettol.json) |
-| Developer | 开发者 | 752 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Developer.json) |
+| Developer | 开发者 | 719 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Developer.json) |
 | DeviantArt | DeviantArt | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DeviantArt.json) |
 | Dewu | 得物 | 45 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Dewu.json) |
 | DiDi | 滴滴出行 | 26 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DiDi.json) |
 | DiLianWangLuo | 帝联网络 | 14 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DiLianWangLuo.json) |
 | DiSiFanShi | 第四范式 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DiSiFanShi.json) |
 | DianCeWangKe | 点测网科 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DianCeWangKe.json) |
-| DigiCert | DigiCert | 74 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DigiCert.json) |
+| DigiCert | DigiCert | 75 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DigiCert.json) |
 | DigitalOcean | DigitalOcean | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DigitalOcean.json) |
 | DingDaTech | 丁丁地图 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DingDaTech.json) |
-| DingDong | 叮咚买菜 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DingDong.json) |
 | DingTalk | 钉钉 | 14 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DingTalk.json) |
 | DingXiangYuan | 丁香园 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DingXiangYuan.json) |
-| Direct | 直连 | 294 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Direct.json) |
+| Direct | 直连 | 304 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Direct.json) |
 | Discord | Discord | 31 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Discord.json) |
 | Discourse | Discourse论坛平台 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Discourse.json) |
 | DiscoveryPlus | Discovery+ | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DiscoveryPlus.json) |
 | Discuz | Discuz论坛 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Discuz.json) |
-| Disney | Disney | 250 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Disney.json) |
+| Disney | Disney | 251 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Disney.json) |
 | Disqus | Disqus | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Disqus.json) |
-| DoH | 加密 DNS | 127 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DoH.json) |
 | Docker | Docker | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Docker.json) |
 | Domob | 多盟 | 26 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Domob.json) |
 | DongCheDi | 懂车帝 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DongCheDi.json) |
@@ -427,7 +412,7 @@
 | DouYin | 抖音 | 90 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DouYin.json) |
 | Douyu | 斗鱼 | 13 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Douyu.json) |
 | DowJones | 道琼斯 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DowJones.json) |
-| Download | 下载 | 30 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Download.json) |
+| Download | 下载 | 31 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Download.json) |
 | Dribbble | Dribbble设计 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Dribbble.json) |
 | Dropbox | Dropbox | 27 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Dropbox.json) |
 | DtDNS | DtDNS | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DtDNS.json) |
@@ -442,7 +427,6 @@
 | DynDNS | DynDNS | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/DynDNS.json) |
 | Dynu | Dynu | 23 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Dynu.json) |
 | EA | EA | 173 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/EA.json) |
-| ECommerce | 电子商务 | 1331 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ECommerce.json) |
 | ESET | ESET杀毒 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ESET.json) |
 | EastMoney | 东方财富 | 33 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/EastMoney.json) |
 | Ebuyer | Ebuyer电子 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Ebuyer.json) |
@@ -455,19 +439,19 @@
 | Embark | Embark游戏工作室 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Embark.json) |
 | Embl | EMBL | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Embl.json) |
 | Emby | Emby | 83 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Emby.json) |
-| Emojipedia | Emojipedia | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Emojipedia.json) |
+| Emojipedia | Emojipedia | 4 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Emojipedia.json) |
 | EncoreTVB | Encore TVB | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/EncoreTVB.json) |
 | Eneba | Eneba游戏交易 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Eneba.json) |
 | Enfa | 美赞臣 | 31 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Enfa.json) |
 | Entrust | Entrust证书认证 | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Entrust.json) |
 | Envato | Envato创意 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Envato.json) |
-| Epic | Epic Games | 33 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Epic.json) |
+| Epic | Epic Games | 17 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Epic.json) |
 | EpicBrowser | Epic隐私浏览器 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/EpicBrowser.json) |
 | EscapeFromTarkov | 逃离塔科夫 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/EscapeFromTarkov.json) |
 | Espn | ESPN | 11 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Espn.json) |
 | Everbright | 光大集团 | 15 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Everbright.json) |
 | Evernote | 印象笔记 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Evernote.json) |
-| FACEIT | FACEIT电竞平台 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/FACEIT.json) |
+| FACEIT | FACEIT电竞平台 | 3 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/FACEIT.json) |
 | FCBox | 菜鸟丰巢 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/FCBox.json) |
 | FIBank | FIBank银行 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/FIBank.json) |
 | FOXNOW | FOX NOW | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/FOXNOW.json) |
@@ -486,7 +470,7 @@
 | Fedora | Fedora Linux | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Fedora.json) |
 | Feedly | Feedly阅读器 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Feedly.json) |
 | FeiZhu | 飞猪 | 20 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/FeiZhu.json) |
-| Feishu | 飞书 字节跳动企业协作办公平台 | 43 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Feishu.json) |
+| Feishu | 飞书 字节跳动企业协作办公平台 | 43 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Feishu.json) |
 | FengXiaWangLuo | 凤侠网络 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/FengXiaWangLuo.json) |
 | FengXing | 风行视频 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/FengXing.json) |
 | Figma | Figma 设计协作 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Figma.json) |
@@ -504,7 +488,7 @@
 | FontsInUse | FontsInUse | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/FontsInUse.json) |
 | Forbes | 福布斯 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Forbes.json) |
 | Forza | Forza赛车游戏 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Forza.json) |
-| Fox | Fox | 260 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Fox.json) |
+| Fox | Fox | 261 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Fox.json) |
 | Framer | Framer设计 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Framer.json) |
 | FreeCodeCamp | FreeCodeCamp编程学习 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/FreeCodeCamp.json) |
 | Freenode | Freenode IRC网络 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Freenode.json) |
@@ -514,70 +498,60 @@
 | GGSel | GGsel游戏账号 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GGSel.json) |
 | GMOInternet | GMO互联网 | 157 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GMOInternet.json) |
 | Gaijin | Gaijin游戏 | 13 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Gaijin.json) |
-| Game | 游戏 | 1304 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Game.json) |
-| GameDownload | 游戏下载 | 498 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GameDownload.json) |
+| Game | 游戏 | 1211 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Game.json) |
+| GameDownload | 游戏下载 | 20 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GameDownload.json) |
 | GamerSky | 游民星空 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GamerSky.json) |
 | Gamesplanet | Gamesplanet游戏销售 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Gamesplanet.json) |
 | Gandi | Gandi域名 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Gandi.json) |
 | Gannett | Gannett传媒 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Gannett.json) |
-| GaoDe | 高德 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GaoDe.json) |
+| GaoDe | 高德 | 9 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GaoDe.json) |
 | Garena | Garena | 19 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Garena.json) |
 | GateIO | Gate.io交易所 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GateIO.json) |
 | GeeTest | 极验验证 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GeeTest.json) |
 | Geely | 吉利 | 50 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Geely.json) |
-| Gemini | Gemini | 55 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Gemini.json) |
 | Gettyimages | Getty Images | 25 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Gettyimages.json) |
 | Getui | 个推 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Getui.json) |
 | Gigabyte | 技嘉 | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Gigabyte.json) |
 | Gismeteo | Gismeteo天气 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Gismeteo.json) |
 | GitBook | GitBook | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GitBook.json) |
-| GitHub | GitHub | 74 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GitHub.json) |
+| GitHub | GitHub | 72 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GitHub.json) |
 | GitLab | GitLab | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GitLab.json) |
 | Gitee | Gitee 码云 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Gitee.json) |
-| Global | 全球 | 24311 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Global.json) |
-| GlobalAI | 全球AI | 459 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GlobalAI.json) |
-| GlobalCDN | 全球CDN服务 | 197 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GlobalCDN.json) |
-| GlobalCloud | 全球云计算 | 2774 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GlobalCloud.json) |
-| GlobalGame | 全球游戏 | 883 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GlobalGame.json) |
-| GlobalIPTV | IPTV全球 | 2814 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GlobalIPTV.json) |
-| GlobalMedia | 全球媒体 | 1654 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GlobalMedia.json) |
-| GlobalNetDisk | 全球网盘服务 | 59 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GlobalNetDisk.json) |
-| GlobalScholar | 全球学术 | 320 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GlobalScholar.json) |
+| Global | 全球 | 32425 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Global.json) |
+| GlobalAI | 全球AI | 435 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GlobalAI.json) |
+| GlobalCloud | 全球云计算 | 7654 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GlobalCloud.json) |
+| GlobalMedia | 全球媒体 | 1659 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GlobalMedia.json) |
 | GlobalSign | Globalsign | 21 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GlobalSign.json) |
 | Globo | Globo传媒 | 40 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Globo.json) |
 | Glyphs | Glyphs字体 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Glyphs.json) |
-| GoDaddy | GoDaddy域名 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GoDaddy.json) |
+| GoDaddy | GoDaddy域名 | 5 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GoDaddy.json) |
 | Gog | GOG | 14 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Gog.json) |
 | Golang | Go编程语言 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Golang.json) |
 | Goodreads | Goodreads | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Goodreads.json) |
-| Google | Google | 1148 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Google.json) |
-| GoogleDeepMind | Google DeepMind | 50 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GoogleDeepMind.json) |
+| Google | Google | 1391 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Google.json) |
 | GoogleEarth | Google Earth | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GoogleEarth.json) |
 | GoogleFCM | 谷歌推送 | 50 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GoogleFCM.json) |
-| GooglePlay | Google Play 商店 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GooglePlay.json) |
-| GoogleRegistry | Google 域名注册服务 | 13 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GoogleRegistry.json) |
-| GoogleVoice | Google Voice | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GoogleVoice.json) |
+| GooglePlay | Google Play 商店 | 10 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GooglePlay.json) |
+| GoogleRegistry | Google 域名注册服务 | 13 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GoogleRegistry.json) |
 | GovCN | GovernmentCN | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GovCN.json) |
 | Gracg | Gracg插画 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Gracg.json) |
 | GrapheneOS | GrapheneOS | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GrapheneOS.json) |
-| Grok | Grok AI | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Grok.json) |
 | Groq | Groq AI | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Groq.json) |
 | Gucci | 古驰 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Gucci.json) |
 | GuiGuDongLi | 硅谷动力 | 11 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/GuiGuDongLi.json) |
 | Guokr | 果壳 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Guokr.json) |
-| HBO | HBO | 93 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HBO.json) |
-| HBOHK | HBO(香港) | 28 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HBOHK.json) |
-| HBOUSA | HBO(美国) | 43 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HBOUSA.json) |
+| HBO | HBO | 93 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HBO.json) |
+| HBOHK | HBO(香港) | 50 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HBOHK.json) |
+| HBOUSA | HBO(美国) | 51 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HBOUSA.json) |
 | HCaptcha | hCaptcha验证 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HCaptcha.json) |
 | HKBN | 香港宽频 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HKBN.json) |
 | HKBU | 香港浸会大学 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HKBU.json) |
 | HKETGroup | 香港经济日报 | 13 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HKETGroup.json) |
-| HKOpenTV | 香港开电视 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HKOpenTV.json) |
 | HKU | 香港大学 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HKU.json) |
 | HKUST | 香港科技大学 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HKUST.json) |
 | HKedcity | 香港教育城 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HKedcity.json) |
 | HM | H&M | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HM.json) |
-| HP | 惠普 | 159 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HP.json) |
+| HP | 惠普 | 159 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HP.json) |
 | HSBC | 汇丰银行 | 48 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HSBC.json) |
 | HWTV | HWTV | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HWTV.json) |
 | Haier | 海尔 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Haier.json) |
@@ -594,29 +568,29 @@
 | HibyMusic | 海贝音乐 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HibyMusic.json) |
 | Hijacking | 反劫持 | 221 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Hijacking.json) |
 | Hikvision | 海康威视 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Hikvision.json) |
-| HoYoverse | 米哈游HoYoverse | 26 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HoYoverse.json) |
+| HoYoverse | 米哈游HoYoverse | 12 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HoYoverse.json) |
 | HomeDepot | Home Depot | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HomeDepot.json) |
 | Homebrew | Homebrew包管理器 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Homebrew.json) |
 | HongKongPost | 香港邮政证书 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HongKongPost.json) |
-| Hpplay | 乐播投屏 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Hpplay.json) |
+| Hpplay | 乐播投屏 | 6 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Hpplay.json) |
 | HuJiang | 沪江教育 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HuJiang.json) |
 | HuPun | 湖畔直播 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HuPun.json) |
 | HuYa | 虎牙 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HuYa.json) |
 | HuaShuTV | 华数TV | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HuaShuTV.json) |
-| Huawei | 华为 | 402 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Huawei.json) |
+| Huawei | 华为 | 402 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Huawei.json) |
 | HuaweiCloud | 华为云计算 | 393 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HuaweiCloud.json) |
 | Huffpost | 赫芬顿邮报 | 18 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Huffpost.json) |
 | HuggingFace | Hugging Face | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HuggingFace.json) |
-| Hulu | Hulu | 59 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Hulu.json) |
-| HuluJP | Hulu(日本) | 58 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HuluJP.json) |
-| HuluUSA | Hulu(美国) | 58 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HuluUSA.json) |
+| Hulu | Hulu | 59 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Hulu.json) |
+| HuluJP | Hulu(日本) | 58 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HuluJP.json) |
+| HuluUSA | Hulu(美国) | 58 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HuluUSA.json) |
 | HumbleBundle | Humble Bundle | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HumbleBundle.json) |
 | HunanTV | 湖南TV | 14 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HunanTV.json) |
 | Hupu | 虎扑 | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Hupu.json) |
 | HurricaneElectric | Hurricane Electric | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/HurricaneElectric.json) |
 | IBKR | 盈透证券 | 21 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/IBKR.json) |
-| IBM | IBM | 18 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/IBM.json) |
-| ICBC | 中国工商银行 | 57 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ICBC.json) |
+| IBM | IBM | 21 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/IBM.json) |
+| ICBC | 中国工商银行 | 58 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ICBC.json) |
 | ICable | 香港有线电视 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ICable.json) |
 | IDG | IDG集团 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/IDG.json) |
 | IEEE | IEEE | 54 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/IEEE.json) |
@@ -643,15 +617,14 @@
 | Insider | Insider商业 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Insider.json) |
 | Instagram | Instagram | 76 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Instagram.json) |
 | IntSig | 合合信息 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/IntSig.json) |
-| Intel | 英特尔 | 296 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Intel.json) |
+| Intel | 英特尔 | 299 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Intel.json) |
 | Intercom | Intercom | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Intercom.json) |
 | Intuit | Intuit财务 | 35 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Intuit.json) |
 | ItchIo | itch.io独立游戏 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ItchIo.json) |
 | JLC | 嘉立创 | 43 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/JLC.json) |
-| JOOX | JOOX | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/JOOX.json) |
+| JOOX | JOOX | 3 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/JOOX.json) |
 | JTExpress | 极兔速递 | 22 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/JTExpress.json) |
 | Japonx | Japonx | 14 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Japonx.json) |
-| JetBrainsAI | JetBrains AI | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/JetBrainsAI.json) |
 | Jetbrains | JetBrains | 26 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Jetbrains.json) |
 | Jfrog | JFrog | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Jfrog.json) |
 | JiBenCaoZuo | 基本操作 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/JiBenCaoZuo.json) |
@@ -659,8 +632,8 @@
 | JianGuoYun | 坚果云 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/JianGuoYun.json) |
 | JianShu | 简书 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/JianShu.json) |
 | JieMian | 界面新闻 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/JieMian.json) |
-| JinJiangWenXue | 晋江文学 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/JinJiangWenXue.json) |
-| JingDong | 京东 | 277 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/JingDong.json) |
+| JinJiangWenXue | 晋江文学 | 8 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/JinJiangWenXue.json) |
+| JingDong | 京东 | 249 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/JingDong.json) |
 | JingDongCloud | 京东云计算 | 13 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/JingDongCloud.json) |
 | JiyuKobo | 积蓄工房 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/JiyuKobo.json) |
 | Johren | Johren游戏平台 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Johren.json) |
@@ -672,7 +645,7 @@
 | KKBOX | KKBOX | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/KKBOX.json) |
 | KKTV | KKTV | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/KKTV.json) |
 | Kaggle | Kaggle 数据科学 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Kaggle.json) |
-| KakaoTalk | KakaoTalk | 65 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/KakaoTalk.json) |
+| KakaoTalk | KakaoTalk | 15 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/KakaoTalk.json) |
 | Kantv | Kan TV | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Kantv.json) |
 | KeChuang | 科创 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/KeChuang.json) |
 | Keep | Keep | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Keep.json) |
@@ -694,19 +667,19 @@
 | KuaiShou | 快手 | 694 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/KuaiShou.json) |
 | KuangShi | 旷视 | 26 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/KuangShi.json) |
 | Kubernetes | Kubernetes | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Kubernetes.json) |
-| KugouKuwo | 酷狗/酷我 | 122 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/KugouKuwo.json) |
+| KugouKuwo | 酷狗/酷我 | 110 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/KugouKuwo.json) |
 | KuroGames | 库洛游戏 | 13 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/KuroGames.json) |
 | KyodoNews | 共同通讯社 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/KyodoNews.json) |
 | LG | LG | 98 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LG.json) |
-| Lan | 本地局域网地址 | 173 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Lan.json) |
+| Lan | 本地局域网地址 | 191 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Lan.json) |
 | LanZou | 蓝奏云 | 28 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LanZou.json) |
 | Laracasts | Laracasts教程 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Laracasts.json) |
 | LastFM | Last.fm | 34 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LastFM.json) |
-| LastPass | LastPass | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LastPass.json) |
+| LastPass | LastPass | 4 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LastPass.json) |
 | Launchpad | Launchpad代码托管 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Launchpad.json) |
-| LeJu | 乐居 | 23 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LeJu.json) |
-| LeTV | 乐视 | 21 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LeTV.json) |
-| Lenovo | 联想 | 63 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Lenovo.json) |
+| LeJu | 乐居 | 23 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LeJu.json) |
+| LeTV | 乐视 | 14 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LeTV.json) |
+| Lenovo | 联想 | 63 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Lenovo.json) |
 | LetsEncrypt | Let's Encrypt SSL证书 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LetsEncrypt.json) |
 | LiTV | LiTV | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LiTV.json) |
 | LiZhi | 荔枝FM | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LiZhi.json) |
@@ -719,11 +692,11 @@
 | Limelight | Limelight | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Limelight.json) |
 | LinakeSi | 乐言科技 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LinakeSi.json) |
 | Line | Line | 41 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Line.json) |
-| LineTV | Line TV | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LineTV.json) |
+| LineTV | Line TV | 9 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LineTV.json) |
 | Linguee | Linguee翻译 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Linguee.json) |
 | LinkedIn | 领英 | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LinkedIn.json) |
 | Linotype | Linotype字体 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Linotype.json) |
-| Linux | Linux操作系统 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Linux.json) |
+| Linux | Linux操作系统 | 1 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Linux.json) |
 | LinuxDo | Linux技术社区 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LinuxDo.json) |
 | LivePerson | LivePerson | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LivePerson.json) |
 | LocalBitcoins | LocalBitcoins | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LocalBitcoins.json) |
@@ -733,12 +706,11 @@
 | LouisVuitton | 路易威登 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LouisVuitton.json) |
 | Lowiro | Lowiro Arcaea | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Lowiro.json) |
 | LuDaShi | 鲁大师 | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LuDaShi.json) |
-| LuckinCoffee | 瑞幸咖啡 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LuckinCoffee.json) |
 | Lumion | Lumion渲染 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Lumion.json) |
 | LvMiLianChuang | 绿米联创 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/LvMiLianChuang.json) |
 | Lysol | 来苏尔 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Lysol.json) |
 | MDN | MDN Web文档 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MDN.json) |
-| MEGA | MEGA | 23 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MEGA.json) |
+| MEGA | MEGA | 23 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MEGA.json) |
 | MIT | 麻省理工 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MIT.json) |
 | MOMOShop | MOMO購物網 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MOMOShop.json) |
 | MOOV | MOOV | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MOOV.json) |
@@ -750,7 +722,7 @@
 | Madshi | Madshi渲染 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Madshi.json) |
 | Magnit | Magnit零售 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Magnit.json) |
 | MailCom | mail.com邮件 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MailCom.json) |
-| Mailru | Mail.ru | 300 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Mailru.json) |
+| Mailru | Mail.ru | 300 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Mailru.json) |
 | Mainichi | 每日新闻 | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Mainichi.json) |
 | Manorama | Manorama | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Manorama.json) |
 | MaoCloud | 猫云 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MaoCloud.json) |
@@ -760,7 +732,7 @@
 | MasterClass | MasterClass | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MasterClass.json) |
 | Mastercard | 万事达卡 | 184 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Mastercard.json) |
 | Matrix | Matrix 即时通信 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Matrix.json) |
-| McDonalds | 麦当劳 | 45 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/McDonalds.json) |
+| McDonalds | 麦当劳 | 47 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/McDonalds.json) |
 | MeWatch | MeWatch | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MeWatch.json) |
 | MeadJohnson | 美赞臣营养 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MeadJohnson.json) |
 | Medium | Medium写作平台 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Medium.json) |
@@ -770,9 +742,8 @@
 | MetaBrainz | MetaBrainz数据 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MetaBrainz.json) |
 | Metacritic | Metacritic | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Metacritic.json) |
 | MiWu | 米物 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MiWu.json) |
-| Microsoft | Microsoft | 914 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Microsoft.json) |
+| Microsoft | Microsoft | 958 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Microsoft.json) |
 | MicrosoftDev | Microsoft 开发服务 | 80 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MicrosoftDev.json) |
-| MicrosoftEdge | Microsoft Edge | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MicrosoftEdge.json) |
 | MicrosoftPKI | 微软证书 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MicrosoftPKI.json) |
 | MicrosoftProxy | Microsoft 代理 | 83 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MicrosoftProxy.json) |
 | Midea | 美的 | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Midea.json) |
@@ -802,24 +773,22 @@
 | MyRadio | MyRadio电台 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/MyRadio.json) |
 | N26 | N26银行 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/N26.json) |
 | NBC | NBC | 21 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NBC.json) |
-| NBCUniversal | NBC环球 | 33 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NBCUniversal.json) |
+| NBCUniversal | NBC环球 | 33 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NBCUniversal.json) |
 | NGA | NGA | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NGA.json) |
 | NGAA | 新流云 | 29 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NGAA.json) |
 | NHK | 日本放送协会 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NHK.json) |
-| NICru | RU域名注册 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NICru.json) |
-| NPM | NPM 包管理 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NPM.json) |
-| NTPService | NTP服务 | 201 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NTPService.json) |
+| NTPService | NTP服务 | 86 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NTPService.json) |
 | NYPost | 纽约邮报 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NYPost.json) |
 | NYTimes | 纽约时报 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NYTimes.json) |
 | Narwal | 云鲸扫地机 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Narwal.json) |
-| Naver | Naver | 249 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Naver.json) |
+| Naver | Naver | 249 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Naver.json) |
 | NaverTV | Naver TV | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NaverTV.json) |
 | Neowin | Neowin科技 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Neowin.json) |
 | NetCup | NetCup托管 | 24 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NetCup.json) |
-| NetEase | 网易 | 190 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NetEase.json) |
+| NetEase | 网易 | 190 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NetEase.json) |
 | NetEaseMusic | 网易云音乐 | 49 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NetEaseMusic.json) |
 | NeteaseCloud | 网易云计算 | 106 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NeteaseCloud.json) |
-| Netflix | Netflix | 1619 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Netflix.json) |
+| Netflix | Netflix | 1623 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Netflix.json) |
 | Netlify | Netlify网站托管 | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Netlify.json) |
 | Newegg | 新蛋 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Newegg.json) |
 | NewsCorp | 新闻集团 | 152 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NewsCorp.json) |
@@ -827,19 +796,18 @@
 | Nexon | Nexon网游 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Nexon.json) |
 | Nginx | Nginx | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Nginx.json) |
 | Niconico | Niconico | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Niconico.json) |
-| Nike | 耐克 | 196 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Nike.json) |
+| Nike | 耐克 | 196 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Nike.json) |
 | Nikkei | 日经 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Nikkei.json) |
-| Nintendo | 任天堂 | 127 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Nintendo.json) |
+| Nintendo | 任天堂 | 130 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Nintendo.json) |
 | NoIP | No-IP 动态 DNS | 83 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NoIP.json) |
 | NodeSeek | NodeSeek VPS社区 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NodeSeek.json) |
 | Nordstrom | Nordstrom | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Nordstrom.json) |
 | Notion | Notion | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Notion.json) |
 | Novel | 网络小说 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Novel.json) |
 | NowCoder | 牛客网 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NowCoder.json) |
-| NowTV | Now TV | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/NowTV.json) |
 | Nurofen | Nurofen布洛芬 | 28 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Nurofen.json) |
 | Nvidia | 英伟达 | 68 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Nvidia.json) |
-| OKAApps | OKA Apps | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OKAApps.json) |
+| OKAApps | OKA Apps | 2 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OKAApps.json) |
 | OKX | OKX交易所 | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OKX.json) |
 | OP | OnePiece | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OP.json) |
 | OPPO | OPPO | 73 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OPPO.json) |
@@ -848,10 +816,10 @@
 | OUP | 牛津大学出版 | 29 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OUP.json) |
 | Oculus | Oculus VR | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Oculus.json) |
 | OkJike | 即刻 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OkJike.json) |
-| OneDrive | OneDrive | 24 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OneDrive.json) |
+| OneDrive | OneDrive | 24 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OneDrive.json) |
 | OneKey | OneKey钱包 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OneKey.json) |
 | OnePlus | 一加 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OnePlus.json) |
-| OpenAI | OpenAI | 59 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OpenAI.json) |
+| OpenAI | OpenAI | 60 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OpenAI.json) |
 | OpenCollective | Open Collective | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OpenCollective.json) |
 | OpenJSFoundation | OpenJS基金会 | 13 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OpenJSFoundation.json) |
 | OpenSourceInsights | 开源分析 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OpenSourceInsights.json) |
@@ -865,9 +833,9 @@
 | Origin | Origin | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Origin.json) |
 | Osu | osu!音游 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Osu.json) |
 | OuPeng | 欧朋浏览器 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/OuPeng.json) |
-| Ozon | Ozon电商 | 63 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Ozon.json) |
+| Ozon | Ozon电商 | 63 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Ozon.json) |
 | PBS | PBS | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PBS.json) |
-| PCCW | 电讯盈科 | 33 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PCCW.json) |
+| PCCW | 电讯盈科 | 34 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PCCW.json) |
 | PChomeTW | PChome Online 網路家庭 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PChomeTW.json) |
 | PPTV | PPTV | 19 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PPTV.json) |
 | PSBC | 中国邮政储蓄银行 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PSBC.json) |
@@ -876,12 +844,11 @@
 | PageCDN | PageCDN | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PageCDN.json) |
 | Pandora | Pandora | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Pandora.json) |
 | PandoraTV | Pandora TV | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PandoraTV.json) |
-| PasswordManager | 密码管理 | 32 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PasswordManager.json) |
 | Pastebin | Pastebin文本分享 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Pastebin.json) |
 | Patreon | Patreon创作者赞助 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Patreon.json) |
 | Pawchive | Pawchive图片 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Pawchive.json) |
-| PayPal | PayPal | 247 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PayPal.json) |
-| Pearson | 培生教育 | 93 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Pearson.json) |
+| PayPal | PayPal | 248 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PayPal.json) |
+| Pearson | 培生教育 | 93 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Pearson.json) |
 | Peppy | peppy音游 | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Peppy.json) |
 | Perl | Perl编程语言 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Perl.json) |
 | Perplexity | Perplexity AI | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Perplexity.json) |
@@ -896,7 +863,7 @@
 | Pixiv | Pixiv | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Pixiv.json) |
 | Pixnet | 痞客邦 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Pixnet.json) |
 | PlayCover | PlayCover游戏运行 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PlayCover.json) |
-| PlayStation | PlayStation | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PlayStation.json) |
+| PlayStation | PlayStation | 5 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PlayStation.json) |
 | Plex | Plex媒体服务器 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Plex.json) |
 | PlutoTV | Pluto TV | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PlutoTV.json) |
 | PocketCasts | Pocket Casts | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PocketCasts.json) |
@@ -908,7 +875,7 @@
 | PostImages | PostImages图片 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PostImages.json) |
 | PotatoChat | Potato Chat | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PotatoChat.json) |
 | PrimeVideo | Prime Video | 24 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PrimeVideo.json) |
-| Privacy | 隐私保护 | 40369 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Privacy.json) |
+| Privacy | 隐私保护 | 40413 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Privacy.json) |
 | PrivateTracker | PT下载 | 122 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/PrivateTracker.json) |
 | ProQuest | ProQuest学术 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ProQuest.json) |
 | Progress | Progress软件 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Progress.json) |
@@ -920,9 +887,9 @@
 | QCC | 企查查 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/QCC.json) |
 | QNAP | 威联通QNAP | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/QNAP.json) |
 | QWeather | 和风天气 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/QWeather.json) |
-| QiAnXin | 奇安信 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/QiAnXin.json) |
+| QiAnXin | 奇安信 | 7 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/QiAnXin.json) |
 | QiMao | 七猫小说 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/QiMao.json) |
-| QiNiuYun | 七牛云 | 54 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/QiNiuYun.json) |
+| QiNiuYun | 七牛云 | 53 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/QiNiuYun.json) |
 | QiXin | 企查宝 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/QiXin.json) |
 | QingCloud | 青云QingCloud | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/QingCloud.json) |
 | QingTingFM | 蜻蜓 FM | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/QingTingFM.json) |
@@ -930,7 +897,6 @@
 | Qt | Qt跨平台框架 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Qt.json) |
 | Qualcomm | 高通 | 50 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Qualcomm.json) |
 | Quantil | Quantil CDN | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Quantil.json) |
-| QuickConnect | QuickConnect | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/QuickConnect.json) |
 | Quora | Quora | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Quora.json) |
 | Qwant | Qwant搜索 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Qwant.json) |
 | RB | 利洁时 | 457 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/RB.json) |
@@ -954,7 +920,7 @@
 | Reuters | 路透社 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Reuters.json) |
 | Riot | Riot Games | 55 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Riot.json) |
 | Roblox | Roblox | 51 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Roblox.json) |
-| Rockstar | Rockstar Games | 18 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Rockstar.json) |
+| Rockstar | Rockstar Games | 10 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Rockstar.json) |
 | Roku | Roku流媒体 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Roku.json) |
 | RuanMei | 软媒 | 22 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/RuanMei.json) |
 | Ruby | Ruby编程语言 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Ruby.json) |
@@ -980,7 +946,7 @@
 | Sankei | 产经新闻 | 30 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Sankei.json) |
 | Scala | Scala编程语言 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Scala.json) |
 | Scaleflex | Scaleflex | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Scaleflex.json) |
-| Scholar | 学术 | 320 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Scholar.json) |
+| Scholar | 学术 | 245 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Scholar.json) |
 | Schoopia | 同学派 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Schoopia.json) |
 | Schwab | 嘉信理财 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Schwab.json) |
 | SciHub | Sci-Hub学术 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SciHub.json) |
@@ -993,18 +959,15 @@
 | ServicePipe | ServicePipe | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ServicePipe.json) |
 | Shanbay | 扇贝 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Shanbay.json) |
 | ShangHaiJuXiao | 上海聚效 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ShangHaiJuXiao.json) |
-| Shanling | 山灵音响 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Shanling.json) |
+| Shanling | 山灵音响 | 5 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Shanling.json) |
 | ShareThis | ShareThis分享 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ShareThis.json) |
 | ShenMa | 神马 | 13 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ShenMa.json) |
-| ShiJiChaoXing | 世纪超星 | 36 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ShiJiChaoXing.json) |
+| ShiJiChaoXing | 世纪超星 | 33 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ShiJiChaoXing.json) |
 | ShiNongZhiKe | 识农智能科技 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ShiNongZhiKe.json) |
 | Shopee | Shopee | 21 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Shopee.json) |
 | Shopify | Shopify | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Shopify.json) |
-| Showtime | Showtime流媒体 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Showtime.json) |
 | Signal | Signal | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Signal.json) |
-| Sina | 新浪 | 142 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Sina.json) |
-| SingTaoNews | 星岛日报 | 18 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SingTaoNews.json) |
-| Siri | Siri | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Siri.json) |
+| Sina | 新浪 | 141 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Sina.json) |
 | SitePoint | SitePoint | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SitePoint.json) |
 | Skillshare | Skillshare | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Skillshare.json) |
 | Sky | Sky | 13 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Sky.json) |
@@ -1013,12 +976,11 @@
 | Sling | Sling TV | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Sling.json) |
 | SmarTone | 数码通 | 15 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SmarTone.json) |
 | Snap | Snapchat | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Snap.json) |
-| SocialMediaGlobal | 全球社交媒体 | 627 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SocialMediaGlobal.json) |
 | SoftBank | 软银 | 20 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SoftBank.json) |
 | Sogou | 搜狗 | 40 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Sogou.json) |
 | Sohu | 搜狐 | 83 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Sohu.json) |
-| Sony | 索尼 | 128 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Sony.json) |
-| SouFang | 搜房 | 11 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SouFang.json) |
+| Sony | 索尼 | 130 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Sony.json) |
+| SouFang | 搜房 | 11 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SouFang.json) |
 | SoundCloud | SoundCloud | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SoundCloud.json) |
 | SourceForge | SourceForge | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SourceForge.json) |
 | SourceHut | SourceHut代码托管 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SourceHut.json) |
@@ -1026,9 +988,9 @@
 | SpaceX | SpaceX | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SpaceX.json) |
 | Spaceship | Spaceship域名 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Spaceship.json) |
 | Spark | Spark | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Spark.json) |
-| Speedtest | Speedtest | 3526 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Speedtest.json) |
+| Speedtest | Speedtest | 3536 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Speedtest.json) |
 | Spiceworks | Spiceworks社区 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Spiceworks.json) |
-| Spotify | Spotify | 39 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Spotify.json) |
+| Spotify | Spotify | 39 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Spotify.json) |
 | Springer | Springer学术 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Springer.json) |
 | SquareUp | Square支付 | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SquareUp.json) |
 | StackPath | StackPath CDN | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/StackPath.json) |
@@ -1041,8 +1003,8 @@
 | StarfieldTech | Starfield SSL | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/StarfieldTech.json) |
 | Startpage | Startpage搜索 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Startpage.json) |
 | StaticFile | Staticfile前端CDN | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/StaticFile.json) |
-| Steam | Steam | 97 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Steam.json) |
-| SteamCN | Steam中国 | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SteamCN.json) |
+| Steam | Steam | 98 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Steam.json) |
+| SteamCN | Steam中国 | 17 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SteamCN.json) |
 | SteamUnlocked | SteamUnlocked游戏资源 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SteamUnlocked.json) |
 | Steemit | Steemit | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Steemit.json) |
 | StraitsX | StraitsX支付 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/StraitsX.json) |
@@ -1058,7 +1020,7 @@
 | Swift | Swift | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Swift.json) |
 | SwissSign | SwissSign证书 | 31 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SwissSign.json) |
 | SymantecPKI | 赛门铁克证书 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/SymantecPKI.json) |
-| Synology | 群晖 | 27 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Synology.json) |
+| Synology | 群晖 | 20 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Synology.json) |
 | TCL | TCL | 30 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TCL.json) |
 | TGBus | 电玩巴士 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TGBus.json) |
 | TIDAL | TIDAL | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TIDAL.json) |
@@ -1068,9 +1030,9 @@
 | TVDB | TVDB 影视数据库 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TVDB.json) |
 | TVer | TVer | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TVer.json) |
 | TWCA | TWCA证书 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TWCA.json) |
-| TaiKang | 泰康 | 59 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TaiKang.json) |
+| TaiKang | 泰康 | 59 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TaiKang.json) |
 | TaiWanGood | 台湾好 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TaiWanGood.json) |
-| TaiheMusic | 太合音乐 | 11 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TaiheMusic.json) |
+| TaiheMusic | 太合音乐 | 8 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TaiheMusic.json) |
 | Tailscale | Tailscale 组网 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Tailscale.json) |
 | TakeTwo | Take-Two Interactive | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TakeTwo.json) |
 | Taomee | 淘米 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Taomee.json) |
@@ -1083,10 +1045,10 @@
 | Teambition | Teambition | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Teambition.json) |
 | TechTimes | TechTimes | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TechTimes.json) |
 | Technogym | Technogym健身 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Technogym.json) |
-| Telegram | Telegram | 63 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Telegram.json) |
+| Telegram | Telegram | 63 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Telegram.json) |
 | TempMail | 临时邮箱 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TempMail.json) |
-| Tencent | 腾讯 | 2776 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Tencent.json) |
-| TencentCloud | 腾讯云计算 | 2715 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TencentCloud.json) |
+| Tencent | 腾讯 | 2702 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Tencent.json) |
+| TencentCloud | 腾讯云计算 | 2358 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TencentCloud.json) |
 | TencentDev | 腾讯开发服务 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TencentDev.json) |
 | TencentLoLMobile | 腾讯英雄联盟手游 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TencentLoLMobile.json) |
 | TencentTME | 腾讯音乐娱乐 | 45 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TencentTME.json) |
@@ -1095,7 +1057,6 @@
 | TeraBox | TeraBox | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TeraBox.json) |
 | Termux | Termux终端 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Termux.json) |
 | Tesla | 特斯拉 | 13 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Tesla.json) |
-| TestFlight | TestFlight | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TestFlight.json) |
 | TheGuardian | 卫报 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TheGuardian.json) |
 | TheLinuxFoundation | Linux基金会 | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TheLinuxFoundation.json) |
 | TheSun | 太阳报 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TheSun.json) |
@@ -1108,8 +1069,8 @@
 | TianWeiChengXin | 天威诚信 | 23 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TianWeiChengXin.json) |
 | TianYaForum | 天涯社区 | 13 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TianYaForum.json) |
 | Tidelift | Tidelift赞助 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Tidelift.json) |
-| TigerFintech | 老虎证券 | 20 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TigerFintech.json) |
-| TikTok | TikTok | 66 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TikTok.json) |
+| TigerFintech | 老虎证券 | 19 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TigerFintech.json) |
+| TikTok | TikTok | 66 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TikTok.json) |
 | Timeweb | Timeweb托管 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Timeweb.json) |
 | TokyoSports | 东京体育 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TokyoSports.json) |
 | Tonec | IDM下载器 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Tonec.json) |
@@ -1124,7 +1085,7 @@
 | Tumblr | Tumblr | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Tumblr.json) |
 | Tutanota | Tuta 加密邮件 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Tutanota.json) |
 | Twilio | Twilio通信 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Twilio.json) |
-| Twitch | Twitch | 59 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Twitch.json) |
+| Twitch | Twitch | 59 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Twitch.json) |
 | Twitter | Twitter | 36 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Twitter.json) |
 | TypeNetwork | TypeNetwork字体 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/TypeNetwork.json) |
 | Typekit | Adobe Fonts | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Typekit.json) |
@@ -1135,7 +1096,6 @@
 | UCloud | 优刻得 | 59 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/UCloud.json) |
 | UOLiv | 利物浦大学 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/UOLiv.json) |
 | UPYun | 又拍云 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/UPYun.json) |
-| URLShortener | URL 短链接 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/URLShortener.json) |
 | UUChat | UU游戏语音 | 22 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/UUChat.json) |
 | Uber | Uber | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Uber.json) |
 | Ubisoft | 育碧游戏 | 31 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Ubisoft.json) |
@@ -1144,8 +1104,8 @@
 | Udacity | Udacity教育 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Udacity.json) |
 | Udemy | Udemy 在线课程 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Udemy.json) |
 | Umeng | 友盟+ | 32 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Umeng.json) |
-| UnionPay | 中国银联 | 53 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/UnionPay.json) |
-| Unity | Unity | 25 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Unity.json) |
+| UnionPay | 中国银联 | 53 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/UnionPay.json) |
+| Unity | Unity | 18 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Unity.json) |
 | UsersDrive | UsersDrive文件托管 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/UsersDrive.json) |
 | V8 | V8 JavaScript引擎 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/V8.json) |
 | VGTime | VGTime游戏资讯 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/VGTime.json) |
@@ -1159,18 +1119,17 @@
 | Vaptcha | Vaptcha验证 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Vaptcha.json) |
 | Veet | Veet脱毛 | 45 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Veet.json) |
 | Vercel | Vercel | 30 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Vercel.json) |
-| Verisign | Verisign | 83 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Verisign.json) |
+| Verisign | Verisign | 33 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Verisign.json) |
 | Verizon | Verizon | 183 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Verizon.json) |
 | VidolTV | Vidol TV | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/VidolTV.json) |
 | VikACG | VikACG | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/VikACG.json) |
 | Viki | Viki | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Viki.json) |
-| Vimeo | Vimeo | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Vimeo.json) |
+| Vimeo | Vimeo | 17 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Vimeo.json) |
 | VipShop | 唯品会 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/VipShop.json) |
 | VisualArts | Visual Arts游戏 | 14 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/VisualArts.json) |
-| Viu | Viu视频 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Viu.json) |
-| ViuTV | ViuTV | 15 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ViuTV.json) |
+| Viu | Viu视频 | 7 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Viu.json) |
+| ViuTV | ViuTV | 15 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ViuTV.json) |
 | Vivo | vivo | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Vivo.json) |
-| VoIP | VoIP 通信 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/VoIP.json) |
 | Volcengine | 火山引擎 | 279 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Volcengine.json) |
 | Voxmedia | Vox Media | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Voxmedia.json) |
 | Vultr | Vultr云服务器 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Vultr.json) |
@@ -1183,25 +1142,23 @@
 | Walmart | Walmart | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Walmart.json) |
 | WanFang | 万方数据 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WanFang.json) |
 | WanKaHuanJu | 玩咖欢聚 | 29 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WanKaHuanJu.json) |
-| WanMeiShiJie | 完美世界 | 22 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WanMeiShiJie.json) |
-| WangSuKeJi | 网宿科技 | 193 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WangSuKeJi.json) |
+| WanMeiShiJie | 完美世界 | 11 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WanMeiShiJie.json) |
+| WangSuKeJi | 网宿科技 | 189 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WangSuKeJi.json) |
 | WangXinKeJi | 网心科技 | 26 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WangXinKeJi.json) |
 | WarGaming | Wargaming游戏 | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WarGaming.json) |
 | Wasu | 华数传媒 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Wasu.json) |
 | WeChat | 微信 | 21 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WeChat.json) |
-| WeTV | WeTV | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WeTV.json) |
+| WeTV | WeTV | 7 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WeTV.json) |
 | WeatherCN | 华风天气 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WeatherCN.json) |
 | WebArchive | 网络存档 | 18 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WebArchive.json) |
 | WebEx | WebEx会议 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WebEx.json) |
 | WebType | WebType字体 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WebType.json) |
 | WeiPhone | 威锋网 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WeiPhone.json) |
 | WeiZhiYunDong | 微至云动 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WeiZhiYunDong.json) |
-| Weibo | 微博 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Weibo.json) |
 | WenJuanXing | 问卷星 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WenJuanXing.json) |
 | WenShuShu | 文叔叔传输 | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WenShuShu.json) |
 | Westerndigital | 西部数据 | 23 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Westerndigital.json) |
 | Whatsapp | WhatsApp | 30 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Whatsapp.json) |
-| WholeFoods | Whole Foods | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WholeFoods.json) |
 | Whoosh | Whoosh出行 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Whoosh.json) |
 | WiFiMaster | WiFi万能钥匙 | 62 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WiFiMaster.json) |
 | WikiCN | 中文百科 | 15 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WikiCN.json) |
@@ -1210,7 +1167,7 @@
 | Wikimedia | 维基媒体 | 20 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Wikimedia.json) |
 | Wikipedia | 维基 | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Wikipedia.json) |
 | WildRift | 英雄联盟手游 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/WildRift.json) |
-| Wildberries | Wildberries | 114 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Wildberries.json) |
+| Wildberries | Wildberries | 114 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Wildberries.json) |
 | Windsurf | Windsurf AI 编程 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Windsurf.json) |
 | Windy | Windy 天气预报与可视化平台 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Windy.json) |
 | Wise | Wise汇款 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Wise.json) |
@@ -1228,24 +1185,24 @@
 | XiMaLaYa | 喜马拉雅 | 19 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XiMaLaYa.json) |
 | XiamiMusic | 虾米音乐 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XiamiMusic.json) |
 | XianYu | 闲鱼 | 16 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XianYu.json) |
-| XiaoGouKeJi | 小狗科技 | 23 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XiaoGouKeJi.json) |
+| XiaoGouKeJi | 小狗科技 | 23 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XiaoGouKeJi.json) |
 | XiaoHeihe | 小黑盒 | 8 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XiaoHeihe.json) |
 | XiaoHongShu | 小红书 | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XiaoHongShu.json) |
-| XiaoMi | 小米 | 197 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XiaoMi.json) |
+| XiaoMi | 小米 | 197 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XiaoMi.json) |
 | XiaoYuZhou | 小宇宙播客 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XiaoYuZhou.json) |
 | XiaoYuanKeJi | 小源科技 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XiaoYuanKeJi.json) |
 | XiaomiAI | 小米 AI | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XiaomiAI.json) |
-| XieCheng | 携程 | 46 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XieCheng.json) |
+| XieCheng | 携程 | 29 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XieCheng.json) |
 | XueErSi | 学而思 | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XueErSi.json) |
 | XueQiu | 雪球 | 11 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/XueQiu.json) |
-| Xunlei | 迅雷 | 37 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Xunlei.json) |
+| Xunlei | 迅雷 | 37 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Xunlei.json) |
 | YCombinator | Y Combinator | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YCombinator.json) |
 | YNet | Ynet传媒 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YNet.json) |
 | YTOExpress | 圆通速递 | 43 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YTOExpress.json) |
 | YY | YY 直播 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YY.json) |
 | YYeTs | 人人影视 | 21 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YYeTs.json) |
 | Yahoo | Yahoo | 178 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Yahoo.json) |
-| Yandex | Yandex | 214 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Yandex.json) |
+| Yandex | Yandex | 215 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Yandex.json) |
 | YiXiaKeJi | 一下科技 | 14 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YiXiaKeJi.json) |
 | YiZhiBo | 易直播 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YiZhiBo.json) |
 | YnoProject | Yno同人游戏 | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YnoProject.json) |
@@ -1254,7 +1211,7 @@
 | Yomiuri | 读卖新闻 | 13 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Yomiuri.json) |
 | YouMengChuangXiang | 游梦创想 | 21 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YouMengChuangXiang.json) |
 | YouMind | YouMind | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YouMind.json) |
-| YouTube | YouTube | 187 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YouTube.json) |
+| YouTube | YouTube | 188 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YouTube.json) |
 | YouTubeMusic | YouTube Music | 1 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YouTubeMusic.json) |
 | YouZan | 有赞 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YouZan.json) |
 | Youku | 优酷 | 60 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Youku.json) |
@@ -1262,7 +1219,6 @@
 | YuanBei | 圆贝信息 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YuanBei.json) |
 | YuanFuDao | 猿辅导 | 92 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YuanFuDao.json) |
 | YunFanJiaSu | 云帆加速 | 32 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YunFanJiaSu.json) |
-| YundaExpress | 韵达快递 | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/YundaExpress.json) |
 | ZB | 直播吧 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ZB.json) |
 | ZDNS | 国家工程研究中心 | 12 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ZDNS.json) |
 | ZTE | 中兴通讯 | 7 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ZTE.json) |
@@ -1278,7 +1234,7 @@
 | Zhihu | 知乎 | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Zhihu.json) |
 | ZhongGuoShiHua | 中国石化 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ZhongGuoShiHua.json) |
 | ZhongWeiShiJi | 中维世纪 | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ZhongWeiShiJi.json) |
-| ZhongYuanYiShang | 中元易尚 | 10 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ZhongYuanYiShang.json) |
+| ZhongYuanYiShang | 中元易尚 | 10 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ZhongYuanYiShang.json) |
 | ZhuBaJie | 猪八戒 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ZhuBaJie.json) |
 | ZhuanZhuan | 转转 | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ZhuanZhuan.json) |
 | Ziroom | 自如 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Ziroom.json) |
@@ -1288,17 +1244,17 @@
 | Zscaler | Zscaler安全 | 17 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Zscaler.json) |
 | ZuoYeBang | 作业帮 | 5 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ZuoYeBang.json) |
 | Zynga | Zynga社交游戏 | 3 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Zynga.json) |
-| eBay | eBay | 370 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/eBay.json) |
+| eBay | eBay | 370 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/eBay.json) |
 | edX | edX 在线课程 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/edX.json) |
 | friDay | friDay影音 | 2 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/friDay.json) |
 | iCloud | iCloud | 56 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/iCloud.json) |
 | iCloudPrivateRelay | iCloud Private Relay | 9 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/iCloudPrivateRelay.json) |
 | iFlytek | 科大讯飞 | 152 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/iFlytek.json) |
-| iQIYI | 爱奇艺 | 76 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/iQIYI.json) |
-| iQIYIIntl | 爱奇艺国际版 | 22 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/iQIYIIntl.json) |
-| iTalkBB | iTalkBB | 4 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/iTalkBB.json) |
+| iQIYI | 爱奇艺 | 76 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/iQIYI.json) |
+| iQIYIIntl | 爱奇艺国际版 | 22 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/iQIYIIntl.json) |
+| iTalkBB | iTalkBB | 4 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/iTalkBB.json) |
 | iTunes | Apple iTunes | 101 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/iTunes.json) |
-| ifanr | 爱范儿 | 36 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ifanr.json) |
+| ifanr | 爱范儿 | 36 | 2026-11-28 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/ifanr.json) |
 | myTVSUPER | myTV SUPER | 6 |  | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/myTVSUPER.json) |
 
 </details>

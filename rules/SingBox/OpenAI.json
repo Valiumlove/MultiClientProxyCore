@@ -56,14 +56,15 @@
         "codex",
         "openai"
       ],
+      "domain_regex": [
+        "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
+      ],
       "ip_cidr": [
         "199.47.142.0/23",
         "24.199.123.28/32",
         "2604:f20::/32",
         "64.23.132.171/32"
-      ]
-    },
-    {
+      ],
       "process_name": [
         "ChatGPT",
         "ChatGPT.exe",

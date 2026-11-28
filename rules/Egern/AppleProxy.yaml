@@ -1,14 +1,12 @@
 # NAME: AppleProxy
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 20:30:27
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:12
 no_resolve: true
 domain_set:
-  - api-glb-sea.smoot.apple.com
   - apple-relay.apple.com
   - apple-relay.fastly-edge.com
   - apple.comscoreresearch.com
-  - books.itunes.apple.com
   - cdn.apple-cloudkit.com
   - cvws.icloud-content.com
   - developer.apple.com
@@ -17,10 +15,8 @@ domain_set:
   - docs-assets.developer.apple.com
   - gspe1-ssl.ls.apple.com
   - hls-svod.itunes.apple.com
-  - hls.itunes.apple.com
   - itunes.apple.com
   - js-cdn.music.apple.com
-  - lookup-api.apple.com
   - mask-api.fe.apple-dns.net
   - mask-api.icloud.com
   - mask-h2.icloud.com

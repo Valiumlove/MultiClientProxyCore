@@ -1,10 +1,10 @@
 # NAME: AppleDirect
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-17 20:21:28
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 21
+# DOMAIN-SUFFIX: 22
 # IP-CIDR: 10
 
 payload:
@@ -20,6 +20,7 @@ payload:
 - 'DOMAIN-SUFFIX,apple.co'
 - 'DOMAIN-SUFFIX,apple.com'
 - 'DOMAIN-SUFFIX,apple.com.cn'
+- 'DOMAIN-SUFFIX,apple.news'
 - 'DOMAIN-SUFFIX,appstore.com'
 - 'DOMAIN-SUFFIX,cdn-apple.com'
 - 'DOMAIN-SUFFIX,cn-ssl.ls.apple.com'

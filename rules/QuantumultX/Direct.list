@@ -1,14 +1,13 @@
 # NAME: Direct
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 20:19:19
-# HOST: 30
-# HOST-SUFFIX: 218
-# HOST-KEYWORD: 10
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:07
+# HOST: 35
+# HOST-SUFFIX: 224
+# HOST-KEYWORD: 9
 # USER-AGENT: 1
 
-HOST,ad.10010.com,Direct
-HOST,analytics.95516.com,Direct
+HOST,127.skk.moe,Direct
 HOST,app.adjust.com,Direct
 HOST,aterm.me,Direct
 HOST,bdtj.tagtic.cn,Direct
@@ -17,14 +16,19 @@ HOST,console.gl-inet.com,Direct
 HOST,dl.google.com,Direct
 HOST,errlog.umeng.com,Direct
 HOST,fairplay.l.qq.com,Direct
+HOST,homerouter.cpe,Direct
 HOST,hotspot.cslwifi.com,Direct
 HOST,injections.adguard.org,Direct
 HOST,instant.arubanetworks.com,Direct
 HOST,livew.l.qq.com,Direct
 HOST,local.adguard.org,Direct
+HOST,mirrorlist.cdn.skk.moe,Direct
+HOST,mobile.hotspot,Direct
 HOST,msg.umeng.com,Direct
 HOST,msg.umengcloud.com,Direct
+HOST,ntt.setup,Direct
 HOST,origin-a.akamaihd.net,Direct
+HOST,pi.hole,Direct
 HOST,public.localsend.org,Direct
 HOST,repeater.asus.com,Direct
 HOST,res-1.cdn.office.net,Direct
@@ -36,6 +40,7 @@ HOST,router.asus.com,Direct
 HOST,setmeup.arubanetworks.com,Direct
 HOST,statics.teams.cdn.office.net,Direct
 HOST,tracking.miui.com,Direct
+HOST,unifi,Direct
 HOST,vd.l.qq.com,Direct
 HOST-SUFFIX,10.in-addr.arpa,Direct
 HOST-SUFFIX,16.172.in-addr.arpa,Direct
@@ -78,6 +83,7 @@ HOST-SUFFIX,beyond-hd.me,Direct
 HOST-SUFFIX,bibliotik.me,Direct
 HOST-SUFFIX,blackwell-synergy.com,Direct
 HOST-SUFFIX,blutopia.xyz,Direct
+HOST-SUFFIX,bogon,Direct
 HOST-SUFFIX,bootcss.com,Direct
 HOST-SUFFIX,broadcasthe.net,Direct
 HOST-SUFFIX,bt.byr.cn,Direct
@@ -120,12 +126,10 @@ HOST-SUFFIX,empornium.me,Direct
 HOST-SUFFIX,et8.org,Direct
 HOST-SUFFIX,exoticaz.to,Direct
 HOST-SUFFIX,f.c2r.ts.cdn.office.net,Direct
-HOST-SUFFIX,f.video.weibocdn.com,Direct
 HOST-SUFFIX,familyds.com,Direct
 HOST-SUFFIX,familyds.net,Direct
 HOST-SUFFIX,familyds.org,Direct
 HOST-SUFFIX,filelist.io,Direct
-HOST-SUFFIX,fus.cdn.krcom.cn,Direct
 HOST-SUFFIX,gazellegames.net,Direct
 HOST-SUFFIX,gfxpeers.net,Direct
 HOST-SUFFIX,googletraveladservices.com,Direct
@@ -148,12 +152,14 @@ HOST-SUFFIX,hdtime.org,Direct
 HOST-SUFFIX,hdupt.com,Direct
 HOST-SUFFIX,hdzone.me,Direct
 HOST-SUFFIX,hitpt.com,Direct
+HOST-SUFFIX,home,Direct
 HOST-SUFFIX,home.arpa,Direct
 HOST-SUFFIX,huaweimobilewifi.com,Direct
 HOST-SUFFIX,hudbt.hust.edu.cn,Direct
 HOST-SUFFIX,i234.me,Direct
 HOST-SUFFIX,icetorrent.org,Direct
 HOST-SUFFIX,ieee.org,Direct
+HOST-SUFFIX,internal,Direct
 HOST-SUFFIX,itacademy.download.prss.microsoft.com,Direct
 HOST-SUFFIX,itacademyuat.download.prss.microsoft.com,Direct
 HOST-SUFFIX,j99.info,Direct
@@ -165,12 +171,16 @@ HOST-SUFFIX,karagarga.in,Direct
 HOST-SUFFIX,keepfrds.com,Direct
 HOST-SUFFIX,koodomobile.ca,Direct
 HOST-SUFFIX,koodomobile.com,Direct
+HOST-SUFFIX,lan,Direct
 HOST-SUFFIX,lcdn-locator.apple.com,Direct
 HOST-SUFFIX,leaguehd.com,Direct
 HOST-SUFFIX,lex.download.prss.microsoft.com,Direct
 HOST-SUFFIX,lexuat.download.prss.microsoft.com,Direct
+HOST-SUFFIX,local,Direct
+HOST-SUFFIX,localdomain,Direct
 HOST-SUFFIX,lztr.me,Direct
 HOST-SUFFIX,m-team.cc,Direct
+HOST-SUFFIX,m2m,Direct
 HOST-SUFFIX,madsrevolution.net,Direct
 HOST-SUFFIX,mbs.download.prss.microsoft.com,Direct
 HOST-SUFFIX,moecat.best,Direct
@@ -212,6 +222,7 @@ HOST-SUFFIX,pthome.net,Direct
 HOST-SUFFIX,ptsbao.club,Direct
 HOST-SUFFIX,redacted.ch,Direct
 HOST-SUFFIX,researchgate.net,Direct
+HOST-SUFFIX,router,Direct
 HOST-SUFFIX,routerlogin.com,Direct
 HOST-SUFFIX,routerlogin.net,Direct
 HOST-SUFFIX,rsm.download.prss.microsoft.com,Direct
@@ -263,6 +274,5 @@ HOST-KEYWORD,pkulaw,Direct
 HOST-KEYWORD,readcube,Direct
 HOST-KEYWORD,sciencedirect,Direct
 HOST-KEYWORD,wanfangdata,Direct
-HOST-KEYWORD,wb_ad,Direct
 HOST-KEYWORD,westlawchina,Direct
 USER-AGENT,%E8%BF%85%E9%9B%B7,Direct

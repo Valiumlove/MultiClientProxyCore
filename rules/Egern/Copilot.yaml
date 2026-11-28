@@ -1,7 +1,7 @@
 # NAME: Copilot
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-26 14:04:17
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:12
 no_resolve: true
 domain_set:
   - ai.developer.meta.com
@@ -10,6 +10,7 @@ domain_set:
   - alkalicore-pa.clients6.google.com
   - alkalimakersuite-pa.clients6.google.com
   - anthropic-com.ghost.io
+  - anthropic.auth0.com
   - anthropic.com.cdn.cloudflare.net
   - antigravity-pa.googleapis.com
   - antigravity.googleapis.com
@@ -18,6 +19,7 @@ domain_set:
   - api.minimax.io
   - api.minimaxi.com
   - api.msn.com
+  - api.statsig.com
   - appsgenaiserver-pa.clients.google.com
   - appsgenaiserver-pa.clients6.google.com
   - appsgenaiserver-pa.googleapis.com
@@ -36,8 +38,6 @@ domain_set:
   - codewhisperer.us-east-1.amazonaws.com
   - cognito-identity.us-east-1.amazonaws.com
   - copilot-proxy.githubusercontent.com
-  - copilot-telemetry-service.githubusercontent.com
-  - copilot-telemetry.githubusercontent.com
   - copilot-workspace.githubnext.com
   - copilotprodattachments.blob.core.windows.net
   - daily-cloudcode-pa.googleapis.com
@@ -188,6 +188,7 @@ domain_suffix_set:
   - elevenlabs.com
   - elevenlabs.io
   - elevenlabsusercontent.com
+  - events.statsigapi.net
   - factory.ai
   - featuregates.org
   - firefly.adobe.com
@@ -357,6 +358,7 @@ domain_suffix_set:
   - together.xyz
   - tongyi.aliyun.com
   - tongyi.com
+  - trae-api-sg.mchost.guru
   - trae.ai
   - trae.cn
   - trae.com.cn
@@ -391,6 +393,9 @@ domain_keyword_set:
   - sift
 ip_cidr_set:
   - 160.79.104.0/21
+  - 199.47.142.0/23
+  - 24.199.123.28/32
+  - 64.23.132.171/32
 ip_cidr6_set:
   - "2604:f20::/32"
   - "2607:6bc0::/32"

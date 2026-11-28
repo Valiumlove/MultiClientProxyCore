@@ -1,14 +1,13 @@
 # NAME: Twitch
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-10-29 11:05:24
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:06
 # BEHAVIOR: classical
 # DOMAIN: 27
 # DOMAIN-SUFFIX: 9
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 15
 # IP-CIDR6: 6
-# PROCESS-NAME: 1
 
 payload:
 - 'DOMAIN,d1g1f25tn8m2e6.cloudfront.net'
@@ -69,4 +68,3 @@ payload:
 - 'IP-CIDR6,2402:2a80:4000::/36,no-resolve'
 - 'IP-CIDR6,2402:2a80:4200::/40,no-resolve'
 - 'IP-CIDR6,2402:2a80::/32,no-resolve'
-- 'PROCESS-NAME,tv.twitch.android.app'

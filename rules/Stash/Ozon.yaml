@@ -1,7 +1,7 @@
 # NAME: Ozon
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-08-27 09:51:21
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
 # DOMAIN: 18
 # DOMAIN-SUFFIX: 45
@@ -67,6 +67,6 @@ payload:
 - 'DOMAIN-SUFFIX,ozonstatus.ru'
 - 'DOMAIN-SUFFIX,ozonusercontent.com'
 - 'DOMAIN-SUFFIX,rocketozon.by'
-- 'DOMAIN-SUFFIX,xn----8sbahiqzthbd0bn.xn--p1ai'
-- 'DOMAIN-SUFFIX,xn--80aafgovrgbc7am.xn--p1ai'
-- 'DOMAIN-SUFFIX,xn--e1adjldbbpv.xn--90ais'
+- 'DOMAIN-SUFFIX,xn----8sbahiqzthbd0bn.xn--p1ai # озон-доставка.рф'
+- 'DOMAIN-SUFFIX,xn--80aafgovrgbc7am.xn--p1ai # озондоставка.рф'
+- 'DOMAIN-SUFFIX,xn--e1adjldbbpv.xn--90ais # озонрокет.бел'

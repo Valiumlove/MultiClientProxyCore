@@ -1,10 +1,9 @@
 # NAME: Vimeo
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-08-27 10:01:10
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
 # DOMAIN-SUFFIX: 16
-# DOMAIN-REGEX: 1
 
 payload:
 - 'DOMAIN-SUFFIX,livestream.com'
@@ -23,4 +22,3 @@ payload:
 - 'DOMAIN-SUFFIX,vimeogoods.com'
 - 'DOMAIN-SUFFIX,vimeoondemand.com'
 - 'DOMAIN-SUFFIX,vimeostatus.com'
-- 'DOMAIN-REGEX,^[0-9]+vod-adaptive\.akamaized\.net$'

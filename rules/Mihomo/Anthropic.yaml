@@ -1,15 +1,14 @@
 # NAME: Anthropic
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-11 09:45:13
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:06
 # BEHAVIOR: classical
 # DOMAIN: 10
-# DOMAIN-SUFFIX: 33
+# DOMAIN-SUFFIX: 34
 # DOMAIN-KEYWORD: 3
 # IP-CIDR: 1
 # IP-CIDR6: 1
 # IP-ASN: 1
-# PROCESS-NAME: 5
 
 payload:
 - 'DOMAIN,anthropic-com.ghost.io'
@@ -27,6 +26,7 @@ payload:
 - 'DOMAIN-SUFFIX,anthropic.com.cn'
 - 'DOMAIN-SUFFIX,anthropic.team'
 - 'DOMAIN-SUFFIX,antspace.dev'
+- 'DOMAIN-SUFFIX,antspace.dev # https://github.com/aprilnea/reverse-engineering-claude-code-antspace'
 - 'DOMAIN-SUFFIX,chatbotclaude.com'
 - 'DOMAIN-SUFFIX,clau.de'
 - 'DOMAIN-SUFFIX,claude.ai'
@@ -61,8 +61,3 @@ payload:
 - 'IP-CIDR,160.79.104.0/21,no-resolve'
 - 'IP-CIDR6,2607:6bc0::/32,no-resolve'
 - 'IP-ASN,399358,no-resolve'
-- 'PROCESS-NAME,Claude'
-- 'PROCESS-NAME,Claude.exe'
-- 'PROCESS-NAME,claude'
-- 'PROCESS-NAME,claude.exe'
-- 'PROCESS-NAME,cowork-svc.exe'

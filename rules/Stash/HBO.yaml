@@ -1,11 +1,10 @@
 # NAME: HBO
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-12 19:49:50
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
 # DOMAIN-SUFFIX: 92
 # USER-AGENT: 2
-# PROCESS-NAME: 1
 
 payload:
 - 'DOMAIN-SUFFIX,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com'
@@ -102,4 +101,3 @@ payload:
 - 'DOMAIN-SUFFIX,youboranqs01.com'
 - 'USER-AGENT,HBO%20NOW*'
 - 'USER-AGENT,HBOMAX*'
-- 'PROCESS-NAME,com.hbo.hbonow'

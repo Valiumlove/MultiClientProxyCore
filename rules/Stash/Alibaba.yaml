@@ -1,13 +1,12 @@
 # NAME: Alibaba
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-26 12:05:08
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
 # DOMAIN: 5
-# DOMAIN-SUFFIX: 1467
+# DOMAIN-SUFFIX: 1474
 # IP-CIDR: 139
 # IP-CIDR6: 9
-# PROCESS-NAME: 1
 
 payload:
 - 'DOMAIN,account-cn.alibabacloud.com'
@@ -76,6 +75,7 @@ payload:
 - 'DOMAIN-SUFFIX,aliapp.com'
 - 'DOMAIN-SUFFIX,aliapp.org'
 - 'DOMAIN-SUFFIX,aliappcdn.com'
+- 'DOMAIN-SUFFIX,alibaba'
 - 'DOMAIN-SUFFIX,alibaba-inc.com'
 - 'DOMAIN-SUFFIX,alibaba.cn'
 - 'DOMAIN-SUFFIX,alibaba.com'
@@ -1302,6 +1302,7 @@ payload:
 - 'DOMAIN-SUFFIX,tangping.com.cn'
 - 'DOMAIN-SUFFIX,tanx.com'
 - 'DOMAIN-SUFFIX,tao123.com'
+- 'DOMAIN-SUFFIX,taobao'
 - 'DOMAIN-SUFFIX,taobao.cn'
 - 'DOMAIN-SUFFIX,taobao.com'
 - 'DOMAIN-SUFFIX,taobao.net'
@@ -1340,6 +1341,7 @@ payload:
 - 'DOMAIN-SUFFIX,tianmao.cn'
 - 'DOMAIN-SUFFIX,tianmao.com'
 - 'DOMAIN-SUFFIX,titianshanfz.com'
+- 'DOMAIN-SUFFIX,tmall'
 - 'DOMAIN-SUFFIX,tmall.com'
 - 'DOMAIN-SUFFIX,tmall.hk'
 - 'DOMAIN-SUFFIX,tmall.ru'
@@ -1482,6 +1484,10 @@ payload:
 - 'DOMAIN-SUFFIX,zuodao.com'
 - 'DOMAIN-SUFFIX,zwmrxd.com'
 - 'DOMAIN-SUFFIX,zwtianshangm.com'
+- 'DOMAIN-SUFFIX,万网.cn'
+- 'DOMAIN-SUFFIX,万网.中国'
+- 'DOMAIN-SUFFIX,中国万网.cn'
+- 'DOMAIN-SUFFIX,中国万网.中国'
 - 'IP-CIDR,103.206.40.0/22,no-resolve'
 - 'IP-CIDR,103.38.56.0/22,no-resolve'
 - 'IP-CIDR,103.52.196.0/22,no-resolve'
@@ -1630,4 +1636,3 @@ payload:
 - 'IP-CIDR6,2400:b200:4103::/48,no-resolve'
 - 'IP-CIDR6,2400:b200::/32,no-resolve'
 - 'IP-CIDR6,2400:b200::/36,no-resolve'
-- 'PROCESS-NAME,com.taobao.taobao'

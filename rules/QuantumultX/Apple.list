@@ -1,12 +1,11 @@
 # NAME: Apple
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 20:23:13
-# HOST: 283
-# HOST-SUFFIX: 1771
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:07
+# HOST: 263
+# HOST-SUFFIX: 1628
 # HOST-WILDCARD: 15
-# HOST-KEYWORD: 5
-# USER-AGENT: 5
+# HOST-KEYWORD: 4
 # IP-CIDR: 10
 # IP6-CIDR: 3
 
@@ -30,13 +29,10 @@ HOST,amp-api.podcasts.apple.com,Apple
 HOST,aod-ssl.itunes.apple.com,Apple
 HOST,aod.itunes.apple.com,Apple
 HOST,api-edge.apps.apple.com,Apple
-HOST,api-glb-sea.smoot.apple.com,Apple
 HOST,api.smoot.apple.cn,Apple
 HOST,app-site-association.cdn-apple.com,Apple
 HOST,appldnld.apple.com,Apple
 HOST,appldnld.g.aaplimg.com,Apple
-HOST,apple-relay.apple.com,Apple
-HOST,apple-relay.fastly-edge.com,Apple
 HOST,apple-tv-plus-press.apple.com,Apple
 HOST,apple.com.akadns.net,Apple
 HOST,apple.comscoreresearch.com,Apple
@@ -50,14 +46,11 @@ HOST,bag-cdn.itunes-apple.com.akadns.net,Apple
 HOST,bag.itunes.apple.com,Apple
 HOST,beatselectronicsllc.tt.omtrdc.net,Apple
 HOST,bookkeeper.itunes.apple.com,Apple
-HOST,books.itunes.apple.com,Apple
-HOST,canary.mask.apple-dns.net,Apple
 HOST,cdn-cn.apple-mapkit.com,Apple
 HOST,cdn-cn1.apple-mapkit.com,Apple
 HOST,cdn-cn2.apple-mapkit.com,Apple
 HOST,cdn-cn3.apple-mapkit.com,Apple
 HOST,cdn-cn4.apple-mapkit.com,Apple
-HOST,cdn.apple-cloudkit.com,Apple
 HOST,cdn.apple-mapkit.com,Apple
 HOST,cdn1.apple-mapkit.com,Apple
 HOST,cdn2.apple-mapkit.com,Apple
@@ -96,14 +89,11 @@ HOST,crl-lb.apple.com.akadns.net,Apple
 HOST,crl.apple.com,Apple
 HOST,cstat.apple.com,Apple
 HOST,cstat.cdn-apple.com,Apple
-HOST,cvws.icloud-content.com,Apple
 HOST,dd-cdn.origin-apple.com.akadns.net,Apple
 HOST,dejavu.apple.com,Apple
-HOST,developer.apple.com,Apple
 HOST,devimages-cdn.apple.com,Apple
 HOST,devstreaming-cdn.apple.com,Apple
 HOST,discussionschinese.apple.com,Apple
-HOST,docs-assets.developer.apple.com,Apple
 HOST,download.developer.apple.com,Apple
 HOST,downloaddispatch.itunes.apple.com,Apple
 HOST,entitlements-edge.itunes.apple.com,Apple
@@ -120,7 +110,6 @@ HOST,gsp4-cn.ls.apple.com,Apple
 HOST,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net,Apple
 HOST,gsp5-cn.ls.apple.com,Apple
 HOST,gsp85-cn-ssl.ls.apple.com,Apple
-HOST,gspe1-ssl.ls.apple.com,Apple
 HOST,gspe11-2-cn-ssl.ls.apple.com,Apple
 HOST,gspe12-cn-ssl.ls.apple.com,Apple
 HOST,gspe19-2-cn-ssl.ls-apple.com.akadns.net,Apple
@@ -136,7 +125,6 @@ HOST,guzzoni-apple-com.v.aaplimg.com,Apple
 HOST,guzzoni.apple.com,Apple
 HOST,guzzoni.smoot.apple.com,Apple
 HOST,hls-amt.itunes.apple.com,Apple
-HOST,hls-svod.itunes.apple.com,Apple
 HOST,hls.itunes.apple.com,Apple
 HOST,images.apple.com.edgekey.net.globalredir.akadns.net,Apple
 HOST,inappcheck-cn.itunes-apple.com.akadns.net,Apple
@@ -174,15 +162,7 @@ HOST,itunes.apple.com,Apple
 HOST,itunesconnect.apple.com,Apple
 HOST,js-cdn.music.apple.com,Apple
 HOST,km.support.apple.com,Apple
-HOST,lookup-api.apple.com,Apple
 HOST,maps.apple.com,Apple
-HOST,mask-api.fe.apple-dns.net,Apple
-HOST,mask-api.icloud.com,Apple
-HOST,mask-canary.icloud.com,Apple
-HOST,mask-h2.icloud.com,Apple
-HOST,mask-t.apple-dns.net,Apple
-HOST,mask.apple-dns.net,Apple
-HOST,mask.icloud.com,Apple
 HOST,mensura.cdn-apple.com,Apple
 HOST,mesu-cdn.apple.com.akadns.net,Apple
 HOST,mesu-china.apple.com.akadns.net,Apple
@@ -229,7 +209,6 @@ HOST,s2.mzstatic.com,Apple
 HOST,s3.mzstatic.com,Apple
 HOST,s4.mzstatic.com,Apple
 HOST,s5.mzstatic.com,Apple
-HOST,sandbox.itunes.apple.com,Apple
 HOST,se-edge.itunes.apple.com,Apple
 HOST,se2.itunes.apple.com,Apple
 HOST,search.itunes.apple.com,Apple
@@ -324,7 +303,6 @@ HOST-SUFFIX,2014cheapbeatsbydre.com,Apple
 HOST-SUFFIX,2beatsdre.com,Apple
 HOST-SUFFIX,2buybeatsbydre.com,Apple
 HOST-SUFFIX,2drdrebeats.com,Apple
-HOST-SUFFIX,40shopping.com,Apple
 HOST-SUFFIX,4beatsbydre.com,Apple
 HOST-SUFFIX,5beatsbydre.com,Apple
 HOST-SUFFIX,5lml.com,Apple
@@ -335,7 +313,6 @@ HOST-SUFFIX,a3.mzstatic.com,Apple
 HOST-SUFFIX,a4.mzstatic.com,Apple
 HOST-SUFFIX,a5.mzstatic.com,Apple
 HOST-SUFFIX,aaagradeheadphones.com,Apple
-HOST-SUFFIX,aanaan.com,Apple
 HOST-SUFFIX,aapl.tw,Apple
 HOST-SUFFIX,aaplimg.com,Apple
 HOST-SUFFIX,abcheadphones.com,Apple
@@ -343,8 +320,6 @@ HOST-SUFFIX,abeatsbydrdre.com,Apple
 HOST-SUFFIX,adcdownload.apple.com,Apple
 HOST-SUFFIX,adcdownload.apple.com.akadns.net,Apple
 HOST-SUFFIX,advertising.apple.com,Apple
-HOST-SUFFIX,aeasyshop.com,Apple
-HOST-SUFFIX,airmay.com,Apple
 HOST-SUFFIX,airport.brussels,Apple
 HOST-SUFFIX,airport.com,Apple
 HOST-SUFFIX,airport.eu,Apple
@@ -352,15 +327,11 @@ HOST-SUFFIX,airsupportapp.com,Apple
 HOST-SUFFIX,airtunes.com,Apple
 HOST-SUFFIX,airtunes.info,Apple
 HOST-SUFFIX,airtunes.net,Apple
-HOST-SUFFIX,ajtalk.com,Apple
 HOST-SUFFIX,akadns.net,Apple
 HOST-SUFFIX,albeats.com,Apple
 HOST-SUFFIX,alchemysynth.com,Apple
 HOST-SUFFIX,amp-api-updates.apps.apple.com,Apple
 HOST-SUFFIX,amp-api.media.apple.com,Apple
-HOST-SUFFIX,annstores.net,Apple
-HOST-SUFFIX,aod.itunes.apple.com,Apple
-HOST-SUFFIX,aokwholesale.net,Apple
 HOST-SUFFIX,ap0le.com,Apple
 HOST-SUFFIX,api-adservices.apple.com,Apple
 HOST-SUFFIX,aple.com,Apple
@@ -508,8 +479,8 @@ HOST-SUFFIX,apple.tt,Apple
 HOST-SUFFIX,apple.tw,Apple
 HOST-SUFFIX,apple.uk,Apple
 HOST-SUFFIX,apple.us,Apple
-HOST-SUFFIX,apple.xn--czr694b,Apple
-HOST-SUFFIX,apple.xn--fiqs8s,Apple
+HOST-SUFFIX,apple.xn--czr694b # apple.商标,Apple
+HOST-SUFFIX,apple.xn--fiqs8s # apple.中国,Apple
 HOST-SUFFIX,apple.xyz,Apple
 HOST-SUFFIX,appleaccount.net,Apple
 HOST-SUFFIX,appleafrica.com,Apple
@@ -731,8 +702,6 @@ HOST-SUFFIX,apyle.com,Apple
 HOST-SUFFIX,apzones.com,Apple
 HOST-SUFFIX,asto.re,Apple
 HOST-SUFFIX,aucheapbeats.com,Apple
-HOST-SUFFIX,audio-ssl.itunes.apple.com,Apple
-HOST-SUFFIX,audio.itunes.apple.com,Apple
 HOST-SUFFIX,audiobeatsau.com,Apple
 HOST-SUFFIX,audiobeatsbydre.com,Apple
 HOST-SUFFIX,audiomonsterbeatsonline.com,Apple
@@ -742,10 +711,6 @@ HOST-SUFFIX,auricularesbeatsmarkt.com,Apple
 HOST-SUFFIX,ausbeatsbydrdre.com,Apple
 HOST-SUFFIX,axm-usercontent-apple.com,Apple
 HOST-SUFFIX,bag-cdn.itunes-apple.com.akadns.net,Apple
-HOST-SUFFIX,bag-glasses1.com,Apple
-HOST-SUFFIX,bandgirlz.com,Apple
-HOST-SUFFIX,baxsound.com,Apple
-HOST-SUFFIX,bbestmall.com,Apple
 HOST-SUFFIX,beatbd.com,Apple
 HOST-SUFFIX,beatbydre2013.com,Apple
 HOST-SUFFIX,beatbydreheadphonesonsale.com,Apple
@@ -1012,26 +977,14 @@ HOST-SUFFIX,beatswholesale.us,Apple
 HOST-SUFFIX,beatswirelesscheap.com,Apple
 HOST-SUFFIX,beatswirelesscuffie.com,Apple
 HOST-SUFFIX,beddit.tv,Apple
-HOST-SUFFIX,begin-trade.com,Apple
 HOST-SUFFIX,bestbeats4u.com,Apple
 HOST-SUFFIX,bestiphonestuff.com,Apple
 HOST-SUFFIX,bestshoesale2014.net,Apple
-HOST-SUFFIX,biitii.com,Apple
 HOST-SUFFIX,blackfridaydrebeatsnew.com,Apple
 HOST-SUFFIX,blackfridaydrebeatsshop.com,Apple
-HOST-SUFFIX,blobstore.apple.com,Apple
-HOST-SUFFIX,bloommicroventures.com,Apple
-HOST-SUFFIX,bookonsky.net,Apple
-HOST-SUFFIX,bossae.com,Apple
 HOST-SUFFIX,braeburncapital.com,Apple
-HOST-SUFFIX,brandeasygo.com,Apple
-HOST-SUFFIX,brandelectronic.com,Apple
-HOST-SUFFIX,brandproducts1688.com,Apple
-HOST-SUFFIX,brands098.com,Apple
 HOST-SUFFIX,burstly.net,Apple
 HOST-SUFFIX,burstlyrewards.com,Apple
-HOST-SUFFIX,businesswebwise.com,Apple
-HOST-SUFFIX,buy-from-shanghai.com,Apple
 HOST-SUFFIX,buyaapl.com,Apple
 HOST-SUFFIX,buyaapl.net,Apple
 HOST-SUFFIX,buyaple.com,Apple
@@ -1044,8 +997,6 @@ HOST-SUFFIX,buycheapbeatsdreuk.com,Apple
 HOST-SUFFIX,buydrdrebeatbox.com,Apple
 HOST-SUFFIX,buyminibeatbox.com,Apple
 HOST-SUFFIX,buyonlineheadphones.com,Apple
-HOST-SUFFIX,buyshoponly.com,Apple
-HOST-SUFFIX,buzzardflapper.com,Apple
 HOST-SUFFIX,bybeatsdre.com,Apple
 HOST-SUFFIX,bydrebeats.com,Apple
 HOST-SUFFIX,calendarserver.org,Apple
@@ -1126,8 +1077,6 @@ HOST-SUFFIX,cheaperbeatsbydresale.com,Apple
 HOST-SUFFIX,cheapestbeatsdrdre.com,Apple
 HOST-SUFFIX,cheapheadphonesland.com,Apple
 HOST-SUFFIX,cheapheadphonessale.com,Apple
-HOST-SUFFIX,cheapheadsetmall.com,Apple
-HOST-SUFFIX,cheapheadsetshop.com,Apple
 HOST-SUFFIX,cheapmonsterbeatsbydrdre.com,Apple
 HOST-SUFFIX,cheapmonsterbeatsheadsets.com,Apple
 HOST-SUFFIX,cheapmonsterbeatssale.com,Apple
@@ -1135,14 +1084,8 @@ HOST-SUFFIX,cheapmonsterbeatsusa.us,Apple
 HOST-SUFFIX,cheapmonstersbeatsonsale.com,Apple
 HOST-SUFFIX,cheapnewbeatsbydre.com,Apple
 HOST-SUFFIX,cheapsalemonster.com,Apple
-HOST-SUFFIX,cheapshoesvip.com,Apple
-HOST-SUFFIX,cheapwireless04.com,Apple
 HOST-SUFFIX,cheapwirelessbeats.com,Apple
-HOST-SUFFIX,cheerwholesale.us,Apple
-HOST-SUFFIX,chihair-straightener.com,Apple
-HOST-SUFFIX,chinaclothesstore.com,Apple
 HOST-SUFFIX,chomp.com,Apple
-HOST-SUFFIX,ciattackers.com,Apple
 HOST-SUFFIX,cl1-cdn.origin-apple.com.akadns.net,Apple
 HOST-SUFFIX,cl1.apple.com,Apple
 HOST-SUFFIX,cl2-cn.apple.com,Apple
@@ -1157,9 +1100,7 @@ HOST-SUFFIX,cl5-cdn.origin-apple.com.akadns.net,Apple
 HOST-SUFFIX,cl5.apple.com,Apple
 HOST-SUFFIX,clientflow.apple.com,Apple
 HOST-SUFFIX,clientflow.apple.com.akadns.net,Apple
-HOST-SUFFIX,cmhalq.com,Apple
 HOST-SUFFIX,cn-smp-paymentservices.apple.com,Apple
-HOST-SUFFIX,cnshopin.com,Apple
 HOST-SUFFIX,configuration.apple.com,Apple
 HOST-SUFFIX,configuration.apple.com.akadns.net,Apple
 HOST-SUFFIX,cooliphonecasesstore.com,Apple
@@ -1167,12 +1108,10 @@ HOST-SUFFIX,coolmonster.net,Apple
 HOST-SUFFIX,coreml.net,Apple
 HOST-SUFFIX,courier-push-apple.com.akadns.net,Apple
 HOST-SUFFIX,cozydrdrebeats.com,Apple
-HOST-SUFFIX,cqcorea.com,Apple
 HOST-SUFFIX,crashlytics.com,Apple
 HOST-SUFFIX,crl.apple.com,Apple
 HOST-SUFFIX,cstat.apple.com,Apple
 HOST-SUFFIX,cstat.cdn-apple.com,Apple
-HOST-SUFFIX,cuffiesaldi.com,Apple
 HOST-SUFFIX,cups.org,Apple
 HOST-SUFFIX,custom-iphonecase.com,Apple
 HOST-SUFFIX,custombeatsbydrebuy.com,Apple
@@ -1185,7 +1124,6 @@ HOST-SUFFIX,customizedbeatbydre.com,Apple
 HOST-SUFFIX,customizedbeatsbydre.com,Apple
 HOST-SUFFIX,customizedbeatsdre.com,Apple
 HOST-SUFFIX,cybermondaybeats4sale.com,Apple
-HOST-SUFFIX,danemarket.com,Apple
 HOST-SUFFIX,danmarkbeatsbydrdre.com,Apple
 HOST-SUFFIX,darwinsource.com,Apple
 HOST-SUFFIX,darwinsource.org,Apple
@@ -1201,14 +1139,12 @@ HOST-SUFFIX,desktopmovie.net,Apple
 HOST-SUFFIX,desktopmovie.org,Apple
 HOST-SUFFIX,desktopmovies.net,Apple
 HOST-SUFFIX,desktopmovies.org,Apple
-HOST-SUFFIX,detaliczny.com,Apple
 HOST-SUFFIX,developer-advisor.com,Apple
 HOST-SUFFIX,developer.apple.com,Apple
 HOST-SUFFIX,developerservices2.apple.com,Apple
 HOST-SUFFIX,device-manager.us,Apple
 HOST-SUFFIX,devimages-cdn.apple.com,Apple
 HOST-SUFFIX,devstreaming-cdn.apple.com,Apple
-HOST-SUFFIX,digicert.com,Apple
 HOST-SUFFIX,digitalhub.com,Apple
 HOST-SUFFIX,discountbeatsbydre-us.com,Apple
 HOST-SUFFIX,discountbeatsstore.com,Apple
@@ -1271,17 +1207,14 @@ HOST-SUFFIX,drebyby.com,Apple
 HOST-SUFFIX,dremonsterbeatsoutlets.com,Apple
 HOST-SUFFIX,dreprobeats.com,Apple
 HOST-SUFFIX,dreprofy.com,Apple
-HOST-SUFFIX,dtsell.com,Apple
 HOST-SUFFIX,dvdstudiopro.biz,Apple
 HOST-SUFFIX,dvdstudiopro.com,Apple
 HOST-SUFFIX,dvdstudiopro.info,Apple
 HOST-SUFFIX,dvdstudiopro.net,Apple
 HOST-SUFFIX,dvdstudiopro.org,Apple
 HOST-SUFFIX,dvdstudiopro.us,Apple
-HOST-SUFFIX,earphonescheapest.com,Apple
 HOST-SUFFIX,earpod.net,Apple
 HOST-SUFFIX,ebookforipad.com,Apple
-HOST-SUFFIX,ebuyheadphones.com,Apple
 HOST-SUFFIX,ecgapp.com.cn,Apple
 HOST-SUFFIX,ecgapp.net,Apple
 HOST-SUFFIX,edu-research.org,Apple
@@ -1289,7 +1222,6 @@ HOST-SUFFIX,emac.co.in,Apple
 HOST-SUFFIX,emac.in,Apple
 HOST-SUFFIX,emagic.de,Apple
 HOST-SUFFIX,esbeatsbydrebuy.com,Apple
-HOST-SUFFIX,etheadphones.com,Apple
 HOST-SUFFIX,euroipad.com,Apple
 HOST-SUFFIX,eworld.com,Apple
 HOST-SUFFIX,experiments.apple.com,Apple
@@ -1298,7 +1230,6 @@ HOST-SUFFIX,faceid99.net,Apple
 HOST-SUFFIX,faceidglobal.com,Apple
 HOST-SUFFIX,faceshift.cn,Apple
 HOST-SUFFIX,facetime.net,Apple
-HOST-SUFFIX,famosascalvas.com,Apple
 HOST-SUFFIX,fcs-keys-pub-prod.cdn-apple.com,Apple
 HOST-SUFFIX,finalcutpro.com,Apple
 HOST-SUFFIX,find-apple.com,Apple
@@ -1310,9 +1241,6 @@ HOST-SUFFIX,foundationdb.org,Apple
 HOST-SUFFIX,fr-beatsbydrestore.com,Apple
 HOST-SUFFIX,francecasquebeatssolde.com,Apple
 HOST-SUFFIX,frcasquesbeats.com,Apple
-HOST-SUFFIX,free-aa.com,Apple
-HOST-SUFFIX,free-sns.com,Apple
-HOST-SUFFIX,frishoes.com,Apple
 HOST-SUFFIX,fundaiphone5s.com,Apple
 HOST-SUFFIX,gamebeforethegame.com,Apple
 HOST-SUFFIX,gdmf-ados.apple.com,Apple
@@ -1320,10 +1248,8 @@ HOST-SUFFIX,gdmf.apple.com,Apple
 HOST-SUFFIX,geoport.com,Apple
 HOST-SUFFIX,getdrebeatssale.com,Apple
 HOST-SUFFIX,gg.apple.com,Apple
-HOST-SUFFIX,gmnetworks.net,Apple
 HOST-SUFFIX,gobeatsye.com,Apple
 HOST-SUFFIX,gobuyonlinestore.net,Apple
-HOST-SUFFIX,goodsdunk.net,Apple
 HOST-SUFFIX,gs-loc-cn.apple.com,Apple
 HOST-SUFFIX,gs-loc.apple.com,Apple
 HOST-SUFFIX,gs.apple.com,Apple
@@ -1348,36 +1274,21 @@ HOST-SUFFIX,gsra.apple.com,Apple
 HOST-SUFFIX,guzzoni-apple-com.v.aaplimg.com,Apple
 HOST-SUFFIX,guzzoni.apple.com,Apple
 HOST-SUFFIX,guzzoni.smoot.apple.com,Apple
-HOST-SUFFIX,headphonepubs.com,Apple
-HOST-SUFFIX,headphones-cool.com,Apple
 HOST-SUFFIX,headphones-dre.com,Apple
 HOST-SUFFIX,headphones-outlet-online.com,Apple
 HOST-SUFFIX,headphonesbeatsaudio.com,Apple
 HOST-SUFFIX,headphonesbeatsbydre.com,Apple
 HOST-SUFFIX,headphoneses.com,Apple
-HOST-SUFFIX,headphoneshome.com,Apple
-HOST-SUFFIX,headphoneshotsales.com,Apple
-HOST-SUFFIX,headphonesol.com,Apple
 HOST-SUFFIX,headphonesretailer.com,Apple
-HOST-SUFFIX,headphonessupply.com,Apple
-HOST-SUFFIX,headphonezip.com,Apple
-HOST-SUFFIX,headset987.com,Apple
 HOST-SUFFIX,hebiphone.com,Apple
 HOST-SUFFIX,hellokittybeats.com,Apple
 HOST-SUFFIX,hf-iphone.com,Apple
 HOST-SUFFIX,highbolt.net,Apple
 HOST-SUFFIX,highdefinitionbeatsbydre.com,Apple
-HOST-SUFFIX,hipaa6020.com,Apple
-HOST-SUFFIX,hipzoom.net,Apple
-HOST-SUFFIX,hls-amt.itunes.apple.com,Apple
-HOST-SUFFIX,hls.itunes.apple.com,Apple
 HOST-SUFFIX,homepod.cn,Apple
-HOST-SUFFIX,honawalaan.com,Apple
 HOST-SUFFIX,hopstop.tv,Apple
 HOST-SUFFIX,hotbeatsonsale.com,Apple
 HOST-SUFFIX,hotmonsterbeats.com,Apple
-HOST-SUFFIX,hottestheadphonesonline.com,Apple
-HOST-SUFFIX,hrsaz.com,Apple
 HOST-SUFFIX,i-book.com,Apple
 HOST-SUFFIX,i-book.net,Apple
 HOST-SUFFIX,iad.apple.com,Apple
@@ -1439,13 +1350,11 @@ HOST-SUFFIX,icloudsetup.com,Apple
 HOST-SUFFIX,ids-apple.com,Apple
 HOST-SUFFIX,idvd.eu,Apple
 HOST-SUFFIX,ig.apple.com,Apple
-HOST-SUFFIX,igoshopping.net,Apple
 HOST-SUFFIX,ikids.com,Apple
 HOST-SUFFIX,ilecture.co.nz,Apple
 HOST-SUFFIX,ilife.eu,Apple
 HOST-SUFFIX,ilife.gr,Apple
 HOST-SUFFIX,ilife.wang,Apple
-HOST-SUFFIX,illianacomputerrecycling.com,Apple
 HOST-SUFFIX,imac-apple.com,Apple
 HOST-SUFFIX,imac-applecomputer.com,Apple
 HOST-SUFFIX,imac.co,Apple
@@ -1464,7 +1373,6 @@ HOST-SUFFIX,imonsterbeats.com,Apple
 HOST-SUFFIX,imovie.eu,Apple
 HOST-SUFFIX,imoviegallery.com,Apple
 HOST-SUFFIX,imoviestage.com,Apple
-HOST-SUFFIX,incentivetravelgifts.com,Apple
 HOST-SUFFIX,indiaipad.com,Apple
 HOST-SUFFIX,init-kt.apple.com,Apple
 HOST-SUFFIX,init-p01md-lb.push-apple.com.akadns.net,Apple
@@ -1534,7 +1442,6 @@ HOST-SUFFIX,iphone5.com,Apple
 HOST-SUFFIX,iphone5casescovers.com,Apple
 HOST-SUFFIX,iphone5s5case.com,Apple
 HOST-SUFFIX,iphoneacessorios.com.br,Apple
-HOST-SUFFIX,iphonecase2013.com,Apple
 HOST-SUFFIX,iphonecase5.com,Apple
 HOST-SUFFIX,iphonecases100.com,Apple
 HOST-SUFFIX,iphonecases5.com,Apple
@@ -1605,7 +1512,6 @@ HOST-SUFFIX,is4.mzstatic.com,Apple
 HOST-SUFFIX,is5-ssl.mzstatic.com,Apple
 HOST-SUFFIX,is5.mzstatic.com,Apple
 HOST-SUFFIX,ischool.com,Apple
-HOST-SUFFIX,islamiccenterofnewlondon.com,Apple
 HOST-SUFFIX,isu.apple.com.akadns.net,Apple
 HOST-SUFFIX,italiabeatsbydrdre.com,Apple
 HOST-SUFFIX,itools.info,Apple
@@ -1653,13 +1559,9 @@ HOST-SUFFIX,iwork.wang,Apple
 HOST-SUFFIX,jetfuelapp.com,Apple
 HOST-SUFFIX,jetfuelapps.com,Apple
 HOST-SUFFIX,jkbeats.com,Apple
-HOST-SUFFIX,kickshatchannel.com,Apple
 HOST-SUFFIX,kobbeatssbydredk.com,Apple
-HOST-SUFFIX,kopfhorergunstigshop.com,Apple
 HOST-SUFFIX,latticedata.com,Apple
 HOST-SUFFIX,launchpad.wang,Apple
-HOST-SUFFIX,leecountytimes.com,Apple
-HOST-SUFFIX,lexuemei.com,Apple
 HOST-SUFFIX,livephotos.cn,Apple
 HOST-SUFFIX,livephotos.com.cn,Apple
 HOST-SUFFIX,livephotos.tv,Apple
@@ -1668,8 +1570,6 @@ HOST-SUFFIX,lovebeatsdr.com,Apple
 HOST-SUFFIX,lovemarca.com,Apple
 HOST-SUFFIX,ls-apple.com.akadns.net,Apple
 HOST-SUFFIX,ls.apple.com,Apple
-HOST-SUFFIX,luckyissue.com,Apple
-HOST-SUFFIX,lyzsxx.com,Apple
 HOST-SUFFIX,mac-mini.com,Apple
 HOST-SUFFIX,mac.com,Apple
 HOST-SUFFIX,mac.com.au,Apple
@@ -1720,20 +1620,16 @@ HOST-SUFFIX,macruby.net,Apple
 HOST-SUFFIX,macruby.org,Apple
 HOST-SUFFIX,mail.me.com.akadns.net,Apple
 HOST-SUFFIX,mairbeats.com,Apple
-HOST-SUFFIX,makeeu.com,Apple
-HOST-SUFFIX,mallheadphone.com,Apple
 HOST-SUFFIX,mask-api.icloud.com,Apple
 HOST-SUFFIX,mask-h2.icloud.com,Apple
 HOST-SUFFIX,mask.icloud.com,Apple
 HOST-SUFFIX,mbeats-tech.com,Apple
-HOST-SUFFIX,mbheadphone.com,Apple
 HOST-SUFFIX,me.com,Apple
 HOST-SUFFIX,me.com.akadns.net,Apple
 HOST-SUFFIX,mensura.cdn-apple.com,Apple
 HOST-SUFFIX,mesu-cdn.apple.com.akadns.net,Apple
 HOST-SUFFIX,mesu-china.apple.com.akadns.net,Apple
 HOST-SUFFIX,mesu.apple.com,Apple
-HOST-SUFFIX,micstl.com,Apple
 HOST-SUFFIX,ml.cdn-apple.com,Apple
 HOST-SUFFIX,mmonsterheadphones.net,Apple
 HOST-SUFFIX,mobileme.dk,Apple
@@ -1795,16 +1691,13 @@ HOST-SUFFIX,monsterdrebeats-canada.net,Apple
 HOST-SUFFIX,monsterdrebeats-usa.com,Apple
 HOST-SUFFIX,monsterdrebeats-usa.net,Apple
 HOST-SUFFIX,monsterheadphone.net,Apple
-HOST-SUFFIX,monsterproduct.net,Apple
 HOST-SUFFIX,monstersbeatbydres.com,Apple
 HOST-SUFFIX,monstersdebea.com,Apple
 HOST-SUFFIX,monstershopcheapbeats.net,Apple
-HOST-SUFFIX,moreheadphones.com,Apple
 HOST-SUFFIX,mr-apple.com.tw,Apple
 HOST-SUFFIX,ms4dre.com,Apple
 HOST-SUFFIX,music.apple.com,Apple
 HOST-SUFFIX,musickit.net,Apple
-HOST-SUFFIX,mvod.itunes.apple.com,Apple
 HOST-SUFFIX,myappleid.com,Apple
 HOST-SUFFIX,mybeatsbydrestudio.com,Apple
 HOST-SUFFIX,mybeatsbydreuk.com,Apple
@@ -1815,40 +1708,27 @@ HOST-SUFFIX,myipod.net,Apple
 HOST-SUFFIX,mylcloud.net,Apple
 HOST-SUFFIX,mzstatic.com,Apple
 HOST-SUFFIX,namemybeats.com,Apple
-HOST-SUFFIX,neborder.com,Apple
 HOST-SUFFIX,negozimonsterbeats.com,Apple
 HOST-SUFFIX,negoziomonsterbeats.com,Apple
 HOST-SUFFIX,newbeatsblackfriday.com,Apple
-HOST-SUFFIX,newbemany.com,Apple
 HOST-SUFFIX,newdrediscount.com,Apple
 HOST-SUFFIX,newestbeatsbydre.com,Apple
-HOST-SUFFIX,newlysprung.net,Apple
 HOST-SUFFIX,newmonst1erbeatsto1re.com,Apple
 HOST-SUFFIX,newmonsterbeatsheadphones.com,Apple
-HOST-SUFFIX,news-assets.apple.com,Apple
-HOST-SUFFIX,news-client.apple.com,Apple
-HOST-SUFFIX,news-edge.apple.com,Apple
-HOST-SUFFIX,news-events.apple.com,Apple
-HOST-SUFFIX,newschristmasshopping.com,Apple
 HOST-SUFFIX,newton.com,Apple
 HOST-SUFFIX,next.com,Apple
-HOST-SUFFIX,nflhotsalejerseys.com,Apple
-HOST-SUFFIX,nicesshop.net,Apple
 HOST-SUFFIX,ocsp.apple.com,Apple
 HOST-SUFFIX,ocsp2.apple.com,Apple
-HOST-SUFFIX,offerairjordanlebron.com,Apple
 HOST-SUFFIX,officialbeatsbydreshop.com,Apple
 HOST-SUFFIX,officialbeatsbydrestore.com,Apple
 HOST-SUFFIX,officialdrdre.com,Apple
 HOST-SUFFIX,officialheadphone.com,Apple
 HOST-SUFFIX,offrezdesipods.com,Apple
-HOST-SUFFIX,ogameblog.com,Apple
 HOST-SUFFIX,onbeatsbydresale.com,Apple
 HOST-SUFFIX,onlineapplestore.com,Apple
 HOST-SUFFIX,onlinemonsterbeatsonsale.com,Apple
 HOST-SUFFIX,onlyiphone5case.com,Apple
 HOST-SUFFIX,onsalekey.com,Apple
-HOST-SUFFIX,onsaletrend.com,Apple
 HOST-SUFFIX,organicfruitapps.com,Apple
 HOST-SUFFIX,origin-apple.com.akadns.net,Apple
 HOST-SUFFIX,oscdn.apple.com,Apple
@@ -1859,18 +1739,11 @@ HOST-SUFFIX,outletbeatsshop.com,Apple
 HOST-SUFFIX,overapple.com,Apple
 HOST-SUFFIX,pancake.apple.com,Apple
 HOST-SUFFIX,pascherbeatsmonster.com,Apple
-HOST-SUFFIX,paulsimon-music.com,Apple
 HOST-SUFFIX,pba0.apple.com,Apple
-HOST-SUFFIX,perfectkickz.net,Apple
-HOST-SUFFIX,personeelsland.com,Apple
 HOST-SUFFIX,phobos.apple.com,Apple
-HOST-SUFFIX,picknicekicks.net,Apple
-HOST-SUFFIX,pickshoesclothes.com,Apple
 HOST-SUFFIX,pillbeatsblackfridaysale.com,Apple
-HOST-SUFFIX,play-edge.itunes.apple.com,Apple
 HOST-SUFFIX,play.itunes.apple.com,Apple
 HOST-SUFFIX,playgrounds-cdn.apple.com,Apple
-HOST-SUFFIX,pocketbiketrader.com,Apple
 HOST-SUFFIX,podcasts.apple.com,Apple
 HOST-SUFFIX,powerbeats2wireless.com,Apple
 HOST-SUFFIX,powerbeatsbydrdre.com,Apple
@@ -1895,10 +1768,6 @@ HOST-SUFFIX,qwapi.com,Apple
 HOST-SUFFIX,radio-activity.itunes.apple.com,Apple
 HOST-SUFFIX,radio-services.itunes.apple.com,Apple
 HOST-SUFFIX,radio.itunes.apple.com,Apple
-HOST-SUFFIX,rbsgr.com,Apple
-HOST-SUFFIX,reform-apple.com,Apple
-HOST-SUFFIX,repsneakermall.com,Apple
-HOST-SUFFIX,repswing.com,Apple
 HOST-SUFFIX,researchandcare.org,Apple
 HOST-SUFFIX,researchkit.cn,Apple
 HOST-SUFFIX,researchkit.com.cn,Apple
@@ -1910,10 +1779,6 @@ HOST-SUFFIX,s.mzstatic.com,Apple
 HOST-SUFFIX,safebrowsing.apple,Apple
 HOST-SUFFIX,salebeatslasteststyle4you.com,Apple
 HOST-SUFFIX,saleblackfridaydrebeats.com,Apple
-HOST-SUFFIX,salecheaphandbags.com,Apple
-HOST-SUFFIX,samebags.com,Apple
-HOST-SUFFIX,sanvaras.com,Apple
-HOST-SUFFIX,scnshop.cc,Apple
 HOST-SUFFIX,secure-appldnld.apple.com,Apple
 HOST-SUFFIX,seed-sequoia.siri.apple.com,Apple
 HOST-SUFFIX,seed-swallow.siri.apple.com,Apple
@@ -1924,28 +1789,18 @@ HOST-SUFFIX,servicetalk.io,Apple
 HOST-SUFFIX,sh-pod2-smp-device.apple.com,Apple
 HOST-SUFFIX,shazam-insights.cdn-apple.com,Apple
 HOST-SUFFIX,shazam.com,Apple
-HOST-SUFFIX,shoers.com,Apple
-HOST-SUFFIX,shoestop2.com,Apple
 HOST-SUFFIX,shop-headphones.net,Apple
 HOST-SUFFIX,shopbeatsdre.com,Apple
 HOST-SUFFIX,shopbydre.com,Apple
 HOST-SUFFIX,shopcustomizedbeats.com,Apple
 HOST-SUFFIX,shopdrebeats.com,Apple
 HOST-SUFFIX,shopmonsterbeats.com,Apple
-HOST-SUFFIX,shopping-days.net,Apple
-HOST-SUFFIX,shoppinguheadphones.com,Apple
 HOST-SUFFIX,simplyipod.com,Apple
 HOST-SUFFIX,siri.com,Apple
 HOST-SUFFIX,skl.apple.com,Apple
 HOST-SUFFIX,smp-device-content.apple.com,Apple
-HOST-SUFFIX,sneaker666.com,Apple
-HOST-SUFFIX,sneakerpage.net,Apple
-HOST-SUFFIX,sneakerskick.com,Apple
 HOST-SUFFIX,solostudioksale.com,Apple
-HOST-SUFFIX,soso7778.com,Apple
-HOST-SUFFIX,specialtyheadphones.com,Apple
 HOST-SUFFIX,spektral.cc,Apple
-HOST-SUFFIX,spiritclubs.com,Apple
 HOST-SUFFIX,static.gc.apple.com,Apple
 HOST-SUFFIX,stocks-sparkline-lb.apple.com.akadns.net,Apple
 HOST-SUFFIX,stocks-sparkline.apple.com,Apple
@@ -1957,10 +1812,6 @@ HOST-SUFFIX,store.storeimages.cdn-apple.com,Apple
 HOST-SUFFIX,straightouttasomewhere.com,Apple
 HOST-SUFFIX,streamingaudio.itunes.apple.com,Apple
 HOST-SUFFIX,studiobeatsbydrdre.com,Apple
-HOST-SUFFIX,sulwerphoto.com,Apple
-HOST-SUFFIX,sunglassessale2014.com,Apple
-HOST-SUFFIX,superearsenjoy.com,Apple
-HOST-SUFFIX,supplybestjerseys.com,Apple
 HOST-SUFFIX,support-china.apple-support.akadns.net,Apple
 HOST-SUFFIX,support.apple.com,Apple
 HOST-SUFFIX,sustainthesound.com,Apple
@@ -1981,14 +1832,11 @@ HOST-SUFFIX,swscan-cdn.apple.com.akadns.net,Apple
 HOST-SUFFIX,swscan.apple.com,Apple
 HOST-SUFFIX,sylvan.apple.com,Apple
 HOST-SUFFIX,szcheapmonsterheadphones.com,Apple
-HOST-SUFFIX,szwinnertechnology.com,Apple
-HOST-SUFFIX,takegoto.com,Apple
 HOST-SUFFIX,texture.com,Apple
 HOST-SUFFIX,the-monster-beats.com,Apple
 HOST-SUFFIX,thebeatsbydre.com,Apple
 HOST-SUFFIX,thebeatsbydre.net,Apple
 HOST-SUFFIX,thebeatsheadphonesale.com,Apple
-HOST-SUFFIX,theuab.net,Apple
 HOST-SUFFIX,thinkdifferent.us,Apple
 HOST-SUFFIX,timestamp.apple.com,Apple
 HOST-SUFFIX,tj-pod1-smp-device.apple.com,Apple
@@ -1998,27 +1846,20 @@ HOST-SUFFIX,topbeatsforsale.com,Apple
 HOST-SUFFIX,touchid.tv,Apple
 HOST-SUFFIX,touchid.wang,Apple
 HOST-SUFFIX,tracking-location.com,Apple
-HOST-SUFFIX,tradevip1.com,Apple
 HOST-SUFFIX,truedepth3d.com,Apple
 HOST-SUFFIX,tryrating.com,Apple
-HOST-SUFFIX,tteshop.com,Apple
 HOST-SUFFIX,tv.apple.com,Apple
 HOST-SUFFIX,tvappstore.net,Apple
 HOST-SUFFIX,ubnw.net,Apple
 HOST-SUFFIX,ukipad.com,Apple
-HOST-SUFFIX,unstyle.us,Apple
 HOST-SUFFIX,updates-http.cdn-apple.com,Apple
 HOST-SUFFIX,updates-http.cdn-apple.com.akadns.net,Apple
 HOST-SUFFIX,updates.cdn-apple.com,Apple
 HOST-SUFFIX,usa-beatsbydreheadphonesonsale.net,Apple
-HOST-SUFFIX,v-has.com,Apple
 HOST-SUFFIX,valid.apple.com,Apple
 HOST-SUFFIX,valid.origin-apple.com.akadns.net,Apple
 HOST-SUFFIX,vip-beats.com,Apple
 HOST-SUFFIX,vipbeatsbydre.com,Apple
-HOST-SUFFIX,vipheadphones.com,Apple
-HOST-SUFFIX,vipshoes2.com,Apple
-HOST-SUFFIX,wasdj.com,Apple
 HOST-SUFFIX,weather-data.apple.com,Apple
 HOST-SUFFIX,weather-data.apple.com.akadns.net,Apple
 HOST-SUFFIX,weather-map.apple.com,Apple
@@ -2031,12 +1872,7 @@ HOST-SUFFIX,webobjects.com,Apple
 HOST-SUFFIX,webobjects.de,Apple
 HOST-SUFFIX,webobjects.eu,Apple
 HOST-SUFFIX,webobjects.net,Apple
-HOST-SUFFIX,wholesale-exporter1.com,Apple
-HOST-SUFFIX,wholesalediscountpurses.com,Apple
-HOST-SUFFIX,wholesalefine.com,Apple
-HOST-SUFFIX,wholesaleonlinemart.com,Apple
 HOST-SUFFIX,wkms-public.apple.com,Apple
-HOST-SUFFIX,worldcoinpay.com,Apple
 HOST-SUFFIX,wpewebkit.org,Apple
 HOST-SUFFIX,wuxiapple.com,Apple
 HOST-SUFFIX,wwapple.net,Apple
@@ -2054,14 +1890,14 @@ HOST-SUFFIX,wwwlapple.com,Apple
 HOST-SUFFIX,wwwmacbookair.com,Apple
 HOST-SUFFIX,xn--czrs0t4phtr3a.cn,Apple
 HOST-SUFFIX,xn--fiqs8sxootzz.cn,Apple
-HOST-SUFFIX,xn--fiqs8sxootzz.xn--hxt814e,Apple
-HOST-SUFFIX,xn--gtvq61aiijy0b.xn--hxt814e,Apple
-HOST-SUFFIX,xn--gtvz22d.wang,Apple
-HOST-SUFFIX,xn--gtvz22d.xn--hxt814e,Apple
-HOST-SUFFIX,xn--hxtr4rozx.xn--czr694b,Apple
-HOST-SUFFIX,xn--kput3imi374g.xn--hxt814e,Apple
+HOST-SUFFIX,xn--fiqs8sxootzz.xn--hxt814e # 苹果中国.网店,Apple
+HOST-SUFFIX,xn--gtvq61aiijy0b.xn--hxt814e # 苹果电脑.网店,Apple
+HOST-SUFFIX,xn--gtvz22d.wang # 苹果.wang,Apple
+HOST-SUFFIX,xn--gtvz22d.xn--hxt814e # 苹果.网店,Apple
+HOST-SUFFIX,xn--hxtr4rozx.xn--czr694b # 苹果店.商标,Apple
+HOST-SUFFIX,xn--kput3imi374g.xn--hxt814e # 苹果手机.网店,Apple
 HOST-SUFFIX,xn--ohq11k7pl25iyo8a.cn,Apple
-HOST-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e,Apple
+HOST-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e # 苹果保修.网店,Apple
 HOST-SUFFIX,xp.apple.com,Apple
 HOST-SUFFIX,yourmonsterbeats.com,Apple
 HOST-WILDCARD,*-content.icloud.com.cn,Apple
@@ -2083,12 +1919,6 @@ HOST-KEYWORD,apple.com.akadns.net,Apple
 HOST-KEYWORD,icloud.com.akadns.net,Apple
 HOST-KEYWORD,icoudo,Apple
 HOST-KEYWORD,icoudos,Apple
-HOST-KEYWORD,testflight,Apple
-USER-AGENT,AppleNews*,Apple
-USER-AGENT,AppleTV*,Apple
-USER-AGENT,com.apple.news*,Apple
-USER-AGENT,com.apple.trustd*,Apple
-USER-AGENT,com.apple.tv*,Apple
 IP-CIDR,139.178.128.0/18,Apple
 IP-CIDR,144.178.0.0/19,Apple
 IP-CIDR,144.178.36.0/22,Apple

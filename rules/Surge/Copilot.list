@@ -1,14 +1,14 @@
 # NAME: Copilot
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-26 14:04:06
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:05
 # DOMAIN: 71
-# DOMAIN-SUFFIX: 307
+# DOMAIN-SUFFIX: 309
 # DOMAIN-KEYWORD: 5
-# IP-CIDR: 1
+# IP-CIDR: 4
 # IP-CIDR6: 2
 # IP-ASN: 3
-# PROCESS-NAME: 14
+# PROCESS-NAME: 23
 
 DOMAIN,ai.developer.meta.com
 DOMAIN,ai.meta.com
@@ -16,6 +16,7 @@ DOMAIN,aidemos.meta.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
+DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity.googleapis.com
@@ -24,6 +25,7 @@ DOMAIN,api.hunyuan.cloud.tencent.com
 DOMAIN,api.minimax.io
 DOMAIN,api.minimaxi.com
 DOMAIN,api.msn.com
+DOMAIN,api.statsig.com
 DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
 DOMAIN,appsgenaiserver-pa.googleapis.com
@@ -42,8 +44,6 @@ DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,codewhisperer.us-east-1.amazonaws.com
 DOMAIN,cognito-identity.us-east-1.amazonaws.com
 DOMAIN,copilot-proxy.githubusercontent.com
-DOMAIN,copilot-telemetry-service.githubusercontent.com
-DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,daily-cloudcode-pa.googleapis.com
@@ -193,6 +193,7 @@ DOMAIN-SUFFIX,eigent.ai
 DOMAIN-SUFFIX,elevenlabs.com
 DOMAIN-SUFFIX,elevenlabs.io
 DOMAIN-SUFFIX,elevenlabsusercontent.com
+DOMAIN-SUFFIX,events.statsigapi.net
 DOMAIN-SUFFIX,factory.ai
 DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,firefly.adobe.com
@@ -362,6 +363,7 @@ DOMAIN-SUFFIX,together.ai
 DOMAIN-SUFFIX,together.xyz
 DOMAIN-SUFFIX,tongyi.aliyun.com
 DOMAIN-SUFFIX,tongyi.com
+DOMAIN-SUFFIX,trae-api-sg.mchost.guru
 DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,trae.cn
 DOMAIN-SUFFIX,trae.com.cn
@@ -394,22 +396,34 @@ DOMAIN-KEYWORD,openai
 DOMAIN-KEYWORD,sentry
 DOMAIN-KEYWORD,sift
 IP-CIDR,160.79.104.0/21,no-resolve
+IP-CIDR,199.47.142.0/23,no-resolve
+IP-CIDR,24.199.123.28/32,no-resolve
+IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2604:f20::/32,no-resolve
 IP-CIDR6,2607:6bc0::/32,no-resolve
 IP-ASN,14061,no-resolve
 IP-ASN,399358,no-resolve
 IP-ASN,401518,no-resolve
 PROCESS-NAME,Antigravity
+PROCESS-NAME,Antigravity.exe
 PROCESS-NAME,Augment
+PROCESS-NAME,Augment.exe
 PROCESS-NAME,ChatGPT
+PROCESS-NAME,ChatGPT.exe
 PROCESS-NAME,Claude
+PROCESS-NAME,Claude.exe
 PROCESS-NAME,Codex
+PROCESS-NAME,Codex.exe
 PROCESS-NAME,Cursor
+PROCESS-NAME,Cursor.exe
 PROCESS-NAME,Windsurf
+PROCESS-NAME,Windsurf.exe
 PROCESS-NAME,antigravity
 PROCESS-NAME,augment
 PROCESS-NAME,chatgpt
 PROCESS-NAME,claude
+PROCESS-NAME,claude.exe
 PROCESS-NAME,codex
+PROCESS-NAME,cowork-svc.exe
 PROCESS-NAME,cursor
 PROCESS-NAME,windsurf

@@ -1,14 +1,11 @@
 # NAME: HoYoverse
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-08-27 09:57:06
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:06
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 26
+# DOMAIN-SUFFIX: 12
 
 payload:
-- 'DOMAIN-SUFFIX,benghuai.com'
-- 'DOMAIN-SUFFIX,bh3.com'
-- 'DOMAIN-SUFFIX,bhsr.com'
 - 'DOMAIN-SUFFIX,genshinimpact.com'
 - 'DOMAIN-SUFFIX,honkaiimpact3.com'
 - 'DOMAIN-SUFFIX,honkaistarrail.com'
@@ -17,18 +14,7 @@ payload:
 - 'DOMAIN-SUFFIX,hoyoverse.com'
 - 'DOMAIN-SUFFIX,juequling.com'
 - 'DOMAIN-SUFFIX,log-upload-os.hoyoverse.com'
-- 'DOMAIN-SUFFIX,log-upload.mihoyo.com'
-- 'DOMAIN-SUFFIX,mhystatic.com'
-- 'DOMAIN-SUFFIX,mhyurl.cn'
-- 'DOMAIN-SUFFIX,mihayo.com'
-- 'DOMAIN-SUFFIX,mihayou.com'
-- 'DOMAIN-SUFFIX,mihoyo.com'
-- 'DOMAIN-SUFFIX,mihoyocg.com'
-- 'DOMAIN-SUFFIX,mihoyogift.com'
-- 'DOMAIN-SUFFIX,mihoyomall.com'
-- 'DOMAIN-SUFFIX,miyoushe.com'
 - 'DOMAIN-SUFFIX,n0vadesktop.com'
 - 'DOMAIN-SUFFIX,starrails.com'
 - 'DOMAIN-SUFFIX,themisweeps.com'
-- 'DOMAIN-SUFFIX,yuanshen.com'
 - 'DOMAIN-SUFFIX,zenlesszonezero.com'

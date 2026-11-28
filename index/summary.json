@@ -1,61 +1,61 @@
 {
-  "upstream": "https://magicrule.pages.dev",
+  "upstream": "https://github.com/Valiumlove/MultiClientProxyCore",
   "clients": [
     {
-      "client": "Egern",
-      "rule_count": 1185,
-      "total_line_count": 809252,
-      "bytes": 19381844,
-      "failed": 0
-    },
-    {
-      "client": "Loon",
-      "rule_count": 1185,
-      "total_line_count": 809234,
-      "bytes": 25958330,
-      "failed": 0
+      "client": "Surge",
+      "rule_count": 1141,
+      "total_line_count": 991265,
+      "bytes": 31419551,
+      "failed": 45
     },
     {
       "client": "Mihomo",
-      "rule_count": 1186,
-      "total_line_count": 809241,
-      "bytes": 29232104,
-      "failed": 0
+      "rule_count": 1141,
+      "total_line_count": 991765,
+      "bytes": 35444029,
+      "failed": 45
     },
     {
       "client": "QuantumultX",
-      "rule_count": 1185,
-      "total_line_count": 809210,
-      "bytes": 36049474,
-      "failed": 0
+      "rule_count": 1141,
+      "total_line_count": 991910,
+      "bytes": 44559424,
+      "failed": 45
+    },
+    {
+      "client": "Loon",
+      "rule_count": 1141,
+      "total_line_count": 991265,
+      "bytes": 31419551,
+      "failed": 45
     },
     {
       "client": "Shadowrocket",
-      "rule_count": 1185,
-      "total_line_count": 809234,
-      "bytes": 25958330,
-      "failed": 0
-    },
-    {
-      "client": "SingBox",
-      "rule_count": 1185,
-      "total_line_count": 798920,
-      "bytes": 24796634,
-      "failed": 0
+      "rule_count": 1141,
+      "total_line_count": 991265,
+      "bytes": 31419551,
+      "failed": 45
     },
     {
       "client": "Stash",
-      "rule_count": 1185,
-      "total_line_count": 809269,
-      "bytes": 29234074,
-      "failed": 0
+      "rule_count": 1141,
+      "total_line_count": 991910,
+      "bytes": 35449099,
+      "failed": 45
     },
     {
-      "client": "Surge",
-      "rule_count": 1185,
-      "total_line_count": 809234,
-      "bytes": 25958330,
-      "failed": 0
+      "client": "SingBox",
+      "rule_count": 1141,
+      "total_line_count": 986013,
+      "bytes": 30878499,
+      "failed": 45
+    },
+    {
+      "client": "Egern",
+      "rule_count": 1141,
+      "total_line_count": 991944,
+      "bytes": 24125459,
+      "failed": 45
     }
   ]
 }

@@ -1,7 +1,7 @@
 # NAME: Google
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-27 09:54:41
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:12
 no_resolve: true
 domain_set:
   - 2mdn-cn.net
@@ -113,7 +113,6 @@ domain_set:
   - gtm.oasisfeng.com
   - i.pki.goog
   - imasdk.googleapis.com
-  - lens.l.google.com
   - mtalk-dev.google.com
   - mtalk-staging.google.com
   - mtalk.google.com
@@ -141,6 +140,7 @@ domain_set:
   - redirector.c.mail.google.com
   - redirector.c.pack.google.com
   - redirector.c.play.google.com
+  - redirector.c.youtubeeducation.com
   - redirector.gcpcdn.gvt1.com
   - redirector.gvt1.com
   - redirector.offline-maps.gvt1.com
@@ -235,7 +235,6 @@ domain_set:
   - translate.googleapis.com
   - update.crashlytics.com
   - update.googleapis.com
-  - voice.telephony.goog
   - wear.googleapis.com
   - webchannel-alkalimakersuite-pa.clients6.google.com
   - www-google-analytics.l.google.com
@@ -245,6 +244,7 @@ domain_set:
   - www.pxcc.com
   - www.recaptcha-cn.net
   - www.recaptcha.net
+  - yt3.googleusercontent.com
 domain_suffix_set:
   - 0emm.com
   - 1e100.net
@@ -259,6 +259,7 @@ domain_suffix_set:
   - admeld.com
   - admob-cn.com
   - admob.com
+  - ads.youtube.com
   - adsense.com
   - adsensecustomsearchads.com
   - adsenseformobileapps.com
@@ -279,6 +280,8 @@ domain_suffix_set:
   - ampproject.net
   - ampproject.org
   - analytics-alv.google.com
+  - and
+  - android
   - android.com
   - androidify.com
   - androidtv.com
@@ -299,8 +302,10 @@ domain_suffix_set:
   - apps5.oingo.com
   - appspot.com
   - apture.com
+  - ar
   - area120.com
   - asp-cc.com
+  - au
   - autodraw.com
   - avail.googleflights.net
   - bandpage.com
@@ -392,6 +397,8 @@ domain_suffix_set:
   - blogspot.tw
   - blogspot.ug
   - blogspot.vn
+  - bo
+  - br
   - brocaproject.com
   - brotli.org
   - bumpshare.com
@@ -413,6 +420,7 @@ domain_suffix_set:
   - charlestonroadregistry.com
   - chat.gle
   - checkin.gstatic.com
+  - chrome
   - chrome.com
   - chromebook.com
   - chromecast.com
@@ -432,6 +440,7 @@ domain_suffix_set:
   - cloudproxy.app
   - cloudrobotics.com
   - cn.widevine.com
+  - co
   - cobrasearch.com
   - codespot.com
   - connectivitycheck.gstatic.com
@@ -451,6 +460,7 @@ domain_suffix_set:
   - crrev.com
   - cs4hs.com
   - csi.gstatic.com
+  - cu
   - dart.dev
   - dartlang.org
   - dartpad.dev
@@ -458,6 +468,7 @@ domain_suffix_set:
   - dartsearch.net
   - data-vocabulary.org
   - dataliberation.org
+  - dclk
   - debug.com
   - debugproject.com
   - deepmind.com
@@ -473,6 +484,7 @@ domain_suffix_set:
   - digitalattackmap.com
   - dl.google.com
   - dl.l.google.com
+  - do
   - docs.new
   - doubleclick-cn.net
   - doubleclick.cn
@@ -480,6 +492,8 @@ domain_suffix_set:
   - doubleclick.net
   - download.mlcc.google.com
   - download.tensorflow.google.com
+  - ec
+  - eg
   - episodic.com
   - fastlane.ci
   - fastlane.tools
@@ -515,6 +529,7 @@ domain_suffix_set:
   - g2.gstatic.com
   - g3.gstatic.com
   - gateway.dev
+  - gbiz
   - gcp.gvt2.com
   - gcr.io
   - geller-pa.googleapis.com
@@ -535,9 +550,13 @@ domain_suffix_set:
   - getmdl.io
   - getoutline.org
   - ggoogle.com
+  - ggpht.cn
+  - ggpht.com
   - gipscorp.com
   - gkecnapps.cn
+  - gle
   - globaledu.org
+  - gmail
   - gmail.com
   - gmodules.com
   - go-lang.com
@@ -552,10 +571,13 @@ domain_suffix_set:
   - golang.org
   - gonglchuangl.net
   - gongyichuangyi.net
+  - goo
   - goo.gl
+  - goog
   - googel.com
   - googil.com
   - googl.com
+  - google
   - google-access.net
   - google-analytics-cn.com
   - google-analytics.com
@@ -812,10 +834,12 @@ domain_suffix_set:
   - googleusercontent.com
   - googlevads-cn.com
   - googleventures.com
+  - googlevideo.com
   - googlezip.net
   - googlr.com
   - goolge.com
   - gooogle.com
+  - goοglе.com
   - gridaware.app
   - gsrc.io
   - gstatic-cn.com
@@ -824,22 +848,30 @@ domain_suffix_set:
   - gstaticadssl.l.google.com
   - gstaticcnapps.cn
   - gsuite.com
+  - gt
   - gtm.oasisfeng.com
+  - guge
   - gv.com
   - gvt0.com
   - gvt1-cn.com
+  - gvt1.com
   - gvt2-cn.com
+  - gvt2.com
   - gvt3.com
   - gvt5.com
   - gvt6.com
   - gvt7.com
   - gvt9.com
   - gwtproject.org
+  - gοoglе.com
+  - gооgle.com
+  - hangout
   - haplorrhini.com
   - hdrplusdata.org
   - hey.boo
   - hey.gle
   - hindiweb.com
+  - hk
   - howtogetmo.co.uk
   - html5rocks.com
   - hwgo.com
@@ -867,6 +899,7 @@ domain_suffix_set:
   - labstailwind.pa.googleapis.com
   - lanternal.com
   - like.com
+  - ly
   - madewithcode.com
   - mail-ads.google.com
   - makersuite.google.com
@@ -878,10 +911,14 @@ domain_suffix_set:
   - mobileads.google.com
   - mobileview.page
   - moodstocks.com
+  - mx
+  - my
   - near.by
   - nest.com
   - neverware.com
   - new.day
+  - nexus
+  - ni
   - nomulus.foo
   - notebook.google
   - notebook.google.com
@@ -904,6 +941,7 @@ domain_suffix_set:
   - openweave.io
   - openxla.org
   - orbitera.com
+  - pa
   - page.link
   - pagead-googlehosted.l.google.com
   - pagead.l.google.com
@@ -913,7 +951,9 @@ domain_suffix_set:
   - partnerad.l.google.com
   - partylikeits1986.org
   - paxlicense.org
+  - pe
   - performanceparameters.googleapis.com
+  - ph
   - picasa.com
   - picasaweb.com
   - picasaweb.net
@@ -921,6 +961,7 @@ domain_suffix_set:
   - picnik.com
   - pittpatt.com
   - pixate.com
+  - pk
   - pkg.go.dev
   - pki-goog.l.google.com
   - pki.goog
@@ -933,6 +974,7 @@ domain_suffix_set:
   - polymer-project.org
   - polymerproject.org
   - postini.com
+  - pr
   - privacysandbox.com
   - proactivebackend-pa.googleapis.com
   - prod-controlbe.floonet.goog
@@ -942,6 +984,7 @@ domain_suffix_set:
   - projectbaseline.com
   - pub.dev
   - publishproxy.com
+  - py
   - qiao-cn.com
   - qpx.googleflights.net
   - questvisual.com
@@ -955,6 +998,7 @@ domain_suffix_set:
   - redirector.c.mail.google.com
   - redirector.c.pack.google.com
   - redirector.c.play.google.com
+  - redirector.c.youtubeeducation.com
   - redirector.gcpcdn.gvt1.com
   - redirector.gvt1.com
   - redirector.offline-maps.gvt1.com
@@ -1049,7 +1093,7 @@ domain_suffix_set:
   - screenwisetrends.com
   - screenwisetrendspanel.com
   - service.urchin.com
-  - services.googleapis.cn
+  - sg
   - shattered.io
   - sheets.new
   - slides.new
@@ -1070,6 +1114,7 @@ domain_suffix_set:
   - stxmosquitoproject.com
   - stxmosquitoproject.net
   - stxmosquitoproject.org
+  - sv
   - synergyse.com
   - tac.googleapis.com
   - teachparentstech.org
@@ -1084,8 +1129,11 @@ domain_suffix_set:
   - tiltbrush.com
   - tools.google.com
   - tools.l.google.com
+  - tr
+  - tw
   - txcloud.net
   - txvia.com
+  - ua
   - unfiltered.news
   - update.crashlytics.com
   - update.googleapis.com
@@ -1093,6 +1141,7 @@ domain_suffix_set:
   - useplannr.com
   - usvimosquito.com
   - usvimosquitoproject.com
+  - uy
   - v8.dev
   - v8project.org
   - velostrata.com
@@ -1101,6 +1150,7 @@ domain_suffix_set:
   - verilystudyhub.com
   - verilystudywatch.com
   - verilystudywatch.org
+  - vn
   - wallet.com
   - waveprotocol.org
   - waymo.com
@@ -1115,8 +1165,10 @@ domain_suffix_set:
   - weltweitwachsen.de
   - whatbrowser.org
   - whats.new
+  - wide-youtube.l.google.com
   - widevine.com
   - withgoogle.com
+  - withyoutube.com
   - womenwill.com
   - womenwill.com.br
   - womenwill.id
@@ -1130,16 +1182,200 @@ domain_suffix_set:
   - x.company
   - x.team
   - xn--9kr7l.com
+  - xn--9kr7l.com       # 古博.com
   - xn--9trs65b.com
+  - xn--9trs65b.com     # 咕果.com
+  - xn--flw351e
   - xn--flw351e.com
+  - xn--flw351e.com     # 谷歌.com
   - xn--ggle-55da.com
+  - xn--ggle-55da.com   # gооgle.com
   - xn--gogl-0nd52e.com
+  - xn--gogl-0nd52e.com # gοoglе.com
   - xn--gogl-1nd42e.com
+  - xn--gogl-1nd42e.com # goοglе.com
   - xn--ngstr-lra8j.com
   - xn--p8j9a0d9c9a.xn--q9jyb4c
+  - xn--p8j9a0d9c9a.xn--q9jyb4c # はじめよう.みんな
+  - xn--qcka1pmc
   - xplr.co
+  - youtu.be
+  - youtube
+  - youtube-nocookie.com
+  - youtube-ui.l.google.com
+  - youtube.ae
+  - youtube.al
+  - youtube.am
+  - youtube.at
+  - youtube.az
+  - youtube.ba
+  - youtube.be
+  - youtube.bg
+  - youtube.bh
+  - youtube.bo
+  - youtube.by
+  - youtube.ca
+  - youtube.cat
+  - youtube.ch
+  - youtube.cl
+  - youtube.co
+  - youtube.co.ae
+  - youtube.co.at
+  - youtube.co.cr
+  - youtube.co.hu
+  - youtube.co.id
+  - youtube.co.il
+  - youtube.co.in
+  - youtube.co.jp
+  - youtube.co.ke
+  - youtube.co.kr
+  - youtube.co.ma
+  - youtube.co.nz
+  - youtube.co.th
+  - youtube.co.tz
+  - youtube.co.ug
+  - youtube.co.uk
+  - youtube.co.ve
+  - youtube.co.za
+  - youtube.co.zw
+  - youtube.com
+  - youtube.com.ar
+  - youtube.com.au
+  - youtube.com.az
+  - youtube.com.bd
+  - youtube.com.bh
+  - youtube.com.bo
+  - youtube.com.br
+  - youtube.com.by
+  - youtube.com.co
+  - youtube.com.do
+  - youtube.com.ec
+  - youtube.com.ee
+  - youtube.com.eg
+  - youtube.com.es
+  - youtube.com.gh
+  - youtube.com.gr
+  - youtube.com.gt
+  - youtube.com.hk
+  - youtube.com.hn
+  - youtube.com.hr
+  - youtube.com.jm
+  - youtube.com.jo
+  - youtube.com.kw
+  - youtube.com.lb
+  - youtube.com.lv
+  - youtube.com.ly
+  - youtube.com.mk
+  - youtube.com.mt
+  - youtube.com.mx
+  - youtube.com.my
+  - youtube.com.ng
+  - youtube.com.ni
+  - youtube.com.om
+  - youtube.com.pa
+  - youtube.com.pe
+  - youtube.com.ph
+  - youtube.com.pk
+  - youtube.com.pt
+  - youtube.com.py
+  - youtube.com.qa
+  - youtube.com.ro
+  - youtube.com.sa
+  - youtube.com.sg
+  - youtube.com.sv
+  - youtube.com.tn
+  - youtube.com.tr
+  - youtube.com.tw
+  - youtube.com.ua
+  - youtube.com.uy
+  - youtube.com.ve
+  - youtube.cr
+  - youtube.cz
+  - youtube.de
+  - youtube.dk
+  - youtube.ee
+  - youtube.es
+  - youtube.fi
+  - youtube.fr
+  - youtube.ge
+  - youtube.googleapis.com
+  - youtube.gr
+  - youtube.gt
+  - youtube.hk
+  - youtube.hr
+  - youtube.hu
+  - youtube.ie
+  - youtube.in
+  - youtube.iq
+  - youtube.is
+  - youtube.it
+  - youtube.jo
+  - youtube.jp
+  - youtube.kr
+  - youtube.kz
+  - youtube.la
+  - youtube.lk
+  - youtube.lt
+  - youtube.lu
+  - youtube.lv
+  - youtube.ly
+  - youtube.ma
+  - youtube.md
+  - youtube.me
+  - youtube.mk
+  - youtube.mn
+  - youtube.mx
+  - youtube.my
+  - youtube.ng
+  - youtube.ni
+  - youtube.nl
+  - youtube.no
+  - youtube.pa
+  - youtube.pe
+  - youtube.ph
+  - youtube.pk
+  - youtube.pl
+  - youtube.pr
+  - youtube.pt
+  - youtube.qa
+  - youtube.ro
+  - youtube.rs
+  - youtube.ru
+  - youtube.sa
+  - youtube.se
+  - youtube.sg
+  - youtube.si
+  - youtube.sk
+  - youtube.sn
+  - youtube.soy
+  - youtube.sv
+  - youtube.tn
+  - youtube.tv
+  - youtube.ua
+  - youtube.ug
+  - youtube.uy
+  - youtube.vn
+  - youtubeeducation.com
+  - youtubeembeddedplayer.googleapis.com
+  - youtubefanfest.com
+  - youtubegaming.com
+  - youtubego.co.id
+  - youtubego.co.in
+  - youtubego.com
+  - youtubego.com.br
+  - youtubego.id
+  - youtubego.in
+  - youtubei.googleapis.com
+  - youtubekids.com
+  - youtubemobilesupport.com
+  - yt.be
+  - ytimg.com
   - zukunftswerkstatt.de
   - zynamics.com
+  - はじめよう.みんな
+  - 古博.com
+  - 咕果.com
+  - 谷歌.com
 domain_keyword_set:
   - appspot
   - blogspot
@@ -1147,9 +1383,10 @@ domain_keyword_set:
   - google
   - googlesource
   - recaptcha
-domain_regex_set:
-  - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$"
-  - "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
 ip_cidr_set:
+  - 172.110.32.0/21
   - 173.194.0.0/16
+  - 216.73.80.0/20
   - 74.125.0.0/16
+ip_cidr6_set:
+  - "2620:120:e000::/40"

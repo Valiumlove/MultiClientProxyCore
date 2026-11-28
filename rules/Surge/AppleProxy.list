@@ -1,18 +1,16 @@
 # NAME: AppleProxy
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 20:30:25
-# DOMAIN: 33
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:05
+# DOMAIN: 29
 # DOMAIN-SUFFIX: 25
 # USER-AGENT: 5
 # IP-CIDR: 1
-# PROCESS-NAME: 9
+# PROCESS-NAME: 8
 
-DOMAIN,api-glb-sea.smoot.apple.com
 DOMAIN,apple-relay.apple.com
 DOMAIN,apple-relay.fastly-edge.com
 DOMAIN,apple.comscoreresearch.com
-DOMAIN,books.itunes.apple.com
 DOMAIN,cdn.apple-cloudkit.com
 DOMAIN,cvws.icloud-content.com
 DOMAIN,developer.apple.com
@@ -21,10 +19,8 @@ DOMAIN,devstreaming-cdn.apple.com
 DOMAIN,docs-assets.developer.apple.com
 DOMAIN,gspe1-ssl.ls.apple.com
 DOMAIN,hls-svod.itunes.apple.com
-DOMAIN,hls.itunes.apple.com
 DOMAIN,itunes.apple.com
 DOMAIN,js-cdn.music.apple.com
-DOMAIN,lookup-api.apple.com
 DOMAIN,mask-api.fe.apple-dns.net
 DOMAIN,mask-api.icloud.com
 DOMAIN,mask-h2.icloud.com
@@ -73,7 +69,6 @@ USER-AGENT,com.apple.trustd*
 USER-AGENT,com.apple.tv*
 IP-CIDR,17.0.0.0/8,no-resolve
 PROCESS-NAME,CoreLocationAgent
-PROCESS-NAME,LookupViewService
 PROCESS-NAME,WeatherWidget
 PROCESS-NAME,apsd
 PROCESS-NAME,com.apple.Maps

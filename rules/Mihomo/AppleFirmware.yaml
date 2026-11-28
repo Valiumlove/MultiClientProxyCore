@@ -1,10 +1,9 @@
 # NAME: AppleFirmware
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-08-27 10:08:07
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:06
 # BEHAVIOR: classical
 # DOMAIN-SUFFIX: 177
-# PROCESS-NAME: 1
 
 payload:
 - 'DOMAIN-SUFFIX,12diasdepresentesdeitunes.com'
@@ -184,4 +183,3 @@ payload:
 - 'DOMAIN-SUFFIX,www-cdn.icloud.com.akadns.net'
 - 'DOMAIN-SUFFIX,wwwicloud.com'
 - 'DOMAIN-SUFFIX,wwwitunes.com'
-- 'PROCESS-NAME,com.apple.geod'

@@ -1,10 +1,10 @@
 # NAME: Sony
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-10-16 23:33:19
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 127
+# DOMAIN-SUFFIX: 129
 
 payload:
 - 'DOMAIN,sonyliveevents-nonssai.akamaized.net'
@@ -110,6 +110,7 @@ payload:
 - 'DOMAIN-SUFFIX,sonyclassics.com'
 - 'DOMAIN-SUFFIX,sonydesign.com'
 - 'DOMAIN-SUFFIX,sonydna.com'
+- 'DOMAIN-SUFFIX,sonydna.com # sony digital network applications inc'
 - 'DOMAIN-SUFFIX,sonyentertainmentnetwork.com'
 - 'DOMAIN-SUFFIX,sonyged.com.cn'
 - 'DOMAIN-SUFFIX,sonyglobalsolutions.jp'
@@ -129,6 +130,7 @@ payload:
 - 'DOMAIN-SUFFIX,sonyselect.cn'
 - 'DOMAIN-SUFFIX,sonyselect.com.cn'
 - 'DOMAIN-SUFFIX,sonystoragemedia.co.jp'
+- 'DOMAIN-SUFFIX,sonystoragemedia.co.jp # sony storage media solutions corporation'
 - 'DOMAIN-SUFFIX,sonystyle.com.cn'
 - 'DOMAIN-SUFFIX,sonytc.co.jp'
 - 'DOMAIN-SUFFIX,sovec.net'

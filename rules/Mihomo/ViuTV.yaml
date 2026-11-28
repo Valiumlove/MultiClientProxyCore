@@ -1,11 +1,10 @@
 # NAME: ViuTV
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-12 19:46:35
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:06
 # BEHAVIOR: classical
 # DOMAIN: 4
 # DOMAIN-SUFFIX: 8
-# PROCESS-NAME: 3
 
 payload:
 - 'DOMAIN,api.viu.now.com'
@@ -20,6 +19,3 @@ payload:
 - 'DOMAIN-SUFFIX,viu.com'
 - 'DOMAIN-SUFFIX,viu.now.com'
 - 'DOMAIN-SUFFIX,viu.tv'
-- 'PROCESS-NAME,com.viu.pad'
-- 'PROCESS-NAME,com.viu.phone'
-- 'PROCESS-NAME,com.vuclip.viu'

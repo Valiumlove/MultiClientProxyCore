@@ -1,11 +1,10 @@
 # NAME: CWSeed
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-08-27 10:15:59
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:06
 # BEHAVIOR: classical
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 3
-# PROCESS-NAME: 2
 
 payload:
 - 'DOMAIN,cwtv-amd-akamai.akamaized.net'
@@ -13,5 +12,3 @@ payload:
 - 'DOMAIN-SUFFIX,cwseed.com'
 - 'DOMAIN-SUFFIX,cwtv.com'
 - 'DOMAIN-SUFFIX,thecwvideo.com'
-- 'PROCESS-NAME,com.cw.fullepisodes.android'
-- 'PROCESS-NAME,com.cw.seed.android'

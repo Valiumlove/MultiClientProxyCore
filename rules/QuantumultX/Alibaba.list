@@ -1,9 +1,9 @@
 # NAME: Alibaba
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-26 12:05:02
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:07
 # HOST: 5
-# HOST-SUFFIX: 1471
+# HOST-SUFFIX: 1474
 # IP-CIDR: 139
 # IP6-CIDR: 9
 
@@ -73,6 +73,7 @@ HOST-SUFFIX,aliapp-inc.com,Alibaba
 HOST-SUFFIX,aliapp.com,Alibaba
 HOST-SUFFIX,aliapp.org,Alibaba
 HOST-SUFFIX,aliappcdn.com,Alibaba
+HOST-SUFFIX,alibaba,Alibaba
 HOST-SUFFIX,alibaba-inc.com,Alibaba
 HOST-SUFFIX,alibaba.cn,Alibaba
 HOST-SUFFIX,alibaba.com,Alibaba
@@ -1299,6 +1300,7 @@ HOST-SUFFIX,tangping.com,Alibaba
 HOST-SUFFIX,tangping.com.cn,Alibaba
 HOST-SUFFIX,tanx.com,Alibaba
 HOST-SUFFIX,tao123.com,Alibaba
+HOST-SUFFIX,taobao,Alibaba
 HOST-SUFFIX,taobao.cn,Alibaba
 HOST-SUFFIX,taobao.com,Alibaba
 HOST-SUFFIX,taobao.net,Alibaba
@@ -1337,6 +1339,7 @@ HOST-SUFFIX,tianchi.com,Alibaba
 HOST-SUFFIX,tianmao.cn,Alibaba
 HOST-SUFFIX,tianmao.com,Alibaba
 HOST-SUFFIX,titianshanfz.com,Alibaba
+HOST-SUFFIX,tmall,Alibaba
 HOST-SUFFIX,tmall.com,Alibaba
 HOST-SUFFIX,tmall.hk,Alibaba
 HOST-SUFFIX,tmall.ru,Alibaba
@@ -1420,10 +1423,6 @@ HOST-SUFFIX,xiaobai.com,Alibaba
 HOST-SUFFIX,xin.xin,Alibaba
 HOST-SUFFIX,xinlingshou.cn,Alibaba
 HOST-SUFFIX,xixikf.cn,Alibaba
-HOST-SUFFIX,xn--chq7c153a6s7b.cn,Alibaba
-HOST-SUFFIX,xn--chq7c153a6s7b.xn--fiqs8s,Alibaba
-HOST-SUFFIX,xn--chqp51j.cn,Alibaba
-HOST-SUFFIX,xn--chqp51j.xn--fiqs8s,Alibaba
 HOST-SUFFIX,xppgsx.com,Alibaba
 HOST-SUFFIX,xrqorv.com,Alibaba
 HOST-SUFFIX,xsyeli.com,Alibaba
@@ -1483,6 +1482,10 @@ HOST-SUFFIX,ztna-dingtalk.com,Alibaba
 HOST-SUFFIX,zuodao.com,Alibaba
 HOST-SUFFIX,zwmrxd.com,Alibaba
 HOST-SUFFIX,zwtianshangm.com,Alibaba
+HOST-SUFFIX,万网.cn,Alibaba
+HOST-SUFFIX,万网.中国,Alibaba
+HOST-SUFFIX,中国万网.cn,Alibaba
+HOST-SUFFIX,中国万网.中国,Alibaba
 IP-CIDR,103.206.40.0/22,Alibaba
 IP-CIDR,103.38.56.0/22,Alibaba
 IP-CIDR,103.52.196.0/22,Alibaba

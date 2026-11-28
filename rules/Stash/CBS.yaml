@@ -1,12 +1,11 @@
 # NAME: CBS
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-08-27 10:04:38
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 34
+# DOMAIN-SUFFIX: 35
 # USER-AGENT: 1
-# PROCESS-NAME: 2
 
 payload:
 - 'DOMAIN,cbsi.live.ott.irdeto.com'
@@ -14,6 +13,7 @@ payload:
 - 'DOMAIN,cbsservice.aws.syncbak.com'
 - 'DOMAIN,link.theplatform.com'
 - 'DOMAIN-SUFFIX,amlg.io'
+- 'DOMAIN-SUFFIX,cbs'
 - 'DOMAIN-SUFFIX,cbs.com'
 - 'DOMAIN-SUFFIX,cbsaavideo.com'
 - 'DOMAIN-SUFFIX,cbscorporation.com'
@@ -48,5 +48,3 @@ payload:
 - 'DOMAIN-SUFFIX,viacomcbs.com'
 - 'DOMAIN-SUFFIX,viacomcbspressexpress.com'
 - 'USER-AGENT,PPlus*'
-- 'PROCESS-NAME,com.cbs.app'
-- 'PROCESS-NAME,com.showtime.standalone'

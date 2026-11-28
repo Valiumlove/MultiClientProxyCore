@@ -1,17 +1,16 @@
 # NAME: Direct
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 20:19:19
-# DOMAIN: 30
-# DOMAIN-SUFFIX: 218
-# DOMAIN-KEYWORD: 10
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:08
+# DOMAIN: 35
+# DOMAIN-SUFFIX: 224
+# DOMAIN-KEYWORD: 9
 # USER-AGENT: 1
-# URL-REGEX: 4
+# URL-REGEX: 2
 # PROCESS-NAME: 36
 # DESC: 包含URL-REGEX规则，建议搭配MITM模块使用
 
-DOMAIN,ad.10010.com
-DOMAIN,analytics.95516.com
+DOMAIN,127.skk.moe
 DOMAIN,app.adjust.com
 DOMAIN,aterm.me
 DOMAIN,bdtj.tagtic.cn
@@ -20,14 +19,19 @@ DOMAIN,console.gl-inet.com
 DOMAIN,dl.google.com
 DOMAIN,errlog.umeng.com
 DOMAIN,fairplay.l.qq.com
+DOMAIN,homerouter.cpe
 DOMAIN,hotspot.cslwifi.com
 DOMAIN,injections.adguard.org
 DOMAIN,instant.arubanetworks.com
 DOMAIN,livew.l.qq.com
 DOMAIN,local.adguard.org
+DOMAIN,mirrorlist.cdn.skk.moe
+DOMAIN,mobile.hotspot
 DOMAIN,msg.umeng.com
 DOMAIN,msg.umengcloud.com
+DOMAIN,ntt.setup
 DOMAIN,origin-a.akamaihd.net
+DOMAIN,pi.hole
 DOMAIN,public.localsend.org
 DOMAIN,repeater.asus.com
 DOMAIN,res-1.cdn.office.net
@@ -39,6 +43,7 @@ DOMAIN,router.asus.com
 DOMAIN,setmeup.arubanetworks.com
 DOMAIN,statics.teams.cdn.office.net
 DOMAIN,tracking.miui.com
+DOMAIN,unifi
 DOMAIN,vd.l.qq.com
 DOMAIN-SUFFIX,10.in-addr.arpa
 DOMAIN-SUFFIX,16.172.in-addr.arpa
@@ -81,6 +86,7 @@ DOMAIN-SUFFIX,beyond-hd.me
 DOMAIN-SUFFIX,bibliotik.me
 DOMAIN-SUFFIX,blackwell-synergy.com
 DOMAIN-SUFFIX,blutopia.xyz
+DOMAIN-SUFFIX,bogon
 DOMAIN-SUFFIX,bootcss.com
 DOMAIN-SUFFIX,broadcasthe.net
 DOMAIN-SUFFIX,bt.byr.cn
@@ -123,12 +129,10 @@ DOMAIN-SUFFIX,empornium.me
 DOMAIN-SUFFIX,et8.org
 DOMAIN-SUFFIX,exoticaz.to
 DOMAIN-SUFFIX,f.c2r.ts.cdn.office.net
-DOMAIN-SUFFIX,f.video.weibocdn.com
 DOMAIN-SUFFIX,familyds.com
 DOMAIN-SUFFIX,familyds.net
 DOMAIN-SUFFIX,familyds.org
 DOMAIN-SUFFIX,filelist.io
-DOMAIN-SUFFIX,fus.cdn.krcom.cn
 DOMAIN-SUFFIX,gazellegames.net
 DOMAIN-SUFFIX,gfxpeers.net
 DOMAIN-SUFFIX,googletraveladservices.com
@@ -151,12 +155,14 @@ DOMAIN-SUFFIX,hdtime.org
 DOMAIN-SUFFIX,hdupt.com
 DOMAIN-SUFFIX,hdzone.me
 DOMAIN-SUFFIX,hitpt.com
+DOMAIN-SUFFIX,home
 DOMAIN-SUFFIX,home.arpa
 DOMAIN-SUFFIX,huaweimobilewifi.com
 DOMAIN-SUFFIX,hudbt.hust.edu.cn
 DOMAIN-SUFFIX,i234.me
 DOMAIN-SUFFIX,icetorrent.org
 DOMAIN-SUFFIX,ieee.org
+DOMAIN-SUFFIX,internal
 DOMAIN-SUFFIX,itacademy.download.prss.microsoft.com
 DOMAIN-SUFFIX,itacademyuat.download.prss.microsoft.com
 DOMAIN-SUFFIX,j99.info
@@ -168,12 +174,16 @@ DOMAIN-SUFFIX,karagarga.in
 DOMAIN-SUFFIX,keepfrds.com
 DOMAIN-SUFFIX,koodomobile.ca
 DOMAIN-SUFFIX,koodomobile.com
+DOMAIN-SUFFIX,lan
 DOMAIN-SUFFIX,lcdn-locator.apple.com
 DOMAIN-SUFFIX,leaguehd.com
 DOMAIN-SUFFIX,lex.download.prss.microsoft.com
 DOMAIN-SUFFIX,lexuat.download.prss.microsoft.com
+DOMAIN-SUFFIX,local
+DOMAIN-SUFFIX,localdomain
 DOMAIN-SUFFIX,lztr.me
 DOMAIN-SUFFIX,m-team.cc
+DOMAIN-SUFFIX,m2m
 DOMAIN-SUFFIX,madsrevolution.net
 DOMAIN-SUFFIX,mbs.download.prss.microsoft.com
 DOMAIN-SUFFIX,moecat.best
@@ -215,6 +225,7 @@ DOMAIN-SUFFIX,pthome.net
 DOMAIN-SUFFIX,ptsbao.club
 DOMAIN-SUFFIX,redacted.ch
 DOMAIN-SUFFIX,researchgate.net
+DOMAIN-SUFFIX,router
 DOMAIN-SUFFIX,routerlogin.com
 DOMAIN-SUFFIX,routerlogin.net
 DOMAIN-SUFFIX,rsm.download.prss.microsoft.com
@@ -266,21 +277,18 @@ DOMAIN-KEYWORD,pkulaw
 DOMAIN-KEYWORD,readcube
 DOMAIN-KEYWORD,sciencedirect
 DOMAIN-KEYWORD,wanfangdata
-DOMAIN-KEYWORD,wb_ad
 DOMAIN-KEYWORD,westlawchina
 USER-AGENT,%E8%BF%85%E9%9B%B7
 URL-REGEX,^http://www\.microsoft\.com/pki/
 URL-REGEX,^http://www\.microsoft\.com/pkiops/
-URL-REGEX,^https?:\/\/app\.bilibili\.com\/x\/v2\/splash\/brand\/set
-URL-REGEX,^https?:\/\/www\.didapinche\.com\/app\/adstat.*&ad_type=(ride_paid|benefits)
 PROCESS-NAME,BaiduNetdisk_mac
 PROCESS-NAME,BitComet
 PROCESS-NAME,ClashX
 PROCESS-NAME,DownloadService
 PROCESS-NAME,Folx
 PROCESS-NAME,LocalSend
-PROCESS-NAME,LogiOptions
-PROCESS-NAME,LogiOptionsDaemon
+PROCESS-NAME,Logi Options
+PROCESS-NAME,Logi Options Daemon
 PROCESS-NAME,NetTransport
 PROCESS-NAME,SunloginClient_Desktop
 PROCESS-NAME,SunloginClient_Helper
@@ -289,7 +297,7 @@ PROCESS-NAME,ThunderVIP
 PROCESS-NAME,Transmission
 PROCESS-NAME,UUBooster
 PROCESS-NAME,WebTorrent
-PROCESS-NAME,WebTorrentHelper
+PROCESS-NAME,WebTorrent Helper
 PROCESS-NAME,amuled
 PROCESS-NAME,aria2c
 PROCESS-NAME,clash

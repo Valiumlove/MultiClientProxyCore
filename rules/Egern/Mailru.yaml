@@ -1,7 +1,7 @@
 # NAME: Mailru
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-08-27 10:01:06
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:12
 domain_set:
   - 1l-hit.mail.ru
   - 1l-hit.vkplay.ru
@@ -173,7 +173,7 @@ domain_suffix_set:
   - myadx.net
   - mycdn.me
   - mytopf.com
-  - mytrk.link
+  - mytrk.link # block might break something, needs further investigation
   - o-uchi.ru
   - odkl.ru
   - odnoklasniki.by
@@ -205,7 +205,7 @@ domain_suffix_set:
   - sayeasy.eu
   - sferum-dev.ru
   - sferum.ru
-  - skbx.pro
+  - skbx.pro # probably a cdn
   - skillbox.pro
   - skillbox.ru
   - skillfactory.ru
@@ -289,17 +289,17 @@ domain_suffix_set:
   - vkworkspace.kz
   - vmailru.net
   - xmail.ru
-  - xn-----6kc7adj0c9esa.com
-  - xn----7sbaba0dc6cdn7cxcj.com
-  - xn----7sbabae2a0bnvtsfr4loc.com
-  - xn----7sbbab6bregnh7b8if5b.com
-  - xn----7sbbamm1bv2bh7i.com
-  - xn----8sbaroledu6bi7j.com
-  - xn----8sbeoy5bze.com
+  - xn-----6kc7adj0c9esa.com        # ай-си-кью.com
+  - xn----7sbaba0dc6cdn7cxcj.com    # аська-скачать.com
+  - xn----7sbabae2a0bnvtsfr4loc.com # аська-бесплатная.com
+  - xn----7sbbab6bregnh7b8if5b.com  # мобильная-аська.com
+  - xn----7sbbamm1bv2bh7i.com       # агент-аська.com
+  - xn----8sbaroledu6bi7j.com       # клиент-аська.com
+  - xn----8sbeoy5bze.com            # в-аське.com
   - xn----otbzjdu.xn--p1ai
-  - xn--80aqcf7a6do.com
-  - xn--80asgb.xn--p1ai
-  - xn--e1aigb.xn--p1ai
+  - xn--80aqcf7a6do.com             # айсикью.com
+  - xn--80asgb.xn--p1ai # майл.рф
+  - xn--e1aigb.xn--p1ai # мейл.рф
   - yaklass.ru
   - yclients.com
   - youla.io

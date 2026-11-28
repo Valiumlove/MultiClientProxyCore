@@ -41,6 +41,12 @@
         "dualstack.ichnaea-web-",
         "netflixdnstest"
       ],
+      "domain_regex": [
+        "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
+        "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
+        "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
+        "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$"
+      ],
       "ip_cidr": [
         "103.87.204.0/22",
         "103.87.205.0/24",
@@ -1627,9 +1633,7 @@
         "99.80.34.48/28",
         "99.80.34.64/26",
         "99.80.88.0/25"
-      ]
-    },
-    {
+      ],
       "process_name": [
         "com.netflix.mediaclient"
       ]

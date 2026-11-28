@@ -1,13 +1,15 @@
 # NAME: iQIYI
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-08-27 10:13:00
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:05
 # DOMAIN: 4
 # DOMAIN-SUFFIX: 47
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 6
+# URL-REGEX: 1
 # IP-CIDR: 23
 # PROCESS-NAME: 1
+# DESC: 包含URL-REGEX规则，建议搭配MITM模块使用
 
 DOMAIN,intel-cache.m.iqiyi.com
 DOMAIN,intel-cache.video.iqiyi.com
@@ -67,6 +69,7 @@ USER-AGENT,QYPlayer*
 USER-AGENT,iQIYI*
 USER-AGENT,iQiYi*
 USER-AGENT,iQiyi*
+URL-REGEX,^https?:\/\/int[\w-\.]+iqiyi\.com
 IP-CIDR,101.224.0.0/13,no-resolve
 IP-CIDR,101.227.0.0/16,no-resolve
 IP-CIDR,103.44.56.0/22,no-resolve

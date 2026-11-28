@@ -1,9 +1,9 @@
 # NAME: Intel
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 19:39:34
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 296
+# DOMAIN-SUFFIX: 299
 
 payload:
 - 'DOMAIN-SUFFIX,01.org'
@@ -48,6 +48,7 @@ payload:
 - 'DOMAIN-SUFFIX,insidefilms.com'
 - 'DOMAIN-SUFFIX,insight.tech'
 - 'DOMAIN-SUFFIX,intc.com'
+- 'DOMAIN-SUFFIX,intel'
 - 'DOMAIN-SUFFIX,intel-research.net'
 - 'DOMAIN-SUFFIX,intel-university-collaboration.net'
 - 'DOMAIN-SUFFIX,intel.ac'
@@ -301,4 +302,6 @@ payload:
 - 'DOMAIN-SUFFIX,vpro.net'
 - 'DOMAIN-SUFFIX,xeon.com'
 - 'DOMAIN-SUFFIX,xn--ztsq84g.cn'
+- 'DOMAIN-SUFFIX,xn--ztsq84g.cn # 奔腾.cn'
 - 'DOMAIN-SUFFIX,xscale.com'
+- 'DOMAIN-SUFFIX,奔腾.cn'

@@ -253,9 +253,10 @@
         "watchdisneyfe.com",
         "watchespn.com",
         "wwwhuluplus.com"
-      ]
-    },
-    {
+      ],
+      "domain_regex": [
+        "^hses[1-7]?\\.akamaized\\.net$"
+      ],
       "process_name": [
         "com.disney.datg.videoplatforms.android.abc",
         "com.disney.disneyplus"

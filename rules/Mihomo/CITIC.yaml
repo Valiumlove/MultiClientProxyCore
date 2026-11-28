@@ -1,13 +1,14 @@
 # NAME: CITIC
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 18:13:47
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:06
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 29
+# DOMAIN-SUFFIX: 30
 
 payload:
 - 'DOMAIN-SUFFIX,cfc108.com'
 - 'DOMAIN-SUFFIX,chinaamc.com'
+- 'DOMAIN-SUFFIX,citic'
 - 'DOMAIN-SUFFIX,citic-prudential.com.cn'
 - 'DOMAIN-SUFFIX,citic.com'
 - 'DOMAIN-SUFFIX,citicbank.cn'
@@ -33,5 +34,5 @@ payload:
 - 'DOMAIN-SUFFIX,ecitic.net'
 - 'DOMAIN-SUFFIX,group.citic'
 - 'DOMAIN-SUFFIX,nic.citic'
-- 'DOMAIN-SUFFIX,xn--3bst00m.xn--fiq64b'
 - 'DOMAIN-SUFFIX,xn--fiq64b'
+- 'DOMAIN-SUFFIX,集团.中信'

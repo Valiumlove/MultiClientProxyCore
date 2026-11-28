@@ -1,14 +1,15 @@
 # NAME: ICBC
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 19:30:12
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 57
+# DOMAIN-SUFFIX: 58
 
 payload:
 - 'DOMAIN-SUFFIX,95588.com'
 - 'DOMAIN-SUFFIX,95588.com.cn'
 - 'DOMAIN-SUFFIX,dccnet.com.cn'
+- 'DOMAIN-SUFFIX,icbc'
 - 'DOMAIN-SUFFIX,icbc-at.com'
 - 'DOMAIN-SUFFIX,icbc-cz.com'
 - 'DOMAIN-SUFFIX,icbc-ltd.com'

@@ -1,7 +1,7 @@
 # NAME: Mailru
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-08-27 10:01:07
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:08
 # DOMAIN: 48
 # DOMAIN-SUFFIX: 252
 
@@ -174,7 +174,7 @@ DOMAIN-SUFFIX,my.games
 DOMAIN-SUFFIX,myadx.net
 DOMAIN-SUFFIX,mycdn.me
 DOMAIN-SUFFIX,mytopf.com
-DOMAIN-SUFFIX,mytrk.link
+DOMAIN-SUFFIX,mytrk.link # block might break something, needs further investigation
 DOMAIN-SUFFIX,o-uchi.ru
 DOMAIN-SUFFIX,odkl.ru
 DOMAIN-SUFFIX,odnoklasniki.by
@@ -206,7 +206,7 @@ DOMAIN-SUFFIX,rustore.tv
 DOMAIN-SUFFIX,sayeasy.eu
 DOMAIN-SUFFIX,sferum-dev.ru
 DOMAIN-SUFFIX,sferum.ru
-DOMAIN-SUFFIX,skbx.pro
+DOMAIN-SUFFIX,skbx.pro # probably a cdn
 DOMAIN-SUFFIX,skillbox.pro
 DOMAIN-SUFFIX,skillbox.ru
 DOMAIN-SUFFIX,skillfactory.ru
@@ -290,17 +290,17 @@ DOMAIN-SUFFIX,vkvideo.ru
 DOMAIN-SUFFIX,vkworkspace.kz
 DOMAIN-SUFFIX,vmailru.net
 DOMAIN-SUFFIX,xmail.ru
-DOMAIN-SUFFIX,xn-----6kc7adj0c9esa.com
-DOMAIN-SUFFIX,xn----7sbaba0dc6cdn7cxcj.com
-DOMAIN-SUFFIX,xn----7sbabae2a0bnvtsfr4loc.com
-DOMAIN-SUFFIX,xn----7sbbab6bregnh7b8if5b.com
-DOMAIN-SUFFIX,xn----7sbbamm1bv2bh7i.com
-DOMAIN-SUFFIX,xn----8sbaroledu6bi7j.com
-DOMAIN-SUFFIX,xn----8sbeoy5bze.com
+DOMAIN-SUFFIX,xn-----6kc7adj0c9esa.com        # ай-си-кью.com
+DOMAIN-SUFFIX,xn----7sbaba0dc6cdn7cxcj.com    # аська-скачать.com
+DOMAIN-SUFFIX,xn----7sbabae2a0bnvtsfr4loc.com # аська-бесплатная.com
+DOMAIN-SUFFIX,xn----7sbbab6bregnh7b8if5b.com  # мобильная-аська.com
+DOMAIN-SUFFIX,xn----7sbbamm1bv2bh7i.com       # агент-аська.com
+DOMAIN-SUFFIX,xn----8sbaroledu6bi7j.com       # клиент-аська.com
+DOMAIN-SUFFIX,xn----8sbeoy5bze.com            # в-аське.com
 DOMAIN-SUFFIX,xn----otbzjdu.xn--p1ai
-DOMAIN-SUFFIX,xn--80aqcf7a6do.com
-DOMAIN-SUFFIX,xn--80asgb.xn--p1ai
-DOMAIN-SUFFIX,xn--e1aigb.xn--p1ai
+DOMAIN-SUFFIX,xn--80aqcf7a6do.com             # айсикью.com
+DOMAIN-SUFFIX,xn--80asgb.xn--p1ai # майл.рф
+DOMAIN-SUFFIX,xn--e1aigb.xn--p1ai # мейл.рф
 DOMAIN-SUFFIX,yaklass.ru
 DOMAIN-SUFFIX,yclients.com
 DOMAIN-SUFFIX,youla.io

@@ -1,7 +1,7 @@
 # NAME: Alibaba
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-26 12:05:14
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:12
 no_resolve: true
 domain_set:
   - account-cn.alibabacloud.com
@@ -71,6 +71,7 @@ domain_suffix_set:
   - aliapp.com
   - aliapp.org
   - aliappcdn.com
+  - alibaba
   - alibaba-inc.com
   - alibaba.cn
   - alibaba.com
@@ -1297,6 +1298,7 @@ domain_suffix_set:
   - tangping.com.cn
   - tanx.com
   - tao123.com
+  - taobao
   - taobao.cn
   - taobao.com
   - taobao.net
@@ -1335,6 +1337,7 @@ domain_suffix_set:
   - tianmao.cn
   - tianmao.com
   - titianshanfz.com
+  - tmall
   - tmall.com
   - tmall.hk
   - tmall.ru
@@ -1418,10 +1421,6 @@ domain_suffix_set:
   - xin.xin
   - xinlingshou.cn
   - xixikf.cn
-  - xn--chq7c153a6s7b.cn
-  - xn--chq7c153a6s7b.xn--fiqs8s
-  - xn--chqp51j.cn
-  - xn--chqp51j.xn--fiqs8s
   - xppgsx.com
   - xrqorv.com
   - xsyeli.com
@@ -1481,6 +1480,10 @@ domain_suffix_set:
   - zuodao.com
   - zwmrxd.com
   - zwtianshangm.com
+  - 万网.cn
+  - 万网.中国
+  - 中国万网.cn
+  - 中国万网.中国
 ip_cidr_set:
   - 103.206.40.0/22
   - 103.38.56.0/22

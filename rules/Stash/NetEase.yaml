@@ -1,10 +1,10 @@
 # NAME: NetEase
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-07 03:16:53
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 147
+# DOMAIN-SUFFIX: 159
 # IP-CIDR: 30
 
 payload:
@@ -156,6 +156,18 @@ payload:
 - 'DOMAIN-SUFFIX,yunxinvideo.com'
 - 'DOMAIN-SUFFIX,yysls.cn'
 - 'DOMAIN-SUFFIX,zhuanzfx.com'
+- 'DOMAIN-SUFFIX,大话西游.cn'
+- 'DOMAIN-SUFFIX,大话西游.com'
+- 'DOMAIN-SUFFIX,大话西游.net'
+- 'DOMAIN-SUFFIX,大话西游.中国'
+- 'DOMAIN-SUFFIX,梦幻西游.cn'
+- 'DOMAIN-SUFFIX,梦幻西游.com'
+- 'DOMAIN-SUFFIX,梦幻西游.net'
+- 'DOMAIN-SUFFIX,梦幻西游.中国'
+- 'DOMAIN-SUFFIX,飞飞.cn'
+- 'DOMAIN-SUFFIX,飞飞.com'
+- 'DOMAIN-SUFFIX,飞飞.net'
+- 'DOMAIN-SUFFIX,飞飞.中国'
 - 'IP-CIDR,101.71.154.241/32,no-resolve'
 - 'IP-CIDR,103.126.92.132/32,no-resolve'
 - 'IP-CIDR,103.126.92.133/32,no-resolve'

@@ -1,9 +1,9 @@
 # NAME: PayPal
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-08-27 10:09:01
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:07
 # HOST: 1
-# HOST-SUFFIX: 245
+# HOST-SUFFIX: 246
 # HOST-KEYWORD: 1
 # USER-AGENT: 1
 
@@ -253,5 +253,6 @@ HOST-SUFFIX,xoom.io,PayPal
 HOST-SUFFIX,xoom.net.cn,PayPal
 HOST-SUFFIX,xoom.us,PayPal
 HOST-SUFFIX,xoomcom.com,PayPal
+HOST-SUFFIX,易付通.cn,PayPal
 HOST-KEYWORD,paypal,PayPal
 USER-AGENT,PayPal*,PayPal

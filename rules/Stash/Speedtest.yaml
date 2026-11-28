@@ -1,12 +1,11 @@
 # NAME: Speedtest
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-26 13:56:08
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
-# DOMAIN: 3394
+# DOMAIN: 3404
 # DOMAIN-SUFFIX: 130
 # DOMAIN-KEYWORD: 1
-# DOMAIN-REGEX: 1
 # USER-AGENT: 1
 
 payload:
@@ -17,6 +16,7 @@ payload:
 - 'DOMAIN,40gspeedtest.mnsi.net'
 - 'DOMAIN,77.testdebit.info'
 - 'DOMAIN,7facile.brsserver.com.br'
+- 'DOMAIN,7h1s_rul35et_i5_mad3_by_5ukk4w-ruleset.skk.moe'
 - 'DOMAIN,7starinternet.com'
 - 'DOMAIN,a-speedtest.brasildigital.net.br'
 - 'DOMAIN,ab-jlh-ookla01.air-band.net'
@@ -35,6 +35,7 @@ payload:
 - 'DOMAIN,alzenspeedtest.duckdns.org'
 - 'DOMAIN,ams-eq6-tptest1.31173.se'
 - 'DOMAIN,ams-speedtest.isp.htb.systems'
+- 'DOMAIN,ams.speedtest.rustbanned.net'
 - 'DOMAIN,amsspeed.sharktech.net'
 - 'DOMAIN,amsterdam.getstreamhosting.com'
 - 'DOMAIN,ant1speedtest.turktelekom.com.tr'
@@ -451,6 +452,7 @@ payload:
 - 'DOMAIN,ookla-lax.extentit.com'
 - 'DOMAIN,ookla-london.briantbroadband.com'
 - 'DOMAIN,ookla-london01.tropicalgames.net'
+- 'DOMAIN,ookla-london3.tropicalhosting.net'
 - 'DOMAIN,ookla-lyo.services.proxad.net'
 - 'DOMAIN,ookla-mgw.wvnet.edu'
 - 'DOMAIN,ookla-mi.tech.tiscali.it'
@@ -552,6 +554,7 @@ payload:
 - 'DOMAIN,ookla.soc.atharva.co.id'
 - 'DOMAIN,ookla.speedking.in'
 - 'DOMAIN,ookla.speedtest.cnix.cn'
+- 'DOMAIN,ookla.speedtest.freethought-internet.co.uk'
 - 'DOMAIN,ookla.surnet.com.tr'
 - 'DOMAIN,ookla.svw.as6453.net'
 - 'DOMAIN,ookla.sy1.neptune.net.au'
@@ -1288,6 +1291,7 @@ payload:
 - 'DOMAIN,speedtest-sjc.sectrify.com'
 - 'DOMAIN,speedtest-sjdm.newworld.ph'
 - 'DOMAIN,speedtest-sossano.wifiweb.it'
+- 'DOMAIN,speedtest-spo.fibranort.com.br'
 - 'DOMAIN,speedtest-srv-a.homeworks.org'
 - 'DOMAIN,speedtest-srv01.tut.net'
 - 'DOMAIN,speedtest-stf.megafon.ru'
@@ -1340,6 +1344,7 @@ payload:
 - 'DOMAIN,speedtest-zl-1.zoominternet.net'
 - 'DOMAIN,speedtest.0dayhost.com'
 - 'DOMAIN,speedtest.100g.macarne.com'
+- 'DOMAIN,speedtest.10gtelecomindia.com'
 - 'DOMAIN,speedtest.139play.com'
 - 'DOMAIN,speedtest.15.com.tw'
 - 'DOMAIN,speedtest.23m.com'
@@ -2902,11 +2907,13 @@ payload:
 - 'DOMAIN,sptest2.mgts-spdop.ru'
 - 'DOMAIN,spthc1.taiwanmobile.com'
 - 'DOMAIN,spthl1.taiwanmobile.com'
+- 'DOMAIN,sptkh1_tc.taiwanmobile.com'
 - 'DOMAIN,sptkh2.taiwanmobile.com'
 - 'DOMAIN,sptst1.ntua.net'
 - 'DOMAIN,spttc2.taiwanmobile.com'
 - 'DOMAIN,spttn2.taiwanmobile.com'
 - 'DOMAIN,spttp1.taiwanmobile.com'
+- 'DOMAIN,spttp1_tc.taiwanmobile.com'
 - 'DOMAIN,sptty1.taiwanmobile.com'
 - 'DOMAIN,spx.grafnet.com.br'
 - 'DOMAIN,spx.max3telecom.com.br'
@@ -3276,6 +3283,8 @@ payload:
 - 'DOMAIN,testvelocidadten.orange.es'
 - 'DOMAIN,testvelocidadval.orange.es'
 - 'DOMAIN,testvelocidadvld.orange.es'
+- 'DOMAIN,th1s_rule5et_1s_m4d3_by_5ukk4w_ruleset.skk.moe'
+- 'DOMAIN,this_ruleset_is_made_by_sukkaw.ruleset.skk.moe'
 - 'DOMAIN,tmas-ga-st.highlinefast.com'
 - 'DOMAIN,tn-speedtest.homeplus.net.tw'
 - 'DOMAIN,tn1.chtm.hinet.net'
@@ -3416,7 +3425,7 @@ payload:
 - 'DOMAIN-SUFFIX,measurementlab.net'
 - 'DOMAIN-SUFFIX,netspeedtestmaster.com'
 - 'DOMAIN-SUFFIX,nperf.net'
-- 'DOMAIN-SUFFIX,ookla-speedtest-central.hgconair.hgc.com.hk'
+- 'DOMAIN-SUFFIX,ookla-speedtest-central.hgconair.hgc.com.hk # hgc global communications 香港環電'
 - 'DOMAIN-SUFFIX,ookla-speedtest.fsr.com'
 - 'DOMAIN-SUFFIX,ookla-speedtests.e2ro.com'
 - 'DOMAIN-SUFFIX,ookla.bytel.fr'
@@ -3535,5 +3544,4 @@ payload:
 - 'DOMAIN-SUFFIX,wifiman.me'
 - 'DOMAIN-SUFFIX,wifiman.ubncloud.com'
 - 'DOMAIN-KEYWORD,speedtest'
-- 'DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2'
 - 'USER-AGENT,SpeedTest*'

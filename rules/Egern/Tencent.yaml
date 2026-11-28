@@ -1,7 +1,7 @@
 # NAME: Tencent
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-07 03:19:44
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:12
 no_resolve: true
 domain_set:
   - wetv.qq.com
@@ -92,7 +92,6 @@ domain_suffix_set:
   - adsview2.qq.com
   - adv.app.qq.com
   - adver.qq.com
-  - aegis.qq.com
   - agcloudcs.com
   - agpolis.com
   - aigclsp.com
@@ -108,34 +107,6 @@ domain_suffix_set:
   - anticheatexpert.com
   - anxin.link
   - aoxingrelang.com
-  - ap-bangkok.myqcloud.com
-  - ap-bangkok.tencentcos.cn
-  - ap-bangkok.tencentcos.com
-  - ap-bangkok.tencentcos.com.cn
-  - ap-hongkong.myqcloud.com
-  - ap-hongkong.tencentcos.cn
-  - ap-hongkong.tencentcos.com
-  - ap-hongkong.tencentcos.com.cn
-  - ap-jakarta.myqcloud.com
-  - ap-jakarta.tencentcos.cn
-  - ap-jakarta.tencentcos.com
-  - ap-jakarta.tencentcos.com.cn
-  - ap-mumbai.myqcloud.com
-  - ap-mumbai.tencentcos.cn
-  - ap-mumbai.tencentcos.com
-  - ap-mumbai.tencentcos.com.cn
-  - ap-seoul.myqcloud.com
-  - ap-seoul.tencentcos.cn
-  - ap-seoul.tencentcos.com
-  - ap-seoul.tencentcos.com.cn
-  - ap-singapore.myqcloud.com
-  - ap-singapore.tencentcos.cn
-  - ap-singapore.tencentcos.com
-  - ap-singapore.tencentcos.com.cn
-  - ap-tokyo.myqcloud.com
-  - ap-tokyo.tencentcos.cn
-  - ap-tokyo.tencentcos.com
-  - ap-tokyo.tencentcos.com.cn
   - apaas-zone-test.com
   - apcdns.com
   - apcdns.net
@@ -175,7 +146,6 @@ domain_suffix_set:
   - bj-tencentclb.com
   - bj-tencentclb.net
   - bj-tencentclb.work
-  - bj.file.myqcloud.com
   - bjjr-tencentclb.cloud
   - bjjr-tencentclb.com
   - bjjr-tencentclb.net
@@ -204,14 +174,12 @@ domain_suffix_set:
   - ca-tencentclb.com
   - ca-tencentclb.net
   - ca-tencentclb.work
-  - ca.file.myqcloud.com
   - calatopia.com
   - carbonxprogram.com
   - cd-tencentclb.cloud
   - cd-tencentclb.com
   - cd-tencentclb.net
   - cd-tencentclb.work
-  - cd.file.myqcloud.com
   - cdn-go.cn
   - cdn2-go.cn
   - cdndoctor.com
@@ -307,17 +275,8 @@ domain_suffix_set:
   - computeinit.com
   - comsenz.com
   - coolsite.vip
-  - cosbj.myqcloud.com
-  - cosca.myqcloud.com
-  - coscd.myqcloud.com
   - cosdnsresolve-wxzf.com
   - cosdnsresolve.com
-  - cosger.myqcloud.com
-  - cosgz.myqcloud.com
-  - coshk.myqcloud.com
-  - cossgp.myqcloud.com
-  - cossh.myqcloud.com
-  - costj.myqcloud.com
   - cq-tencentclb.cloud
   - cq-tencentclb.com
   - cq-tencentclb.net
@@ -441,7 +400,6 @@ domain_suffix_set:
   - dnsxv5.com
   - dnsxv5.net
   - doh.pub
-  - dot.pub
   - dothework.cn
   - douyu.com
   - douyu.tv
@@ -538,14 +496,6 @@ domain_suffix_set:
   - ettdns.net
   - ettdnsv.com
   - ettdnsv.net
-  - eu-frankfurt.myqcloud.com
-  - eu-frankfurt.tencentcos.cn
-  - eu-frankfurt.tencentcos.com
-  - eu-frankfurt.tencentcos.com.cn
-  - eu-moscow.myqcloud.com
-  - eu-moscow.tencentcos.cn
-  - eu-moscow.tencentcos.com
-  - eu-moscow.tencentcos.com.cn
   - events.pub
   - exmailgz.com
   - extqq.com
@@ -693,7 +643,6 @@ domain_suffix_set:
   - gdtadx.com
   - gdtimg.com
   - geekpwn.com
-  - ger.file.myqcloud.com
   - ggoplay.com
   - ggowan.com
   - gitdrone.cn
@@ -729,7 +678,6 @@ domain_suffix_set:
   - gz-tencentclb.com
   - gz-tencentclb.net
   - gz-tencentclb.work
-  - gz.file.myqcloud.com
   - gzlwycft-tencentclb.cloud
   - gzlwycft-tencentclb.com
   - gzlwycft-tencentclb.net
@@ -767,7 +715,6 @@ domain_suffix_set:
   - hk-tencentclb.com
   - hk-tencentclb.net
   - hk-tencentclb.work
-  - hk.file.myqcloud.com
   - hkgcloudcs.com
   - hongxiu.com
   - hostacc.net
@@ -832,7 +779,6 @@ domain_suffix_set:
   - inte.sogoucdn.com
   - intencent.com
   - intlgame.cn
-  - intltencentcos.com
   - ioasaas.com
   - iot-tencent.com
   - iqmie.com
@@ -1008,18 +954,6 @@ domain_suffix_set:
   - myrtx.com
   - mytencentes.com
   - mytt.com
-  - na-ashburn.myqcloud.com
-  - na-ashburn.tencentcos.cn
-  - na-ashburn.tencentcos.com
-  - na-ashburn.tencentcos.com.cn
-  - na-siliconvalley.myqcloud.com
-  - na-siliconvalley.tencentcos.cn
-  - na-siliconvalley.tencentcos.com
-  - na-siliconvalley.tencentcos.com.cn
-  - na-toronto.myqcloud.com
-  - na-toronto.tencentcos.cn
-  - na-toronto.tencentcos.com
-  - na-toronto.tencentcos.com.cn
   - nagcloudcs.com
   - nazarstudios.com
   - nba.com
@@ -1063,9 +997,6 @@ domain_suffix_set:
   - openhippy.com
   - openmidas.com
   - oracle-on-qcloud.cn
-  - oracle-tencent.cn
-  - oracle-tencent.com
-  - oracle-tencent.com.cn
   - oracle-tencent.net
   - oracle-tencent.net.cn
   - oracle-tencent.org
@@ -1136,7 +1067,7 @@ domain_suffix_set:
   - qcloudcdn.cn
   - qcloudcdn.com
   - qcloudcdn.com.cn
-  - qcloudcdn.xn--fiqs8s
+  - qcloudcdn.中国
   - qcloudcdnsrc.com
   - qcloudcdntest.cn
   - qcloudcjgj.cn
@@ -1226,7 +1157,9 @@ domain_suffix_set:
   - qq.travel
   - qq.wang
   - qq.xn--fiqs8s
+  - qq.xn--fiqs8s # qq.中国
   - qq.zone
+  - qq.中国
   - qqbrowser.mobi
   - qqcfw.net
   - qqclass.com
@@ -1268,6 +1201,7 @@ domain_suffix_set:
   - qqwebapp.com
   - qqwiki.com
   - qqwinner.com
+  - qq邮箱.中国
   - qrobot.com
   - qstatic.com
   - qtslog.com
@@ -1344,18 +1278,12 @@ domain_suffix_set:
   - rtx.com.cn
   - rtxapp.com
   - rtxonline.com
-  - rumt-sg.com
-  - rumt-us.com
   - rumt-zh.com
   - ruyh.cn
   - rxwsls.com
   - rxwsls.net
   - s-tech.com
   - s0ox.cn
-  - sa-saopaulo.myqcloud.com
-  - sa-saopaulo.tencentcos.cn
-  - sa-saopaulo.tencentcos.com
-  - sa-saopaulo.tencentcos.com.cn
   - sa-tencentclb.cloud
   - sa-tencentclb.com
   - sa-tencentclb.net
@@ -1386,7 +1314,6 @@ domain_suffix_set:
   - sg-tencentclb.net
   - sg-tencentclb.work
   - sg.cn
-  - sgp.file.myqcloud.com
   - sgrastudio.com
   - sgtmos.com
   - sgurl.cn
@@ -1396,7 +1323,6 @@ domain_suffix_set:
   - sh-tencentclb.com
   - sh-tencentclb.net
   - sh-tencentclb.work
-  - sh.file.myqcloud.com
   - shadc-tencentclb.cloud
   - shadc-tencentclb.com
   - shadc-tencentclb.net
@@ -2179,7 +2105,6 @@ domain_suffix_set:
   - tingmall.com
   - tisi.org
   - titanm.com
-  - tj.file.myqcloud.com
   - tjstats.com
   - tlbsbigdata.com
   - tlinkaccess.cn
@@ -2350,7 +2275,7 @@ domain_suffix_set:
   - trpc.center
   - trpc.group
   - trpc.tech
-  - trpc.xn--fiqs8s
+  - trpc.中国
   - trtccloud.com
   - trtccloud.net
   - trtcrecover.com
@@ -2680,10 +2605,9 @@ domain_suffix_set:
   - xiyec-tencentclb.net
   - xiyec-tencentclb.work
   - xmcdn.com
-  - xn--9kq08tx0l32hqi5c.cn
-  - xn--owtw8cc49ajfl.cn
-  - xn--qq-ii1f545e.xn--fiqs8s
+  - xn--owtw8cc49ajfl.cn #碧蓝幻想.cn
   - xn--r70as2s.xn--fiqs8s
+  - xn--r70as2s.xn--fiqs8s # 腾讯.中国
   - xqa1.cn
   - xqd1.cn
   - xqg1.cn
@@ -2757,6 +2681,8 @@ domain_suffix_set:
   - zw-tencentclb.work
   - zxgcloud.com
   - zxgstock.com
+  - 云游明长城.cn
+  - 腾讯.中国
 ip_cidr_set:
   - 101.32.104.4/32
   - 101.32.104.41/32

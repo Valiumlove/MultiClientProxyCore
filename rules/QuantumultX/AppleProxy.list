@@ -1,17 +1,15 @@
 # NAME: AppleProxy
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 20:30:25
-# HOST: 33
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:07
+# HOST: 29
 # HOST-SUFFIX: 25
 # USER-AGENT: 5
 # IP-CIDR: 1
 
-HOST,api-glb-sea.smoot.apple.com,AppleProxy
 HOST,apple-relay.apple.com,AppleProxy
 HOST,apple-relay.fastly-edge.com,AppleProxy
 HOST,apple.comscoreresearch.com,AppleProxy
-HOST,books.itunes.apple.com,AppleProxy
 HOST,cdn.apple-cloudkit.com,AppleProxy
 HOST,cvws.icloud-content.com,AppleProxy
 HOST,developer.apple.com,AppleProxy
@@ -20,10 +18,8 @@ HOST,devstreaming-cdn.apple.com,AppleProxy
 HOST,docs-assets.developer.apple.com,AppleProxy
 HOST,gspe1-ssl.ls.apple.com,AppleProxy
 HOST,hls-svod.itunes.apple.com,AppleProxy
-HOST,hls.itunes.apple.com,AppleProxy
 HOST,itunes.apple.com,AppleProxy
 HOST,js-cdn.music.apple.com,AppleProxy
-HOST,lookup-api.apple.com,AppleProxy
 HOST,mask-api.fe.apple-dns.net,AppleProxy
 HOST,mask-api.icloud.com,AppleProxy
 HOST,mask-h2.icloud.com,AppleProxy

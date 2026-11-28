@@ -1,7 +1,7 @@
 # NAME: ConnectivityCheck
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-17 15:23:40
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:08
 # DOMAIN: 17
 # DOMAIN-SUFFIX: 11
 
@@ -17,7 +17,7 @@ DOMAIN,edge-http.microsoft.com
 DOMAIN,networkcheck.kde.org
 DOMAIN,nmcheck.gnome.org
 DOMAIN,ping.archlinux.org
-DOMAIN,redirect.archlinux.org
+DOMAIN,redirect.archlinux.org # canonical name of ping.archlinux.org
 DOMAIN,wifi.vivo.com.cn
 DOMAIN,www.gstatic.com
 DOMAIN,www.qualcomm.cn

@@ -1,9 +1,9 @@
 # NAME: Alibaba
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-26 12:05:02
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:09
 # DOMAIN: 5
-# DOMAIN-SUFFIX: 1471
+# DOMAIN-SUFFIX: 1474
 # IP-CIDR: 139
 # IP-CIDR6: 9
 # PROCESS-NAME: 1
@@ -74,6 +74,7 @@ DOMAIN-SUFFIX,aliapp-inc.com
 DOMAIN-SUFFIX,aliapp.com
 DOMAIN-SUFFIX,aliapp.org
 DOMAIN-SUFFIX,aliappcdn.com
+DOMAIN-SUFFIX,alibaba
 DOMAIN-SUFFIX,alibaba-inc.com
 DOMAIN-SUFFIX,alibaba.cn
 DOMAIN-SUFFIX,alibaba.com
@@ -1300,6 +1301,7 @@ DOMAIN-SUFFIX,tangping.com
 DOMAIN-SUFFIX,tangping.com.cn
 DOMAIN-SUFFIX,tanx.com
 DOMAIN-SUFFIX,tao123.com
+DOMAIN-SUFFIX,taobao
 DOMAIN-SUFFIX,taobao.cn
 DOMAIN-SUFFIX,taobao.com
 DOMAIN-SUFFIX,taobao.net
@@ -1338,6 +1340,7 @@ DOMAIN-SUFFIX,tianchi.com
 DOMAIN-SUFFIX,tianmao.cn
 DOMAIN-SUFFIX,tianmao.com
 DOMAIN-SUFFIX,titianshanfz.com
+DOMAIN-SUFFIX,tmall
 DOMAIN-SUFFIX,tmall.com
 DOMAIN-SUFFIX,tmall.hk
 DOMAIN-SUFFIX,tmall.ru
@@ -1421,10 +1424,6 @@ DOMAIN-SUFFIX,xiaobai.com
 DOMAIN-SUFFIX,xin.xin
 DOMAIN-SUFFIX,xinlingshou.cn
 DOMAIN-SUFFIX,xixikf.cn
-DOMAIN-SUFFIX,xn--chq7c153a6s7b.cn
-DOMAIN-SUFFIX,xn--chq7c153a6s7b.xn--fiqs8s
-DOMAIN-SUFFIX,xn--chqp51j.cn
-DOMAIN-SUFFIX,xn--chqp51j.xn--fiqs8s
 DOMAIN-SUFFIX,xppgsx.com
 DOMAIN-SUFFIX,xrqorv.com
 DOMAIN-SUFFIX,xsyeli.com
@@ -1484,6 +1483,10 @@ DOMAIN-SUFFIX,ztna-dingtalk.com
 DOMAIN-SUFFIX,zuodao.com
 DOMAIN-SUFFIX,zwmrxd.com
 DOMAIN-SUFFIX,zwtianshangm.com
+DOMAIN-SUFFIX,万网.cn
+DOMAIN-SUFFIX,万网.中国
+DOMAIN-SUFFIX,中国万网.cn
+DOMAIN-SUFFIX,中国万网.中国
 IP-CIDR,103.206.40.0/22,no-resolve
 IP-CIDR,103.38.56.0/22,no-resolve
 IP-CIDR,103.52.196.0/22,no-resolve

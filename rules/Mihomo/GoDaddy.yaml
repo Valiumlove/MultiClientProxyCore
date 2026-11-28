@@ -1,7 +1,7 @@
 # NAME: GoDaddy
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-17 15:25:50
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:06
 # BEHAVIOR: classical
 # DOMAIN-SUFFIX: 5
 
@@ -10,4 +10,4 @@ payload:
 - 'DOMAIN-SUFFIX,godaddy.com'
 - 'DOMAIN-SUFFIX,godaddy.net'
 - 'DOMAIN-SUFFIX,wsimg.com'
-- 'DOMAIN-SUFFIX,x.co'
+- 'DOMAIN-SUFFIX,x.co # godaddy url shortener'

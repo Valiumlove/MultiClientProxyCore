@@ -1,12 +1,11 @@
 # NAME: Bootcss
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-12 19:44:22
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:06
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 4
+# DOMAIN-SUFFIX: 3
 
 payload:
 - 'DOMAIN-SUFFIX,bootcdn.cn'
-- 'DOMAIN-SUFFIX,bootcdn.net'
 - 'DOMAIN-SUFFIX,bootcss.com'
 - 'DOMAIN-SUFFIX,phpcomposer.com'

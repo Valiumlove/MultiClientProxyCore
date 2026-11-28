@@ -1,17 +1,15 @@
 # NAME: Netflix
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-10-29 10:53:33
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 28
 # DOMAIN-KEYWORD: 4
 # DOMAIN-WILDCARD: 1
-# DOMAIN-REGEX: 4
 # IP-CIDR: 1386
 # IP-CIDR6: 199
 # USER-AGENT: 1
-# PROCESS-NAME: 1
 
 payload:
 - 'DOMAIN,netflix.com.edgesuite.net'
@@ -48,10 +46,6 @@ payload:
 - 'DOMAIN-KEYWORD,dualstack.ichnaea-web-'
 - 'DOMAIN-KEYWORD,netflixdnstest'
 - 'DOMAIN-WILDCARD,netflixdnstest*.com'
-- 'DOMAIN-REGEX,(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$'
-- 'DOMAIN-REGEX,(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$'
-- 'DOMAIN-REGEX,(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$'
-- 'DOMAIN-REGEX,(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$'
 - 'IP-CIDR,103.87.204.0/22,no-resolve'
 - 'IP-CIDR,103.87.205.0/24,no-resolve'
 - 'IP-CIDR,103.87.206.0/24,no-resolve'
@@ -1638,4 +1632,3 @@ payload:
 - 'IP-CIDR6,2a00:86c0:ff0a::/48,no-resolve'
 - 'IP-CIDR6,2a03:5640::/32,no-resolve'
 - 'USER-AGENT,Argo*'
-- 'PROCESS-NAME,com.netflix.mediaclient'

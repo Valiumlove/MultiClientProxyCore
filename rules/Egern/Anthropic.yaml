@@ -1,7 +1,7 @@
 # NAME: Anthropic
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-11 14:54:28
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:12
 no_resolve: true
 domain_set:
   - anthropic-com.ghost.io
@@ -20,6 +20,7 @@ domain_suffix_set:
   - anthropic.com.cn
   - anthropic.team
   - antspace.dev
+  - antspace.dev # https://github.com/aprilnea/reverse-engineering-claude-code-antspace
   - chatbotclaude.com
   - clau.de
   - claude.ai

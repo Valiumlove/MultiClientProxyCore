@@ -1,10 +1,9 @@
 # NAME: Xunlei
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-07 03:16:16
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
 # DOMAIN-SUFFIX: 35
-# PROCESS-NAME: 1
 
 payload:
 - 'DOMAIN-SUFFIX,00cdn.com'
@@ -42,4 +41,3 @@ payload:
 - 'DOMAIN-SUFFIX,xunlei.net'
 - 'DOMAIN-SUFFIX,xycdn.com'
 - 'DOMAIN-SUFFIX,xycloud.com'
-- 'PROCESS-NAME,Thunder'

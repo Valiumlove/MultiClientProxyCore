@@ -3,17 +3,16 @@
   "rules": [
     {
       "domain_suffix": [
-        "qbittorrent.org"
+        "qbittorrent.org",
+        "smtp"
       ],
       "domain_keyword": [
+        "Thunder",
+        "XLLiveUD",
         "aria2",
-        "thunder",
-        "xlliveud",
         "xunlei",
         "yunpan"
-      ]
-    },
-    {
+      ],
       "process_name": [
         "DownloadService",
         "DownloadService.exe",
@@ -26,9 +25,9 @@
         "Transmission",
         "Transmission.exe",
         "WebTorrent",
+        "WebTorrent Helper",
+        "WebTorrent Helper.exe",
         "WebTorrent.exe",
-        "WebTorrentHelper",
-        "WebTorrentHelper.exe",
         "Weiyun",
         "Weiyun.exe",
         "aria2c",

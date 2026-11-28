@@ -1,10 +1,9 @@
 # NAME: Direct
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 20:19:23
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:12
 domain_set:
-  - ad.10010.com
-  - analytics.95516.com
+  - 127.skk.moe
   - app.adjust.com
   - aterm.me
   - bdtj.tagtic.cn
@@ -13,14 +12,19 @@ domain_set:
   - dl.google.com
   - errlog.umeng.com
   - fairplay.l.qq.com
+  - homerouter.cpe
   - hotspot.cslwifi.com
   - injections.adguard.org
   - instant.arubanetworks.com
   - livew.l.qq.com
   - local.adguard.org
+  - mirrorlist.cdn.skk.moe
+  - mobile.hotspot
   - msg.umeng.com
   - msg.umengcloud.com
+  - ntt.setup
   - origin-a.akamaihd.net
+  - pi.hole
   - public.localsend.org
   - repeater.asus.com
   - res-1.cdn.office.net
@@ -32,6 +36,7 @@ domain_set:
   - setmeup.arubanetworks.com
   - statics.teams.cdn.office.net
   - tracking.miui.com
+  - unifi
   - vd.l.qq.com
 domain_suffix_set:
   - 10.in-addr.arpa
@@ -75,6 +80,7 @@ domain_suffix_set:
   - bibliotik.me
   - blackwell-synergy.com
   - blutopia.xyz
+  - bogon
   - bootcss.com
   - broadcasthe.net
   - bt.byr.cn
@@ -117,12 +123,10 @@ domain_suffix_set:
   - et8.org
   - exoticaz.to
   - f.c2r.ts.cdn.office.net
-  - f.video.weibocdn.com
   - familyds.com
   - familyds.net
   - familyds.org
   - filelist.io
-  - fus.cdn.krcom.cn
   - gazellegames.net
   - gfxpeers.net
   - googletraveladservices.com
@@ -145,12 +149,14 @@ domain_suffix_set:
   - hdupt.com
   - hdzone.me
   - hitpt.com
+  - home
   - home.arpa
   - huaweimobilewifi.com
   - hudbt.hust.edu.cn
   - i234.me
   - icetorrent.org
   - ieee.org
+  - internal
   - itacademy.download.prss.microsoft.com
   - itacademyuat.download.prss.microsoft.com
   - j99.info
@@ -162,12 +168,16 @@ domain_suffix_set:
   - keepfrds.com
   - koodomobile.ca
   - koodomobile.com
+  - lan
   - lcdn-locator.apple.com
   - leaguehd.com
   - lex.download.prss.microsoft.com
   - lexuat.download.prss.microsoft.com
+  - local
+  - localdomain
   - lztr.me
   - m-team.cc
+  - m2m
   - madsrevolution.net
   - mbs.download.prss.microsoft.com
   - moecat.best
@@ -209,6 +219,7 @@ domain_suffix_set:
   - ptsbao.club
   - redacted.ch
   - researchgate.net
+  - router
   - routerlogin.com
   - routerlogin.net
   - rsm.download.prss.microsoft.com
@@ -261,12 +272,9 @@ domain_keyword_set:
   - readcube
   - sciencedirect
   - wanfangdata
-  - wb_ad
   - westlawchina
 url_regex_set:
   - "^http://www\\.microsoft\\.com/pki/"
   - "^http://www\\.microsoft\\.com/pkiops/"
-  - "^https?:\\/\\/app\\.bilibili\\.com\\/x\\/v2\\/splash\\/brand\\/set"
-  - "^https?:\\/\\/www\\.didapinche\\.com\\/app\\/adstat.*&ad_type=(ride_paid|benefits)"
 user_agent_set:
   - %E8%BF%85%E9%9B%B7

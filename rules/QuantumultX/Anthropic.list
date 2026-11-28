@@ -1,9 +1,9 @@
 # NAME: Anthropic
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-11 09:45:14
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:07
 # HOST: 10
-# HOST-SUFFIX: 33
+# HOST-SUFFIX: 34
 # HOST-KEYWORD: 3
 # IP-CIDR: 1
 # IP6-CIDR: 1
@@ -24,6 +24,7 @@ HOST-SUFFIX,anthropic.com,Anthropic
 HOST-SUFFIX,anthropic.com.cn,Anthropic
 HOST-SUFFIX,anthropic.team,Anthropic
 HOST-SUFFIX,antspace.dev,Anthropic
+HOST-SUFFIX,antspace.dev # https://github.com/aprilnea/reverse-engineering-claude-code-antspace,Anthropic
 HOST-SUFFIX,chatbotclaude.com,Anthropic
 HOST-SUFFIX,clau.de,Anthropic
 HOST-SUFFIX,claude.ai,Anthropic

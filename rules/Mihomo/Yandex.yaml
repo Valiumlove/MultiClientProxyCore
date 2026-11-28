@@ -1,10 +1,10 @@
 # NAME: Yandex
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-19 00:31:09
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:06
 # BEHAVIOR: classical
 # DOMAIN: 18
-# DOMAIN-SUFFIX: 139
+# DOMAIN-SUFFIX: 140
 # IP-CIDR: 41
 # IP-CIDR6: 16
 
@@ -90,6 +90,7 @@ payload:
 - 'DOMAIN-SUFFIX,ya.ru'
 - 'DOMAIN-SUFFIX,yadi.sk'
 - 'DOMAIN-SUFFIX,yads.tech'
+- 'DOMAIN-SUFFIX,yandex'
 - 'DOMAIN-SUFFIX,yandex-ad.cn'
 - 'DOMAIN-SUFFIX,yandex-bank.net'
 - 'DOMAIN-SUFFIX,yandex-metrica.ru'

@@ -1,9 +1,9 @@
 # NAME: IBM
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 19:28:21
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 18
+# DOMAIN-SUFFIX: 21
 
 payload:
 - 'DOMAIN-SUFFIX,appdomain.cloud'
@@ -11,6 +11,7 @@ payload:
 - 'DOMAIN-SUFFIX,bluemix.net'
 - 'DOMAIN-SUFFIX,consul.io'
 - 'DOMAIN-SUFFIX,hashicorp.com'
+- 'DOMAIN-SUFFIX,ibm'
 - 'DOMAIN-SUFFIX,ibm.com'
 - 'DOMAIN-SUFFIX,ibm.eu'
 - 'DOMAIN-SUFFIX,ibm.net'
@@ -24,3 +25,5 @@ payload:
 - 'DOMAIN-SUFFIX,vagrantcloud.com'
 - 'DOMAIN-SUFFIX,vagrantup.com'
 - 'DOMAIN-SUFFIX,vaultproject.io'
+- 'DOMAIN-SUFFIX,weather'
+- 'DOMAIN-SUFFIX,weatherchannel'

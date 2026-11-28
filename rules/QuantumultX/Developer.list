@@ -1,9 +1,9 @@
 # NAME: Developer
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 19:06:38
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:07
 # HOST: 96
-# HOST-SUFFIX: 647
+# HOST-SUFFIX: 622
 
 HOST,amp.akamaized.net,Developer
 HOST,android.googlesource.com,Developer
@@ -125,10 +125,7 @@ HOST-SUFFIX,apisof.net,Developer
 HOST-SUFFIX,appcenter.ms,Developer
 HOST-SUFFIX,apple-cloudkit.com,Developer
 HOST-SUFFIX,apple-mapkit.com,Developer
-HOST-SUFFIX,apple.com.akadns.net,Developer
 HOST-SUFFIX,appleswift.com,Developer
-HOST-SUFFIX,appleworldwidedeveloper.hb-api.omtrdc.net,Developer
-HOST-SUFFIX,appleworldwidedeveloper.sc.omtrdc.net,Developer
 HOST-SUFFIX,archlinux.de,Developer
 HOST-SUFFIX,archlinux.org,Developer
 HOST-SUFFIX,archlinux.page,Developer
@@ -136,14 +133,11 @@ HOST-SUFFIX,archlinuxarm.org,Developer
 HOST-SUFFIX,archlinuxcn.org,Developer
 HOST-SUFFIX,artixlinux.org,Developer
 HOST-SUFFIX,askubuntu.com,Developer
-HOST-SUFFIX,atlassian.com,Developer
 HOST-SUFFIX,atom.io,Developer
 HOST-SUFFIX,atscaleconference.com,Developer
 HOST-SUFFIX,azurecr.io,Developer
 HOST-SUFFIX,badgen.net,Developer
 HOST-SUFFIX,bintray.com,Developer
-HOST-SUFFIX,bisheng.cn,Developer
-HOST-SUFFIX,bishengcompiler.cn,Developer
 HOST-SUFFIX,bitvise.com,Developer
 HOST-SUFFIX,blazor.net,Developer
 HOST-SUFFIX,blogoverflow.com,Developer
@@ -160,6 +154,7 @@ HOST-SUFFIX,buckbuild.com,Developer
 HOST-SUFFIX,bugsnag.com,Developer
 HOST-SUFFIX,builtwithnix.org,Developer
 HOST-SUFFIX,busybox.net,Developer
+HOST-SUFFIX,cachix.org,Developer
 HOST-SUFFIX,cafe.github.com,Developer
 HOST-SUFFIX,calendarserver.org,Developer
 HOST-SUFFIX,canonical.com,Developer
@@ -184,7 +179,6 @@ HOST-SUFFIX,compose-spec.io,Developer
 HOST-SUFFIX,conda.io,Developer
 HOST-SUFFIX,config.uca.cloud.unity3d.com,Developer
 HOST-SUFFIX,consul.io,Developer
-HOST-SUFFIX,courier-push-apple.com.akadns.net,Developer
 HOST-SUFFIX,cpan.org,Developer
 HOST-SUFFIX,crashlytics.com,Developer
 HOST-SUFFIX,crates.io,Developer
@@ -197,6 +191,7 @@ HOST-SUFFIX,dart.dev,Developer
 HOST-SUFFIX,dartlang.org,Developer
 HOST-SUFFIX,dartpad.dev,Developer
 HOST-SUFFIX,datalore.io,Developer
+HOST-SUFFIX,debian.map.fastlydns.net,Developer
 HOST-SUFFIX,debian.org,Developer
 HOST-SUFFIX,deno.com,Developer
 HOST-SUFFIX,deno.land,Developer
@@ -207,7 +202,6 @@ HOST-SUFFIX,developerservices2.apple.com,Developer
 HOST-SUFFIX,devimages-cdn.apple.com,Developer
 HOST-SUFFIX,devopsassessment.net,Developer
 HOST-SUFFIX,devstreaming-cdn.apple.com,Developer
-HOST-SUFFIX,devui.design,Developer
 HOST-SUFFIX,discourse-cdn.com,Developer
 HOST-SUFFIX,discourse.group,Developer
 HOST-SUFFIX,discourse.org,Developer
@@ -252,6 +246,7 @@ HOST-SUFFIX,fedorapeople.org,Developer
 HOST-SUFFIX,fedoraproject.org,Developer
 HOST-SUFFIX,ffmpeg.org,Developer
 HOST-SUFFIX,fightforux.com,Developer
+HOST-SUFFIX,figma.com,Developer
 HOST-SUFFIX,filezilla-project.org,Developer
 HOST-SUFFIX,firebase.com,Developer
 HOST-SUFFIX,firebase.dev,Developer
@@ -324,11 +319,6 @@ HOST-SUFFIX,gitlab-static.net,Developer
 HOST-SUFFIX,gitlab.com,Developer
 HOST-SUFFIX,gitlab.io,Developer
 HOST-SUFFIX,gitlab.net,Developer
-HOST-SUFFIX,gneec.com,Developer
-HOST-SUFFIX,gneec.com.cn,Developer
-HOST-SUFFIX,gneec3.com,Developer
-HOST-SUFFIX,gneec4.com,Developer
-HOST-SUFFIX,gneec7.com,Developer
 HOST-SUFFIX,gnome.org,Developer
 HOST-SUFFIX,gnu.org,Developer
 HOST-SUFFIX,go-lang.com,Developer
@@ -345,26 +335,15 @@ HOST-SUFFIX,grafana.net,Developer
 HOST-SUFFIX,graphengine.io,Developer
 HOST-SUFFIX,grazie.ai,Developer
 HOST-SUFFIX,grazie.aws.intellij.net,Developer
-HOST-SUFFIX,greenend.org.uk,Developer
+HOST-SUFFIX,greenend.org.uk # putty and some software official websites,Developer
 HOST-SUFFIX,hacklang.org,Developer
-HOST-SUFFIX,harmonyos.com,Developer
 HOST-SUFFIX,hashicorp.com,Developer
 HOST-SUFFIX,haskell.org,Developer
 HOST-SUFFIX,haskellstack.org,Developer
 HOST-SUFFIX,hex.pm,Developer
 HOST-SUFFIX,hexdocs.pm,Developer
 HOST-SUFFIX,hhvm.com,Developer
-HOST-SUFFIX,hiascend.cn,Developer
-HOST-SUFFIX,hiascend.com,Developer
-HOST-SUFFIX,hiclc.com,Developer
-HOST-SUFFIX,hikunpeng.cn,Developer
-HOST-SUFFIX,hikunpeng.com,Developer
-HOST-SUFFIX,hikunpeng.com.cn,Developer
-HOST-SUFFIX,hikunpeng.net,Developer
-HOST-SUFFIX,hisilicon.com,Developer
-HOST-SUFFIX,hisilicon.com.cn,Developer
 HOST-SUFFIX,hivepress.io,Developer
-HOST-SUFFIX,huaweiapaas.com,Developer
 HOST-SUFFIX,hyperscan.io,Developer
 HOST-SUFFIX,iads.unity3d.com,Developer
 HOST-SUFFIX,imageglass.org,Developer
@@ -415,6 +394,7 @@ HOST-SUFFIX,launchpadlibrarian.net,Developer
 HOST-SUFFIX,launchpadlibrarian.org,Developer
 HOST-SUFFIX,lede-project.org,Developer
 HOST-SUFFIX,lfai.foundation,Developer
+HOST-SUFFIX,linear.app,Developer
 HOST-SUFFIX,linux.org,Developer
 HOST-SUFFIX,linuxfoundation.org,Developer
 HOST-SUFFIX,linuxfromscratch.org,Developer
@@ -451,7 +431,6 @@ HOST-SUFFIX,microsoftsilverlight.com,Developer
 HOST-SUFFIX,microsoftsilverlight.net,Developer
 HOST-SUFFIX,microsoftsilverlight.org,Developer
 HOST-SUFFIX,microsoftsqlserver.com,Developer
-HOST-SUFFIX,mindspore.cn,Developer
 HOST-SUFFIX,mingw.org,Developer
 HOST-SUFFIX,mmdnn.com,Developer
 HOST-SUFFIX,mobatek.net,Developer
@@ -474,6 +453,7 @@ HOST-SUFFIX,mynixos.com,Developer
 HOST-SUFFIX,myoctocat.com,Developer
 HOST-SUFFIX,mysql.com,Developer
 HOST-SUFFIX,mystrikingly.com,Developer
+HOST-SUFFIX,neon.com,Developer
 HOST-SUFFIX,neovim.io,Developer
 HOST-SUFFIX,netfilter.org,Developer
 HOST-SUFFIX,newpipe.net,Developer
@@ -492,8 +472,6 @@ HOST-SUFFIX,nixpkgs.org,Developer
 HOST-SUFFIX,nodejs.org,Developer
 HOST-SUFFIX,nodesource.com,Developer
 HOST-SUFFIX,nomadproject.io,Developer
-HOST-SUFFIX,notary-submissions-prod.s3-accelerate.amazonaws.com,Developer
-HOST-SUFFIX,notary-submissions-prod.s3.us-west-2.amazonaws.com,Developer
 HOST-SUFFIX,notepad-plus-plus.org,Developer
 HOST-SUFFIX,npm.community,Developer
 HOST-SUFFIX,npmjs.com,Developer
@@ -520,8 +498,6 @@ HOST-SUFFIX,openwrt.org,Developer
 HOST-SUFFIX,osdn.net,Developer
 HOST-SUFFIX,ospray.net,Developer
 HOST-SUFFIX,ospray.org,Developer
-HOST-SUFFIX,owsgo.com,Developer
-HOST-SUFFIX,p-events-delivery.akamaized.net,Developer
 HOST-SUFFIX,packagecloud.io,Developer
 HOST-SUFFIX,packagist.org,Developer
 HOST-SUFFIX,packer.io,Developer
@@ -544,11 +520,9 @@ HOST-SUFFIX,polymer-project.org,Developer
 HOST-SUFFIX,polymerproject.org,Developer
 HOST-SUFFIX,poshtestgallery.com,Developer
 HOST-SUFFIX,postgresql.org,Developer
-HOST-SUFFIX,postman-echo.com,Developer
 HOST-SUFFIX,postman.com,Developer
 HOST-SUFFIX,prd-lender.cdp.internal.unity3d.com,Developer
 HOST-SUFFIX,pub.dev,Developer
-HOST-SUFFIX,push-apple.com.akadns.net,Developer
 HOST-SUFFIX,putty.org,Developer
 HOST-SUFFIX,pwabuilder.com,Developer
 HOST-SUFFIX,pycon.org,Developer
@@ -584,6 +558,7 @@ HOST-SUFFIX,registry.gitlab.com,Developer
 HOST-SUFFIX,registry.k8s.io,Developer
 HOST-SUFFIX,remirepo.net,Developer
 HOST-SUFFIX,renderingtoolkit.org,Developer
+HOST-SUFFIX,replit.com,Developer
 HOST-SUFFIX,repo.new,Developer
 HOST-SUFFIX,researchandcare.org,Developer
 HOST-SUFFIX,researchkit.cn,Developer
@@ -601,7 +576,6 @@ HOST-SUFFIX,ruby-lang.org,Developer
 HOST-SUFFIX,rubygems.org,Developer
 HOST-SUFFIX,rust-lang.org,Developer
 HOST-SUFFIX,rustup.rs,Developer
-HOST-SUFFIX,saasops.tech,Developer
 HOST-SUFFIX,safetycli.com,Developer
 HOST-SUFFIX,sankie.net,Developer
 HOST-SUFFIX,scala-lang.org,Developer
@@ -655,7 +629,6 @@ HOST-SUFFIX,swiftui.com.cn,Developer
 HOST-SUFFIX,system76.com,Developer
 HOST-SUFFIX,talkingkotlin.com,Developer
 HOST-SUFFIX,tampermonkey.net,Developer
-HOST-SUFFIX,teleows.com,Developer
 HOST-SUFFIX,templatemonster.com,Developer
 HOST-SUFFIX,termius.com,Developer
 HOST-SUFFIX,termux.com,Developer
@@ -675,6 +648,7 @@ HOST-SUFFIX,timelinestoryteller.com,Developer
 HOST-SUFFIX,timestamp.apple.com,Developer
 HOST-SUFFIX,tmimgcdn.com,Developer
 HOST-SUFFIX,topcoder.com,Developer
+HOST-SUFFIX,tortoisegit.org,Developer
 HOST-SUFFIX,ubuntu-touch.io,Developer
 HOST-SUFFIX,ubuntu.com,Developer
 HOST-SUFFIX,ubuntu.net,Developer
@@ -690,6 +664,7 @@ HOST-SUFFIX,v8project.org,Developer
 HOST-SUFFIX,vagrantcloud.com,Developer
 HOST-SUFFIX,vagrantup.com,Developer
 HOST-SUFFIX,vaultproject.io,Developer
+HOST-SUFFIX,vercel.com,Developer
 HOST-SUFFIX,vfsforgit.com,Developer
 HOST-SUFFIX,vfsforgit.org,Developer
 HOST-SUFFIX,videojs.com,Developer
@@ -702,6 +677,7 @@ HOST-SUFFIX,visualstudio.co.uk,Developer
 HOST-SUFFIX,visualstudio.com,Developer
 HOST-SUFFIX,visualstudio.eu,Developer
 HOST-SUFFIX,visualstudio.net,Developer
+HOST-SUFFIX,vivox.com,Developer
 HOST-SUFFIX,vsassets.io,Developer
 HOST-SUFFIX,vscode-cdn.net,Developer
 HOST-SUFFIX,vscode-unpkg.net,Developer
@@ -710,7 +686,6 @@ HOST-SUFFIX,vscode.dev,Developer
 HOST-SUFFIX,vscodeedu.app,Developer
 HOST-SUFFIX,vscodeedu.com,Developer
 HOST-SUFFIX,w.org,Developer
-HOST-SUFFIX,w3schools.com,Developer
 HOST-SUFFIX,wapm.io,Developer
 HOST-SUFFIX,wasmer.io,Developer
 HOST-SUFFIX,webflow-ext.com,Developer

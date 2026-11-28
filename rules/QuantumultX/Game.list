@@ -1,11 +1,10 @@
 # NAME: Game
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-26 15:29:50
-# HOST: 125
-# HOST-SUFFIX: 1163
-# HOST-KEYWORD: 4
-# IP-CIDR: 12
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:07
+# HOST: 101
+# HOST-SUFFIX: 1105
+# HOST-KEYWORD: 1
 
 HOST,a.ppy.sh,Game
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Game
@@ -26,20 +25,14 @@ HOST,c.ppy.sh,Game
 HOST,cdngarenanow-a.akamaihd.net,Game
 HOST,cdp.cloud.unity3d.com,Game
 HOST,cloudsync-prod.s3.amazonaws.com,Game
-HOST,conductor-prod.ros.rockstargames.com,Game
-HOST,csgo.wmsj.cn,Game
 HOST,d1unuk07s6td74.cloudfront.net,Game
 HOST,d348twzf7a8p5.cloudfront.net,Game
 HOST,datarouter.apps.netherrealm.com,Game
 HOST,devforum-uploads.s3.dualstack.us-east-2.amazonaws.com,Game
-HOST,dl.steam.clngaa.com,Game
-HOST,dl.steam.ksyna.com,Game
 HOST,dlgarenanow-a.akamaihd.net,Game
 HOST,dlmobilegarena-a.akamaihd.net,Game
-HOST,dota2.wmsj.cn,Game
 HOST,doy2mn9upadnk.cloudfront.net,Game
 HOST,ea.tt.omtrdc.net,Game
-HOST,eaasserts-a.akamaihd.net,Game
 HOST,eaassets-a.akamaihd.net,Game
 HOST,end-api.shallow.ink,Game
 HOST,end.shallow.ink,Game
@@ -57,19 +50,8 @@ HOST,media-rockstargames-com.akamaized.net,Game
 HOST,notify.ppy.sh,Game
 HOST,opgg-static.akamaized.net,Game
 HOST,origin-a.akamaihd.net,Game
-HOST,originasserts.akamaized.net,Game
 HOST,osu.ppy.sh,Game
-HOST,patches.rockstargames.com,Game
-HOST,playstation.com,Game
-HOST,playstation.net,Game
-HOST,playstationnetwork.com,Game
 HOST,prd-priconne-redive.akamaized.net,Game
-HOST,prod.cloud.rockstargames.com,Game
-HOST,prod.cs.ros.rockstargames.com,Game
-HOST,prod.p01sjc.pod.rockstargames.com,Game
-HOST,prod.p02sjc.pod.rockstargames.com,Game
-HOST,prod.ros.rockstargames.com,Game
-HOST,prod.telemetry.ros.rockstargames.com,Game
 HOST,prodforza.blob.core.windows.net,Game
 HOST,pubg1.battleye.com,Game
 HOST,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com,Game
@@ -79,9 +61,6 @@ HOST,rtm.tnt-ea.com,Game
 HOST,sentry.ppy.sh,Game
 HOST,spectator.ppy.sh,Game
 HOST,ssl-lvlt.cdn.ea.com,Game
-HOST,st.dl.bscstorage.net,Game
-HOST,st.dl.eccdnx.com,Game
-HOST,st.dl.pinyuncloud.com,Game
 HOST,steambroadcast.akamaized.net,Game
 HOST,steamcdn-a.akamaihd.net,Game
 HOST,steamcloudsweden.blob.core.windows.net,Game
@@ -91,9 +70,6 @@ HOST,steammobile.akamaized.net,Game
 HOST,steampipe-kr.akamaized.net,Game
 HOST,steampipe-partner.akamaized.net,Game
 HOST,steampipe.akamaized.net,Game
-HOST,steampipe.steamcontent.tnkjmec.com,Game
-HOST,steampowered.com.8686c.com,Game
-HOST,steamstatic.com.8686c.com,Game
 HOST,steamstore-a.akamaihd.net,Game
 HOST,steamugcquincy.blob.core.windows.net,Game
 HOST,steamusercontent-a.akamaihd.net,Game
@@ -130,7 +106,6 @@ HOST,ubistatic8-a.akamaihd.net,Game
 HOST,ubistatic9-a.akamaihd.net,Game
 HOST,videos-rockstargames-com.akamaized.net,Game
 HOST,wb-agora-hydra-file-storage-k1.s3.amazonaws.com,Game
-HOST,wmsjsteam.com,Game
 HOST,xz.pphimalayanrt.com,Game
 HOST-SUFFIX,100classicbooks.com,Game
 HOST-SUFFIX,17173.com,Game
@@ -198,7 +173,9 @@ HOST-SUFFIX,activision.com,Game
 HOST-SUFFIX,activisionblizzard.com,Game
 HOST-SUFFIX,activisionblizzardmedia.com,Game
 HOST-SUFFIX,aki-game.com,Game
+HOST-SUFFIX,aki-game.net,Game
 HOST-SUFFIX,aki-game2.com,Game
+HOST-SUFFIX,aki-game2.net,Game
 HOST-SUFFIX,aligames.com,Game
 HOST-SUFFIX,amdgaming.com,Game
 HOST-SUFFIX,amiibo.com,Game
@@ -218,7 +195,6 @@ HOST-SUFFIX,artstation.com,Game
 HOST-SUFFIX,artstationmedia.com,Game
 HOST-SUFFIX,artstorm.com,Game
 HOST-SUFFIX,astral-vector.com,Game
-HOST-SUFFIX,avatargarenanow-a.akamaihd.net,Game
 HOST-SUFFIX,awayoutgame.com,Game
 HOST-SUFFIX,ayudanintendo.com,Game
 HOST-SUFFIX,battle.net,Game
@@ -236,7 +212,6 @@ HOST-SUFFIX,battlefront2.com,Game
 HOST-SUFFIX,battlefrontii.com,Game
 HOST-SUFFIX,battlelog.com,Game
 HOST-SUFFIX,battlenet.com,Game
-HOST-SUFFIX,battlenet.com.cn,Game
 HOST-SUFFIX,bcfmglobal.com,Game
 HOST-SUFFIX,bejeweledstars.com,Game
 HOST-SUFFIX,bejewled-stars.com,Game
@@ -258,27 +233,13 @@ HOST-SUFFIX,bioware.com,Game
 HOST-SUFFIX,biowarestore.com,Game
 HOST-SUFFIX,bistudio.com,Game
 HOST-SUFFIX,blackboxgames.com,Game
-HOST-SUFFIX,blizzard.cn,Game
 HOST-SUFFIX,blizzard.com,Game
-HOST-SUFFIX,blizzard.nefficient.co.kr,Game
-HOST-SUFFIX,blizzardgames.cn,Game
 HOST-SUFFIX,blizzardgearstore.com,Game
-HOST-SUFFIX,blizzcon-a.akamaihd.net,Game
 HOST-SUFFIX,blox.com,Game
 HOST-SUFFIX,bluearchive-cn.com,Game
 HOST-SUFFIX,bluearchive.jp,Game
 HOST-SUFFIX,bluearchive.nexon.com,Game
 HOST-SUFFIX,blz-contentstack.com,Game
-HOST-SUFFIX,blz.nosdn.127.net,Game
-HOST-SUFFIX,blzddist1-a.akamaihd.net,Game
-HOST-SUFFIX,blzddistkr1-a.akamaihd.net,Game
-HOST-SUFFIX,blzmedia-a.akamaihd.net,Game
-HOST-SUFFIX,blznav.akamaized.net,Game
-HOST-SUFFIX,blzstatic.cn,Game
-HOST-SUFFIX,bnet.163.com,Game
-HOST-SUFFIX,bnetcmsus-a.akamaihd.net,Game
-HOST-SUFFIX,bnetproduct-a.akamaihd.net,Game
-HOST-SUFFIX,bnetshopus.akamaized.net,Game
 HOST-SUFFIX,bohemia.net,Game
 HOST-SUFFIX,boombeach.com,Game
 HOST-SUFFIX,bowsersinsidestory.com,Game
@@ -300,12 +261,7 @@ HOST-SUFFIX,candycrush.com,Game
 HOST-SUFFIX,capitalgames.com,Game
 HOST-SUFFIX,capturingreality.com,Game
 HOST-SUFFIX,cbjq.com,Game
-HOST-SUFFIX,cdn-ali.content.steamchina.com,Game
-HOST-SUFFIX,cdn-qc.content.steamchina.com,Game
-HOST-SUFFIX,cdn-ws.content.steamchina.com,Game
 HOST-SUFFIX,cdncl.net,Game
-HOST-SUFFIX,cdngarenanow-a.akamaihd.net,Game
-HOST-SUFFIX,cdp.cloud.unity3d.com,Game
 HOST-SUFFIX,cdpred.services,Game
 HOST-SUFFIX,cdprojekt.com,Game
 HOST-SUFFIX,cdprojekt.red,Game
@@ -322,8 +278,6 @@ HOST-SUFFIX,clashofclans.com,Game
 HOST-SUFFIX,clashroyale.com,Game
 HOST-SUFFIX,clashroyaleapp.com,Game
 HOST-SUFFIX,client-update.queniuqe.com,Game
-HOST-SUFFIX,cloudsync-prod.s3.amazonaws.com,Game
-HOST-SUFFIX,cm.steampowered.com,Game
 HOST-SUFFIX,cncrivals.com,Game
 HOST-SUFFIX,codm.com,Game
 HOST-SUFFIX,commandandconquer.com,Game
@@ -352,10 +306,8 @@ HOST-SUFFIX,dawngatechronicles.com,Game
 HOST-SUFFIX,dayz.com,Game
 HOST-SUFFIX,deadspacegame.com,Game
 HOST-SUFFIX,demonware.net,Game
-HOST-SUFFIX,di.res.netease.com,Game
 HOST-SUFFIX,diablo.com,Game
 HOST-SUFFIX,diablo3.com,Game
-HOST-SUFFIX,diablo3.nosdn.127.net,Game
 HOST-SUFFIX,diablo4.com,Game
 HOST-SUFFIX,diabloimmortal.com,Game
 HOST-SUFFIX,dialga.com,Game
@@ -366,8 +318,6 @@ HOST-SUFFIX,diddykongracing.com,Game
 HOST-SUFFIX,dinopoloclub.com,Game
 HOST-SUFFIX,dkr.com,Game
 HOST-SUFFIX,dl.steam.clngaa.com,Game
-HOST-SUFFIX,dl.steam.ksyna.com,Game
-HOST-SUFFIX,dlmobilegarena-a.akamaihd.net,Game
 HOST-SUFFIX,dobest.com,Game
 HOST-SUFFIX,dodi-repacks.download,Game
 HOST-SUFFIX,dodi-repacks.site,Game
@@ -388,9 +338,7 @@ HOST-SUFFIX,duoyigroup.cn,Game
 HOST-SUFFIX,duoyiwangluo.com,Game
 HOST-SUFFIX,ea-anz-press.com,Game
 HOST-SUFFIX,ea.com,Game
-HOST-SUFFIX,ea.tt.omtrdc.net,Game
 HOST-SUFFIX,eaaccess.com,Game
-HOST-SUFFIX,eaassets-a.akamaihd.net,Game
 HOST-SUFFIX,eablackbox.com,Game
 HOST-SUFFIX,eac-cdn.com,Game
 HOST-SUFFIX,eacashcard.com,Game
@@ -430,12 +378,12 @@ HOST-SUFFIX,epicgamescdn.com,Game
 HOST-SUFFIX,escapefromtarkov.com,Game
 HOST-SUFFIX,europeanwarzoneseries.com,Game
 HOST-SUFFIX,excitebots.com,Game
-HOST-SUFFIX,f3b7q2p3.ssl.hwcdn.net,Game
 HOST-SUFFIX,fab.com,Game
 HOST-SUFFIX,fabricmc.net,Game
 HOST-SUFFIX,faceit-cdn.net,Game
 HOST-SUFFIX,faceit.com,Game
 HOST-SUFFIX,fanatical.com,Game
+HOST-SUFFIX,fce.gg,Game
 HOST-SUFFIX,feihuo.com,Game
 HOST-SUFFIX,ffbuddy.com,Game
 HOST-SUFFIX,ficgs.com,Game
@@ -465,7 +413,6 @@ HOST-SUFFIX,game-repack.site,Game
 HOST-SUFFIX,gameabc.com,Game
 HOST-SUFFIX,gamebanana.com,Game
 HOST-SUFFIX,gamebonfire.com,Game
-HOST-SUFFIX,gamedownloads-rockstargames-com.akamaized.net,Game
 HOST-SUFFIX,gameitop.com,Game
 HOST-SUFFIX,gameloop.com,Game
 HOST-SUFFIX,gamemei.com,Game
@@ -499,9 +446,7 @@ HOST-SUFFIX,goblox.com,Game
 HOST-SUFFIX,gog-services.com,Game
 HOST-SUFFIX,gog-statics.com,Game
 HOST-SUFFIX,gog.com,Game
-HOST-SUFFIX,gog.qtlglb.com,Game
 HOST-SUFFIX,gogalaxy.com,Game
-HOST-SUFFIX,gogalaxy.gog-statics.com,Game
 HOST-SUFFIX,gooblox.com,Game
 HOST-SUFFIX,goto-game.com,Game
 HOST-SUFFIX,goto-game.mobi,Game
@@ -510,6 +455,10 @@ HOST-SUFFIX,goto-game.org,Game
 HOST-SUFFIX,gotolink.net,Game
 HOST-SUFFIX,gouhuo.qq.com,Game
 HOST-SUFFIX,gpstatic.com,Game
+HOST-SUFFIX,gryphline.cn,Game
+HOST-SUFFIX,gryphline.com,Game
+HOST-SUFFIX,gryphline.com.cn,Game
+HOST-SUFFIX,gryphline.net,Game
 HOST-SUFFIX,gstore.val.manlaxy.com,Game
 HOST-SUFFIX,gtgres.com,Game
 HOST-SUFFIX,guoping123.com,Game
@@ -521,15 +470,14 @@ HOST-SUFFIX,hayday.com,Game
 HOST-SUFFIX,haydaygame.com,Game
 HOST-SUFFIX,haydaypop.cn,Game
 HOST-SUFFIX,hdyxgame.com,Game
-HOST-SUFFIX,hearthstone.nosdn.127.net,Game
 HOST-SUFFIX,heavenlywind.cc,Game
 HOST-SUFFIX,helpshift.com,Game
 HOST-SUFFIX,hero.com,Game
-HOST-SUFFIX,heroes.nos.netease.com,Game
 HOST-SUFFIX,heroesofdragonage.com,Game
 HOST-SUFFIX,heroesofthestorm.com,Game
 HOST-SUFFIX,heroesports.com,Game
 HOST-SUFFIX,herogame.com,Game
+HOST-SUFFIX,hg-cdn.com,Game
 HOST-SUFFIX,hgto.cc,Game
 HOST-SUFFIX,highmoonstudios.com,Game
 HOST-SUFFIX,historyofdota.com,Game
@@ -587,10 +535,13 @@ HOST-SUFFIX,konamisportsclub.jp,Game
 HOST-SUFFIX,konamistyle.jp,Game
 HOST-SUFFIX,kraftonde.com,Game
 HOST-SUFFIX,kurobbs.com,Game
+HOST-SUFFIX,kurogame-service.com,Game
 HOST-SUFFIX,kurogame.com,Game
+HOST-SUFFIX,kurogame.net,Game
 HOST-SUFFIX,kurogame.xyz,Game
 HOST-SUFFIX,kurogames-ads.com,Game
 HOST-SUFFIX,kurogames.com,Game
+HOST-SUFFIX,kurogames.net,Game
 HOST-SUFFIX,kyurem.com,Game
 HOST-SUFFIX,labycore.cn,Game
 HOST-SUFFIX,langrenclub.com,Game
@@ -612,6 +563,7 @@ HOST-SUFFIX,learnwithleague.com,Game
 HOST-SUFFIX,ledu.com,Game
 HOST-SUFFIX,legendofzelda.cn,Game
 HOST-SUFFIX,legendofzelda.com.cn,Game
+HOST-SUFFIX,levelinfinite.com,Game
 HOST-SUFFIX,leyuansu.com,Game
 HOST-SUFFIX,limbuscompany.global,Game
 HOST-SUFFIX,limbuscompanyapi.com,Game
@@ -626,7 +578,6 @@ HOST-SUFFIX,lolesports.com,Game
 HOST-SUFFIX,lolfanart.net,Game
 HOST-SUFFIX,lolpcs.com,Game
 HOST-SUFFIX,lolshop.co.kr,Game
-HOST-SUFFIX,lolstatic-a.akamaihd.net,Game
 HOST-SUFFIX,lolstatic.com,Game
 HOST-SUFFIX,lolusercontent.com,Game
 HOST-SUFFIX,longtugame.com,Game
@@ -661,8 +612,6 @@ HOST-SUFFIX,masseffectarchives.com,Game
 HOST-SUFFIX,masteroforion.com,Game
 HOST-SUFFIX,maxis.com,Game
 HOST-SUFFIX,me4399.com,Game
-HOST-SUFFIX,media-rockstargames-com.akamaized.net,Game
-HOST-SUFFIX,menu-static.gog-statics.com,Game
 HOST-SUFFIX,metalrevolution.com,Game
 HOST-SUFFIX,mhystatic.com,Game
 HOST-SUFFIX,mhyurl.cn,Game
@@ -695,7 +644,6 @@ HOST-SUFFIX,modrinth.com,Game
 HOST-SUFFIX,mojang.com,Game
 HOST-SUFFIX,molesports.com,Game
 HOST-SUFFIX,morefreegame.com,Game
-HOST-SUFFIX,msgamestudios.com,Game
 HOST-SUFFIX,mszdld.cn,Game
 HOST-SUFFIX,mszdld.com,Game
 HOST-SUFFIX,mszdld.net,Game
@@ -757,7 +705,6 @@ HOST-SUFFIX,nintendo.co.kr,Game
 HOST-SUFFIX,nintendo.co.uk,Game
 HOST-SUFFIX,nintendo.co.za,Game
 HOST-SUFFIX,nintendo.com,Game
-HOST-SUFFIX,nintendo.com.au,Game
 HOST-SUFFIX,nintendo.com.hk,Game
 HOST-SUFFIX,nintendo.com.pt,Game
 HOST-SUFFIX,nintendo.de,Game
@@ -767,7 +714,6 @@ HOST-SUFFIX,nintendo.eu,Game
 HOST-SUFFIX,nintendo.fi,Game
 HOST-SUFFIX,nintendo.fr,Game
 HOST-SUFFIX,nintendo.it,Game
-HOST-SUFFIX,nintendo.jp,Game
 HOST-SUFFIX,nintendo.net,Game
 HOST-SUFFIX,nintendo.nl,Game
 HOST-SUFFIX,nintendo.no,Game
@@ -787,23 +733,18 @@ HOST-SUFFIX,nintendoswitch.com,Game
 HOST-SUFFIX,nintendoswitch.com.cn,Game
 HOST-SUFFIX,nintendoswitch.net,Game
 HOST-SUFFIX,nintendoswitchtogether.com,Game
-HOST-SUFFIX,nintendowifi.net,Game
 HOST-SUFFIX,nintendowii.com,Game
 HOST-SUFFIX,noxygames.com,Game
 HOST-SUFFIX,nzsiteres.com,Game
 HOST-SUFFIX,octavedge.com,Game
 HOST-SUFFIX,offworldindustries.com,Game
 HOST-SUFFIX,offworldindustries.net,Game
-HOST-SUFFIX,ol.epicgames.com,Game
 HOST-SUFFIX,omotenashi.cygames.jp,Game
 HOST-SUFFIX,op.gg,Game
-HOST-SUFFIX,opgg-static.akamaized.net,Game
 HOST-SUFFIX,optifine.net,Game
-HOST-SUFFIX,origin-a.akamaihd.net,Game
 HOST-SUFFIX,origin.com,Game
 HOST-SUFFIX,origin.tv,Game
 HOST-SUFFIX,orithegame.com,Game
-HOST-SUFFIX,overwatch.nosdn.127.net,Game
 HOST-SUFFIX,pandanet-igs.com,Game
 HOST-SUFFIX,papegames.cn,Game
 HOST-SUFFIX,papegames.com,Game
@@ -858,10 +799,8 @@ HOST-SUFFIX,pokemonultrasunmoon.com,Game
 HOST-SUFFIX,pokemonvgc.com,Game
 HOST-SUFFIX,pokemonwifi.net,Game
 HOST-SUFFIX,popcap.com,Game
-HOST-SUFFIX,prd-priconne-redive.akamaized.net,Game
 HOST-SUFFIX,priconne-redive.jp,Game
 HOST-SUFFIX,prismlauncher.org,Game
-HOST-SUFFIX,productcard.gog-statics.com,Game
 HOST-SUFFIX,projectapex.com,Game
 HOST-SUFFIX,projectmoon.studio,Game
 HOST-SUFFIX,protondb.com,Game
@@ -956,11 +895,9 @@ HOST-SUFFIX,rowblox.com,Game
 HOST-SUFFIX,rsg.ms,Game
 HOST-SUFFIX,rsg.sc,Game
 HOST-SUFFIX,rstatic.net,Game
-HOST-SUFFIX,rtm.tnt-ea.com,Game
 HOST-SUFFIX,ruinedking.com,Game
 HOST-SUFFIX,s.team,Game
 HOST-SUFFIX,sanguosha.com,Game
-HOST-SUFFIX,sc2.nosdn.127.net,Game
 HOST-SUFFIX,sccreator.cn,Game
 HOST-SUFFIX,sccreators.cn,Game
 HOST-SUFFIX,scescdn.cn,Game
@@ -989,6 +926,7 @@ HOST-SUFFIX,sketchfab.com,Game
 HOST-SUFFIX,skinswap.com,Game
 HOST-SUFFIX,skland.com,Game
 HOST-SUFFIX,skland.net,Game
+HOST-SUFFIX,skport.com,Game
 HOST-SUFFIX,skydweller.cn,Game
 HOST-SUFFIX,skylanders.com,Game
 HOST-SUFFIX,sl916.com,Game
@@ -1008,7 +946,6 @@ HOST-SUFFIX,spore.com,Game
 HOST-SUFFIX,spyjinx.com,Game
 HOST-SUFFIX,spyrothedragon.com,Game
 HOST-SUFFIX,squadbusters.com,Game
-HOST-SUFFIX,ssl-lvlt.cdn.ea.com,Game
 HOST-SUFFIX,ssx3.com,Game
 HOST-SUFFIX,st.dl.bscstorage.net,Game
 HOST-SUFFIX,st.dl.eccdnx.com,Game
@@ -1023,7 +960,6 @@ HOST-SUFFIX,starwarsbattlefront2.com,Game
 HOST-SUFFIX,starwarsfallenorder.com,Game
 HOST-SUFFIX,starwarsjedifallenorder.com,Game
 HOST-SUFFIX,starwarstheoldrepublic.com,Game
-HOST-SUFFIX,static-login.gog-statics.com,Game
 HOST-SUFFIX,steam-api.com,Game
 HOST-SUFFIX,steam-chat.com,Game
 HOST-SUFFIX,steam.apac.qtlglb.com,Game
@@ -1035,37 +971,25 @@ HOST-SUFFIX,steam.eca.qtlglb.com,Game
 HOST-SUFFIX,steam.naeu.qtlglb.com,Game
 HOST-SUFFIX,steam.ru.qtlglb.com,Game
 HOST-SUFFIX,steam.tv,Game
-HOST-SUFFIX,steambroadcast.akamaized.net,Game
 HOST-SUFFIX,steamcdn-a.akamaihd.net,Game
 HOST-SUFFIX,steamchina.com,Game
-HOST-SUFFIX,steamcommunity-a.akamaihd.net,Game
 HOST-SUFFIX,steamcommunity.com,Game
 HOST-SUFFIX,steamconnecttest.com,Game
 HOST-SUFFIX,steamcontent.com,Game
-HOST-SUFFIX,steamcontent.tnkjmec.com,Game
 HOST-SUFFIX,steamdb.info,Game
 HOST-SUFFIX,steamdeck.com,Game
 HOST-SUFFIX,steamgames.com,Game
 HOST-SUFFIX,steaminventoryhelper.com,Game
-HOST-SUFFIX,steammobile.akamaized.net,Game
 HOST-SUFFIX,steamos.cloud,Game
 HOST-SUFFIX,steampeek.hu,Game
-HOST-SUFFIX,steampipe-kr.akamaized.net,Game
-HOST-SUFFIX,steampipe-partner.akamaized.net,Game
-HOST-SUFFIX,steampipe.akamaized.net,Game
-HOST-SUFFIX,steampipe.steamcontent.tnkjmec.com,Game
 HOST-SUFFIX,steampowered.com,Game
 HOST-SUFFIX,steampowered.com.8686c.com,Game
 HOST-SUFFIX,steamserver.net,Game
 HOST-SUFFIX,steamstat.us,Game
 HOST-SUFFIX,steamstatic.com,Game
 HOST-SUFFIX,steamstatic.com.8686c.com,Game
-HOST-SUFFIX,steamstore-a.akamaihd.net,Game
 HOST-SUFFIX,steamunlocked.net,Game
-HOST-SUFFIX,steamusercontent-a.akamaihd.net,Game
 HOST-SUFFIX,steamusercontent.com,Game
-HOST-SUFFIX,steamuserimages-a.akamaihd.net,Game
-HOST-SUFFIX,steamvideo-a.akamaihd.net,Game
 HOST-SUFFIX,stellasora.global,Game
 HOST-SUFFIX,stellasora.jp,Game
 HOST-SUFFIX,supercell.com,Game
@@ -1099,12 +1023,14 @@ HOST-SUFFIX,tapimg.com,Game
 HOST-SUFFIX,tapimg.net,Game
 HOST-SUFFIX,taptap.cn,Game
 HOST-SUFFIX,taptap.com,Game
+HOST-SUFFIX,taptap.io,Game
 HOST-SUFFIX,taptapdada.com,Game
 HOST-SUFFIX,tarkov.com,Game
 HOST-SUFFIX,tcfmglobal.com,Game
 HOST-SUFFIX,teamneedforspeed.com,Game
 HOST-SUFFIX,tellmewhygame.com,Game
 HOST-SUFFIX,tencent-gcloud.com,Game
+HOST-SUFFIX,tencentgames.com,Game
 HOST-SUFFIX,tencentstart.com,Game
 HOST-SUFFIX,testplus.cn,Game
 HOST-SUFFIX,texasholdemcup.cn,Game
@@ -1140,8 +1066,6 @@ HOST-SUFFIX,twinmotion.com,Game
 HOST-SUFFIX,twyx.cn,Game
 HOST-SUFFIX,twyxh.com,Game
 HOST-SUFFIX,ubi.com,Game
-HOST-SUFFIX,ubisoft-orbit-savegames.s3.amazonaws.com,Game
-HOST-SUFFIX,ubisoft-uplay-savegames.s3.amazonaws.com,Game
 HOST-SUFFIX,ubisoft.com,Game
 HOST-SUFFIX,ubisoftconnect.com,Game
 HOST-SUFFIX,ulol.com,Game
@@ -1156,10 +1080,8 @@ HOST-SUFFIX,unrealtournament.com,Game
 HOST-SUFFIX,uo.com,Game
 HOST-SUFFIX,uoherald.com,Game
 HOST-SUFFIX,uplay.com,Game
-HOST-SUFFIX,uplaypc-s-ubisoft.cdn.ubi.com,Game
 HOST-SUFFIX,valve.net,Game
 HOST-SUFFIX,valvesoftware.com,Game
-HOST-SUFFIX,videos-rockstargames-com.akamaized.net,Game
 HOST-SUFFIX,videoxiaoyouxi.com,Game
 HOST-SUFFIX,vigorgame.com,Game
 HOST-SUFFIX,visceralgames.com,Game
@@ -1214,13 +1136,10 @@ HOST-SUFFIX,worldofwarships.asia,Game
 HOST-SUFFIX,worldofwarships.com,Game
 HOST-SUFFIX,worldseriesofwarzone.com,Game
 HOST-SUFFIX,wotblitz.com,Game
-HOST-SUFFIX,wow.nosdn.127.net,Game
-HOST-SUFFIX,wowchina.com,Game
 HOST-SUFFIX,wowsblitz.com,Game
 HOST-SUFFIX,wplace.live,Game
 HOST-SUFFIX,wtmobile.com,Game
 HOST-SUFFIX,wutheringwaves.cn,Game
-HOST-SUFFIX,www4-static.gog-statics.com,Game
 HOST-SUFFIX,xbox,Game
 HOST-SUFFIX,xbox.co,Game
 HOST-SUFFIX,xbox.com,Game
@@ -1231,7 +1150,6 @@ HOST-SUFFIX,xbox360.com,Game
 HOST-SUFFIX,xbox360.eu,Game
 HOST-SUFFIX,xbox360.org,Game
 HOST-SUFFIX,xboxab.com,Game
-HOST-SUFFIX,xboxab.net,Game
 HOST-SUFFIX,xboxgamepass.com,Game
 HOST-SUFFIX,xboxgamestudios.com,Game
 HOST-SUFFIX,xboxlive.cn,Game
@@ -1240,7 +1158,6 @@ HOST-SUFFIX,xboxone.co,Game
 HOST-SUFFIX,xboxone.com,Game
 HOST-SUFFIX,xboxone.eu,Game
 HOST-SUFFIX,xboxplayanywhere.com,Game
-HOST-SUFFIX,xboxservice.com,Game
 HOST-SUFFIX,xboxservices.com,Game
 HOST-SUFFIX,xboxstudios.com,Game
 HOST-SUFFIX,xbx.lv,Game
@@ -1254,8 +1171,8 @@ HOST-SUFFIX,xindong.com,Game
 HOST-SUFFIX,xinwuji.com,Game
 HOST-SUFFIX,xishanju.com,Game
 HOST-SUFFIX,xn--mts47c3w9b1qr.cn,Game
-HOST-SUFFIX,xn--mts47c3w9b1qr.net,Game
-HOST-SUFFIX,xn--owtw8cc49ajfl.cn,Game
+HOST-SUFFIX,xn--mts47c3w9b1qr.net # 神奇宝贝.net,Game
+HOST-SUFFIX,xn--owtw8cc49ajfl.cn #碧蓝幻想.cn,Game
 HOST-SUFFIX,xoyo.com,Game
 HOST-SUFFIX,xoyocdn.com,Game
 HOST-SUFFIX,ycgame.com,Game
@@ -1296,18 +1213,3 @@ HOST-SUFFIX,zynga.com,Game
 HOST-SUFFIX,zyngaplayersupport.com,Game
 HOST-SUFFIX,zyngapoker.com,Game
 HOST-KEYWORD,epicgames,Game
-HOST-KEYWORD,steambroadcast,Game
-HOST-KEYWORD,steamstore,Game
-HOST-KEYWORD,steamuserimages,Game
-IP-CIDR,103.10.124.0/23,Game
-IP-CIDR,103.28.54.0/24,Game
-IP-CIDR,146.66.152.0/24,Game
-IP-CIDR,146.66.155.0/24,Game
-IP-CIDR,155.133.224.0/19,Game
-IP-CIDR,162.254.192.0/21,Game
-IP-CIDR,185.25.180.0/22,Game
-IP-CIDR,192.69.96.0/22,Game
-IP-CIDR,205.196.6.0/24,Game
-IP-CIDR,208.64.200.0/22,Game
-IP-CIDR,208.78.164.0/22,Game
-IP-CIDR,45.121.184.0/24,Game

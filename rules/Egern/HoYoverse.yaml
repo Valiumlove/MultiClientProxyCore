@@ -1,11 +1,8 @@
 # NAME: HoYoverse
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 19:19:10
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:12
 domain_suffix_set:
-  - benghuai.com
-  - bh3.com
-  - bhsr.com
   - genshinimpact.com
   - honkaiimpact3.com
   - honkaistarrail.com
@@ -14,20 +11,7 @@ domain_suffix_set:
   - hoyoverse.com
   - juequling.com
   - log-upload-os.hoyoverse.com
-  - log-upload.mihoyo.com
-  - mhystatic.com
-  - mhyurl.cn
-  - mihayo.com
-  - mihayou.com
-  - mihoyo.com
-  - mihoyocg.com
-  - mihoyogift.com
-  - mihoyomall.com
-  - miyoushe.com
   - n0vadesktop.com
   - starrails.com
   - themisweeps.com
-  - yuanshen.com
   - zenlesszonezero.com
-domain_regex_set:
-  - "^.+-mihayo\\.akamaized\\.net$"

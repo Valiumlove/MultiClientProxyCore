@@ -1,11 +1,10 @@
 # NAME: Disney
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-08-27 10:15:37
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:06
 # BEHAVIOR: classical
 # DOMAIN: 6
 # DOMAIN-SUFFIX: 242
-# PROCESS-NAME: 2
 
 payload:
 - 'DOMAIN,disney.my.sentry.io'
@@ -256,5 +255,3 @@ payload:
 - 'DOMAIN-SUFFIX,watchdisneyfe.com'
 - 'DOMAIN-SUFFIX,watchespn.com'
 - 'DOMAIN-SUFFIX,wwwhuluplus.com'
-- 'PROCESS-NAME,com.disney.datg.videoplatforms.android.abc'
-- 'PROCESS-NAME,com.disney.disneyplus'

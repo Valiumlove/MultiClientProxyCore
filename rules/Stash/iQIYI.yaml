@@ -1,14 +1,13 @@
 # NAME: iQIYI
-# AUTHOR: MagicRule
-# REPO: https://magicrule.pages.dev
-# UPDATED: 2026-08-27 10:12:59
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# UPDATED: 2026-11-28 16:51:10
 # BEHAVIOR: classical
 # DOMAIN: 4
 # DOMAIN-SUFFIX: 47
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 23
 # USER-AGENT: 6
-# PROCESS-NAME: 1
 
 payload:
 - 'DOMAIN,intel-cache.m.iqiyi.com'
@@ -92,4 +91,3 @@ payload:
 - 'USER-AGENT,iQIYI*'
 - 'USER-AGENT,iQiYi*'
 - 'USER-AGENT,iQiyi*'
-- 'PROCESS-NAME,com.qiyi.video'
