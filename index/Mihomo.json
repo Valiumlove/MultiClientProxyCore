@@ -2,7 +2,7 @@
   "client": "Mihomo",
   "rule_file_extension": "yaml",
   "rule_count": 1186,
-  "total_line_count": 1002803,
+  "total_line_count": 1003373,
   "rules": [
     {
       "name": "115",
@@ -508,12 +508,12 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 195065,
+        "DOMAIN": 195218,
         "DOMAIN-WILDCARD": 375,
         "IP-CIDR": 74
       },
-      "total_line_count": 195514,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 195667,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Mihomo/AdGuardSDNSFilter.yaml"
     },
     {
@@ -525,12 +525,12 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 195065,
+        "DOMAIN": 195218,
         "DOMAIN-WILDCARD": 375,
         "IP-CIDR": 74
       },
-      "total_line_count": 195514,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 195667,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Mihomo/AdGuardSDNSFilterDirect.yaml"
     },
     {
@@ -591,14 +591,14 @@
       "type_counts": {
         "DOMAIN": 1332,
         "DOMAIN-KEYWORD": 222,
-        "DOMAIN-SUFFIX": 225827,
+        "DOMAIN-SUFFIX": 225968,
         "DOMAIN-WILDCARD": 22,
         "IP-ASN": 15,
         "IP-CIDR": 1058,
         "IP-CIDR6": 6
       },
-      "total_line_count": 228482,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 228623,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Mihomo/Advertising.yaml"
     },
     {
@@ -615,13 +615,13 @@
       "type_counts": {
         "DOMAIN": 1156,
         "DOMAIN-KEYWORD": 164,
-        "DOMAIN-SUFFIX": 194510,
+        "DOMAIN-SUFFIX": 194630,
         "DOMAIN-WILDCARD": 15,
         "IP-CIDR": 232,
         "IP-CIDR6": 4
       },
-      "total_line_count": 196081,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 196201,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Mihomo/AdvertisingLite.yaml"
     },
     {
@@ -2829,11 +2829,11 @@
         "DOMAIN-KEYWORD": 11,
         "DOMAIN-SUFFIX": 8707,
         "DOMAIN-WILDCARD": 2,
-        "IP-CIDR": 3896,
+        "IP-CIDR": 3897,
         "IP-CIDR6": 4
       },
-      "total_line_count": 12724,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 12725,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Mihomo/China.yaml"
     },
     {
@@ -2900,11 +2900,11 @@
         "IP-CIDR6"
       ],
       "type_counts": {
-        "IP-CIDR": 12675,
+        "IP-CIDR": 12674,
         "IP-CIDR6": 5441
       },
-      "total_line_count": 18116,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 18115,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Mihomo/ChinaIPs.yaml"
     },
     {
@@ -5505,10 +5505,10 @@
       "type_counts": {
         "DOMAIN": 101,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 1105
+        "DOMAIN-SUFFIX": 1106
       },
-      "total_line_count": 1207,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1208,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Mihomo/Game.yaml"
     },
     {
@@ -5857,10 +5857,10 @@
       ],
       "type_counts": {
         "DOMAIN": 97,
-        "DOMAIN-SUFFIX": 789
+        "DOMAIN-SUFFIX": 790
       },
-      "total_line_count": 886,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 887,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Mihomo/GlobalGame.yaml"
     },
     {
@@ -11699,10 +11699,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 3
+        "DOMAIN-SUFFIX": 4
       },
-      "total_line_count": 3,
-      "rule_updated_at": "2026-11-27T09:30:47+08:00",
+      "total_line_count": 4,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Mihomo/SNK.yaml"
     },
     {

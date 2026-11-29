@@ -2,7 +2,7 @@
   "client": "QuantumultX",
   "rule_file_extension": "list",
   "rule_count": 1186,
-  "total_line_count": 1002948,
+  "total_line_count": 1003518,
   "rules": [
     {
       "name": "115",
@@ -512,12 +512,12 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "HOST": 195065,
+        "HOST": 195218,
         "HOST-WILDCARD": 375,
         "IP-CIDR": 74
       },
-      "total_line_count": 195514,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 195667,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/QuantumultX/AdGuardSDNSFilter.list"
     },
     {
@@ -529,12 +529,12 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "HOST": 195065,
+        "HOST": 195218,
         "HOST-WILDCARD": 375,
         "IP-CIDR": 74
       },
-      "total_line_count": 195514,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 195667,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/QuantumultX/AdGuardSDNSFilterDirect.list"
     },
     {
@@ -596,15 +596,15 @@
       "type_counts": {
         "HOST": 1332,
         "HOST-KEYWORD": 222,
-        "HOST-SUFFIX": 225827,
+        "HOST-SUFFIX": 225968,
         "HOST-WILDCARD": 22,
         "IP-ASN": 15,
         "IP-CIDR": 1058,
         "IP6-CIDR": 6,
         "USER-AGENT": 1
       },
-      "total_line_count": 228483,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 228624,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/QuantumultX/Advertising.list"
     },
     {
@@ -621,13 +621,13 @@
       "type_counts": {
         "HOST": 1156,
         "HOST-KEYWORD": 164,
-        "HOST-SUFFIX": 194510,
+        "HOST-SUFFIX": 194630,
         "HOST-WILDCARD": 15,
         "IP-CIDR": 232,
         "IP6-CIDR": 4
       },
-      "total_line_count": 196081,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 196201,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/QuantumultX/AdvertisingLite.list"
     },
     {
@@ -2854,12 +2854,12 @@
         "HOST-KEYWORD": 11,
         "HOST-SUFFIX": 8707,
         "HOST-WILDCARD": 2,
-        "IP-CIDR": 3896,
+        "IP-CIDR": 3897,
         "IP6-CIDR": 4,
         "USER-AGENT": 31
       },
-      "total_line_count": 12755,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 12756,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/QuantumultX/China.list"
     },
     {
@@ -2926,11 +2926,11 @@
         "IP6-CIDR"
       ],
       "type_counts": {
-        "IP-CIDR": 12675,
+        "IP-CIDR": 12674,
         "IP6-CIDR": 5441
       },
-      "total_line_count": 18116,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 18115,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/QuantumultX/ChinaIPs.list"
     },
     {
@@ -5543,10 +5543,10 @@
       "type_counts": {
         "HOST": 101,
         "HOST-KEYWORD": 1,
-        "HOST-SUFFIX": 1105
+        "HOST-SUFFIX": 1106
       },
-      "total_line_count": 1207,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1208,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/QuantumultX/Game.list"
     },
     {
@@ -5897,10 +5897,10 @@
       ],
       "type_counts": {
         "HOST": 97,
-        "HOST-SUFFIX": 789
+        "HOST-SUFFIX": 790
       },
-      "total_line_count": 886,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 887,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/QuantumultX/GlobalGame.list"
     },
     {
@@ -11781,10 +11781,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 3
+        "HOST-SUFFIX": 4
       },
-      "total_line_count": 3,
-      "rule_updated_at": "2026-11-27T09:30:47+08:00",
+      "total_line_count": 4,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/QuantumultX/SNK.list"
     },
     {

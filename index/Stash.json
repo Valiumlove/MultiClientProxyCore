@@ -2,7 +2,7 @@
   "client": "Stash",
   "rule_file_extension": "yaml",
   "rule_count": 1186,
-  "total_line_count": 1002948,
+  "total_line_count": 1003518,
   "rules": [
     {
       "name": "115",
@@ -512,12 +512,12 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 195065,
+        "DOMAIN": 195218,
         "DOMAIN-WILDCARD": 375,
         "IP-CIDR": 74
       },
-      "total_line_count": 195514,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 195667,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Stash/AdGuardSDNSFilter.yaml"
     },
     {
@@ -529,12 +529,12 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 195065,
+        "DOMAIN": 195218,
         "DOMAIN-WILDCARD": 375,
         "IP-CIDR": 74
       },
-      "total_line_count": 195514,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 195667,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Stash/AdGuardSDNSFilterDirect.yaml"
     },
     {
@@ -596,15 +596,15 @@
       "type_counts": {
         "DOMAIN": 1332,
         "DOMAIN-KEYWORD": 222,
-        "DOMAIN-SUFFIX": 225827,
+        "DOMAIN-SUFFIX": 225968,
         "DOMAIN-WILDCARD": 22,
         "IP-ASN": 15,
         "IP-CIDR": 1058,
         "IP-CIDR6": 6,
         "USER-AGENT": 1
       },
-      "total_line_count": 228483,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 228624,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Stash/Advertising.yaml"
     },
     {
@@ -621,13 +621,13 @@
       "type_counts": {
         "DOMAIN": 1156,
         "DOMAIN-KEYWORD": 164,
-        "DOMAIN-SUFFIX": 194510,
+        "DOMAIN-SUFFIX": 194630,
         "DOMAIN-WILDCARD": 15,
         "IP-CIDR": 232,
         "IP-CIDR6": 4
       },
-      "total_line_count": 196081,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 196201,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Stash/AdvertisingLite.yaml"
     },
     {
@@ -2854,12 +2854,12 @@
         "DOMAIN-KEYWORD": 11,
         "DOMAIN-SUFFIX": 8707,
         "DOMAIN-WILDCARD": 2,
-        "IP-CIDR": 3896,
+        "IP-CIDR": 3897,
         "IP-CIDR6": 4,
         "USER-AGENT": 31
       },
-      "total_line_count": 12755,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 12756,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Stash/China.yaml"
     },
     {
@@ -2926,11 +2926,11 @@
         "IP-CIDR6"
       ],
       "type_counts": {
-        "IP-CIDR": 12675,
+        "IP-CIDR": 12674,
         "IP-CIDR6": 5441
       },
-      "total_line_count": 18116,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 18115,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Stash/ChinaIPs.yaml"
     },
     {
@@ -5543,10 +5543,10 @@
       "type_counts": {
         "DOMAIN": 101,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 1105
+        "DOMAIN-SUFFIX": 1106
       },
-      "total_line_count": 1207,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1208,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Stash/Game.yaml"
     },
     {
@@ -5897,10 +5897,10 @@
       ],
       "type_counts": {
         "DOMAIN": 97,
-        "DOMAIN-SUFFIX": 789
+        "DOMAIN-SUFFIX": 790
       },
-      "total_line_count": 886,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 887,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Stash/GlobalGame.yaml"
     },
     {
@@ -11781,10 +11781,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 3
+        "DOMAIN-SUFFIX": 4
       },
-      "total_line_count": 3,
-      "rule_updated_at": "2026-11-27T09:30:47+08:00",
+      "total_line_count": 4,
+      "rule_updated_at": "2026-11-29",
       "file": "rules/Stash/SNK.yaml"
     },
     {

@@ -1,13 +1,13 @@
 # NAME: China
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
-# UPDATED: 2026-11-28 16:51:06
+# UPDATED: 2026-11-29 04:09:57
 # BEHAVIOR: classical
 # DOMAIN: 104
 # DOMAIN-SUFFIX: 8707
 # DOMAIN-KEYWORD: 11
 # DOMAIN-WILDCARD: 2
-# IP-CIDR: 3896
+# IP-CIDR: 3897
 # IP-CIDR6: 4
 
 payload:
@@ -9741,6 +9741,7 @@ payload:
 - 'IP-CIDR,112.192.0.0/14,no-resolve'
 - 'IP-CIDR,112.224.0.0/11,no-resolve'
 - 'IP-CIDR,112.64.0.0/14,no-resolve'
+- 'IP-CIDR,112.73.96.0/19,no-resolve'
 - 'IP-CIDR,112.74.0.0/16,no-resolve'
 - 'IP-CIDR,112.80.0.0/12,no-resolve'
 - 'IP-CIDR,112.96.0.0/13,no-resolve'
