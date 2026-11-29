@@ -360,7 +360,7 @@ function snippetFor(client, ext) {
   return "```yaml\nrules:\n" + POPULAR.map(([n, p]) => `  - rule_set: "${url(n)}"\n    policy: ${cap(p)}\n    update_interval: 86400`).join("\n") + "\n```";
 }
 function readmeFor(client, ext, indexRules, totalLines) {
-  const rows = indexRules.map((r) => `| ${r.name} | ${r.chinese_name} | ${r.total_line_count} | ${r.rule_updated_at ?? ""} | [raw](${RAW_BASE}/${r.file}) |`);
+  const rows = indexRules.map((r) => `| ${r.chinese_name || r.name} | [raw](${RAW_BASE}/${r.file}) |`);
   return [
     `# ${client} 规则目录`, "",
     `> 上游：各原始规则源（v2fly / LM-Firefly / ACL4SSR / Sukka 等，见 [config/providers.json](../../config/providers.json)） · 本目录每天自动更新 · 本页由 [scripts/build.mjs](../../scripts/build.mjs) 生成，请勿手动编辑。`, "",
@@ -373,8 +373,8 @@ function readmeFor(client, ext, indexRules, totalLines) {
     `## 全部规则（${indexRules.length}）`, "",
     "<details>",
     `<summary>展开全部 ${indexRules.length} 条</summary>`, "",
-    "| 规则 | 说明 | 条数 | 更新时间 | 原始链接 |",
-    "| --- | --- | ---: | --- | --- |",
+    "| 说明 | 原始链接 |",
+    "| --- | --- |",
     ...rows, "",
     "</details>", "",
   ].join("\n");
