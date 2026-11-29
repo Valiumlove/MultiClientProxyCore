@@ -5,6 +5,11 @@ on:
     # 每天 00:00 UTC（北京时间 08:00）自动抓取
     - cron: "0 0 * * *"
   workflow_dispatch:
+    inputs:
+      force_rewrite:
+        description: "强制重写全部规则文件（只换文件头，正文不变）"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -32,6 +37,8 @@ jobs:
           node-version: 20
 
       - name: 从上游构建规则
+        env:
+          FORCE_REWRITE: ${{ inputs.force_rewrite && '1' || '' }}
         run: node scripts/build.mjs
 
       - name: 提交并推送
