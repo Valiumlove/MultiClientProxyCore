@@ -2,7 +2,7 @@
   "client": "SingBox",
   "rule_file_extension": "json",
   "rule_count": 1186,
-  "total_line_count": 997625,
+  "total_line_count": 997847,
   "rules": [
     {
       "name": "115",
@@ -507,10 +507,10 @@
         "ip_cidr"
       ],
       "type_counts": {
-        "domain": 195218,
+        "domain": 195329,
         "ip_cidr": 74
       },
-      "total_line_count": 195292,
+      "total_line_count": 195403,
       "rule_updated_at": "2026-11-29",
       "file": "rules/SingBox/AdGuardSDNSFilter.json"
     },
@@ -522,10 +522,10 @@
         "ip_cidr"
       ],
       "type_counts": {
-        "domain": 195218,
+        "domain": 195329,
         "ip_cidr": 74
       },
-      "total_line_count": 195292,
+      "total_line_count": 195403,
       "rule_updated_at": "2026-11-29",
       "file": "rules/SingBox/AdGuardSDNSFilterDirect.json"
     },

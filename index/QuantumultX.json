@@ -2,7 +2,7 @@
   "client": "QuantumultX",
   "rule_file_extension": "list",
   "rule_count": 1186,
-  "total_line_count": 1003518,
+  "total_line_count": 1003740,
   "rules": [
     {
       "name": "115",
@@ -512,11 +512,11 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "HOST": 195218,
+        "HOST": 195329,
         "HOST-WILDCARD": 375,
         "IP-CIDR": 74
       },
-      "total_line_count": 195667,
+      "total_line_count": 195778,
       "rule_updated_at": "2026-11-29",
       "file": "rules/QuantumultX/AdGuardSDNSFilter.list"
     },
@@ -529,11 +529,11 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "HOST": 195218,
+        "HOST": 195329,
         "HOST-WILDCARD": 375,
         "IP-CIDR": 74
       },
-      "total_line_count": 195667,
+      "total_line_count": 195778,
       "rule_updated_at": "2026-11-29",
       "file": "rules/QuantumultX/AdGuardSDNSFilterDirect.list"
     },

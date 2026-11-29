@@ -2,7 +2,7 @@
   "client": "Egern",
   "rule_file_extension": "yaml",
   "rule_count": 1186,
-  "total_line_count": 1003552,
+  "total_line_count": 1003774,
   "rules": [
     {
       "name": "115",
@@ -512,11 +512,11 @@
         "ip_cidr_set"
       ],
       "type_counts": {
-        "domain_set": 195218,
+        "domain_set": 195329,
         "domain_wildcard_set": 375,
         "ip_cidr_set": 74
       },
-      "total_line_count": 195667,
+      "total_line_count": 195778,
       "rule_updated_at": "2026-11-29",
       "file": "rules/Egern/AdGuardSDNSFilter.yaml"
     },
@@ -529,11 +529,11 @@
         "ip_cidr_set"
       ],
       "type_counts": {
-        "domain_set": 195218,
+        "domain_set": 195329,
         "domain_wildcard_set": 375,
         "ip_cidr_set": 74
       },
-      "total_line_count": 195667,
+      "total_line_count": 195778,
       "rule_updated_at": "2026-11-29",
       "file": "rules/Egern/AdGuardSDNSFilterDirect.yaml"
     },

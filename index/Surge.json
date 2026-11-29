@@ -2,7 +2,7 @@
   "client": "Surge",
   "rule_file_extension": "list",
   "rule_count": 1186,
-  "total_line_count": 1002873,
+  "total_line_count": 1003095,
   "rules": [
     {
       "name": "115",
@@ -511,10 +511,10 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 195218,
+        "DOMAIN": 195329,
         "IP-CIDR": 74
       },
-      "total_line_count": 195292,
+      "total_line_count": 195403,
       "rule_updated_at": "2026-11-29",
       "file": "rules/Surge/AdGuardSDNSFilter.list"
     },
@@ -526,10 +526,10 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 195218,
+        "DOMAIN": 195329,
         "IP-CIDR": 74
       },
-      "total_line_count": 195292,
+      "total_line_count": 195403,
       "rule_updated_at": "2026-11-29",
       "file": "rules/Surge/AdGuardSDNSFilterDirect.list"
     },

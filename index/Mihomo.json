@@ -2,7 +2,7 @@
   "client": "Mihomo",
   "rule_file_extension": "yaml",
   "rule_count": 1186,
-  "total_line_count": 1003373,
+  "total_line_count": 1003595,
   "rules": [
     {
       "name": "115",
@@ -508,11 +508,11 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 195218,
+        "DOMAIN": 195329,
         "DOMAIN-WILDCARD": 375,
         "IP-CIDR": 74
       },
-      "total_line_count": 195667,
+      "total_line_count": 195778,
       "rule_updated_at": "2026-11-29",
       "file": "rules/Mihomo/AdGuardSDNSFilter.yaml"
     },
@@ -525,11 +525,11 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 195218,
+        "DOMAIN": 195329,
         "DOMAIN-WILDCARD": 375,
         "IP-CIDR": 74
       },
-      "total_line_count": 195667,
+      "total_line_count": 195778,
       "rule_updated_at": "2026-11-29",
       "file": "rules/Mihomo/AdGuardSDNSFilterDirect.yaml"
     },
