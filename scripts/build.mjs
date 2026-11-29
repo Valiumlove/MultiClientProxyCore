@@ -18,6 +18,10 @@ const CLIENTS = ["Surge", "Mihomo", "QuantumultX", "Loon", "Shadowrocket", "Stas
 const EXT = { Surge: "list", Loon: "list", Shadowrocket: "list", QuantumultX: "list", Stash: "yaml", Mihomo: "yaml", Egern: "yaml", SingBox: "json" };
 const AUTHOR = "MultiClientProxyCore";
 const REPO_URL = "https://github.com/Valiumlove/MultiClientProxyCore";
+const SITE_URL = "https://lanxu-space.pages.dev";
+// 手动触发时可带 force_rewrite：把全部规则文件的文件头一次性换成新署名
+// （正文逐字不变，UPDATED 保留内容最后变化的时间）。定时运行不带此开关。
+const FORCE_REWRITE = process.env.FORCE_REWRITE === "1";
 
 // 统一模型的类型与基准顺序
 const TYPE_ORDER = ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD", "DOMAIN-REGEX", "USER-AGENT", "URL-REGEX", "IP-CIDR", "IP-CIDR6", "IP-ASN", "PROCESS-NAME"];
@@ -222,7 +226,7 @@ function ts() {
   return `${d.getUTCFullYear()}-${p(d.getUTCMonth() + 1)}-${p(d.getUTCDate())} ${p(d.getUTCHours())}:${p(d.getUTCMinutes())}:${p(d.getUTCSeconds())}`;
 }
 function header(name, counts, extra = []) {
-  const lines = [`# NAME: ${name}`, `# AUTHOR: ${AUTHOR}`, `# REPO: ${REPO_URL}`, `# UPDATED: ${ts()}`, ...extra];
+  const lines = [`# NAME: ${name}`, `# AUTHOR: ${AUTHOR}`, `# REPO: ${REPO_URL}`, `# SITE: ${SITE_URL}`, `# UPDATED: ${ts()}`, ...extra];
   for (const [t, n] of counts) lines.push(`# ${t}: ${n}`);
   return lines;
 }
@@ -265,7 +269,7 @@ function yamlQuote(v, setName) {
 }
 function emitEgern(name, model) {
   const groups = EGERN_SETS.filter(([m]) => model.has(m)).map(([m, s]) => [s, model.get(m)]);
-  const lines = [`# NAME: ${name}`, `# AUTHOR: ${AUTHOR}`, `# REPO: ${REPO_URL}`, `# UPDATED: ${ts()}`];
+  const lines = [`# NAME: ${name}`, `# AUTHOR: ${AUTHOR}`, `# REPO: ${REPO_URL}`, `# SITE: ${SITE_URL}`, `# UPDATED: ${ts()}`];
   if (model.has("IP-CIDR") || model.has("IP-CIDR6")) lines.push("no_resolve: true");
   let total = 0;
   const counts = {};
@@ -393,6 +397,21 @@ for (const client of clients) {
         indexRules.push(prevEntry); // 沿用旧索引条目，文件保持不动
         const prevSt = prevState?.clients?.[client]?.rules?.[name];
         stateRules[name] = prevSt || { file: prevEntry.file, rule_updated_at: prevEntry.rule_updated_at ?? null, bytes: 0, sha256: "", semantic_sha256: "" };
+        if (FORCE_REWRITE) {
+          try {
+            const fp = join(OUT, prevEntry.file);
+            const old = await readFile(fp, "utf-8");
+            if (old.startsWith("#") && !old.includes("# SITE:")) {
+              const swapped = old
+                .replace(/^# AUTHOR: .*$/m, `# AUTHOR: ${AUTHOR}`)
+                .replace(/^# REPO: .*$/m, `# REPO: ${REPO_URL}\n# SITE: ${SITE_URL}`);
+              if (swapped !== old) {
+                await writeFile(fp, swapped);
+                stateRules[name] = { ...stateRules[name], bytes: Buffer.byteLength(swapped), sha256: sha(swapped) };
+              }
+            }
+          } catch {}
+        }
         totalLines += prevEntry.total_line_count || 0;
       } else failed++;
       continue;
@@ -406,8 +425,16 @@ for (const client of clients) {
     try { oldText = await readFile(p, "utf-8"); } catch {}
     let finalText = text, updatedAt = today;
     if (oldText !== null && semanticOf(oldText) === semantic) {
-      finalText = oldText; // 正文不变就不重写（保留旧文件头时间戳，提交更干净）
       updatedAt = prevState?.clients?.[client]?.rules?.[name]?.rule_updated_at ?? null;
+      if (FORCE_REWRITE) {
+        // 强制重写：正文与旧文件逐字一致，只换文件头；UPDATED 沿用旧文件的行，
+        // 不冒充内容今天变过。
+        const oldUpdated = oldText.match(/^# UPDATED: .*$/m)?.[0];
+        finalText = oldUpdated ? text.replace(/^# UPDATED: .*$/m, oldUpdated) : text;
+        await writeFile(p, finalText);
+      } else {
+        finalText = oldText; // 正文不变就不重写（保留旧文件头时间戳，提交更干净）
+      }
     } else {
       await writeFile(p, text);
     }
