@@ -2,7 +2,7 @@
   "client": "Loon",
   "rule_file_extension": "list",
   "rule_count": 1186,
-  "total_line_count": 1003095,
+  "total_line_count": 1002162,
   "rules": [
     {
       "name": "115",
@@ -511,11 +511,11 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 195329,
+        "DOMAIN": 194589,
         "IP-CIDR": 74
       },
-      "total_line_count": 195403,
-      "rule_updated_at": "2026-11-29",
+      "total_line_count": 194663,
+      "rule_updated_at": "2026-11-30",
       "file": "rules/Loon/AdGuardSDNSFilter.list"
     },
     {
@@ -526,11 +526,11 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 195329,
+        "DOMAIN": 194589,
         "IP-CIDR": 74
       },
-      "total_line_count": 195403,
-      "rule_updated_at": "2026-11-29",
+      "total_line_count": 194663,
+      "rule_updated_at": "2026-11-30",
       "file": "rules/Loon/AdGuardSDNSFilterDirect.list"
     },
     {
@@ -592,15 +592,15 @@
       "type_counts": {
         "DOMAIN": 1332,
         "DOMAIN-KEYWORD": 222,
-        "DOMAIN-SUFFIX": 225968,
+        "DOMAIN-SUFFIX": 226325,
         "IP-ASN": 15,
         "IP-CIDR": 1058,
         "IP-CIDR6": 6,
         "URL-REGEX": 16,
         "USER-AGENT": 1
       },
-      "total_line_count": 228618,
-      "rule_updated_at": "2026-11-29",
+      "total_line_count": 228975,
+      "rule_updated_at": "2026-11-30",
       "file": "rules/Loon/Advertising.list"
     },
     {
@@ -617,13 +617,13 @@
       "type_counts": {
         "DOMAIN": 1156,
         "DOMAIN-KEYWORD": 164,
-        "DOMAIN-SUFFIX": 194630,
+        "DOMAIN-SUFFIX": 194818,
         "IP-CIDR": 232,
         "IP-CIDR6": 4,
         "URL-REGEX": 4
       },
-      "total_line_count": 196190,
-      "rule_updated_at": "2026-11-29",
+      "total_line_count": 196378,
+      "rule_updated_at": "2026-11-30",
       "file": "rules/Loon/AdvertisingLite.list"
     },
     {
@@ -2868,12 +2868,12 @@
         "DOMAIN": 104,
         "DOMAIN-KEYWORD": 11,
         "DOMAIN-SUFFIX": 8707,
-        "IP-CIDR": 3897,
+        "IP-CIDR": 3898,
         "IP-CIDR6": 4,
         "USER-AGENT": 31
       },
-      "total_line_count": 12754,
-      "rule_updated_at": "2026-11-29",
+      "total_line_count": 12755,
+      "rule_updated_at": "2026-11-30",
       "file": "rules/Loon/China.list"
     },
     {
@@ -5852,13 +5852,13 @@
       "type_counts": {
         "DOMAIN": 4220,
         "DOMAIN-KEYWORD": 44,
-        "DOMAIN-SUFFIX": 28152,
+        "DOMAIN-SUFFIX": 28153,
         "IP-CIDR": 1,
         "PROCESS-NAME": 8,
         "USER-AGENT": 2
       },
-      "total_line_count": 32427,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 32428,
+      "rule_updated_at": "2026-11-30",
       "file": "rules/Loon/Global.list"
     },
     {

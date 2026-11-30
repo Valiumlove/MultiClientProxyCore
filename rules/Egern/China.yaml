@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-29 04:10:04
+# UPDATED: 2026-11-30 04:45:15
 no_resolve: true
 domain_set:
   - account-cn.alibabacloud.com
@@ -9374,6 +9374,7 @@ ip_cidr_set:
   - 103.36.192.0/20
   - 103.36.208.0/22
   - 103.36.220.0/22
+  - 103.36.28.0/22
   - 103.36.36.0/22
   - 103.36.63.0/24
   - 103.36.96.0/22
