@@ -1,14 +1,19 @@
-# 代理规则
+# MultiClientProxyCore · 多客户端代理规则核心
 
-[![GitHub last commit (branch)](https://img.shields.io/github/last-commit/Valiumlove/Commonclientproxyrules/main?label=最新构建)](https://github.com/Valiumlove/Commonclientproxyrules/tree/main)
-[![jsdelivr stats](https://data.jsdelivr.com/v1/package/gh/Valiumlove/Commonclientproxyrules/badge?style=rounded)](https://www.jsdelivr.com/package/gh/Valiumlove/Commonclientproxyrules)
+[![Stars](https://img.shields.io/github/stars/Valiumlove/MultiClientProxyCore?style=flat)](https://github.com/Valiumlove/MultiClientProxyCore/stargazers)
+[![Forks](https://img.shields.io/github/forks/Valiumlove/MultiClientProxyCore?style=flat)](https://github.com/Valiumlove/MultiClientProxyCore/network/members)
+[![Sync](https://github.com/Valiumlove/MultiClientProxyCore/actions/workflows/sync.yml/badge.svg)](https://github.com/Valiumlove/MultiClientProxyCore/actions/workflows/sync.yml)
+[![最新构建](https://img.shields.io/github/last-commit/Valiumlove/MultiClientProxyCore/main?label=最新构建)](https://github.com/Valiumlove/MultiClientProxyCore/tree/main)
+[![jsdelivr stats](https://data.jsdelivr.com/v1/package/gh/Valiumlove/MultiClientProxyCore/badge?style=rounded)](https://www.jsdelivr.com/package/gh/Valiumlove/MultiClientProxyCore)
 
-## 项目简介
+**1,186 条规则 × 8 个客户端，每天自动从原始上游直接抓取构建**，供 Surge / Mihomo / Quantumult X / Loon / Shadowrocket / Stash / Sing-box / Egern 直接订阅。
 
-每天自动抓取互联网上的规则抓取到本仓库，供 Surge / Mihomo / Quantumult X / Loon / Shadowrocket / Stash / Sing-box / Egern 直接订阅。
+- 🌐 **在线浏览**：[Lanxu Space](https://lanxu-space.pages.dev) — 规则、模块、重写一站搜索，一键导入
+- 🔄 **更新**：GitHub Actions 每天 **08:00（北京时间）** 自动从各原始上游直接抓取构建；也可手动触发
+- 🧱 **自建管线**：不依赖任何第三方聚合站，逐条直抓上游、按各客户端原生语法生成
+- 📌 **原则**：规则正文不变就不重写规则文件；只有上游确实改了才提交。偶尔会产生只含 `index/`、`state.json` 的元数据提交（正文不变）
 
-- 更新：GitHub Actions 每天 **00:00 UTC**（北京时间 08:00）自动从各原始上游直接抓取构建；也可手动触发
-- 原则：规则正文不变就不重写规则文件；只有上游确实改了规则才提交。偶尔会产生只含 `index/`、`state.json` 的元数据提交（正文不变）
+> 觉得有用？点个 ⭐ **Star** 支持一下，也方便更多人搜到这个仓库。
 
 ## 支持的客户端
 
@@ -47,21 +52,21 @@
 Raw 地址模板：
 
 ```
-https://raw.githubusercontent.com/Valiumlove/Commonclientproxyrules/main/rules/<客户端>/<规则名>.<扩展名>
+https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/<客户端>/<规则名>.<扩展名>
 ```
 
 国内访问 `raw.githubusercontent.com` 不稳定时，可用 jsDelivr 镜像：
 
 ```
-https://cdn.jsdelivr.net/gh/Valiumlove/Commonclientproxyrules@main/rules/<客户端>/<规则名>.<扩展名>
+https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@main/rules/<客户端>/<规则名>.<扩展名>
 ```
 
 ### Surge
 
 ```ini
 [Rule]
-RULE-SET,https://raw.githubusercontent.com/Valiumlove/Commonclientproxyrules/main/rules/Surge/Advertising.list,REJECT
-RULE-SET,https://raw.githubusercontent.com/Valiumlove/Commonclientproxyrules/main/rules/Surge/Direct.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Surge/Advertising.list,REJECT
+RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Surge/Direct.list,DIRECT
 ```
 
 ### Mihomo / Stash
@@ -71,7 +76,7 @@ rule-providers:
   advertising:
     type: http
     behavior: classical
-    url: "https://raw.githubusercontent.com/Valiumlove/Commonclientproxyrules/main/rules/Mihomo/Advertising.yaml"
+    url: "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Mihomo/Advertising.yaml"
     path: ./ruleset/advertising.yaml
     interval: 86400
 
@@ -83,7 +88,7 @@ rules:
 
 ```ini
 [filter_remote]
-https://raw.githubusercontent.com/Valiumlove/Commonclientproxyrules/main/rules/QuantumultX/Advertising.list, tag=Advertising, force-policy=reject, update-interval=86400
+https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Advertising.list, tag=Advertising, force-policy=reject, update-interval=86400
 ```
 
 ### Sing-box
@@ -93,7 +98,7 @@ https://raw.githubusercontent.com/Valiumlove/Commonclientproxyrules/main/rules/Q
   "type": "remote",
   "tag": "advertising",
   "format": "source",
-  "url": "https://raw.githubusercontent.com/Valiumlove/Commonclientproxyrules/main/rules/SingBox/Advertising.json",
+  "url": "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Advertising.json",
   "download_detour": "direct"
 }
 ```
@@ -102,7 +107,7 @@ https://raw.githubusercontent.com/Valiumlove/Commonclientproxyrules/main/rules/Q
 
 ```yaml
 rules:
-  - rule_set: "https://raw.githubusercontent.com/Valiumlove/Commonclientproxyrules/main/rules/Egern/Advertising.yaml"
+  - rule_set: "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Advertising.yaml"
     policy: Reject
     update_interval: 86400
 ```
