@@ -8,12 +8,7 @@
 [![Last build](https://img.shields.io/github/last-commit/Valiumlove/MultiClientProxyCore/main?label=last%20build)](https://github.com/Valiumlove/MultiClientProxyCore/tree/main)
 [![jsdelivr stats](https://data.jsdelivr.com/v1/package/gh/Valiumlove/MultiClientProxyCore/badge?style=rounded)](https://www.jsdelivr.com/package/gh/Valiumlove/MultiClientProxyCore)
 
-**1,186 rule sets × 8 clients, fetched directly from the original upstream sources and rebuilt automatically every day** — ready to subscribe in Surge / Mihomo / Quantumult X / Loon / Shadowrocket / Stash / Sing-box / Egern.
-
-- 🌐 **Browse online**: [Lanxu Space](https://lanxu-space.pages.dev) — search rules, modules and rewrites in one place, one-click import
-- 🔄 **Updates**: GitHub Actions rebuilds from the original upstreams every day at **08:00 (Beijing time)**; can also be triggered manually
-- 🧱 **Self-built pipeline**: no dependency on any third-party aggregator — every rule is fetched from its upstream and generated in each client's native syntax
-- 📌 **Principle**: a rule file is only rewritten when its content actually changes upstream. Occasionally a commit contains only `index/` / `state.json` metadata (no rule content changed)
+**MultiClientProxyCore is a multi-client proxy rule build system: every day it fetches the same rule data directly from the original upstream sources and automatically generates eight ready-to-subscribe rule sets, each in its client's native syntax — with no third-party aggregator in between.**
 
 > Find it useful? Give it a ⭐ **Star** — it also helps more people discover this repository.
 
@@ -30,12 +25,24 @@
 | Sing-box | `.json` | `rules/SingBox/` | `source` |
 | Egern | `.yaml` | `rules/Egern/` | `rules` |
 
-> One file per rule set, named after the upstream rule (e.g. `Advertising.list`, `Direct.yaml`).
-> Each client directory also contains an auto-generated [`README.md`](rules/Surge/README.md) with **copy-paste import snippets** and raw links to every rule set.
+> One file per rule set, named after the upstream rule (e.g. `Advertising.list`, `Direct.yaml`). Each client directory also contains an auto-generated `README.md` with copy-paste import snippets and links to every rule set.
 
+## Quick start
 
-## Open a client's rule directory
+- 🌐 **Browse online**: [Lanxu Space](https://lanxu-space.pages.dev) — search rules, modules and rewrites in one place, one-click import
+- 📥 **Subscription URL template**:
 
+```
+https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/<Client>/<RuleName>.<ext>
+```
+
+If `raw.githubusercontent.com` is unstable from your network, use the jsDelivr mirror:
+
+```
+https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@main/rules/<Client>/<RuleName>.<ext>
+```
+
+Full rule link tables per client:
 
 | Client | Rule directory (import snippets + all rule links) |
 | --- | --- |
@@ -48,22 +55,9 @@
 | Sing-box | [rules/SingBox/README.md](rules/SingBox/README.md) |
 | Egern | [rules/Egern/README.md](rules/Egern/README.md) |
 
+### Import examples
 
-## Usage
-
-Raw URL template:
-
-```
-https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/<Client>/<RuleName>.<ext>
-```
-
-If `raw.githubusercontent.com` is unstable from your network, use the jsDelivr mirror:
-
-```
-https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@main/rules/<Client>/<RuleName>.<ext>
-```
-
-### Surge
+Surge:
 
 ```ini
 [Rule]
@@ -71,7 +65,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Surge/Direct.list,DIRECT
 ```
 
-### Mihomo / Stash
+Mihomo / Stash:
 
 ```yaml
 rule-providers:
@@ -86,14 +80,14 @@ rules:
   - RULE-SET,advertising,REJECT
 ```
 
-### Quantumult X
+Quantumult X:
 
 ```ini
 [filter_remote]
 https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Advertising.list, tag=Advertising, force-policy=reject, update-interval=86400
 ```
 
-### Sing-box
+Sing-box:
 
 ```json
 {
@@ -105,7 +99,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 }
 ```
 
-### Egern
+Egern:
 
 ```yaml
 rules:
@@ -116,9 +110,84 @@ rules:
 
 > Syntax differs considerably between clients and versions; the snippets above are minimal examples — refer to each client's own documentation for details.
 
+## Architecture & differentiation
+
+```
+Original upstreams (ACL4SSR / v2fly / SukkaW / LM-Firefly / Loyalsoldier, …)
+        │  Build triggered daily at 08:00 (Beijing time) by GitHub Actions
+        ▼
+Direct fetch with fallback ── raw + jsDelivr dual channel; a rule that
+                             cannot be fetched is carried over, never dropped
+        ▼
+Semantic normalization ── one parser for each upstream's format and
+                          semantics (v2fly categories, +. suffixes,
+                          AdGuard syntax, …)
+        ▼
+Native generation ── output per client syntax: .list / .yaml / .json
+        ▼
+Index & state ── index/ subscription indexes + state.json checksums
+                 (file size, SHA-256)
+        ▼
+Distribution ── GitHub raw / jsDelivr CDN / Lanxu Space search & import
+```
+
+Unlike rule repositories that collect ready-made files, the point here is the build itself:
+
+- **One dataset, eight consistent builds**: every client's version of a rule comes from the same build and the same upstream snapshot — no version skew between clients.
+- **Straight from upstream, no aggregator**: nothing is redistributed second-hand through a third-party aggregation site, so upstream changes land the same day.
+- **Failures never drop rules**: when a rule cannot be built in a given run, its previous version is carried over and kept in the index instead of silently disappearing from your subscription.
+- **No rewrite without change**: a rule file is only rewritten when upstream actually changed it. Occasionally a commit therefore contains only `index/` / `state.json` metadata.
+
+## Build status
+
+The build is public — don't take the badges' word for it:
+
+- **Build history**: [GitHub Actions runs](https://github.com/Valiumlove/MultiClientProxyCore/actions/workflows/sync.yml) — every build's outcome and full log; the build success rate is whatever that history shows.
+- **Current state**: [state.json](state.json) — records the file path, size and SHA-256 of every rule for every client, so you can verify that the file you downloaded matches the repository.
+- **Subscription indexes**: [index/](index/) — the per-client index files that front-ends such as Lanxu Space load from.
+- **Distribution usage**: the jsDelivr badge above shows subscription requests served through the jsDelivr CDN (package-level statistics) — a usage signal independent of repository page views.
+
+## How it differs from existing solutions
+
+The upstream projects are excellent in their own right, and this project builds on them. The difference is the shape:
+
+| Dimension | Subscribing to a single upstream (e.g. SukkaW, ACL4SSR) | MultiClientProxyCore |
+| --- | --- | --- |
+| Client coverage | Each focuses on 1–2 clients | One dataset generated into 8 clients' native formats |
+| Best for | Single-client users — subscribing upstream directly is perfectly fine | People using several clients, or sharing configs with others |
+| Update cadence | Each upstream maintains its own schedule | One daily build; all eight clients updated to the same upstream snapshot at the same time |
+| When an upstream breaks | That subscription simply stops working | Dual-channel fetch fallback; failed builds carry the previous version over instead of dropping it |
+| Finding & importing rules | Hunt through each project's repository file by file | One-stop search and one-click import on Lanxu Space; full link tables in every client directory |
+
+## FAQ
+
+**Why not just use SukkaW / ACL4SSR directly?**
+If you only use one client, subscribing to the upstream directly is a great choice — the data here comes from those projects in the first place. This project simply turns "the same data, usable in every client" into an automatic pipeline. The cost it removes is maintaining several separate upstream subscriptions when you run two or three clients, or share configs with people who do.
+
+**Do you maintain the rule content yourself?**
+No. The content comes from upstream open-source projects; this project fetches it, normalizes its semantics and builds it for eight clients. The 1,186 rule sets are not hand-reviewed one by one. If you spot a content problem, please report it to the corresponding upstream as well — and feel free to open an issue here so we can pin down whether it is a content issue or a build issue.
+
+**After format conversion, are the rule semantics identical to upstream?**
+We make no such claim. The conversion handles each upstream's semantic conventions case by case (for example how v2fly categories expand, Loyalsoldier's `+.` suffix semantics, AdGuard's `||domain^` syntax), but known differences remain: the Advertising rule's exact-domain count differs from what early aggregator sites produced (suffix coverage is nearly identical), and 22 rule sets — whose upstream sources were never disclosed, or whose category names cannot be mapped — are currently carried over from their previous version instead of being rebuilt. The build script and state.json are public; you are welcome to verify.
+
+**If an upstream goes down, will my subscription break?**
+Not because of a single failed build. Fetching uses both raw and jsDelivr channels, and a rule that cannot be built in a run is carried over from its previous version and kept in the index. The file you subscribe to stays available; a handful of rules may briefly stay on an older version.
+
+**How often is it updated?**
+Automatically every day at 08:00 (Beijing time), and manually triggerable. Rule files whose content did not change are not rewritten, so some commits contain only `index/` and `state.json` metadata.
+
+**Can I request a feature or report a problem?**
+Yes — issues and PRs are welcome; see the next section.
+
 > [!CAUTION]
 >
 > **Do not repost or publish this repository to mainland China in any form.**
+
+## Contributing & license
+
+- **Issues / PRs**: build-script, format-conversion and upstream category-mapping problems are handled in this repository; problems with rule content itself are best reported to the corresponding upstream project.
+- **Do not hand-edit** `rules/`, `index/` or `state.json`: they are fully generated by the build pipeline, and manual edits will be overwritten by the next build.
+- **License**: rule data remains under each upstream project's own license; this repository does not currently carry a standalone LICENSE file.
 
 ## Acknowledgements
 

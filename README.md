@@ -5,15 +5,10 @@
 [![Stars](https://img.shields.io/github/stars/Valiumlove/MultiClientProxyCore?style=flat)](https://github.com/Valiumlove/MultiClientProxyCore/stargazers)
 [![Forks](https://img.shields.io/github/forks/Valiumlove/MultiClientProxyCore?style=flat)](https://github.com/Valiumlove/MultiClientProxyCore/network/members)
 [![Sync](https://github.com/Valiumlove/MultiClientProxyCore/actions/workflows/sync.yml/badge.svg)](https://github.com/Valiumlove/MultiClientProxyCore/actions/workflows/sync.yml)
-[![最新构建](https://img.shields.io/github/last-commit/Valiumlove/MultiClientProxyCore/main?label=最新构建)](https://github.com/Valiumlove/MultiClientProxyCore/tree/main)
+[![Last build](https://img.shields.io/github/last-commit/Valiumlove/MultiClientProxyCore/main?label=最新构建)](https://github.com/Valiumlove/MultiClientProxyCore/tree/main)
 [![jsdelivr stats](https://data.jsdelivr.com/v1/package/gh/Valiumlove/MultiClientProxyCore/badge?style=rounded)](https://www.jsdelivr.com/package/gh/Valiumlove/MultiClientProxyCore)
 
-**1,186 条规则 × 8 个客户端，每天自动从原始上游直接抓取构建**，供 Surge / Mihomo / Quantumult X / Loon / Shadowrocket / Stash / Sing-box / Egern 直接订阅。
-
-- 🌐 **在线浏览**：[Lanxu Space](https://lanxu-space.pages.dev) — 规则、模块、重写一站搜索，一键导入
-- 🔄 **更新**：GitHub Actions 每天 **08:00（北京时间）** 自动从各原始上游直接抓取构建；也可手动触发
-- 🧱 **自建管线**：不依赖任何第三方聚合站，逐条直抓上游、按各客户端原生语法生成
-- 📌 **原则**：规则正文不变就不重写规则文件；只有上游确实改了才提交。偶尔会产生只含 `index/`、`state.json` 的元数据提交（正文不变）
+**MultiClientProxyCore 是一个多客户端代理规则构建系统：每天从原始上游直接抓取同一份规则数据，按各客户端的原生语法，自动生成 8 份可直接订阅的规则集——全程不经过任何第三方聚合站。**
 
 > 觉得有用？点个 ⭐ **Star** 支持一下，也方便更多人搜到这个仓库。
 
@@ -22,7 +17,7 @@
 | 客户端 | 格式 | 目录 | 上游产物 |
 | --- | --- | --- | --- |
 | Surge | `.list` | `rules/Surge/` | `rules` |
-| Mihomo（Clash Meta） | `.yaml` | `rules/Mihomo/` | `classical` |
+| Mihomo (Clash Meta) | `.yaml` | `rules/Mihomo/` | `classical` |
 | Quantumult X | `.list` | `rules/QuantumultX/` | `rules` |
 | Loon | `.list` | `rules/Loon/` | `rules` |
 | Shadowrocket | `.list` | `rules/Shadowrocket/` | `rules` |
@@ -30,17 +25,29 @@
 | Sing-box | `.json` | `rules/SingBox/` | `source` |
 | Egern | `.yaml` | `rules/Egern/` | `rules` |
 
-> 每个规则集一个文件，文件名就是上游规则名（如 `Advertising.list`、`Direct.yaml`）。
-> 每个客户端目录下还有一份自动生成的 [`README.md`](rules/Surge/README.md)，里面是**可直接复制的常用规则导入片段**和全部规则的 raw 链接。
+> 一条规则一个文件，以上游规则名命名（如 `Advertising.list`、`Direct.yaml`）。每个客户端目录下都有一份自动生成的 `README.md`，含可直接复制的导入片段与全部规则的链接。
 
+## 立即使用
 
-## 直接打开各客户端规则目录
+- 🌐 **在线浏览**：[Lanxu Space](https://lanxu-space.pages.dev) — 规则、模块、重写一站搜索，一键导入
+- 📥 **订阅链接模板**：
 
+```
+https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/<客户端>/<规则名>.<扩展名>
+```
 
-| 客户端 | 规则目录（含复制导入示例 + 全部规则链接） |
+`raw.githubusercontent.com` 访问不稳定时，用 jsDelivr 镜像：
+
+```
+https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@main/rules/<客户端>/<规则名>.<扩展名>
+```
+
+各客户端的完整规则链接表：
+
+| 客户端 | 规则目录（导入片段 + 全部规则链接） |
 | --- | --- |
 | Surge | [rules/Surge/README.md](rules/Surge/README.md) |
-| Mihomo（Clash Meta） | [rules/Mihomo/README.md](rules/Mihomo/README.md) |
+| Mihomo (Clash Meta) | [rules/Mihomo/README.md](rules/Mihomo/README.md) |
 | Quantumult X | [rules/QuantumultX/README.md](rules/QuantumultX/README.md) |
 | Loon | [rules/Loon/README.md](rules/Loon/README.md) |
 | Shadowrocket | [rules/Shadowrocket/README.md](rules/Shadowrocket/README.md) |
@@ -48,22 +55,9 @@
 | Sing-box | [rules/SingBox/README.md](rules/SingBox/README.md) |
 | Egern | [rules/Egern/README.md](rules/Egern/README.md) |
 
+### 导入示例
 
-## 使用方法
-
-Raw 地址模板：
-
-```
-https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/<客户端>/<规则名>.<扩展名>
-```
-
-国内访问 `raw.githubusercontent.com` 不稳定时，可用 jsDelivr 镜像：
-
-```
-https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@main/rules/<客户端>/<规则名>.<扩展名>
-```
-
-### Surge
+Surge：
 
 ```ini
 [Rule]
@@ -71,7 +65,7 @@ RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/
 RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Surge/Direct.list,DIRECT
 ```
 
-### Mihomo / Stash
+Mihomo / Stash：
 
 ```yaml
 rule-providers:
@@ -86,14 +80,14 @@ rules:
   - RULE-SET,advertising,REJECT
 ```
 
-### Quantumult X
+Quantumult X：
 
 ```ini
 [filter_remote]
 https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Advertising.list, tag=Advertising, force-policy=reject, update-interval=86400
 ```
 
-### Sing-box
+Sing-box：
 
 ```json
 {
@@ -105,7 +99,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 }
 ```
 
-### Egern
+Egern：
 
 ```yaml
 rules:
@@ -114,12 +108,83 @@ rules:
     update_interval: 86400
 ```
 
-> 各客户端语法版本差异较大，上面只是最小示例，具体请以对应客户端文档为准。
+> 各客户端、各版本语法差异较大，以上为最小示例，具体以各客户端自己的文档为准。
+
+## 核心架构与差异化
+
+```
+原始上游（ACL4SSR / v2fly / SukkaW / LM-Firefly / Loyalsoldier 等）
+        │  每日 08:00（北京时间）由 GitHub Actions 触发构建
+        ▼
+直抓与兜底 ── raw 与 jsDelivr 双通道抓取；抓不到的规则沿用上一版，不丢弃
+        ▼
+语义归一化 ── 统一处理各上游的格式与语义约定（v2fly 分类、+. 后缀、AdGuard 语法等）
+        ▼
+八端原生生成 ── 按每个客户端的语法分别输出 .list / .yaml / .json
+        ▼
+索引与状态 ── index/ 订阅索引 + state.json 校验记录（文件大小、SHA-256）
+        ▼
+分发 ── GitHub raw / jsDelivr CDN / Lanxu Space 在线检索与一键导入
+```
+
+与「收集现成文件」的规则仓库不同，这里的重点是构建过程本身：
+
+- **一份数据、八端一致**：同一条规则在 8 个客户端里的版本来自同一次构建、同一份上游快照，不会出现各端新旧参差。
+- **直抓上游、不经聚合**：不依赖任何第三方聚合站的二次分发，上游更新当天即可同步。
+- **失效不丢规则**：某条规则当次构建失败时，自动沿用上一版内容并保留在索引中，不会让订阅静默缺失。
+- **正文不变不重写**：只有上游确实变更，才更新规则文件；偶尔会产生只含 `index/`、`state.json` 的元数据提交。
+
+## 自动构建状态
+
+构建过程是公开的，不用只看徽章：
+
+- **构建记录**：[GitHub Actions 运行历史](https://github.com/Valiumlove/MultiClientProxyCore/actions/workflows/sync.yml) — 每次构建的成败与完整日志可查，构建成功率以该历史为准。
+- **当前状态**：[state.json](state.json) — 记录每个客户端、每条规则的文件路径、大小与 SHA-256 校验值，可自行核对本地拿到的文件是否与仓库一致。
+- **订阅索引**：[index/](index/) — 各客户端的规则索引文件，Lanxu Space 等前端即基于此加载。
+- **分发调用量**：上方 jsDelivr 徽章显示的是经 jsDelivr CDN 的订阅调用量（包级统计），是与「仓库浏览量」相互独立的实际使用信号。
+
+## 与现有方案的区别
+
+上游项目本身都很优秀，本项目构建在它们之上，区别只在形态：
+
+| 维度 | 直接订阅单个上游（如 SukkaW、ACL4SSR） | MultiClientProxyCore |
+| --- | --- | --- |
+| 客户端覆盖 | 各自专注 1–2 个客户端 | 同一份数据生成 8 个客户端的原生格式 |
+| 适合人群 | 只用一个客户端的用户——直接订上游完全够用 | 同时使用多个客户端、或需要给他人分享配置的人 |
+| 更新节奏 | 各上游独立维护，节奏不一 | 每日统一构建，八端同一时间更新到同一份上游快照 |
+| 上游失效时 | 对应订阅直接不可用 | 双通道抓取兜底；构建失败沿用上一版，不静默丢失 |
+| 检索与导入 | 到各项目仓库逐个找文件 | Lanxu Space 一站检索、一键导入；每个客户端目录附全量链接表 |
+
+## FAQ
+
+**为什么不直接用 SukkaW / ACL4SSR？**
+只用一个客户端的话，直接订阅上游是很好的选择——本项目的数据本来就来自它们，本项目只是把「同一份数据、多端可用」这件事做成了自动管线。当你同时用两三个客户端、或者要把配置分享给用不同客户端的人时，逐个维护多份上游订阅的成本，就是这个项目想省掉的东西。
+
+**规则内容是你维护的吗？**
+不是。内容来自上游开源项目，本项目负责抓取、语义归一化与多端构建，不逐条人工审核 1,186 条规则。发现内容问题，建议优先反馈对应上游；也可以在本仓库提 Issue，我会协助定位是内容问题还是构建问题。
+
+**格式转换之后，规则语义和上游完全一致吗？**
+不做这种宣称。转换会逐项处理各上游的语义约定（例如 v2fly 分类的展开方式、Loyalsoldier 的 `+.` 后缀语义、AdGuard 的 `||域名^` 语法），但仍有已知差异：其一，Advertising 规则的精确域名条数与早期聚合站的产物存在出入（后缀覆盖基本一致）；其二，现有 22 条规则因上游未公开来源、或分类名无法映射，暂时沿用上一版内容而非重新构建。构建脚本与 state.json 都是公开的，欢迎核对。
+
+**上游挂了，我的订阅会断吗？**
+不会因为单次构建失败就断。抓取走 raw 与 jsDelivr 双通道；某条规则当次构建不出来时，会自动沿用上一版内容并保留在索引中。你订阅的文件始终可访问，极少数规则可能短暂停留在旧版本。
+
+**多久更新一次？**
+每天 08:00（北京时间）自动构建，也可手动触发。正文没有变化的规则文件不会被重写，所以偶尔的提交只包含 `index/` 与 `state.json` 元数据。
+
+**可以给这个项目提需求或报问题吗？**
+欢迎 Issue 与 PR，详见下一节。
 
 > [!CAUTION]
 >
-> **禁止任何形式转载或发布至中国大陆地区**
+> **请勿以任何方式将本仓库转发、发布至中国大陆境内。**
+
+## 贡献指南与许可
+
+- **提 Issue / PR**：构建脚本、格式转换、上游分类映射的问题在本仓库处理；规则内容本身的问题请优先反馈对应上游。
+- **请勿手工编辑** `rules/`、`index/` 与 `state.json`：它们全部由构建管线自动生成，手工修改会在下一次构建时被覆盖。
+- **许可**：规则数据遵循各上游项目各自的许可；本仓库暂未单独设置 LICENSE 文件。
 
 ## 致谢
 
-规则数据直接抓取自 [ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)、[v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)、[LM-Firefly/Rules](https://github.com/LM-Firefly/Rules)、[SukkaW/Surge](https://github.com/SukkaW/Surge)、[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) 等上游开源项目，在此致谢。
+规则数据直接抓取自上游开源项目，包括 [ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)、[v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)、[LM-Firefly/Rules](https://github.com/LM-Firefly/Rules)、[SukkaW/Surge](https://github.com/SukkaW/Surge)、[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) 等，感谢各位维护者。
