@@ -143,13 +143,14 @@ function parseAdGuard(text, out = []) {
     if (m) {
       if (/^\d+\.\d+\.\d+\.\d+$/.test(m[1])) pushEntry(out, "IP-CIDR", `${m[1]}/32`);
       else if (m[1].includes("*")) pushEntry(out, "DOMAIN-WILDCARD", m[1]);
-      else pushEntry(out, "DOMAIN", m[1]);
+      else pushEntry(out, "DOMAIN-SUFFIX", m[1]); // AdGuard 语法中 ||domain^ 覆盖该域名及其子域名，与上方注释一致
     }
   }
   return out;
 }
 
-// v2fly DLC：include 递归展开；plain=后缀 full:=精确 keyword:=关键词 regexp:=正则(→DOMAIN-REGEX)
+// v2fly DLC：include 递归展开（支持属性选择性包含）；plain/domain:=后缀 full:=精确 keyword:=关键词 regexp:=正则(→DOMAIN-REGEX)
+// 属性语义（上游 README）：条目可带 @attr 标记；include:list @a @-b 表示只收带 @a 且不带 @b 的条目（是过滤，不是标记）。
 const dlcCache = new Map();
 let dlcFileSet = null;
 async function dlcCategoryText(cat) {
@@ -158,22 +159,55 @@ async function dlcCategoryText(cat) {
   dlcCache.set(cat, text);
   return text;
 }
-async function parseDLC(cat, out = [], depth = 0, seen = new Set()) {
-  if (depth > 6 || seen.has(cat)) return out;
+// 展开一个 DLC 分类，返回带 attrs 的条目 [{type, value, attrs}]。
+// 失败策略：循环引用静默终止（seen 按路径维护）；嵌套深度超过上限 6 抛错——宁可整条规则沿用旧版，
+// 也不静默丢弃深层条目（当前上游实测最深 5 层，未触发）；抓取失败向上抛错（由规则级完整性保护沿用上一版）；
+// 仅嵌套 include 指向不存在的分类（404）时按上游数据问题容忍为空（当前上游实测无悬空引用，此路径未激活）。
+async function dlcEntries(cat, depth = 0, seen = new Set()) {
+  if (seen.has(cat)) return [];
+  if (depth > 6) throw new Error(`DLC include 嵌套深度超过上限 6: ${cat}`);
   seen.add(cat);
   let text;
-  try { text = await dlcCategoryText(cat); } catch { return out; }
-  for (const raw of text.split(/\r?\n/)) {
-    let line = raw.trim();
-    if (!line || line.startsWith("#")) continue;
-    line = line.replace(/\s+@\S+.*$/, ""); // 属性先整体保留条目、去掉标记
-    if (line.startsWith("include:")) { await parseDLC(line.slice(8).trim(), out, depth + 1, seen); continue; }
-    if (line.startsWith("full:")) pushEntry(out, "DOMAIN", line.slice(5));
-    else if (line.startsWith("keyword:")) pushEntry(out, "DOMAIN-KEYWORD", line.slice(8));
-    else if (line.startsWith("regexp:")) pushEntry(out, "DOMAIN-REGEX", line.slice(7));
-    else if (line.startsWith("domain:")) pushEntry(out, "DOMAIN-KEYWORD", line.slice(7));
-    else pushEntry(out, "DOMAIN-SUFFIX", line);
+  try { text = await dlcCategoryText(cat); }
+  catch (e) {
+    if (depth > 0 && /HTTP 404/.test(e.message || "")) { console.error(`  DLC include 目标不存在: ${cat}（按空处理）`); return []; }
+    throw e;
   }
+  const entries = [];
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line || line.startsWith("#")) continue;
+    const tokens = line.split(/\s+/);
+    const head = tokens[0];
+    const rest = tokens.slice(1);
+    if (head.startsWith("include:")) {
+      const required = [], excluded = [];
+      for (const t of rest) {
+        if (t.startsWith("#")) break;
+        if (t.startsWith("@-")) excluded.push(t.slice(2));
+        else if (t.startsWith("@")) required.push(t.slice(1));
+      }
+      const sub = await dlcEntries(head.slice(8).trim(), depth + 1, new Set(seen));
+      for (const e of sub) {
+        if (required.every((a) => e.attrs.includes(a)) && excluded.every((a) => !e.attrs.includes(a))) entries.push(e);
+      }
+      continue;
+    }
+    const attrs = [];
+    for (const t of rest) {
+      if (t.startsWith("#")) break;
+      if (t.startsWith("@")) attrs.push(t.slice(1));
+    }
+    if (head.startsWith("full:")) entries.push({ type: "DOMAIN", value: head.slice(5), attrs });
+    else if (head.startsWith("keyword:")) entries.push({ type: "DOMAIN-KEYWORD", value: head.slice(8), attrs });
+    else if (head.startsWith("regexp:")) entries.push({ type: "DOMAIN-REGEX", value: head.slice(7), attrs });
+    else if (head.startsWith("domain:")) entries.push({ type: "DOMAIN-SUFFIX", value: head.slice(7), attrs });
+    else entries.push({ type: "DOMAIN-SUFFIX", value: head, attrs });
+  }
+  return entries;
+}
+async function parseDLC(cat, out = []) {
+  for (const e of await dlcEntries(cat)) pushEntry(out, e.type, e.value);
   return out;
 }
 function kebab(name) {
@@ -316,12 +350,14 @@ const failedRules = [];
 await mapPool(ruleNames, 6, async (name) => {
   const providers = seed[name].providers || [];
   const entries = [];
-  let okProviders = 0;
+  let okProviders = 0, failedProviders = 0;
   for (const url of providers) {
     try { const got = await fetchProvider(url, name); for (const e of got) entries.push(e); okProviders++; }
-    catch (e) { console.error(`  provider 失败 ${name}: ${url} (${e.message})`); }
+    catch (e) { failedProviders++; console.error(`  provider 失败 ${name}: ${url} (${e.message})`); }
   }
-  if (!providers.length || okProviders === 0 || entries.length === 0) { failedRules.push(name); return; }
+  // 完整性保护：任一上游抓取失败即视为整条规则本次构建失败（走下方的沿用旧版逻辑），
+  // 不用不完整的数据覆盖上一版完整内容——多来源规则尤其如此。
+  if (!providers.length || okProviders === 0 || entries.length === 0 || failedProviders > 0) { failedRules.push(name); return; }
   models.set(name, sortedModel(entries));
 });
 console.log(`模型建成 ${models.size} 条，失败 ${failedRules.length} 条`);
