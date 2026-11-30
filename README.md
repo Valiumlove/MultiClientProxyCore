@@ -5,7 +5,7 @@
 [![Stars](https://img.shields.io/github/stars/Valiumlove/MultiClientProxyCore?style=flat)](https://github.com/Valiumlove/MultiClientProxyCore/stargazers)
 [![Forks](https://img.shields.io/github/forks/Valiumlove/MultiClientProxyCore?style=flat)](https://github.com/Valiumlove/MultiClientProxyCore/network/members)
 [![Sync](https://github.com/Valiumlove/MultiClientProxyCore/actions/workflows/sync.yml/badge.svg)](https://github.com/Valiumlove/MultiClientProxyCore/actions/workflows/sync.yml)
-[![Last build](https://img.shields.io/github/last-commit/Valiumlove/MultiClientProxyCore/main?label=最新构建)](https://github.com/Valiumlove/MultiClientProxyCore/tree/main)
+[![Last commit](https://img.shields.io/github/last-commit/Valiumlove/MultiClientProxyCore/main?label=最近提交)](https://github.com/Valiumlove/MultiClientProxyCore/tree/main)
 [![jsdelivr stats](https://data.jsdelivr.com/v1/package/gh/Valiumlove/MultiClientProxyCore/badge?style=rounded)](https://www.jsdelivr.com/package/gh/Valiumlove/MultiClientProxyCore)
 
 **MultiClientProxyCore 是一个多客户端代理规则构建系统：每天从原始上游直接抓取同一份规则数据，按各客户端的原生语法，自动生成 8 份可直接订阅的规则集——全程不经过任何第三方聚合站。**
@@ -139,9 +139,9 @@ rules:
 构建过程是公开的，不用只看徽章：
 
 - **构建记录**：[GitHub Actions 运行历史](https://github.com/Valiumlove/MultiClientProxyCore/actions/workflows/sync.yml) — 每次构建的成败与完整日志可查，构建成功率以该历史为准。
-- **当前状态**：[state.json](state.json) — 记录每个客户端、每条规则的文件路径、大小与 SHA-256 校验值，可自行核对本地拿到的文件是否与仓库一致。
+- **当前状态**：[state.json](state.json) — 记录每个客户端、每条规则的文件路径、大小与 SHA-256 校验值，可自行核对本地拿到的文件是否与仓库一致。（文件约 3.2 MB；GitHub 接口对超过 1 MB 的文件不返回内容预览，看起来为空是正常现象，请下载或用 raw 链接查看。）
 - **订阅索引**：[index/](index/) — 各客户端的规则索引文件，Lanxu Space 等前端即基于此加载。
-- **分发调用量**：上方 jsDelivr 徽章显示的是经 jsDelivr CDN 的订阅调用量（包级统计），是与「仓库浏览量」相互独立的实际使用信号。
+- **CDN 分发请求量**：上方 jsDelivr 徽章反映通过 jsDelivr 访问本仓库文件的请求情况（仓库级统计，包含规则、索引等各类文件），不等同于独立用户数或纯订阅调用量；它与「仓库浏览量」是两个相互独立的信号。
 
 ## 与现有方案的区别
 
@@ -164,7 +164,7 @@ rules:
 不是。内容来自上游开源项目，本项目负责抓取、语义归一化与多端构建，不逐条人工审核 1,186 条规则。发现内容问题，建议优先反馈对应上游；也可以在本仓库提 Issue，我会协助定位是内容问题还是构建问题。
 
 **格式转换之后，规则语义和上游完全一致吗？**
-不做这种宣称。转换会逐项处理各上游的语义约定（例如 v2fly 分类的展开方式、Loyalsoldier 的 `+.` 后缀语义、AdGuard 的 `||域名^` 语法），但仍有已知差异：其一，Advertising 规则的精确域名条数与早期聚合站的产物存在出入（后缀覆盖基本一致）；其二，现有 22 条规则因上游未公开来源、或分类名无法映射，暂时沿用上一版内容而非重新构建。构建脚本与 state.json 都是公开的，欢迎核对。
+不做这种宣称。转换会逐项处理各上游的语义约定（例如 v2fly 分类的展开方式、Loyalsoldier 的 `+.` 后缀语义、AdGuard 的 `||域名^` 语法），但仍有已知差异：其一，Advertising 的精确域名（`DOMAIN`）条数与早期聚合站产物存在出入——当前为 1,332 条，后缀域名（`DOMAIN-SUFFIX`）226,325 条，后缀覆盖基本一致；其二，现有 22 条规则因上游未公开来源、或分类名无法映射，暂时沿用上一版内容而非重新构建。逐条清单与差异数据见 [docs/compatibility-exceptions.md](docs/compatibility-exceptions.md)。构建脚本与 state.json 都是公开的，欢迎核对。
 
 **上游挂了，我的订阅会断吗？**
 不会因为单次构建失败就断。抓取走 raw 与 jsDelivr 双通道；某条规则当次构建不出来时，会自动沿用上一版内容并保留在索引中。你订阅的文件始终可访问，极少数规则可能短暂停留在旧版本。

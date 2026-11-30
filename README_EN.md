@@ -5,7 +5,7 @@
 [![Stars](https://img.shields.io/github/stars/Valiumlove/MultiClientProxyCore?style=flat)](https://github.com/Valiumlove/MultiClientProxyCore/stargazers)
 [![Forks](https://img.shields.io/github/forks/Valiumlove/MultiClientProxyCore?style=flat)](https://github.com/Valiumlove/MultiClientProxyCore/network/members)
 [![Sync](https://github.com/Valiumlove/MultiClientProxyCore/actions/workflows/sync.yml/badge.svg)](https://github.com/Valiumlove/MultiClientProxyCore/actions/workflows/sync.yml)
-[![Last build](https://img.shields.io/github/last-commit/Valiumlove/MultiClientProxyCore/main?label=last%20build)](https://github.com/Valiumlove/MultiClientProxyCore/tree/main)
+[![Last commit](https://img.shields.io/github/last-commit/Valiumlove/MultiClientProxyCore/main?label=last%20commit)](https://github.com/Valiumlove/MultiClientProxyCore/tree/main)
 [![jsdelivr stats](https://data.jsdelivr.com/v1/package/gh/Valiumlove/MultiClientProxyCore/badge?style=rounded)](https://www.jsdelivr.com/package/gh/Valiumlove/MultiClientProxyCore)
 
 **MultiClientProxyCore is a multi-client proxy rule build system: every day it fetches the same rule data directly from the original upstream sources and automatically generates eight ready-to-subscribe rule sets, each in its client's native syntax — with no third-party aggregator in between.**
@@ -143,9 +143,9 @@ Unlike rule repositories that collect ready-made files, the point here is the bu
 The build is public — don't take the badges' word for it:
 
 - **Build history**: [GitHub Actions runs](https://github.com/Valiumlove/MultiClientProxyCore/actions/workflows/sync.yml) — every build's outcome and full log; the build success rate is whatever that history shows.
-- **Current state**: [state.json](state.json) — records the file path, size and SHA-256 of every rule for every client, so you can verify that the file you downloaded matches the repository.
+- **Current state**: [state.json](state.json) — records the file path, size and SHA-256 of every rule for every client, so you can verify that the file you downloaded matches the repository. (About 3.2 MB; GitHub's API does not return content previews for files over 1 MB, so an empty preview is expected — download it or use the raw link to inspect it.)
 - **Subscription indexes**: [index/](index/) — the per-client index files that front-ends such as Lanxu Space load from.
-- **Distribution usage**: the jsDelivr badge above shows subscription requests served through the jsDelivr CDN (package-level statistics) — a usage signal independent of repository page views.
+- **CDN distribution requests**: the jsDelivr badge above reflects requests for this repository's files served via jsDelivr (repository-level statistics, covering rule files, indexes and more). It is not a count of unique users or of subscription calls alone — and it is a signal independent of repository page views.
 
 ## How it differs from existing solutions
 
@@ -168,7 +168,7 @@ If you only use one client, subscribing to the upstream directly is a great choi
 No. The content comes from upstream open-source projects; this project fetches it, normalizes its semantics and builds it for eight clients. The 1,186 rule sets are not hand-reviewed one by one. If you spot a content problem, please report it to the corresponding upstream as well — and feel free to open an issue here so we can pin down whether it is a content issue or a build issue.
 
 **After format conversion, are the rule semantics identical to upstream?**
-We make no such claim. The conversion handles each upstream's semantic conventions case by case (for example how v2fly categories expand, Loyalsoldier's `+.` suffix semantics, AdGuard's `||domain^` syntax), but known differences remain: the Advertising rule's exact-domain count differs from what early aggregator sites produced (suffix coverage is nearly identical), and 22 rule sets — whose upstream sources were never disclosed, or whose category names cannot be mapped — are currently carried over from their previous version instead of being rebuilt. The build script and state.json are public; you are welcome to verify.
+We make no such claim. The conversion handles each upstream's semantic conventions case by case (for example how v2fly categories expand, Loyalsoldier's `+.` suffix semantics, AdGuard's `||domain^` syntax), but known differences remain: the Advertising rule's exact-domain (`DOMAIN`) count is currently 1,332 against 226,325 suffix (`DOMAIN-SUFFIX`) entries — suffix coverage is nearly identical to what early aggregator sites produced, the exact-domain count is not — and 22 rule sets, whose upstream sources were never disclosed or whose category names cannot be mapped, are currently carried over from their previous version instead of being rebuilt. The item-by-item list and the difference data are in [docs/compatibility-exceptions.md](docs/compatibility-exceptions.md). The build script and state.json are public; you are welcome to verify.
 
 **If an upstream goes down, will my subscription break?**
 Not because of a single failed build. Fetching uses both raw and jsDelivr channels, and a rule that cannot be built in a run is carried over from its previous version and kept in the index. The file you subscribe to stays available; a handful of rules may briefly stay on an older version.
