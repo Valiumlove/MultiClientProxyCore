@@ -1,0 +1,40 @@
+Licensing scope
+
+This repository contains materials under different terms:
+
+- Original code and documentation — the build pipeline (scripts/), this
+  project's documentation (README.md, README_EN.md, docs/) and related
+  original files — are licensed under the MIT License below (the same text
+  is also kept at LICENSES/CODE-MIT.txt).
+- Rule data under rules/ and index/ is fetched from upstream open-source
+  projects and remains under those projects' own licenses. This project
+  claims no rights over upstream data. See LICENSES/THIRD-PARTY-NOTICES.md.
+- The maintainer's statement on redistribution of this compilation is in
+  the file CAUTION. It expresses the maintainer's position on their own
+  compilation and distribution only; it does not modify any upstream
+  license, and it does not restrict any right lawfully obtained under an
+  upstream license.
+
+------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 Valiumlove
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

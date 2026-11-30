@@ -177,13 +177,13 @@ rules:
 
 > [!CAUTION]
 >
-> **请勿以任何方式将本仓库转发、发布至中国大陆境内。**
+> **维护者立场：请勿将本仓库转发、发布至中国大陆境内。** 这是维护者对自身汇编与分发行为的立场声明，不改变上游许可证赋予任何人的权利；详见 [CAUTION](CAUTION)。
 
 ## 贡献指南与许可
 
 - **提 Issue / PR**：构建脚本、格式转换、上游分类映射的问题在本仓库处理；规则内容本身的问题请优先反馈对应上游。
 - **请勿手工编辑** `rules/`、`index/` 与 `state.json`：它们全部由构建管线自动生成，手工修改会在下一次构建时被覆盖。
-- **许可**：规则数据遵循各上游项目各自的许可；本仓库暂未单独设置 LICENSE 文件。
+- **许可**：原创构建脚本与文档采用 MIT 许可证（见 [LICENSE](LICENSE) 与 [LICENSES/CODE-MIT.txt](LICENSES/CODE-MIT.txt)）；规则数据遵循各上游项目各自的许可（清单见 [LICENSES/THIRD-PARTY-NOTICES.md](LICENSES/THIRD-PARTY-NOTICES.md)），本项目对上游数据不主张权利。
 
 ## 致谢
 
