@@ -2,9 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-29 04:10:02
+# UPDATED: 2026-12-01 00:37:52
 # BEHAVIOR: classical
-# IP-CIDR: 12674
+# IP-CIDR: 12667
 # IP-CIDR6: 5441
 
 payload:
@@ -289,7 +289,7 @@ payload:
 - 'IP-CIDR,101.251.128.0/17,no-resolve'
 - 'IP-CIDR,101.251.128.0/19,no-resolve'
 - 'IP-CIDR,101.251.16.0/20,no-resolve'
-- 'IP-CIDR,101.251.176.0/22,no-resolve'
+- 'IP-CIDR,101.251.176.0/21,no-resolve'
 - 'IP-CIDR,101.251.192.0/18,no-resolve'
 - 'IP-CIDR,101.251.32.0/19,no-resolve'
 - 'IP-CIDR,101.251.64.0/18,no-resolve'
@@ -1764,6 +1764,7 @@ payload:
 - 'IP-CIDR,103.223.140.0/22,no-resolve'
 - 'IP-CIDR,103.223.144.0/20,no-resolve'
 - 'IP-CIDR,103.223.16.0/20,no-resolve'
+- 'IP-CIDR,103.223.16.0/22,no-resolve'
 - 'IP-CIDR,103.223.160.0/20,no-resolve'
 - 'IP-CIDR,103.223.176.0/21,no-resolve'
 - 'IP-CIDR,103.223.188.0/22,no-resolve'
@@ -2120,7 +2121,6 @@ payload:
 - 'IP-CIDR,103.250.224.0/22,no-resolve'
 - 'IP-CIDR,103.250.236.0/22,no-resolve'
 - 'IP-CIDR,103.250.248.0/21,no-resolve'
-- 'IP-CIDR,103.250.248.0/22,no-resolve'
 - 'IP-CIDR,103.250.32.0/22,no-resolve'
 - 'IP-CIDR,103.251.124.0/22,no-resolve'
 - 'IP-CIDR,103.251.128.0/22,no-resolve'
@@ -4261,6 +4261,7 @@ payload:
 - 'IP-CIDR,113.96.0.0/11,no-resolve'
 - 'IP-CIDR,114.104.0.0/14,no-resolve'
 - 'IP-CIDR,114.110.0.0/20,no-resolve'
+- 'IP-CIDR,114.110.112.0/22,no-resolve'
 - 'IP-CIDR,114.110.64.0/18,no-resolve'
 - 'IP-CIDR,114.110.96.0/22,no-resolve'
 - 'IP-CIDR,114.111.0.0/19,no-resolve'
@@ -6229,10 +6230,8 @@ payload:
 - 'IP-CIDR,134.49.240.0/22,no-resolve'
 - 'IP-CIDR,134.75.107.10/31,no-resolve'
 - 'IP-CIDR,134.75.107.14/31,no-resolve'
-- 'IP-CIDR,135.84.80.0/22,no-resolve'
 - 'IP-CIDR,136.0.131.0/24,no-resolve'
 - 'IP-CIDR,136.0.133.0/24,no-resolve'
-- 'IP-CIDR,136.143.176.0/23,no-resolve'
 - 'IP-CIDR,136.143.186.0/23,no-resolve'
 - 'IP-CIDR,136.143.188.0/22,no-resolve'
 - 'IP-CIDR,136.175.177.145/32,no-resolve'
@@ -6985,10 +6984,6 @@ payload:
 - 'IP-CIDR,165.101.4.0/23,no-resolve'
 - 'IP-CIDR,165.101.66.0/23,no-resolve'
 - 'IP-CIDR,165.101.70.0/24,no-resolve'
-- 'IP-CIDR,165.173.128.0/23,no-resolve'
-- 'IP-CIDR,165.173.174.0/23,no-resolve'
-- 'IP-CIDR,165.173.179.0/24,no-resolve'
-- 'IP-CIDR,165.173.180.0/22,no-resolve'
 - 'IP-CIDR,165.99.4.0/24,no-resolve'
 - 'IP-CIDR,166.111.0.0/16,no-resolve'
 - 'IP-CIDR,166.118.227.88/32,no-resolve'
@@ -7715,7 +7710,6 @@ payload:
 - 'IP-CIDR,199.244.144.0/24,no-resolve'
 - 'IP-CIDR,199.3.210.0/25,no-resolve'
 - 'IP-CIDR,199.65.192.0/21,no-resolve'
-- 'IP-CIDR,199.67.64.0/23,no-resolve'
 - 'IP-CIDR,2.56.255.0/24,no-resolve'
 - 'IP-CIDR,2.58.242.0/24,no-resolve'
 - 'IP-CIDR,2.59.151.0/24,no-resolve'
@@ -12649,7 +12643,6 @@ payload:
 - 'IP-CIDR,8.176.0.0/17,no-resolve'
 - 'IP-CIDR,8.176.128.0/19,no-resolve'
 - 'IP-CIDR,8.210.152.255/32,no-resolve'
-- 'IP-CIDR,8.39.54.0/23,no-resolve'
 - 'IP-CIDR,80.76.36.0/22,no-resolve'
 - 'IP-CIDR,81.161.63.0/24,no-resolve'
 - 'IP-CIDR,81.173.18.0/23,no-resolve'

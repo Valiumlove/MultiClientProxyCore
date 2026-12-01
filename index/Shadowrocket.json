@@ -2,7 +2,7 @@
   "client": "Shadowrocket",
   "rule_file_extension": "list",
   "rule_count": 1186,
-  "total_line_count": 1002162,
+  "total_line_count": 1015157,
   "rules": [
     {
       "name": "115",
@@ -507,30 +507,30 @@
       "name": "AdGuardSDNSFilter",
       "chinese_name": "AdGuard DNS Filter",
       "types": [
-        "DOMAIN",
+        "DOMAIN-SUFFIX",
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 194589,
+        "DOMAIN-SUFFIX": 197908,
         "IP-CIDR": 74
       },
-      "total_line_count": 194663,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 197982,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/AdGuardSDNSFilter.list"
     },
     {
       "name": "AdGuardSDNSFilterDirect",
       "chinese_name": "AdGuardS DNS Filter Direct",
       "types": [
-        "DOMAIN",
+        "DOMAIN-SUFFIX",
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 194589,
+        "DOMAIN-SUFFIX": 197908,
         "IP-CIDR": 74
       },
-      "total_line_count": 194663,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 197982,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/AdGuardSDNSFilterDirect.list"
     },
     {
@@ -590,17 +590,17 @@
         "USER-AGENT"
       ],
       "type_counts": {
-        "DOMAIN": 1332,
+        "DOMAIN": 1333,
         "DOMAIN-KEYWORD": 222,
-        "DOMAIN-SUFFIX": 226325,
+        "DOMAIN-SUFFIX": 229901,
         "IP-ASN": 15,
         "IP-CIDR": 1058,
         "IP-CIDR6": 6,
         "URL-REGEX": 16,
         "USER-AGENT": 1
       },
-      "total_line_count": 228975,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 232552,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Advertising.list"
     },
     {
@@ -615,15 +615,15 @@
         "URL-REGEX"
       ],
       "type_counts": {
-        "DOMAIN": 1156,
+        "DOMAIN": 1157,
         "DOMAIN-KEYWORD": 164,
-        "DOMAIN-SUFFIX": 194818,
+        "DOMAIN-SUFFIX": 197344,
         "IP-CIDR": 232,
         "IP-CIDR6": 4,
         "URL-REGEX": 4
       },
-      "total_line_count": 196378,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 198905,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/AdvertisingLite.list"
     },
     {
@@ -822,13 +822,13 @@
       ],
       "type_counts": {
         "DOMAIN": 5,
-        "DOMAIN-SUFFIX": 1474,
+        "DOMAIN-SUFFIX": 1475,
         "IP-CIDR": 139,
         "IP-CIDR6": 9,
         "PROCESS-NAME": 1
       },
-      "total_line_count": 1628,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1629,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Alibaba.list"
     },
     {
@@ -884,7 +884,7 @@
         "DOMAIN-SUFFIX": 895
       },
       "total_line_count": 1134,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Alphabet.list"
     },
     {
@@ -1040,7 +1040,7 @@
         "DOMAIN-SUFFIX": 21
       },
       "total_line_count": 21,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Anime.list"
     },
     {
@@ -1097,14 +1097,14 @@
       "type_counts": {
         "DOMAIN": 10,
         "DOMAIN-KEYWORD": 3,
-        "DOMAIN-SUFFIX": 34,
+        "DOMAIN-SUFFIX": 33,
         "IP-ASN": 1,
         "IP-CIDR": 1,
         "IP-CIDR6": 1,
         "PROCESS-NAME": 5
       },
-      "total_line_count": 55,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 54,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Anthropic.list"
     },
     {
@@ -1186,15 +1186,15 @@
         "PROCESS-NAME"
       ],
       "type_counts": {
-        "DOMAIN": 263,
+        "DOMAIN": 260,
         "DOMAIN-KEYWORD": 4,
-        "DOMAIN-SUFFIX": 1628,
+        "DOMAIN-SUFFIX": 1630,
         "IP-CIDR": 10,
         "IP-CIDR6": 3,
         "PROCESS-NAME": 8
       },
-      "total_line_count": 1916,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1915,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Apple.list"
     },
     {
@@ -1257,12 +1257,12 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 4,
+        "DOMAIN": 5,
         "DOMAIN-SUFFIX": 22,
         "IP-CIDR": 10
       },
-      "total_line_count": 36,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 37,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/AppleDirect.list"
     },
     {
@@ -1386,14 +1386,14 @@
         "USER-AGENT"
       ],
       "type_counts": {
-        "DOMAIN": 29,
+        "DOMAIN": 30,
         "DOMAIN-SUFFIX": 25,
         "IP-CIDR": 1,
         "PROCESS-NAME": 8,
         "USER-AGENT": 5
       },
-      "total_line_count": 68,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 69,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/AppleProxy.list"
     },
     {
@@ -2336,15 +2336,15 @@
         "USER-AGENT"
       ],
       "type_counts": {
-        "DOMAIN": 31,
+        "DOMAIN": 36,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 945,
+        "DOMAIN-SUFFIX": 1086,
         "IP-CIDR": 1,
         "PROCESS-NAME": 1,
         "USER-AGENT": 1
       },
-      "total_line_count": 980,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1126,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/ByteDance.list"
     },
     {
@@ -2412,10 +2412,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 54
+        "DOMAIN-SUFFIX": 49
       },
-      "total_line_count": 54,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 49,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/CCTV.list"
     },
     {
@@ -2811,7 +2811,7 @@
         "DOMAIN-SUFFIX": 3
       },
       "total_line_count": 3,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Certum.list"
     },
     {
@@ -2865,15 +2865,15 @@
         "USER-AGENT"
       ],
       "type_counts": {
-        "DOMAIN": 104,
-        "DOMAIN-KEYWORD": 11,
-        "DOMAIN-SUFFIX": 8707,
-        "IP-CIDR": 3898,
+        "DOMAIN": 101,
+        "DOMAIN-KEYWORD": 10,
+        "DOMAIN-SUFFIX": 8766,
+        "IP-CIDR": 3896,
         "IP-CIDR6": 4,
         "USER-AGENT": 31
       },
-      "total_line_count": 12755,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 12808,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/China.list"
     },
     {
@@ -2911,10 +2911,10 @@
       ],
       "type_counts": {
         "DOMAIN": 2,
-        "DOMAIN-SUFFIX": 312
+        "DOMAIN-SUFFIX": 297
       },
-      "total_line_count": 314,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 299,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/ChinaGame.list"
     },
     {
@@ -2940,11 +2940,11 @@
         "IP-CIDR6"
       ],
       "type_counts": {
-        "IP-CIDR": 12674,
+        "IP-CIDR": 12667,
         "IP-CIDR6": 5441
       },
-      "total_line_count": 18115,
-      "rule_updated_at": "2026-11-29",
+      "total_line_count": 18108,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/ChinaIPs.list"
     },
     {
@@ -3440,7 +3440,7 @@
         "DOMAIN-SUFFIX": 11
       },
       "total_line_count": 28,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/ConnectivityCheck.list"
     },
     {
@@ -3990,7 +3990,7 @@
         "DOMAIN-SUFFIX": 622
       },
       "total_line_count": 718,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Developer.list"
     },
     {
@@ -4078,10 +4078,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 75
+        "DOMAIN-SUFFIX": 74
       },
-      "total_line_count": 75,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 74,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/DigiCert.list"
     },
     {
@@ -4161,15 +4161,15 @@
         "USER-AGENT"
       ],
       "type_counts": {
-        "DOMAIN": 35,
+        "DOMAIN": 36,
         "DOMAIN-KEYWORD": 9,
         "DOMAIN-SUFFIX": 224,
         "PROCESS-NAME": 36,
         "URL-REGEX": 2,
         "USER-AGENT": 1
       },
-      "total_line_count": 307,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 308,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Direct.list"
     },
     {
@@ -4598,7 +4598,7 @@
         "DOMAIN-SUFFIX": 1292
       },
       "total_line_count": 1331,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/ECommerce.list"
     },
     {
@@ -4771,7 +4771,7 @@
         "DOMAIN-SUFFIX": 4
       },
       "total_line_count": 4,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Emojipedia.list"
     },
     {
@@ -5194,7 +5194,7 @@
         "DOMAIN-SUFFIX": 43
       },
       "total_line_count": 43,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Feishu.list"
     },
     {
@@ -5569,10 +5569,10 @@
       "type_counts": {
         "DOMAIN": 101,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 1106
+        "DOMAIN-SUFFIX": 1092
       },
-      "total_line_count": 1208,
-      "rule_updated_at": "2026-11-29",
+      "total_line_count": 1194,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Game.list"
     },
     {
@@ -5832,10 +5832,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 2
+        "DOMAIN-SUFFIX": 3
       },
-      "total_line_count": 2,
-      "rule_updated_at": null,
+      "total_line_count": 3,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Gitee.list"
     },
     {
@@ -5850,15 +5850,15 @@
         "USER-AGENT"
       ],
       "type_counts": {
-        "DOMAIN": 4220,
+        "DOMAIN": 4221,
         "DOMAIN-KEYWORD": 44,
-        "DOMAIN-SUFFIX": 28153,
+        "DOMAIN-SUFFIX": 28154,
         "IP-CIDR": 1,
         "PROCESS-NAME": 8,
         "USER-AGENT": 2
       },
-      "total_line_count": 32428,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 32430,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Global.list"
     },
     {
@@ -5875,7 +5875,7 @@
         "URL-REGEX"
       ],
       "type_counts": {
-        "DOMAIN": 89,
+        "DOMAIN": 90,
         "DOMAIN-KEYWORD": 6,
         "DOMAIN-SUFFIX": 311,
         "IP-ASN": 3,
@@ -5884,8 +5884,8 @@
         "PROCESS-NAME": 23,
         "URL-REGEX": 1
       },
-      "total_line_count": 439,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 440,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/GlobalAI.list"
     },
     {
@@ -5930,7 +5930,7 @@
         "DOMAIN-SUFFIX": 790
       },
       "total_line_count": 887,
-      "rule_updated_at": "2026-11-29",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/GlobalGame.list"
     },
     {
@@ -5962,7 +5962,7 @@
         "USER-AGENT"
       ],
       "type_counts": {
-        "DOMAIN": 76,
+        "DOMAIN": 77,
         "DOMAIN-KEYWORD": 25,
         "DOMAIN-SUFFIX": 1089,
         "IP-CIDR": 266,
@@ -5971,8 +5971,8 @@
         "URL-REGEX": 1,
         "USER-AGENT": 19
       },
-      "total_line_count": 1679,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1680,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/GlobalMedia.list"
     },
     {
@@ -6056,7 +6056,7 @@
         "DOMAIN-SUFFIX": 5
       },
       "total_line_count": 5,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/GoDaddy.list"
     },
     {
@@ -6114,13 +6114,13 @@
       "type_counts": {
         "DOMAIN": 241,
         "DOMAIN-KEYWORD": 6,
-        "DOMAIN-SUFFIX": 1130,
+        "DOMAIN-SUFFIX": 1123,
         "IP-CIDR": 4,
         "IP-CIDR6": 1,
         "PROCESS-NAME": 7
       },
-      "total_line_count": 1389,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1382,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Google.list"
     },
     {
@@ -6191,7 +6191,7 @@
         "DOMAIN-SUFFIX": 13
       },
       "total_line_count": 13,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/GoogleRegistry.list"
     },
     {
@@ -6493,7 +6493,7 @@
         "DOMAIN-SUFFIX": 158
       },
       "total_line_count": 159,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/HP.list"
     },
     {
@@ -6843,15 +6843,13 @@
       "name": "Huawei",
       "chinese_name": "华为",
       "types": [
-        "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 401
+        "DOMAIN-SUFFIX": 402
       },
       "total_line_count": 402,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Huawei.list"
     },
     {
@@ -7392,10 +7390,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 299
+        "DOMAIN-SUFFIX": 298
       },
-      "total_line_count": 299,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 298,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Intel.list"
     },
     {
@@ -8144,13 +8142,13 @@
         "IP-CIDR6"
       ],
       "type_counts": {
-        "DOMAIN": 22,
+        "DOMAIN": 23,
         "DOMAIN-SUFFIX": 136,
         "IP-CIDR": 19,
         "IP-CIDR6": 14
       },
-      "total_line_count": 191,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 192,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Lan.list"
     },
     {
@@ -8858,7 +8856,7 @@
         "DOMAIN-SUFFIX": 252
       },
       "total_line_count": 300,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Mailru.list"
     },
     {
@@ -9174,15 +9172,17 @@
       "name": "MicrosoftProxy",
       "chinese_name": "Microsoft 代理",
       "types": [
+        "DOMAIN",
         "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
+        "DOMAIN": 1,
         "DOMAIN-KEYWORD": 3,
         "DOMAIN-SUFFIX": 80
       },
-      "total_line_count": 83,
-      "rule_updated_at": null,
+      "total_line_count": 84,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/MicrosoftProxy.list"
     },
     {
@@ -9556,7 +9556,7 @@
         "DOMAIN-SUFFIX": 33
       },
       "total_line_count": 33,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/NBCUniversal.list"
     },
     {
@@ -9767,13 +9767,13 @@
         "USER-AGENT"
       ],
       "type_counts": {
-        "DOMAIN": 1,
+        "DOMAIN": 2,
         "DOMAIN-SUFFIX": 13,
         "IP-CIDR": 35,
         "USER-AGENT": 3
       },
-      "total_line_count": 52,
-      "rule_updated_at": null,
+      "total_line_count": 53,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/NetEaseMusic.list"
     },
     {
@@ -9919,7 +9919,7 @@
         "DOMAIN-SUFFIX": 196
       },
       "total_line_count": 196,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Nike.list"
     },
     {
@@ -9942,10 +9942,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 130
+        "DOMAIN-SUFFIX": 129
       },
-      "total_line_count": 130,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 129,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Nintendo.list"
     },
     {
@@ -10073,13 +10073,13 @@
       "name": "OKAApps",
       "chinese_name": "OKA Apps",
       "types": [
-        "DOMAIN-KEYWORD"
+        "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-KEYWORD": 1
+        "DOMAIN-SUFFIX": 1
       },
       "total_line_count": 1,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/OKAApps.list"
     },
     {
@@ -10132,10 +10132,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 3
+        "DOMAIN-SUFFIX": 4
       },
-      "total_line_count": 3,
-      "rule_updated_at": null,
+      "total_line_count": 4,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/OSChina.list"
     },
     {
@@ -10451,7 +10451,7 @@
         "DOMAIN-SUFFIX": 45
       },
       "total_line_count": 63,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Ozon.list"
     },
     {
@@ -10596,13 +10596,15 @@
       "name": "PasswordManager",
       "chinese_name": "密码管理",
       "types": [
+        "DOMAIN",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 17
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 31
       },
-      "total_line_count": 17,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 32,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/PasswordManager.list"
     },
     {
@@ -10675,7 +10677,7 @@
         "DOMAIN-SUFFIX": 93
       },
       "total_line_count": 93,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Pearson.list"
     },
     {
@@ -11036,13 +11038,13 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 12,
+        "DOMAIN": 13,
         "DOMAIN-KEYWORD": 2,
-        "DOMAIN-SUFFIX": 40390,
+        "DOMAIN-SUFFIX": 40389,
         "IP-CIDR": 9
       },
       "total_line_count": 40413,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Privacy.list"
     },
     {
@@ -11202,7 +11204,7 @@
         "DOMAIN-SUFFIX": 7
       },
       "total_line_count": 7,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/QiAnXin.list"
     },
     {
@@ -12290,7 +12292,7 @@
         "DOMAIN-SUFFIX": 141
       },
       "total_line_count": 141,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Sina.list"
     },
     {
@@ -12494,10 +12496,10 @@
       ],
       "type_counts": {
         "DOMAIN": 1,
-        "DOMAIN-SUFFIX": 129
+        "DOMAIN-SUFFIX": 127
       },
-      "total_line_count": 130,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 128,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Sony.list"
     },
     {
@@ -12616,13 +12618,13 @@
         "USER-AGENT"
       ],
       "type_counts": {
-        "DOMAIN": 3404,
+        "DOMAIN": 3405,
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 130,
         "USER-AGENT": 1
       },
-      "total_line_count": 3536,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 3537,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Speedtest.list"
     },
     {
@@ -13405,6 +13407,7 @@
       "name": "Telegram",
       "chinese_name": "Telegram",
       "types": [
+        "DOMAIN",
         "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX",
         "IP-ASN",
@@ -13413,6 +13416,7 @@
         "PROCESS-NAME"
       ],
       "type_counts": {
+        "DOMAIN": 1,
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 24,
         "IP-ASN": 5,
@@ -13420,8 +13424,8 @@
         "IP-CIDR6": 7,
         "PROCESS-NAME": 6
       },
-      "total_line_count": 68,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 69,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Telegram.list"
     },
     {
@@ -13448,12 +13452,12 @@
       ],
       "type_counts": {
         "DOMAIN": 1,
-        "DOMAIN-SUFFIX": 2677,
+        "DOMAIN-SUFFIX": 2753,
         "IP-CIDR": 24,
         "USER-AGENT": 5
       },
-      "total_line_count": 2707,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 2783,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Tencent.list"
     },
     {
@@ -15136,7 +15140,7 @@
         "DOMAIN-SUFFIX": 99
       },
       "total_line_count": 114,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/Wildberries.list"
     },
     {
@@ -16190,7 +16194,7 @@
         "DOMAIN-SUFFIX": 369
       },
       "total_line_count": 370,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/eBay.list"
     },
     {
@@ -16228,10 +16232,10 @@
       ],
       "type_counts": {
         "DOMAIN": 1,
-        "DOMAIN-SUFFIX": 55
+        "DOMAIN-SUFFIX": 57
       },
-      "total_line_count": 56,
-      "rule_updated_at": null,
+      "total_line_count": 58,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/iCloud.list"
     },
     {
@@ -16242,11 +16246,11 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN": 6,
+        "DOMAIN": 7,
         "DOMAIN-SUFFIX": 3
       },
-      "total_line_count": 9,
-      "rule_updated_at": null,
+      "total_line_count": 10,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Shadowrocket/iCloudPrivateRelay.list"
     },
     {

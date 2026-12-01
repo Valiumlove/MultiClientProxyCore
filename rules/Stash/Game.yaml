@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-29 04:10:02
+# UPDATED: 2026-12-01 00:37:52
 # BEHAVIOR: classical
 # DOMAIN: 101
-# DOMAIN-SUFFIX: 1106
+# DOMAIN-SUFFIX: 1092
 # DOMAIN-KEYWORD: 1
 
 payload:
@@ -176,9 +176,7 @@ payload:
 - 'DOMAIN-SUFFIX,activisionblizzard.com'
 - 'DOMAIN-SUFFIX,activisionblizzardmedia.com'
 - 'DOMAIN-SUFFIX,aki-game.com'
-- 'DOMAIN-SUFFIX,aki-game.net'
 - 'DOMAIN-SUFFIX,aki-game2.com'
-- 'DOMAIN-SUFFIX,aki-game2.net'
 - 'DOMAIN-SUFFIX,aligames.com'
 - 'DOMAIN-SUFFIX,amdgaming.com'
 - 'DOMAIN-SUFFIX,amiibo.com'
@@ -458,10 +456,6 @@ payload:
 - 'DOMAIN-SUFFIX,gotolink.net'
 - 'DOMAIN-SUFFIX,gouhuo.qq.com'
 - 'DOMAIN-SUFFIX,gpstatic.com'
-- 'DOMAIN-SUFFIX,gryphline.cn'
-- 'DOMAIN-SUFFIX,gryphline.com'
-- 'DOMAIN-SUFFIX,gryphline.com.cn'
-- 'DOMAIN-SUFFIX,gryphline.net'
 - 'DOMAIN-SUFFIX,gstore.val.manlaxy.com'
 - 'DOMAIN-SUFFIX,gtgres.com'
 - 'DOMAIN-SUFFIX,guoping123.com'
@@ -480,7 +474,6 @@ payload:
 - 'DOMAIN-SUFFIX,heroesofthestorm.com'
 - 'DOMAIN-SUFFIX,heroesports.com'
 - 'DOMAIN-SUFFIX,herogame.com'
-- 'DOMAIN-SUFFIX,hg-cdn.com'
 - 'DOMAIN-SUFFIX,hgto.cc'
 - 'DOMAIN-SUFFIX,highmoonstudios.com'
 - 'DOMAIN-SUFFIX,historyofdota.com'
@@ -538,13 +531,10 @@ payload:
 - 'DOMAIN-SUFFIX,konamistyle.jp'
 - 'DOMAIN-SUFFIX,kraftonde.com'
 - 'DOMAIN-SUFFIX,kurobbs.com'
-- 'DOMAIN-SUFFIX,kurogame-service.com'
 - 'DOMAIN-SUFFIX,kurogame.com'
-- 'DOMAIN-SUFFIX,kurogame.net'
 - 'DOMAIN-SUFFIX,kurogame.xyz'
 - 'DOMAIN-SUFFIX,kurogames-ads.com'
 - 'DOMAIN-SUFFIX,kurogames.com'
-- 'DOMAIN-SUFFIX,kurogames.net'
 - 'DOMAIN-SUFFIX,kyurem.com'
 - 'DOMAIN-SUFFIX,labycore.cn'
 - 'DOMAIN-SUFFIX,langrenclub.com'
@@ -566,7 +556,6 @@ payload:
 - 'DOMAIN-SUFFIX,ledu.com'
 - 'DOMAIN-SUFFIX,legendofzelda.cn'
 - 'DOMAIN-SUFFIX,legendofzelda.com.cn'
-- 'DOMAIN-SUFFIX,levelinfinite.com'
 - 'DOMAIN-SUFFIX,leyuansu.com'
 - 'DOMAIN-SUFFIX,limbuscompany.global'
 - 'DOMAIN-SUFFIX,limbuscompanyapi.com'
@@ -929,7 +918,6 @@ payload:
 - 'DOMAIN-SUFFIX,skinswap.com'
 - 'DOMAIN-SUFFIX,skland.com'
 - 'DOMAIN-SUFFIX,skland.net'
-- 'DOMAIN-SUFFIX,skport.com'
 - 'DOMAIN-SUFFIX,skydweller.cn'
 - 'DOMAIN-SUFFIX,skylanders.com'
 - 'DOMAIN-SUFFIX,sl916.com'
@@ -1027,14 +1015,12 @@ payload:
 - 'DOMAIN-SUFFIX,tapimg.net'
 - 'DOMAIN-SUFFIX,taptap.cn'
 - 'DOMAIN-SUFFIX,taptap.com'
-- 'DOMAIN-SUFFIX,taptap.io'
 - 'DOMAIN-SUFFIX,taptapdada.com'
 - 'DOMAIN-SUFFIX,tarkov.com'
 - 'DOMAIN-SUFFIX,tcfmglobal.com'
 - 'DOMAIN-SUFFIX,teamneedforspeed.com'
 - 'DOMAIN-SUFFIX,tellmewhygame.com'
 - 'DOMAIN-SUFFIX,tencent-gcloud.com'
-- 'DOMAIN-SUFFIX,tencentgames.com'
 - 'DOMAIN-SUFFIX,tencentstart.com'
 - 'DOMAIN-SUFFIX,testplus.cn'
 - 'DOMAIN-SUFFIX,texasholdemcup.cn'
@@ -1175,8 +1161,8 @@ payload:
 - 'DOMAIN-SUFFIX,xinwuji.com'
 - 'DOMAIN-SUFFIX,xishanju.com'
 - 'DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn'
-- 'DOMAIN-SUFFIX,xn--mts47c3w9b1qr.net # 神奇宝贝.net'
-- 'DOMAIN-SUFFIX,xn--owtw8cc49ajfl.cn #碧蓝幻想.cn'
+- 'DOMAIN-SUFFIX,xn--mts47c3w9b1qr.net'
+- 'DOMAIN-SUFFIX,xn--owtw8cc49ajfl.cn'
 - 'DOMAIN-SUFFIX,xoyo.com'
 - 'DOMAIN-SUFFIX,xoyocdn.com'
 - 'DOMAIN-SUFFIX,ycgame.com'

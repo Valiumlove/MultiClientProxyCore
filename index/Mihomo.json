@@ -2,7 +2,7 @@
   "client": "Mihomo",
   "rule_file_extension": "yaml",
   "rule_count": 1186,
-  "total_line_count": 1002662,
+  "total_line_count": 1015657,
   "rules": [
     {
       "name": "115",
@@ -503,34 +503,34 @@
       "name": "AdGuardSDNSFilter",
       "chinese_name": "AdGuard DNS Filter",
       "types": [
-        "DOMAIN",
+        "DOMAIN-SUFFIX",
         "DOMAIN-WILDCARD",
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 194589,
+        "DOMAIN-SUFFIX": 197908,
         "DOMAIN-WILDCARD": 375,
         "IP-CIDR": 74
       },
-      "total_line_count": 195038,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 198357,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/AdGuardSDNSFilter.yaml"
     },
     {
       "name": "AdGuardSDNSFilterDirect",
       "chinese_name": "AdGuardS DNS Filter Direct",
       "types": [
-        "DOMAIN",
+        "DOMAIN-SUFFIX",
         "DOMAIN-WILDCARD",
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 194589,
+        "DOMAIN-SUFFIX": 197908,
         "DOMAIN-WILDCARD": 375,
         "IP-CIDR": 74
       },
-      "total_line_count": 195038,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 198357,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/AdGuardSDNSFilterDirect.yaml"
     },
     {
@@ -589,16 +589,16 @@
         "IP-CIDR6"
       ],
       "type_counts": {
-        "DOMAIN": 1332,
+        "DOMAIN": 1333,
         "DOMAIN-KEYWORD": 222,
-        "DOMAIN-SUFFIX": 226325,
+        "DOMAIN-SUFFIX": 229901,
         "DOMAIN-WILDCARD": 22,
         "IP-ASN": 15,
         "IP-CIDR": 1058,
         "IP-CIDR6": 6
       },
-      "total_line_count": 228980,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 232557,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Advertising.yaml"
     },
     {
@@ -613,15 +613,15 @@
         "IP-CIDR6"
       ],
       "type_counts": {
-        "DOMAIN": 1156,
+        "DOMAIN": 1157,
         "DOMAIN-KEYWORD": 164,
-        "DOMAIN-SUFFIX": 194818,
+        "DOMAIN-SUFFIX": 197344,
         "DOMAIN-WILDCARD": 15,
         "IP-CIDR": 232,
         "IP-CIDR6": 4
       },
-      "total_line_count": 196389,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 198916,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/AdvertisingLite.yaml"
     },
     {
@@ -819,12 +819,12 @@
       ],
       "type_counts": {
         "DOMAIN": 5,
-        "DOMAIN-SUFFIX": 1474,
+        "DOMAIN-SUFFIX": 1475,
         "IP-CIDR": 139,
         "IP-CIDR6": 9
       },
-      "total_line_count": 1627,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1628,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Alibaba.yaml"
     },
     {
@@ -878,7 +878,7 @@
         "DOMAIN-SUFFIX": 895
       },
       "total_line_count": 1134,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Alphabet.yaml"
     },
     {
@@ -1026,7 +1026,7 @@
         "DOMAIN-SUFFIX": 21
       },
       "total_line_count": 21,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Anime.yaml"
     },
     {
@@ -1082,13 +1082,13 @@
       "type_counts": {
         "DOMAIN": 10,
         "DOMAIN-KEYWORD": 3,
-        "DOMAIN-SUFFIX": 34,
+        "DOMAIN-SUFFIX": 33,
         "IP-ASN": 1,
         "IP-CIDR": 1,
         "IP-CIDR6": 1
       },
-      "total_line_count": 50,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 49,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Anthropic.yaml"
     },
     {
@@ -1170,15 +1170,15 @@
         "IP-CIDR6"
       ],
       "type_counts": {
-        "DOMAIN": 263,
+        "DOMAIN": 260,
         "DOMAIN-KEYWORD": 4,
-        "DOMAIN-SUFFIX": 1628,
+        "DOMAIN-SUFFIX": 1630,
         "DOMAIN-WILDCARD": 15,
         "IP-CIDR": 10,
         "IP-CIDR6": 3
       },
-      "total_line_count": 1923,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1922,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Apple.yaml"
     },
     {
@@ -1239,12 +1239,12 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 4,
+        "DOMAIN": 5,
         "DOMAIN-SUFFIX": 22,
         "IP-CIDR": 10
       },
-      "total_line_count": 36,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 37,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/AppleDirect.yaml"
     },
     {
@@ -1364,12 +1364,12 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 29,
+        "DOMAIN": 30,
         "DOMAIN-SUFFIX": 25,
         "IP-CIDR": 1
       },
-      "total_line_count": 55,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 56,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/AppleProxy.yaml"
     },
     {
@@ -2304,13 +2304,13 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 31,
+        "DOMAIN": 36,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 945,
+        "DOMAIN-SUFFIX": 1086,
         "IP-CIDR": 1
       },
-      "total_line_count": 978,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1124,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/ByteDance.yaml"
     },
     {
@@ -2374,10 +2374,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 54
+        "DOMAIN-SUFFIX": 49
       },
-      "total_line_count": 54,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 49,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/CCTV.yaml"
     },
     {
@@ -2771,7 +2771,7 @@
         "DOMAIN-SUFFIX": 3
       },
       "total_line_count": 3,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Certum.yaml"
     },
     {
@@ -2825,15 +2825,15 @@
         "IP-CIDR6"
       ],
       "type_counts": {
-        "DOMAIN": 104,
-        "DOMAIN-KEYWORD": 11,
-        "DOMAIN-SUFFIX": 8707,
+        "DOMAIN": 101,
+        "DOMAIN-KEYWORD": 10,
+        "DOMAIN-SUFFIX": 8766,
         "DOMAIN-WILDCARD": 2,
-        "IP-CIDR": 3898,
+        "IP-CIDR": 3896,
         "IP-CIDR6": 4
       },
-      "total_line_count": 12726,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 12779,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/China.yaml"
     },
     {
@@ -2871,10 +2871,10 @@
       ],
       "type_counts": {
         "DOMAIN": 2,
-        "DOMAIN-SUFFIX": 312
+        "DOMAIN-SUFFIX": 297
       },
-      "total_line_count": 314,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 299,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/ChinaGame.yaml"
     },
     {
@@ -2900,11 +2900,11 @@
         "IP-CIDR6"
       ],
       "type_counts": {
-        "IP-CIDR": 12674,
+        "IP-CIDR": 12667,
         "IP-CIDR6": 5441
       },
-      "total_line_count": 18115,
-      "rule_updated_at": "2026-11-29",
+      "total_line_count": 18108,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/ChinaIPs.yaml"
     },
     {
@@ -3398,7 +3398,7 @@
         "DOMAIN-SUFFIX": 11
       },
       "total_line_count": 28,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/ConnectivityCheck.yaml"
     },
     {
@@ -3942,7 +3942,7 @@
         "DOMAIN-SUFFIX": 622
       },
       "total_line_count": 718,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Developer.yaml"
     },
     {
@@ -4030,10 +4030,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 75
+        "DOMAIN-SUFFIX": 74
       },
-      "total_line_count": 75,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 74,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/DigiCert.yaml"
     },
     {
@@ -4110,12 +4110,12 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN": 35,
+        "DOMAIN": 36,
         "DOMAIN-KEYWORD": 9,
         "DOMAIN-SUFFIX": 224
       },
-      "total_line_count": 268,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 269,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Direct.yaml"
     },
     {
@@ -4536,7 +4536,7 @@
         "DOMAIN-SUFFIX": 1292
       },
       "total_line_count": 1331,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/ECommerce.yaml"
     },
     {
@@ -4709,7 +4709,7 @@
         "DOMAIN-SUFFIX": 4
       },
       "total_line_count": 4,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Emojipedia.yaml"
     },
     {
@@ -5132,7 +5132,7 @@
         "DOMAIN-SUFFIX": 43
       },
       "total_line_count": 43,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Feishu.yaml"
     },
     {
@@ -5505,10 +5505,10 @@
       "type_counts": {
         "DOMAIN": 101,
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 1106
+        "DOMAIN-SUFFIX": 1092
       },
-      "total_line_count": 1208,
-      "rule_updated_at": "2026-11-29",
+      "total_line_count": 1194,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Game.yaml"
     },
     {
@@ -5768,10 +5768,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 2
+        "DOMAIN-SUFFIX": 3
       },
-      "total_line_count": 2,
-      "rule_updated_at": null,
+      "total_line_count": 3,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Gitee.yaml"
     },
     {
@@ -5785,14 +5785,14 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 4220,
+        "DOMAIN": 4221,
         "DOMAIN-KEYWORD": 44,
-        "DOMAIN-SUFFIX": 28153,
+        "DOMAIN-SUFFIX": 28154,
         "DOMAIN-WILDCARD": 61,
         "IP-CIDR": 1
       },
-      "total_line_count": 32479,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 32481,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Global.yaml"
     },
     {
@@ -5807,15 +5807,15 @@
         "IP-CIDR6"
       ],
       "type_counts": {
-        "DOMAIN": 89,
+        "DOMAIN": 90,
         "DOMAIN-KEYWORD": 6,
         "DOMAIN-SUFFIX": 311,
         "IP-ASN": 3,
         "IP-CIDR": 4,
         "IP-CIDR6": 2
       },
-      "total_line_count": 415,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 416,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/GlobalAI.yaml"
     },
     {
@@ -5860,7 +5860,7 @@
         "DOMAIN-SUFFIX": 790
       },
       "total_line_count": 887,
-      "rule_updated_at": "2026-11-29",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/GlobalGame.yaml"
     },
     {
@@ -5890,15 +5890,15 @@
         "IP-CIDR6"
       ],
       "type_counts": {
-        "DOMAIN": 76,
+        "DOMAIN": 77,
         "DOMAIN-KEYWORD": 25,
         "DOMAIN-SUFFIX": 1089,
         "DOMAIN-WILDCARD": 7,
         "IP-CIDR": 266,
         "IP-CIDR6": 200
       },
-      "total_line_count": 1663,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1664,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/GlobalMedia.yaml"
     },
     {
@@ -5982,7 +5982,7 @@
         "DOMAIN-SUFFIX": 5
       },
       "total_line_count": 5,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/GoDaddy.yaml"
     },
     {
@@ -6039,12 +6039,12 @@
       "type_counts": {
         "DOMAIN": 241,
         "DOMAIN-KEYWORD": 6,
-        "DOMAIN-SUFFIX": 1130,
+        "DOMAIN-SUFFIX": 1123,
         "IP-CIDR": 4,
         "IP-CIDR6": 1
       },
-      "total_line_count": 1382,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1375,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Google.yaml"
     },
     {
@@ -6115,7 +6115,7 @@
         "DOMAIN-SUFFIX": 13
       },
       "total_line_count": 13,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/GoogleRegistry.yaml"
     },
     {
@@ -6405,7 +6405,7 @@
         "DOMAIN-SUFFIX": 158
       },
       "total_line_count": 159,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/HP.yaml"
     },
     {
@@ -6753,15 +6753,13 @@
       "name": "Huawei",
       "chinese_name": "华为",
       "types": [
-        "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 401
+        "DOMAIN-SUFFIX": 402
       },
       "total_line_count": 402,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Huawei.yaml"
     },
     {
@@ -7292,10 +7290,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 299
+        "DOMAIN-SUFFIX": 298
       },
-      "total_line_count": 299,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 298,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Intel.yaml"
     },
     {
@@ -8038,13 +8036,13 @@
         "IP-CIDR6"
       ],
       "type_counts": {
-        "DOMAIN": 22,
+        "DOMAIN": 23,
         "DOMAIN-SUFFIX": 136,
         "IP-CIDR": 19,
         "IP-CIDR6": 14
       },
-      "total_line_count": 191,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 192,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Lan.yaml"
     },
     {
@@ -8742,7 +8740,7 @@
         "DOMAIN-SUFFIX": 252
       },
       "total_line_count": 300,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Mailru.yaml"
     },
     {
@@ -9058,15 +9056,17 @@
       "name": "MicrosoftProxy",
       "chinese_name": "Microsoft 代理",
       "types": [
+        "DOMAIN",
         "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
+        "DOMAIN": 1,
         "DOMAIN-KEYWORD": 3,
         "DOMAIN-SUFFIX": 80
       },
-      "total_line_count": 83,
-      "rule_updated_at": null,
+      "total_line_count": 84,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/MicrosoftProxy.yaml"
     },
     {
@@ -9436,7 +9436,7 @@
         "DOMAIN-SUFFIX": 33
       },
       "total_line_count": 33,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/NBCUniversal.yaml"
     },
     {
@@ -9640,12 +9640,12 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 1,
+        "DOMAIN": 2,
         "DOMAIN-SUFFIX": 13,
         "IP-CIDR": 35
       },
-      "total_line_count": 49,
-      "rule_updated_at": null,
+      "total_line_count": 50,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/NetEaseMusic.yaml"
     },
     {
@@ -9787,7 +9787,7 @@
         "DOMAIN-SUFFIX": 196
       },
       "total_line_count": 196,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Nike.yaml"
     },
     {
@@ -9810,10 +9810,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 130
+        "DOMAIN-SUFFIX": 129
       },
-      "total_line_count": 130,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 129,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Nintendo.yaml"
     },
     {
@@ -9941,13 +9941,13 @@
       "name": "OKAApps",
       "chinese_name": "OKA Apps",
       "types": [
-        "DOMAIN-KEYWORD"
+        "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-KEYWORD": 1
+        "DOMAIN-SUFFIX": 1
       },
       "total_line_count": 1,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/OKAApps.yaml"
     },
     {
@@ -10000,10 +10000,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 3
+        "DOMAIN-SUFFIX": 4
       },
-      "total_line_count": 3,
-      "rule_updated_at": null,
+      "total_line_count": 4,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/OSChina.yaml"
     },
     {
@@ -10315,7 +10315,7 @@
         "DOMAIN-SUFFIX": 45
       },
       "total_line_count": 63,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Ozon.yaml"
     },
     {
@@ -10456,13 +10456,15 @@
       "name": "PasswordManager",
       "chinese_name": "密码管理",
       "types": [
+        "DOMAIN",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 17
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 31
       },
-      "total_line_count": 17,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 32,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/PasswordManager.yaml"
     },
     {
@@ -10533,7 +10535,7 @@
         "DOMAIN-SUFFIX": 93
       },
       "total_line_count": 93,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Pearson.yaml"
     },
     {
@@ -10895,14 +10897,14 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN": 12,
+        "DOMAIN": 13,
         "DOMAIN-KEYWORD": 2,
-        "DOMAIN-SUFFIX": 40390,
+        "DOMAIN-SUFFIX": 40389,
         "DOMAIN-WILDCARD": 8,
         "IP-CIDR": 9
       },
       "total_line_count": 40421,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Privacy.yaml"
     },
     {
@@ -11062,7 +11064,7 @@
         "DOMAIN-SUFFIX": 7
       },
       "total_line_count": 7,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/QiAnXin.yaml"
     },
     {
@@ -12146,7 +12148,7 @@
         "DOMAIN-SUFFIX": 141
       },
       "total_line_count": 141,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Sina.yaml"
     },
     {
@@ -12350,10 +12352,10 @@
       ],
       "type_counts": {
         "DOMAIN": 1,
-        "DOMAIN-SUFFIX": 129
+        "DOMAIN-SUFFIX": 127
       },
-      "total_line_count": 130,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 128,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Sony.yaml"
     },
     {
@@ -12469,12 +12471,12 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN": 3404,
+        "DOMAIN": 3405,
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 130
       },
-      "total_line_count": 3535,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 3536,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Speedtest.yaml"
     },
     {
@@ -13243,6 +13245,7 @@
       "name": "Telegram",
       "chinese_name": "Telegram",
       "types": [
+        "DOMAIN",
         "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX",
         "IP-ASN",
@@ -13250,14 +13253,15 @@
         "IP-CIDR6"
       ],
       "type_counts": {
+        "DOMAIN": 1,
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 24,
         "IP-ASN": 5,
         "IP-CIDR": 25,
         "IP-CIDR6": 7
       },
-      "total_line_count": 62,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 63,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Telegram.yaml"
     },
     {
@@ -13283,11 +13287,11 @@
       ],
       "type_counts": {
         "DOMAIN": 1,
-        "DOMAIN-SUFFIX": 2677,
+        "DOMAIN-SUFFIX": 2753,
         "IP-CIDR": 24
       },
-      "total_line_count": 2702,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 2778,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Tencent.yaml"
     },
     {
@@ -14960,7 +14964,7 @@
         "DOMAIN-SUFFIX": 99
       },
       "total_line_count": 114,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/Wildberries.yaml"
     },
     {
@@ -16006,7 +16010,7 @@
         "DOMAIN-SUFFIX": 369
       },
       "total_line_count": 370,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/eBay.yaml"
     },
     {
@@ -16044,10 +16048,10 @@
       ],
       "type_counts": {
         "DOMAIN": 1,
-        "DOMAIN-SUFFIX": 55
+        "DOMAIN-SUFFIX": 57
       },
-      "total_line_count": 56,
-      "rule_updated_at": null,
+      "total_line_count": 58,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/iCloud.yaml"
     },
     {
@@ -16058,11 +16062,11 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN": 6,
+        "DOMAIN": 7,
         "DOMAIN-SUFFIX": 3
       },
-      "total_line_count": 9,
-      "rule_updated_at": null,
+      "total_line_count": 10,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Mihomo/iCloudPrivateRelay.yaml"
     },
     {

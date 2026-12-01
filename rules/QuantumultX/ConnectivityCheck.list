@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:07
+# UPDATED: 2026-12-01 00:37:48
 # HOST: 17
 # HOST-SUFFIX: 11
 
@@ -18,7 +18,7 @@ HOST,edge-http.microsoft.com,ConnectivityCheck
 HOST,networkcheck.kde.org,ConnectivityCheck
 HOST,nmcheck.gnome.org,ConnectivityCheck
 HOST,ping.archlinux.org,ConnectivityCheck
-HOST,redirect.archlinux.org # canonical name of ping.archlinux.org,ConnectivityCheck
+HOST,redirect.archlinux.org,ConnectivityCheck
 HOST,wifi.vivo.com.cn,ConnectivityCheck
 HOST,www.gstatic.com,ConnectivityCheck
 HOST,www.qualcomm.cn,ConnectivityCheck

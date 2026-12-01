@@ -2,9 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:10
+# UPDATED: 2026-12-01 00:37:52
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 75
+# DOMAIN-SUFFIX: 74
 
 payload:
 - 'DOMAIN-SUFFIX,adobe-crl.verisign.com'
@@ -23,7 +23,6 @@ payload:
 - 'DOMAIN-SUFFIX,cybertrust.ne.jp'
 - 'DOMAIN-SUFFIX,dcocsp.cn'
 - 'DOMAIN-SUFFIX,digicert-cn.com'
-- 'DOMAIN-SUFFIX,digicert-cn.com # not in chinese mainland'
 - 'DOMAIN-SUFFIX,digicert-validation.com'
 - 'DOMAIN-SUFFIX,digicert.cn'
 - 'DOMAIN-SUFFIX,digicert.co.jp'

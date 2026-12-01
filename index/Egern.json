@@ -2,7 +2,7 @@
   "client": "Egern",
   "rule_file_extension": "yaml",
   "rule_count": 1186,
-  "total_line_count": 1002841,
+  "total_line_count": 1015836,
   "rules": [
     {
       "name": "115",
@@ -507,34 +507,34 @@
       "name": "AdGuardSDNSFilter",
       "chinese_name": "AdGuard DNS Filter",
       "types": [
-        "domain_set",
+        "domain_suffix_set",
         "domain_wildcard_set",
         "ip_cidr_set"
       ],
       "type_counts": {
-        "domain_set": 194589,
+        "domain_suffix_set": 197908,
         "domain_wildcard_set": 375,
         "ip_cidr_set": 74
       },
-      "total_line_count": 195038,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 198357,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/AdGuardSDNSFilter.yaml"
     },
     {
       "name": "AdGuardSDNSFilterDirect",
       "chinese_name": "AdGuardS DNS Filter Direct",
       "types": [
-        "domain_set",
+        "domain_suffix_set",
         "domain_wildcard_set",
         "ip_cidr_set"
       ],
       "type_counts": {
-        "domain_set": 194589,
+        "domain_suffix_set": 197908,
         "domain_wildcard_set": 375,
         "ip_cidr_set": 74
       },
-      "total_line_count": 195038,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 198357,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/AdGuardSDNSFilterDirect.yaml"
     },
     {
@@ -597,16 +597,16 @@
       "type_counts": {
         "asn_set": 15,
         "domain_keyword_set": 222,
-        "domain_set": 1332,
-        "domain_suffix_set": 226325,
+        "domain_set": 1333,
+        "domain_suffix_set": 229901,
         "domain_wildcard_set": 22,
         "ip_cidr6_set": 6,
         "ip_cidr_set": 1058,
         "url_regex_set": 16,
         "user_agent_set": 1
       },
-      "total_line_count": 228997,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 232574,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Advertising.yaml"
     },
     {
@@ -623,15 +623,15 @@
       ],
       "type_counts": {
         "domain_keyword_set": 164,
-        "domain_set": 1156,
-        "domain_suffix_set": 194818,
+        "domain_set": 1157,
+        "domain_suffix_set": 197344,
         "domain_wildcard_set": 15,
         "ip_cidr6_set": 4,
         "ip_cidr_set": 232,
         "url_regex_set": 4
       },
-      "total_line_count": 196393,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 198920,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/AdvertisingLite.yaml"
     },
     {
@@ -829,12 +829,12 @@
       ],
       "type_counts": {
         "domain_set": 5,
-        "domain_suffix_set": 1474,
+        "domain_suffix_set": 1475,
         "ip_cidr6_set": 9,
         "ip_cidr_set": 139
       },
-      "total_line_count": 1627,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1628,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Alibaba.yaml"
     },
     {
@@ -890,7 +890,7 @@
         "domain_suffix_set": 895
       },
       "total_line_count": 1134,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Alphabet.yaml"
     },
     {
@@ -1044,7 +1044,7 @@
         "domain_suffix_set": 21
       },
       "total_line_count": 21,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Anime.yaml"
     },
     {
@@ -1101,12 +1101,12 @@
         "asn_set": 1,
         "domain_keyword_set": 3,
         "domain_set": 10,
-        "domain_suffix_set": 34,
+        "domain_suffix_set": 33,
         "ip_cidr6_set": 1,
         "ip_cidr_set": 1
       },
-      "total_line_count": 50,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 49,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Anthropic.yaml"
     },
     {
@@ -1189,14 +1189,14 @@
       ],
       "type_counts": {
         "domain_keyword_set": 4,
-        "domain_set": 263,
-        "domain_suffix_set": 1628,
+        "domain_set": 260,
+        "domain_suffix_set": 1630,
         "domain_wildcard_set": 15,
         "ip_cidr6_set": 3,
         "ip_cidr_set": 10
       },
-      "total_line_count": 1923,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1922,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Apple.yaml"
     },
     {
@@ -1259,12 +1259,12 @@
         "ip_cidr_set"
       ],
       "type_counts": {
-        "domain_set": 4,
+        "domain_set": 5,
         "domain_suffix_set": 22,
         "ip_cidr_set": 10
       },
-      "total_line_count": 36,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 37,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/AppleDirect.yaml"
     },
     {
@@ -1385,13 +1385,13 @@
         "user_agent_set"
       ],
       "type_counts": {
-        "domain_set": 29,
+        "domain_set": 30,
         "domain_suffix_set": 25,
         "ip_cidr_set": 1,
         "user_agent_set": 5
       },
-      "total_line_count": 60,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 61,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/AppleProxy.yaml"
     },
     {
@@ -2332,13 +2332,13 @@
       ],
       "type_counts": {
         "domain_keyword_set": 1,
-        "domain_set": 31,
-        "domain_suffix_set": 945,
+        "domain_set": 36,
+        "domain_suffix_set": 1086,
         "ip_cidr_set": 1,
         "user_agent_set": 1
       },
-      "total_line_count": 979,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1125,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/ByteDance.yaml"
     },
     {
@@ -2404,10 +2404,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 54
+        "domain_suffix_set": 49
       },
-      "total_line_count": 54,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 49,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/CCTV.yaml"
     },
     {
@@ -2801,7 +2801,7 @@
         "domain_suffix_set": 3
       },
       "total_line_count": 3,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Certum.yaml"
     },
     {
@@ -2856,16 +2856,16 @@
         "user_agent_set"
       ],
       "type_counts": {
-        "domain_keyword_set": 11,
-        "domain_set": 104,
-        "domain_suffix_set": 8707,
+        "domain_keyword_set": 10,
+        "domain_set": 101,
+        "domain_suffix_set": 8766,
         "domain_wildcard_set": 2,
         "ip_cidr6_set": 4,
-        "ip_cidr_set": 3898,
+        "ip_cidr_set": 3896,
         "user_agent_set": 31
       },
-      "total_line_count": 12757,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 12810,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/China.yaml"
     },
     {
@@ -2903,10 +2903,10 @@
       ],
       "type_counts": {
         "domain_set": 2,
-        "domain_suffix_set": 312
+        "domain_suffix_set": 297
       },
-      "total_line_count": 314,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 299,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/ChinaGame.yaml"
     },
     {
@@ -2933,10 +2933,10 @@
       ],
       "type_counts": {
         "ip_cidr6_set": 5441,
-        "ip_cidr_set": 12674
+        "ip_cidr_set": 12667
       },
-      "total_line_count": 18115,
-      "rule_updated_at": "2026-11-29",
+      "total_line_count": 18108,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/ChinaIPs.yaml"
     },
     {
@@ -3432,7 +3432,7 @@
         "domain_suffix_set": 11
       },
       "total_line_count": 28,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/ConnectivityCheck.yaml"
     },
     {
@@ -3980,7 +3980,7 @@
         "domain_suffix_set": 622
       },
       "total_line_count": 718,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Developer.yaml"
     },
     {
@@ -4068,10 +4068,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 75
+        "domain_suffix_set": 74
       },
-      "total_line_count": 75,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 74,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/DigiCert.yaml"
     },
     {
@@ -4151,13 +4151,13 @@
       ],
       "type_counts": {
         "domain_keyword_set": 9,
-        "domain_set": 35,
+        "domain_set": 36,
         "domain_suffix_set": 224,
         "url_regex_set": 2,
         "user_agent_set": 1
       },
-      "total_line_count": 271,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 272,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Direct.yaml"
     },
     {
@@ -4582,7 +4582,7 @@
         "domain_suffix_set": 1292
       },
       "total_line_count": 1331,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/ECommerce.yaml"
     },
     {
@@ -4755,7 +4755,7 @@
         "domain_suffix_set": 4
       },
       "total_line_count": 4,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Emojipedia.yaml"
     },
     {
@@ -5178,7 +5178,7 @@
         "domain_suffix_set": 43
       },
       "total_line_count": 43,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Feishu.yaml"
     },
     {
@@ -5553,10 +5553,10 @@
       "type_counts": {
         "domain_keyword_set": 1,
         "domain_set": 101,
-        "domain_suffix_set": 1106
+        "domain_suffix_set": 1092
       },
-      "total_line_count": 1208,
-      "rule_updated_at": "2026-11-29",
+      "total_line_count": 1194,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Game.yaml"
     },
     {
@@ -5816,10 +5816,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 2
+        "domain_suffix_set": 3
       },
-      "total_line_count": 2,
-      "rule_updated_at": "2026-11-27T09:54:21+08:00",
+      "total_line_count": 3,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Gitee.yaml"
     },
     {
@@ -5835,14 +5835,14 @@
       ],
       "type_counts": {
         "domain_keyword_set": 44,
-        "domain_set": 4220,
-        "domain_suffix_set": 28153,
+        "domain_set": 4221,
+        "domain_suffix_set": 28154,
         "domain_wildcard_set": 61,
         "ip_cidr_set": 1,
         "user_agent_set": 2
       },
-      "total_line_count": 32481,
-      "rule_updated_at": "2026-11-30",
+      "total_line_count": 32483,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Global.yaml"
     },
     {
@@ -5860,14 +5860,14 @@
       "type_counts": {
         "asn_set": 3,
         "domain_keyword_set": 6,
-        "domain_set": 89,
+        "domain_set": 90,
         "domain_suffix_set": 311,
         "ip_cidr6_set": 2,
         "ip_cidr_set": 4,
         "url_regex_set": 1
       },
-      "total_line_count": 416,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 417,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/GlobalAI.yaml"
     },
     {
@@ -5912,7 +5912,7 @@
         "domain_suffix_set": 790
       },
       "total_line_count": 887,
-      "rule_updated_at": "2026-11-29",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/GlobalGame.yaml"
     },
     {
@@ -5945,7 +5945,7 @@
       ],
       "type_counts": {
         "domain_keyword_set": 25,
-        "domain_set": 76,
+        "domain_set": 77,
         "domain_suffix_set": 1089,
         "domain_wildcard_set": 7,
         "ip_cidr6_set": 200,
@@ -5953,8 +5953,8 @@
         "url_regex_set": 1,
         "user_agent_set": 19
       },
-      "total_line_count": 1683,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1684,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/GlobalMedia.yaml"
     },
     {
@@ -6038,7 +6038,7 @@
         "domain_suffix_set": 5
       },
       "total_line_count": 5,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/GoDaddy.yaml"
     },
     {
@@ -6095,12 +6095,12 @@
       "type_counts": {
         "domain_keyword_set": 6,
         "domain_set": 241,
-        "domain_suffix_set": 1130,
+        "domain_suffix_set": 1123,
         "ip_cidr6_set": 1,
         "ip_cidr_set": 4
       },
-      "total_line_count": 1382,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 1375,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Google.yaml"
     },
     {
@@ -6171,7 +6171,7 @@
         "domain_suffix_set": 13
       },
       "total_line_count": 13,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/GoogleRegistry.yaml"
     },
     {
@@ -6467,7 +6467,7 @@
         "domain_suffix_set": 158
       },
       "total_line_count": 159,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/HP.yaml"
     },
     {
@@ -6817,15 +6817,13 @@
       "name": "Huawei",
       "chinese_name": "华为",
       "types": [
-        "domain_keyword_set",
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_keyword_set": 1,
-        "domain_suffix_set": 401
+        "domain_suffix_set": 402
       },
       "total_line_count": 402,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Huawei.yaml"
     },
     {
@@ -7360,10 +7358,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 299
+        "domain_suffix_set": 298
       },
-      "total_line_count": 299,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 298,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Intel.yaml"
     },
     {
@@ -8108,13 +8106,13 @@
         "ip_cidr_set"
       ],
       "type_counts": {
-        "domain_set": 22,
+        "domain_set": 23,
         "domain_suffix_set": 136,
         "ip_cidr6_set": 14,
         "ip_cidr_set": 19
       },
-      "total_line_count": 191,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 192,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Lan.yaml"
     },
     {
@@ -8816,7 +8814,7 @@
         "domain_suffix_set": 252
       },
       "total_line_count": 300,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Mailru.yaml"
     },
     {
@@ -9135,14 +9133,16 @@
       "chinese_name": "Microsoft 代理",
       "types": [
         "domain_keyword_set",
+        "domain_set",
         "domain_suffix_set"
       ],
       "type_counts": {
         "domain_keyword_set": 3,
+        "domain_set": 1,
         "domain_suffix_set": 80
       },
-      "total_line_count": 83,
-      "rule_updated_at": "2026-11-27T09:54:25+08:00",
+      "total_line_count": 84,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/MicrosoftProxy.yaml"
     },
     {
@@ -9516,7 +9516,7 @@
         "domain_suffix_set": 33
       },
       "total_line_count": 33,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/NBCUniversal.yaml"
     },
     {
@@ -9725,13 +9725,13 @@
         "user_agent_set"
       ],
       "type_counts": {
-        "domain_set": 1,
+        "domain_set": 2,
         "domain_suffix_set": 13,
         "ip_cidr_set": 35,
         "user_agent_set": 3
       },
-      "total_line_count": 52,
-      "rule_updated_at": "2026-11-27T09:54:18+08:00",
+      "total_line_count": 53,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/NetEaseMusic.yaml"
     },
     {
@@ -9877,7 +9877,7 @@
         "domain_suffix_set": 196
       },
       "total_line_count": 196,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Nike.yaml"
     },
     {
@@ -9900,10 +9900,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 130
+        "domain_suffix_set": 129
       },
-      "total_line_count": 130,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 129,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Nintendo.yaml"
     },
     {
@@ -10031,13 +10031,13 @@
       "name": "OKAApps",
       "chinese_name": "OKA Apps",
       "types": [
-        "domain_keyword_set"
+        "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_keyword_set": 1
+        "domain_suffix_set": 1
       },
       "total_line_count": 1,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/OKAApps.yaml"
     },
     {
@@ -10090,10 +10090,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 3
+        "domain_suffix_set": 4
       },
-      "total_line_count": 3,
-      "rule_updated_at": "2026-11-27T09:54:07+08:00",
+      "total_line_count": 4,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/OSChina.yaml"
     },
     {
@@ -10405,7 +10405,7 @@
         "domain_suffix_set": 45
       },
       "total_line_count": 63,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Ozon.yaml"
     },
     {
@@ -10550,13 +10550,15 @@
       "name": "PasswordManager",
       "chinese_name": "密码管理",
       "types": [
+        "domain_set",
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 17
+        "domain_set": 1,
+        "domain_suffix_set": 31
       },
-      "total_line_count": 17,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 32,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/PasswordManager.yaml"
     },
     {
@@ -10629,7 +10631,7 @@
         "domain_suffix_set": 93
       },
       "total_line_count": 93,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Pearson.yaml"
     },
     {
@@ -10992,13 +10994,13 @@
       ],
       "type_counts": {
         "domain_keyword_set": 2,
-        "domain_set": 12,
-        "domain_suffix_set": 40390,
+        "domain_set": 13,
+        "domain_suffix_set": 40389,
         "domain_wildcard_set": 8,
         "ip_cidr_set": 9
       },
       "total_line_count": 40421,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Privacy.yaml"
     },
     {
@@ -11158,7 +11160,7 @@
         "domain_suffix_set": 7
       },
       "total_line_count": 7,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/QiAnXin.yaml"
     },
     {
@@ -12242,7 +12244,7 @@
         "domain_suffix_set": 141
       },
       "total_line_count": 141,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Sina.yaml"
     },
     {
@@ -12446,10 +12448,10 @@
       ],
       "type_counts": {
         "domain_set": 1,
-        "domain_suffix_set": 129
+        "domain_suffix_set": 127
       },
-      "total_line_count": 130,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 128,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Sony.yaml"
     },
     {
@@ -12569,12 +12571,12 @@
       ],
       "type_counts": {
         "domain_keyword_set": 1,
-        "domain_set": 3404,
+        "domain_set": 3405,
         "domain_suffix_set": 130,
         "user_agent_set": 1
       },
-      "total_line_count": 3536,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 3537,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Speedtest.yaml"
     },
     {
@@ -13357,6 +13359,7 @@
       "types": [
         "asn_set",
         "domain_keyword_set",
+        "domain_set",
         "domain_suffix_set",
         "ip_cidr6_set",
         "ip_cidr_set"
@@ -13364,12 +13367,13 @@
       "type_counts": {
         "asn_set": 5,
         "domain_keyword_set": 1,
+        "domain_set": 1,
         "domain_suffix_set": 24,
         "ip_cidr6_set": 7,
         "ip_cidr_set": 25
       },
-      "total_line_count": 62,
-      "rule_updated_at": "2026-11-27T09:54:35+08:00",
+      "total_line_count": 63,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Telegram.yaml"
     },
     {
@@ -13396,12 +13400,12 @@
       ],
       "type_counts": {
         "domain_set": 1,
-        "domain_suffix_set": 2677,
+        "domain_suffix_set": 2753,
         "ip_cidr_set": 24,
         "user_agent_set": 5
       },
-      "total_line_count": 2707,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 2783,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Tencent.yaml"
     },
     {
@@ -15076,7 +15080,7 @@
         "domain_suffix_set": 99
       },
       "total_line_count": 114,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Wildberries.yaml"
     },
     {
@@ -16128,7 +16132,7 @@
         "domain_suffix_set": 369
       },
       "total_line_count": 370,
-      "rule_updated_at": "2026-11-28",
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/eBay.yaml"
     },
     {
@@ -16166,10 +16170,10 @@
       ],
       "type_counts": {
         "domain_set": 1,
-        "domain_suffix_set": 55
+        "domain_suffix_set": 57
       },
-      "total_line_count": 56,
-      "rule_updated_at": "2026-11-27T09:54:47+08:00",
+      "total_line_count": 58,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/iCloud.yaml"
     },
     {
@@ -16180,11 +16184,11 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_set": 6,
+        "domain_set": 7,
         "domain_suffix_set": 3
       },
-      "total_line_count": 9,
-      "rule_updated_at": "2026-11-27T09:54:28+08:00",
+      "total_line_count": 10,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/iCloudPrivateRelay.yaml"
     },
     {
