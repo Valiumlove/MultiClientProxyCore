@@ -203,16 +203,16 @@
         "AdGuardSDNSFilter": {
           "file": "rules/Surge/AdGuardSDNSFilter.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 6959138,
-          "sha256": "00dfd8f3f41605ff94cd0c66866a62a12c98004e6f013b81a7b692efbbd77c4e",
-          "semantic_sha256": "74c426f8c53ebc8b406594bb170c38592bc68d75475f6a22d9a0ca38c1c2dd80"
+          "bytes": 6964273,
+          "sha256": "ded91ae24fb627e6697406426fa1315b542e6f9ed4138a03b95da2f781e7a272",
+          "semantic_sha256": "e41f5ec9d98f0b53c8c72ad17504ab6b844fb36550c5c9f29b85f540554a756d"
         },
         "AdGuardSDNSFilterDirect": {
           "file": "rules/Surge/AdGuardSDNSFilterDirect.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 6959144,
-          "sha256": "a0ac279e572900099d4bf01cda6869c9096184676d6842e8bbd9f3d9ae916d1a",
-          "semantic_sha256": "74c426f8c53ebc8b406594bb170c38592bc68d75475f6a22d9a0ca38c1c2dd80"
+          "bytes": 6964279,
+          "sha256": "366d41d564542953d364192c3bd8bdc0dfa22a04727228130279872587ae69f4",
+          "semantic_sha256": "e41f5ec9d98f0b53c8c72ad17504ab6b844fb36550c5c9f29b85f540554a756d"
         },
         "Adidas": {
           "file": "rules/Surge/Adidas.list",
@@ -238,16 +238,16 @@
         "Advertising": {
           "file": "rules/Surge/Advertising.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 8073162,
-          "sha256": "4e8a1c17337d98e78b553ea745f53a8da3e2133204db1ccd34e67fdf6be2b310",
-          "semantic_sha256": "8b19200eff93c643e3cd151b5baa2bf45a4f95ede6d615fe7a7e573c5d161110"
+          "bytes": 8077636,
+          "sha256": "dc4872545e182d237edf2637e89ef38b49d0ee32c30d23b26e45c691e9a45c54",
+          "semantic_sha256": "3e0c6ef592aabaa4bf3760d1cdb34aed80ffa7f0a86d57e3b91e038d0d092247"
         },
         "AdvertisingLite": {
           "file": "rules/Surge/AdvertisingLite.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 6803901,
-          "sha256": "92fa05677817082c0ca61a618008085256d86f45aac7b33e0db5ee48c7545505",
-          "semantic_sha256": "69217cc81eadc4b2a5c8000b3e871ded6c15218b3282b1f298781d55d5edf361"
+          "bytes": 6800199,
+          "sha256": "9e0169ce2d7e6259c722443076ebd4e961ea55654a1eba52fef03363fac00d40",
+          "semantic_sha256": "4d9679b99ae5987b75dd405429d2779f8d79f325f227709776980aa11732118b"
         },
         "AdvertisingMiTV": {
           "file": "rules/Surge/AdvertisingMiTV.list",
@@ -1323,9 +1323,9 @@
         "China": {
           "file": "rules/Surge/China.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 375755,
-          "sha256": "ed819dc24c9d81637543e148e214f0c6a50e8454739fbaec3041f81272cba7f8",
-          "semantic_sha256": "d4ec659bf327ce52611f0ba96b96e0b2dabd17074654cea500ad1f66142245d9"
+          "bytes": 375546,
+          "sha256": "b5065690b9efbd4cfcc229e05755033b7d60c6fecc33a63f1b8b30fc7e4ce827",
+          "semantic_sha256": "4644d794658d6885fc527fe167cdba5aaa269a76b168106daabd9ecad9219e0d"
         },
         "ChinaASN": {
           "file": "rules/Surge/ChinaASN.list",
@@ -1351,9 +1351,9 @@
         "ChinaIPs": {
           "file": "rules/Surge/ChinaIPs.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 651443,
-          "sha256": "9418fa9835eb57bc3a2c3c0859a1a5e4c002a9413998531612ae1130b9cf1282",
-          "semantic_sha256": "f2b0ad46c7a03796a4303068fd20fe5740b7762626fee229a9ab5101b0030ff4"
+          "bytes": 651264,
+          "sha256": "1955cb1ad5b7bfc2558dc61c285824cb4dd7d8c8ab6680318fe849c0878d8494",
+          "semantic_sha256": "9ff717a31cfb68b6db865938b4e061adc3531bb0f21a1e00d5e5b342f1583ce8"
         },
         "ChinaIPTV": {
           "file": "rules/Surge/ChinaIPTV.list",
@@ -1707,10 +1707,10 @@
         },
         "Copilot": {
           "file": "rules/Surge/Copilot.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 12581,
-          "sha256": "123ee938ab59e5dba07d398d6bccec159dc4f6c3fa56a93c58c9c2e221c7cb19",
-          "semantic_sha256": "7df0b3bf30513e24f0b717225e78d95a977c0ef8ad141969bfddda9c97e648b3"
+          "rule_updated_at": "2026-12-01",
+          "bytes": 12642,
+          "sha256": "f263657a0049b29fa51a7b72bab20276f912c3f6faa88bd1674b9ce3a036b5d4",
+          "semantic_sha256": "511bcc0618431dda8c347dda6b283b50e98fe9f8480c056ec839e6df7fcac81f"
         },
         "CopyManga": {
           "file": "rules/Surge/CopyManga.list",
@@ -2968,9 +2968,9 @@
         "GlobalAI": {
           "file": "rules/Surge/GlobalAI.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 13418,
-          "sha256": "ea81af3bc9ba8a4179729eb7acf43cfd8ac00319a6351fa732db42c3c8b1884e",
-          "semantic_sha256": "252396dfc1ee20a12bb656433c9219c61536ec27b446a670585f8b8c7acf494d"
+          "bytes": 13479,
+          "sha256": "43773ae98ec36578189311866e0e21cdad619f2d5b67757fa3eb7daf5a766c61",
+          "semantic_sha256": "05eecfd1a814ffab924036629f37bc53dc099505ef1dedb887c6867bbc983496"
         },
         "GlobalCDN": {
           "file": "rules/Surge/GlobalCDN.list",
@@ -8510,16 +8510,16 @@
         "AdGuardSDNSFilter": {
           "file": "rules/Mihomo/AdGuardSDNSFilter.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 7767153,
-          "sha256": "8fb82ccda44baca4e6bd457dc35a05be30e16303019df4911d94d7baffe33ef1",
-          "semantic_sha256": "add1d7f2a8b7b8af7873ae52e7487a5e34e84d2340e0610e80a53d9d67597d05"
+          "bytes": 7772908,
+          "sha256": "9d5867a2ba42c7337780f4a0fd7292e5603de94dd8eed1b1353c54c1e305043b",
+          "semantic_sha256": "53aa00a2601f0012b479611d56232144bee06c35ffa263bd82c752217feefd94"
         },
         "AdGuardSDNSFilterDirect": {
           "file": "rules/Mihomo/AdGuardSDNSFilterDirect.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 7767159,
-          "sha256": "91b0dc15ac08b081703e9b8dc7eeff97694c9af0c306bb2d7af4671aae039e90",
-          "semantic_sha256": "add1d7f2a8b7b8af7873ae52e7487a5e34e84d2340e0610e80a53d9d67597d05"
+          "bytes": 7772914,
+          "sha256": "3cec8d8d5de872c6fc453876819ee689fd6a7bf4954582ec2512078787de4d92",
+          "semantic_sha256": "53aa00a2601f0012b479611d56232144bee06c35ffa263bd82c752217feefd94"
         },
         "Adidas": {
           "file": "rules/Mihomo/Adidas.yaml",
@@ -8545,16 +8545,16 @@
         "Advertising": {
           "file": "rules/Mihomo/Advertising.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 9003552,
-          "sha256": "f08f4af0e2f8c49119fb1b45c03bbb3a5a92fe6748abb1b70b29749dd17ea05b",
-          "semantic_sha256": "3b2a6d19471dcd782a5c795dc94ffbafb3d9251430d1e95d7aa36a75862a3cdf"
+          "bytes": 9008558,
+          "sha256": "d6c25bc5b142ad0a865acc169dbac7a3395c34926e60d5fb1359dbc0cc9d9b21",
+          "semantic_sha256": "79d21cabfd977c326423691d670cbf9c716ee3b96cb56bcff41d24982a7e4738"
         },
         "AdvertisingLite": {
           "file": "rules/Mihomo/AdvertisingLite.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 7599981,
-          "sha256": "4e5bb4bcdbc62fd789336468804a095593c7884336108d23d8f9ca840924e4ca",
-          "semantic_sha256": "c3b88396e0cdc8d2c8aed06b05f3dbaced129834fecc50ebf97845a492e1e3a6"
+          "bytes": 7595815,
+          "sha256": "5407bccdfd2cf4d492fd47e8e12103ebd8973f26b2a0fbda258cddd90ba25e60",
+          "semantic_sha256": "5fddc412ddb29c5b6421895cd65df2a31d5106f16bc461f4b4681bd8ff550000"
         },
         "AdvertisingMiTV": {
           "file": "rules/Mihomo/AdvertisingMiTV.yaml",
@@ -9630,9 +9630,9 @@
         "China": {
           "file": "rules/Mihomo/China.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 426112,
-          "sha256": "c6c047a0deb73eeb3a963638467db7bc27503be41a617bed7c36f4b5d8fbc7cb",
-          "semantic_sha256": "d075eabfee286eb8d49894937d6d9fa986dbf8622e022c7e90922cac55d62f51"
+          "bytes": 425879,
+          "sha256": "bfe33b827a6e8fe74f5c3a8d7e21d8a097be0a19e3460ccf5805648b11c9e74b",
+          "semantic_sha256": "ea502474bb69d643ceddf57c86212432015a720d65fb32ec3745bf66b9be83ca"
         },
         "ChinaASN": {
           "file": "rules/Mihomo/ChinaASN.yaml",
@@ -9658,9 +9658,9 @@
         "ChinaIPs": {
           "file": "rules/Mihomo/ChinaIPs.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 723906,
-          "sha256": "9af9f6472e8aa44b82c8ab3025ae8d5528b2981f3a3d5605a209a7c10e61a887",
-          "semantic_sha256": "540326fd4eb6c160c521312929002a79d037ac0b2479d60c4d5084e3ae8ca589"
+          "bytes": 723707,
+          "sha256": "534b9aa4214185bb558e7f40c43bcf5a880e22999a43f0db29131039d206827c",
+          "semantic_sha256": "efec37258ad5ab7f2648331b32a55ec003f15811cd1de1b01d6dd7712d327632"
         },
         "ChinaIPTV": {
           "file": "rules/Mihomo/ChinaIPTV.yaml",
@@ -10014,10 +10014,10 @@
         },
         "Copilot": {
           "file": "rules/Mihomo/Copilot.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 13645,
-          "sha256": "3f1b1f89a0ab47e71daaf423ff3da6f153e90d45397196ea137700f11b4ba58c",
-          "semantic_sha256": "e8251fdfccd83567fbf3bc6a9fd8895af1b2bcf9e22b4749ba87ebeeaab6ccba"
+          "rule_updated_at": "2026-12-01",
+          "bytes": 13714,
+          "sha256": "84b829da935fd11853c6c39851d3a73d1d0bd5bcc2cfed75485211fed0302af9",
+          "semantic_sha256": "cf3eff6178370b51c4ace6f147bf445946d5d4bf9100652aa9e5926e5764dc56"
         },
         "CopyManga": {
           "file": "rules/Mihomo/CopyManga.yaml",
@@ -11275,9 +11275,9 @@
         "GlobalAI": {
           "file": "rules/Mihomo/GlobalAI.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 14418,
-          "sha256": "f2e40a1abd7e9184ee06197f41b0b9618ea6d772a356cd1d232eb552101b881a",
-          "semantic_sha256": "a3e73622c2d8e4a60260ac54f24c121ac1313a1ff7127611b89d56aee2c1765b"
+          "bytes": 14487,
+          "sha256": "d75060911cf641dde5d037de532b1f5c205cdfaca6279b95b4e98973d80564a8",
+          "semantic_sha256": "b404b12a1808feee773375e4ba9cddf0f2704eedf275a12fd1e891594e0db003"
         },
         "GlobalCDN": {
           "file": "rules/Mihomo/GlobalCDN.yaml",
@@ -16817,16 +16817,16 @@
         "AdGuardSDNSFilter": {
           "file": "rules/QuantumultX/AdGuardSDNSFilter.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 10146736,
-          "sha256": "217c5388225f8c9e02b014cc772e60622da74ebf0965c8ca485c9bca9fd8669d",
-          "semantic_sha256": "5c291afcac79cafe5cf72a008583d3f76e3ffe626cc4a24d6675192aa5449da9"
+          "bytes": 10154351,
+          "sha256": "a560b0140b3a7907be4c29f884176a761d7f043199b1e1edd16238175dacd02e",
+          "semantic_sha256": "06bc8bc9f86d23df512581a00f3982e79e3e72d7ec65f6ab739f649cf48a0a37"
         },
         "AdGuardSDNSFilterDirect": {
           "file": "rules/QuantumultX/AdGuardSDNSFilterDirect.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 11336884,
-          "sha256": "978376f2c9aca02e3924881098c204282da6ac6f3eb773900aefd875cd32948f",
-          "semantic_sha256": "9ddf56c1dbaae096328727f7f533884f8a32a3e57e5020cfc7ca9a5dd48bc59d"
+          "bytes": 11345429,
+          "sha256": "722cb01137eac5b3938daaddb4e7ec2149abd72260f7b5cad2e076dca69027e0",
+          "semantic_sha256": "18d3c42d2866828d573307797697545352da98ea09b3bbaa077b7e318d67624a"
         },
         "Adidas": {
           "file": "rules/QuantumultX/Adidas.list",
@@ -16852,16 +16852,16 @@
         "Advertising": {
           "file": "rules/QuantumultX/Advertising.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 10389189,
-          "sha256": "151ef8ffda3bcb86dea5465b8cd8931a5ce6a4ec9dc0293ab97b3f6ee4b8a961",
-          "semantic_sha256": "f3e8ac55110404fd35ccc32f00570fb6e9eb19cabe91dfce0485ed5923c13edc"
+          "bytes": 10394993,
+          "sha256": "91fad9fa4f114345dcb62079b6ab6a5fd4ce5e5f65f27962c982b59ca4e1cc3d",
+          "semantic_sha256": "b59647a964cc4bffd708fb1a5f6e59cb7ff31d11e70b1c2e9f8d041366b89815"
         },
         "AdvertisingLite": {
           "file": "rules/QuantumultX/AdvertisingLite.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 9586978,
-          "sha256": "661ee488ca9ac2c7c65ef070ea497b7a57b9b01e25ef415467627c576cfbf3c6",
-          "semantic_sha256": "cb4a92cef3c6cd4b61810b54bf1918d682d1940aa8f28f37c99598524421c264"
+          "bytes": 9581652,
+          "sha256": "f76160d357cbdb25941423c50960166010f80b16550addc1cad63a50f214798f",
+          "semantic_sha256": "a711583b090fe9522705ff0e4f84f92ddd4768e411aa91c0687922308e4a07c3"
         },
         "AdvertisingMiTV": {
           "file": "rules/QuantumultX/AdvertisingMiTV.list",
@@ -17937,9 +17937,9 @@
         "China": {
           "file": "rules/QuantumultX/China.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 392028,
-          "sha256": "4de8d18742e3731ef39ef14857aebebb218241500cd90e1c0256e500730e7527",
-          "semantic_sha256": "37bc0824edca0e0c20f166f334fe09b036d4bfacd74111ac530d7dc9b9988212"
+          "bytes": 391849,
+          "sha256": "b0b5e266ce76ed18844bb51d15ae2be82ac5b44e330e5a2e5885eaf14c7d3133",
+          "semantic_sha256": "669c951fff498653e1f2065b09549b6aaf6a06eb7f02ff0f1eb197be89dd2408"
         },
         "ChinaASN": {
           "file": "rules/QuantumultX/ChinaASN.list",
@@ -17965,9 +17965,9 @@
         "ChinaIPs": {
           "file": "rules/QuantumultX/ChinaIPs.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 615227,
-          "sha256": "4f867a51ea048d3888158c4c238ca82e1630ee01a6bdec62c348509d6b13aa10",
-          "semantic_sha256": "6ddac3606bb83795f614479236d09f83ad259dc4f02abe37a1af4f748c1bbe17"
+          "bytes": 615058,
+          "sha256": "25d38949d04bb2e81fb328aaba11277a39ecf7c00d6b990dee9d554dd63a51ee",
+          "semantic_sha256": "a8034c7b9a854b74bc2253ecf3bd4e584b37419915364c2520759597e9ccd326"
         },
         "ChinaIPTV": {
           "file": "rules/QuantumultX/ChinaIPTV.list",
@@ -18321,10 +18321,10 @@
         },
         "Copilot": {
           "file": "rules/QuantumultX/Copilot.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 14315,
-          "sha256": "0a091796e0ae05a50d5e62d84a9556715eb39c52a2858f0d9633aace232ee5fa",
-          "semantic_sha256": "1601939949a3bbea20cce8611b5cad81b355d5cb9bd2ce4d59525af44ddbd938"
+          "rule_updated_at": "2026-12-01",
+          "bytes": 14388,
+          "sha256": "5d2a524dbb1a31249de36c2ede4647efcf2cfb6860c978231f490ca6847544ed",
+          "semantic_sha256": "eac2d28525870c7af209d6692661c96889f7fb471d54f8ca7296d0ba362d0c21"
         },
         "CopyManga": {
           "file": "rules/QuantumultX/CopyManga.list",
@@ -19582,9 +19582,9 @@
         "GlobalAI": {
           "file": "rules/QuantumultX/GlobalAI.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 15548,
-          "sha256": "d12383b6431c7a8435f91b24534e2184afd88f35cb8b14b1e868b1a272ad0487",
-          "semantic_sha256": "d377528900e67425a13d9ff859d9297cab7a4c225856d2a2be74f11e3d6516ee"
+          "bytes": 15623,
+          "sha256": "672254f8230ac2846cb099c568e13bc23e1c0ee72c4d27cbd70292bc30b3725f",
+          "semantic_sha256": "0e19cbeaf12d2db0a83c8069f35bb77b26566a93762ce1ec06b2e824dc626b0e"
         },
         "GlobalCDN": {
           "file": "rules/QuantumultX/GlobalCDN.list",
@@ -25124,16 +25124,16 @@
         "AdGuardSDNSFilter": {
           "file": "rules/Loon/AdGuardSDNSFilter.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 6959138,
-          "sha256": "f6710443de73751b030c03b5e9aea05373071543d3c6cf808df50b3fe1d14826",
-          "semantic_sha256": "74c426f8c53ebc8b406594bb170c38592bc68d75475f6a22d9a0ca38c1c2dd80"
+          "bytes": 6964273,
+          "sha256": "01a385965a6f990f8f007276c9a8db255faba2dd5797d5efe355c26126990659",
+          "semantic_sha256": "e41f5ec9d98f0b53c8c72ad17504ab6b844fb36550c5c9f29b85f540554a756d"
         },
         "AdGuardSDNSFilterDirect": {
           "file": "rules/Loon/AdGuardSDNSFilterDirect.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 6959144,
-          "sha256": "23d6f3865e05035e16f146121bc741670c9e17dbad44193c9c5228ca5cf79639",
-          "semantic_sha256": "74c426f8c53ebc8b406594bb170c38592bc68d75475f6a22d9a0ca38c1c2dd80"
+          "bytes": 6964279,
+          "sha256": "1377faa67b51ed2adffb98c0186a001b7afe1f45d4bd3b4d111e78ba251c6b41",
+          "semantic_sha256": "e41f5ec9d98f0b53c8c72ad17504ab6b844fb36550c5c9f29b85f540554a756d"
         },
         "Adidas": {
           "file": "rules/Loon/Adidas.list",
@@ -25159,16 +25159,16 @@
         "Advertising": {
           "file": "rules/Loon/Advertising.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 8073162,
-          "sha256": "9357de78cb2d6aa03455cc40d32b34fe0589917322552fdb0426894ad438ae39",
-          "semantic_sha256": "8b19200eff93c643e3cd151b5baa2bf45a4f95ede6d615fe7a7e573c5d161110"
+          "bytes": 8077636,
+          "sha256": "482603049b90cd97d1166b737038dbafd80521f7e5389bb356d040556688bfb0",
+          "semantic_sha256": "3e0c6ef592aabaa4bf3760d1cdb34aed80ffa7f0a86d57e3b91e038d0d092247"
         },
         "AdvertisingLite": {
           "file": "rules/Loon/AdvertisingLite.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 6803901,
-          "sha256": "7bc6d62c08a3a32db65910eedac225bb7f86da18e6265eb8f509c64571ca3cf9",
-          "semantic_sha256": "69217cc81eadc4b2a5c8000b3e871ded6c15218b3282b1f298781d55d5edf361"
+          "bytes": 6800199,
+          "sha256": "8b2a2dd1cc485934cd9722c7c474dcc7f721c854c2c46ad38d326d0d0616a0be",
+          "semantic_sha256": "4d9679b99ae5987b75dd405429d2779f8d79f325f227709776980aa11732118b"
         },
         "AdvertisingMiTV": {
           "file": "rules/Loon/AdvertisingMiTV.list",
@@ -26244,9 +26244,9 @@
         "China": {
           "file": "rules/Loon/China.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 375755,
-          "sha256": "34ea233880164a4102ed4ee59581ef9eeb4020e88212bfe9c7e7f319f4ab26d2",
-          "semantic_sha256": "d4ec659bf327ce52611f0ba96b96e0b2dabd17074654cea500ad1f66142245d9"
+          "bytes": 375546,
+          "sha256": "9ecd6d4dc24923788a7d4a54e62546d4c9b4efee0106c57597eb37f7ccee3f55",
+          "semantic_sha256": "4644d794658d6885fc527fe167cdba5aaa269a76b168106daabd9ecad9219e0d"
         },
         "ChinaASN": {
           "file": "rules/Loon/ChinaASN.list",
@@ -26272,9 +26272,9 @@
         "ChinaIPs": {
           "file": "rules/Loon/ChinaIPs.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 651443,
-          "sha256": "8bd057e1a1a86afc842a8eebd52387126d451149981693fb7cf6a1208be0db32",
-          "semantic_sha256": "f2b0ad46c7a03796a4303068fd20fe5740b7762626fee229a9ab5101b0030ff4"
+          "bytes": 651264,
+          "sha256": "9330d2d9419970ca7f7b251e7df434dfcadabcdca5ec799ce98e3946871586f3",
+          "semantic_sha256": "9ff717a31cfb68b6db865938b4e061adc3531bb0f21a1e00d5e5b342f1583ce8"
         },
         "ChinaIPTV": {
           "file": "rules/Loon/ChinaIPTV.list",
@@ -26628,10 +26628,10 @@
         },
         "Copilot": {
           "file": "rules/Loon/Copilot.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 12581,
-          "sha256": "76cee805fb333371c75f0e23c2576f8c27de0068c9390f2e8a53841626798dcb",
-          "semantic_sha256": "7df0b3bf30513e24f0b717225e78d95a977c0ef8ad141969bfddda9c97e648b3"
+          "rule_updated_at": "2026-12-01",
+          "bytes": 12642,
+          "sha256": "75caa5b62fcba7f0af2ae28186453b7ca640b4735cde772eb0563714e5b63a7c",
+          "semantic_sha256": "511bcc0618431dda8c347dda6b283b50e98fe9f8480c056ec839e6df7fcac81f"
         },
         "CopyManga": {
           "file": "rules/Loon/CopyManga.list",
@@ -27889,9 +27889,9 @@
         "GlobalAI": {
           "file": "rules/Loon/GlobalAI.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 13418,
-          "sha256": "2fe8934a1deecbea3d47e7848a145cf6798f0bcb3a45ca94588c72fecfd3c99b",
-          "semantic_sha256": "252396dfc1ee20a12bb656433c9219c61536ec27b446a670585f8b8c7acf494d"
+          "bytes": 13479,
+          "sha256": "6cc5453e7169ca6b01b1b72a72cf46b8884e515efa337ea89d7830adfb0bf3bf",
+          "semantic_sha256": "05eecfd1a814ffab924036629f37bc53dc099505ef1dedb887c6867bbc983496"
         },
         "GlobalCDN": {
           "file": "rules/Loon/GlobalCDN.list",
@@ -33431,16 +33431,16 @@
         "AdGuardSDNSFilter": {
           "file": "rules/Shadowrocket/AdGuardSDNSFilter.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 6959138,
-          "sha256": "470e37d38b98678c520c1d775fbfb1444a6c7e9784008eec528b514eb149f4af",
-          "semantic_sha256": "74c426f8c53ebc8b406594bb170c38592bc68d75475f6a22d9a0ca38c1c2dd80"
+          "bytes": 6964273,
+          "sha256": "1baf97c67a15402c615937b3a01238e5c9973159ca9d3c0962ea7f3dc68575ad",
+          "semantic_sha256": "e41f5ec9d98f0b53c8c72ad17504ab6b844fb36550c5c9f29b85f540554a756d"
         },
         "AdGuardSDNSFilterDirect": {
           "file": "rules/Shadowrocket/AdGuardSDNSFilterDirect.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 6959144,
-          "sha256": "25b2ee482066fc0a86bbe934f236b18e17ecc4873f8408c45878fde51af96213",
-          "semantic_sha256": "74c426f8c53ebc8b406594bb170c38592bc68d75475f6a22d9a0ca38c1c2dd80"
+          "bytes": 6964279,
+          "sha256": "4878f4c7a06e5e6140a86f649ce29ca77fbebc5783d4eddb5d805c4cbe95d673",
+          "semantic_sha256": "e41f5ec9d98f0b53c8c72ad17504ab6b844fb36550c5c9f29b85f540554a756d"
         },
         "Adidas": {
           "file": "rules/Shadowrocket/Adidas.list",
@@ -33466,16 +33466,16 @@
         "Advertising": {
           "file": "rules/Shadowrocket/Advertising.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 8073162,
-          "sha256": "7d69c8266e710812f3561bbbde60808530bb307fe84db3b5fad38bf95b1c694f",
-          "semantic_sha256": "8b19200eff93c643e3cd151b5baa2bf45a4f95ede6d615fe7a7e573c5d161110"
+          "bytes": 8077636,
+          "sha256": "377987c0576dc719f777c1f500b3df73430d034d97f4672da8e2db11ccda5b0f",
+          "semantic_sha256": "3e0c6ef592aabaa4bf3760d1cdb34aed80ffa7f0a86d57e3b91e038d0d092247"
         },
         "AdvertisingLite": {
           "file": "rules/Shadowrocket/AdvertisingLite.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 6803901,
-          "sha256": "8d25222c509377ee2091ec1e55062921cd2b101c060ce53730aa10efc056be09",
-          "semantic_sha256": "69217cc81eadc4b2a5c8000b3e871ded6c15218b3282b1f298781d55d5edf361"
+          "bytes": 6800199,
+          "sha256": "80e92f888599cd17a15a9736c990a587c03bfedb6c0977a495214c20aab43d9a",
+          "semantic_sha256": "4d9679b99ae5987b75dd405429d2779f8d79f325f227709776980aa11732118b"
         },
         "AdvertisingMiTV": {
           "file": "rules/Shadowrocket/AdvertisingMiTV.list",
@@ -34551,9 +34551,9 @@
         "China": {
           "file": "rules/Shadowrocket/China.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 375755,
-          "sha256": "2fdbca8f01dd0ca205758534e4670ebed90bdbc1ad0fdbd20cf633535ccc9fb9",
-          "semantic_sha256": "d4ec659bf327ce52611f0ba96b96e0b2dabd17074654cea500ad1f66142245d9"
+          "bytes": 375546,
+          "sha256": "1e84d8a7150f2a7fc3144b12bbcd514883de86246bcf9b79ea3cdac15347daf8",
+          "semantic_sha256": "4644d794658d6885fc527fe167cdba5aaa269a76b168106daabd9ecad9219e0d"
         },
         "ChinaASN": {
           "file": "rules/Shadowrocket/ChinaASN.list",
@@ -34579,9 +34579,9 @@
         "ChinaIPs": {
           "file": "rules/Shadowrocket/ChinaIPs.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 651443,
-          "sha256": "62b72800691cf0a44c6fcde46a1195b97bb621e1d02bdd6692ef78254616cf40",
-          "semantic_sha256": "f2b0ad46c7a03796a4303068fd20fe5740b7762626fee229a9ab5101b0030ff4"
+          "bytes": 651264,
+          "sha256": "0aaffa33c20f3bf05f6a2eac0a730d0473614dd2606679c355d974a2c51e0b1c",
+          "semantic_sha256": "9ff717a31cfb68b6db865938b4e061adc3531bb0f21a1e00d5e5b342f1583ce8"
         },
         "ChinaIPTV": {
           "file": "rules/Shadowrocket/ChinaIPTV.list",
@@ -34935,10 +34935,10 @@
         },
         "Copilot": {
           "file": "rules/Shadowrocket/Copilot.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 12581,
-          "sha256": "102aec162c3d417b88c74deb704e75a465dde1c0f7fdf67d3cf1f1cab9a78d83",
-          "semantic_sha256": "7df0b3bf30513e24f0b717225e78d95a977c0ef8ad141969bfddda9c97e648b3"
+          "rule_updated_at": "2026-12-01",
+          "bytes": 12642,
+          "sha256": "f64b418c9ff6d8f6849afdd57392689f74c3c5b33a80104eef96bbcbb0f6a324",
+          "semantic_sha256": "511bcc0618431dda8c347dda6b283b50e98fe9f8480c056ec839e6df7fcac81f"
         },
         "CopyManga": {
           "file": "rules/Shadowrocket/CopyManga.list",
@@ -36196,9 +36196,9 @@
         "GlobalAI": {
           "file": "rules/Shadowrocket/GlobalAI.list",
           "rule_updated_at": "2026-12-01",
-          "bytes": 13418,
-          "sha256": "0be044944c604429308bc47b0fce330c99a1edae5874cd029744ff580943c082",
-          "semantic_sha256": "252396dfc1ee20a12bb656433c9219c61536ec27b446a670585f8b8c7acf494d"
+          "bytes": 13479,
+          "sha256": "16fbbdddc2e1cac2fa6d6424747961cab5cd18509b24b1f0093dc08aa185ec06",
+          "semantic_sha256": "05eecfd1a814ffab924036629f37bc53dc099505ef1dedb887c6867bbc983496"
         },
         "GlobalCDN": {
           "file": "rules/Shadowrocket/GlobalCDN.list",
@@ -41738,16 +41738,16 @@
         "AdGuardSDNSFilter": {
           "file": "rules/Stash/AdGuardSDNSFilter.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 7767153,
-          "sha256": "547b4215f094ca735f6c1addce49ecb41d17317f24bf9fe720c86a374170e412",
-          "semantic_sha256": "add1d7f2a8b7b8af7873ae52e7487a5e34e84d2340e0610e80a53d9d67597d05"
+          "bytes": 7772908,
+          "sha256": "b5eff05a22b88da80596750cb39f7879fbd2619f73663966cb37ffd015606d3c",
+          "semantic_sha256": "53aa00a2601f0012b479611d56232144bee06c35ffa263bd82c752217feefd94"
         },
         "AdGuardSDNSFilterDirect": {
           "file": "rules/Stash/AdGuardSDNSFilterDirect.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 7767159,
-          "sha256": "32bec970e862b78cb051a65f0079427012b8f4d61ae19e64e0509104f87998a0",
-          "semantic_sha256": "add1d7f2a8b7b8af7873ae52e7487a5e34e84d2340e0610e80a53d9d67597d05"
+          "bytes": 7772914,
+          "sha256": "dae766538999faee5dfab4b6628cdf5b937c46a7859595555423c2638337356c",
+          "semantic_sha256": "53aa00a2601f0012b479611d56232144bee06c35ffa263bd82c752217feefd94"
         },
         "Adidas": {
           "file": "rules/Stash/Adidas.yaml",
@@ -41773,16 +41773,16 @@
         "Advertising": {
           "file": "rules/Stash/Advertising.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 9003589,
-          "sha256": "c6a21c732b2ff9fa4f0db3e6f3edf15ab5263e3feee48bcb3b7905fef6bc1028",
-          "semantic_sha256": "f47f55342b0fec84352a661799e5854b52da14b81f308573f3494b812ee2276d"
+          "bytes": 9008595,
+          "sha256": "11a4c6f5e392a956affa9e13840dce60c89a907b231458cbbf3d5bbc432e5bd1",
+          "semantic_sha256": "0b409ee1e6bd2d87e8820bf28073fedc7e9b84725eac94db82bb8e55ca0c4dfb"
         },
         "AdvertisingLite": {
           "file": "rules/Stash/AdvertisingLite.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 7599981,
-          "sha256": "f637e1a6fdd11cbf99cbaea09571567eb5c8b5761b84ded2c36734cf5f5706c6",
-          "semantic_sha256": "c3b88396e0cdc8d2c8aed06b05f3dbaced129834fecc50ebf97845a492e1e3a6"
+          "bytes": 7595815,
+          "sha256": "0ad3f0a6bb139bcd41f8040e881ef371823d66297a0588c4513bb9d1d59a8e41",
+          "semantic_sha256": "5fddc412ddb29c5b6421895cd65df2a31d5106f16bc461f4b4681bd8ff550000"
         },
         "AdvertisingMiTV": {
           "file": "rules/Stash/AdvertisingMiTV.yaml",
@@ -42858,9 +42858,9 @@
         "China": {
           "file": "rules/Stash/China.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 427105,
-          "sha256": "ef5d0e2396595ad53a4a5572040d11ffe7a9b94c94ef3adbc997e66be2e2a9f6",
-          "semantic_sha256": "9e0003851fbab213936be2dc10c983b0c286543048bf3d374e909117dd0e98a4"
+          "bytes": 426872,
+          "sha256": "bdd69156f469c03b6beb926956ea73c819880c7112eb88141f7760e13ad31247",
+          "semantic_sha256": "2a8bf96942d7c46cd4c921e6b1591aa8e57ac9243338a47a706a589ce96052ee"
         },
         "ChinaASN": {
           "file": "rules/Stash/ChinaASN.yaml",
@@ -42886,9 +42886,9 @@
         "ChinaIPs": {
           "file": "rules/Stash/ChinaIPs.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 723906,
-          "sha256": "87ea4585d150d32d329e7ea88a60fda9b545f7b3a1931c6aeb9c9b0b00c81ec9",
-          "semantic_sha256": "540326fd4eb6c160c521312929002a79d037ac0b2479d60c4d5084e3ae8ca589"
+          "bytes": 723707,
+          "sha256": "e2ac0ae06bbdfcee3e2e52b0acfa9dd595cc77cdef7871f2835c5caf829046dd",
+          "semantic_sha256": "efec37258ad5ab7f2648331b32a55ec003f15811cd1de1b01d6dd7712d327632"
         },
         "ChinaIPTV": {
           "file": "rules/Stash/ChinaIPTV.yaml",
@@ -43242,10 +43242,10 @@
         },
         "Copilot": {
           "file": "rules/Stash/Copilot.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 13645,
-          "sha256": "41671bf6a10207e71160be37a119efeb8cee6b834e339c1761979d417130c920",
-          "semantic_sha256": "e8251fdfccd83567fbf3bc6a9fd8895af1b2bcf9e22b4749ba87ebeeaab6ccba"
+          "rule_updated_at": "2026-12-01",
+          "bytes": 13714,
+          "sha256": "1343a57602a7208ef7226386a9f02c5e5a12855008cc49f73b93dba28ace74fb",
+          "semantic_sha256": "cf3eff6178370b51c4ace6f147bf445946d5d4bf9100652aa9e5926e5764dc56"
         },
         "CopyManga": {
           "file": "rules/Stash/CopyManga.yaml",
@@ -44503,9 +44503,9 @@
         "GlobalAI": {
           "file": "rules/Stash/GlobalAI.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 14418,
-          "sha256": "793f36c54d3e381b19f70a0882bf0926eb97cabc2e1e62d1e1041029be9ca5da",
-          "semantic_sha256": "a3e73622c2d8e4a60260ac54f24c121ac1313a1ff7127611b89d56aee2c1765b"
+          "bytes": 14487,
+          "sha256": "b1a0b685a39dd50f017de2d6a36b2a1eb975ad02fd1932e77f0f548a0e532849",
+          "semantic_sha256": "b404b12a1808feee773375e4ba9cddf0f2704eedf275a12fd1e891594e0db003"
         },
         "GlobalCDN": {
           "file": "rules/Stash/GlobalCDN.yaml",
@@ -50045,16 +50045,16 @@
         "AdGuardSDNSFilter": {
           "file": "rules/SingBox/AdGuardSDNSFilter.json",
           "rule_updated_at": "2026-12-01",
-          "bytes": 6364706,
-          "sha256": "d8b6eb7dbff57a31cbe7f1f02200e8ae9e917ac7ea354934c3dbc83b634203c2",
-          "semantic_sha256": "d8b6eb7dbff57a31cbe7f1f02200e8ae9e917ac7ea354934c3dbc83b634203c2"
+          "bytes": 6369376,
+          "sha256": "717a9677d22734a1f698d5b069ad817730a168fb03b18adbb58295050366d41c",
+          "semantic_sha256": "717a9677d22734a1f698d5b069ad817730a168fb03b18adbb58295050366d41c"
         },
         "AdGuardSDNSFilterDirect": {
           "file": "rules/SingBox/AdGuardSDNSFilterDirect.json",
           "rule_updated_at": "2026-12-01",
-          "bytes": 6364706,
-          "sha256": "d8b6eb7dbff57a31cbe7f1f02200e8ae9e917ac7ea354934c3dbc83b634203c2",
-          "semantic_sha256": "d8b6eb7dbff57a31cbe7f1f02200e8ae9e917ac7ea354934c3dbc83b634203c2"
+          "bytes": 6369376,
+          "sha256": "717a9677d22734a1f698d5b069ad817730a168fb03b18adbb58295050366d41c",
+          "semantic_sha256": "717a9677d22734a1f698d5b069ad817730a168fb03b18adbb58295050366d41c"
         },
         "Adidas": {
           "file": "rules/SingBox/Adidas.json",
@@ -50080,16 +50080,16 @@
         "Advertising": {
           "file": "rules/SingBox/Advertising.json",
           "rule_updated_at": "2026-12-01",
-          "bytes": 7378206,
-          "sha256": "2806a256df5bbc7a02254d7cc939a7e7c807cf2946dc36581c7bf0a382abc75d",
-          "semantic_sha256": "2806a256df5bbc7a02254d7cc939a7e7c807cf2946dc36581c7bf0a382abc75d"
+          "bytes": 7382281,
+          "sha256": "8fb2d7fa7fd47722752f9559d448adf3be4f817f56b62780718a16608caabdbf",
+          "semantic_sha256": "8fb2d7fa7fd47722752f9559d448adf3be4f817f56b62780718a16608caabdbf"
         },
         "AdvertisingLite": {
           "file": "rules/SingBox/AdvertisingLite.json",
           "rule_updated_at": "2026-12-01",
-          "bytes": 6213640,
-          "sha256": "59f11782e8bcb66989e50a5f5a794a64f10e45045d64ded28c0405fe791bb8f3",
-          "semantic_sha256": "59f11782e8bcb66989e50a5f5a794a64f10e45045d64ded28c0405fe791bb8f3"
+          "bytes": 6210286,
+          "sha256": "5be7bb3f50d5b7bec78a01926666e6b7f376d81c1555a151d0e04a55311da0d0",
+          "semantic_sha256": "5be7bb3f50d5b7bec78a01926666e6b7f376d81c1555a151d0e04a55311da0d0"
         },
         "AdvertisingMiTV": {
           "file": "rules/SingBox/AdvertisingMiTV.json",
@@ -51165,9 +51165,9 @@
         "China": {
           "file": "rules/SingBox/China.json",
           "rule_updated_at": "2026-12-01",
-          "bytes": 317832,
-          "sha256": "b16f189ccd9b59891741c78304322130bf79f60e2af4ecd0b291a357f4d8b910",
-          "semantic_sha256": "b16f189ccd9b59891741c78304322130bf79f60e2af4ecd0b291a357f4d8b910"
+          "bytes": 317671,
+          "sha256": "444c573117bbe649b8fe6368080a87223289a2f1e85112e9ccc784fd0c0537e5",
+          "semantic_sha256": "444c573117bbe649b8fe6368080a87223289a2f1e85112e9ccc784fd0c0537e5"
         },
         "ChinaASN": {
           "file": "rules/SingBox/ChinaASN.json",
@@ -51193,9 +51193,9 @@
         "ChinaIPs": {
           "file": "rules/SingBox/ChinaIPs.json",
           "rule_updated_at": "2026-12-01",
-          "bytes": 501002,
-          "sha256": "67221a80b43075d1a43529c198f095f8d43bd12b15facf312c03cf556d94d0d6",
-          "semantic_sha256": "67221a80b43075d1a43529c198f095f8d43bd12b15facf312c03cf556d94d0d6"
+          "bytes": 500863,
+          "sha256": "8eb782783511b0bc7a654e544a3199e3abf37b5b90b84d97410a3bc5f8b562b5",
+          "semantic_sha256": "8eb782783511b0bc7a654e544a3199e3abf37b5b90b84d97410a3bc5f8b562b5"
         },
         "ChinaIPTV": {
           "file": "rules/SingBox/ChinaIPTV.json",
@@ -51549,10 +51549,10 @@
         },
         "Copilot": {
           "file": "rules/SingBox/Copilot.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 11660,
-          "sha256": "50b8f723d791985ba99252b5c7c83ce093f64a0bf6bee65bc6a78ed5bfafc725",
-          "semantic_sha256": "50b8f723d791985ba99252b5c7c83ce093f64a0bf6bee65bc6a78ed5bfafc725"
+          "rule_updated_at": "2026-12-01",
+          "bytes": 11715,
+          "sha256": "b0a1324153330002d429b16a717ffcf567e89e6b55aca3ff7ba17b6ba80621fb",
+          "semantic_sha256": "b0a1324153330002d429b16a717ffcf567e89e6b55aca3ff7ba17b6ba80621fb"
         },
         "CopyManga": {
           "file": "rules/SingBox/CopyManga.json",
@@ -52810,9 +52810,9 @@
         "GlobalAI": {
           "file": "rules/SingBox/GlobalAI.json",
           "rule_updated_at": "2026-12-01",
-          "bytes": 12410,
-          "sha256": "d783f969ff2d896fcbd61635b4317e93a338ce93706200801e8bd16e36e0ad4f",
-          "semantic_sha256": "d783f969ff2d896fcbd61635b4317e93a338ce93706200801e8bd16e36e0ad4f"
+          "bytes": 12465,
+          "sha256": "6d35558be0b59ca931441e52ec01e577087b8db7326bc1d74b292bd7a39e7f47",
+          "semantic_sha256": "6d35558be0b59ca931441e52ec01e577087b8db7326bc1d74b292bd7a39e7f47"
         },
         "GlobalCDN": {
           "file": "rules/SingBox/GlobalCDN.json",
@@ -58352,16 +58352,16 @@
         "AdGuardSDNSFilter": {
           "file": "rules/Egern/AdGuardSDNSFilter.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 4989762,
-          "sha256": "ac553f50fb72ed1d80ed29d6f8d4f2418fc0bd653ddfac0699916c9cc9e4cd4f",
-          "semantic_sha256": "4b742c9efac60bff24af9efcf59043db24247097686e8f1b8be94144723b24bb"
+          "bytes": 4993347,
+          "sha256": "a32ffe42fa4d9f32f0e95f5554c85250405ce57a5843b9e0d7da96e2f1cdb252",
+          "semantic_sha256": "5d275c32f0af38d3d2c0d3b8663878e8aa56768f966211ef3705514d28a7f9fe"
         },
         "AdGuardSDNSFilterDirect": {
           "file": "rules/Egern/AdGuardSDNSFilterDirect.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 4989768,
-          "sha256": "64561acaf055968e29fe1993ac5b6de9e2e5f0bff17ff411ab3a88b13319a3f6",
-          "semantic_sha256": "4b742c9efac60bff24af9efcf59043db24247097686e8f1b8be94144723b24bb"
+          "bytes": 4993353,
+          "sha256": "1b3d0fd416be4b7fcc12e87cc9adae0b12bd9f6fa3dc724b82c1648abb9e8b7a",
+          "semantic_sha256": "5d275c32f0af38d3d2c0d3b8663878e8aa56768f966211ef3705514d28a7f9fe"
         },
         "Adidas": {
           "file": "rules/Egern/Adidas.yaml",
@@ -58387,16 +58387,16 @@
         "Advertising": {
           "file": "rules/Egern/Advertising.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 5752077,
-          "sha256": "33e730b9b07ce6f6b6d6d391aa1a3b3490d3c920c9fe0ad5aecebab86d85e23b",
-          "semantic_sha256": "e177e1b8953729eadf01756c6c336883bc130b5552053cf3a6dc30982f726edc"
+          "bytes": 5755221,
+          "sha256": "96e193d479a7bde19eac9cfa4915010efc901020a43e075f4a90c382358b42fc",
+          "semantic_sha256": "783d0bbad857651bec5f9c5df3b7e97b180ed04002820aaf9f80349c6b9c9070"
         },
         "AdvertisingLite": {
           "file": "rules/Egern/AdvertisingLite.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 4822019,
-          "sha256": "68eb49a3fc2cb85ff89ce8268961ecd501f6ff7b29e087b054bef271b1df984f",
-          "semantic_sha256": "dfc05c576616e290f6f88a931e88758c008278820cceef181bb6207a9fdf988f"
+          "bytes": 4819477,
+          "sha256": "2961b4f3e7251624d6e7433e2afcf74586817f401323d4af88948c1bafcfb10d",
+          "semantic_sha256": "43a1ad1078624d30f06feffb6dd16da975c2b120d499ba60e9d8e160bccb7521"
         },
         "AdvertisingMiTV": {
           "file": "rules/Egern/AdvertisingMiTV.yaml",
@@ -59472,9 +59472,9 @@
         "China": {
           "file": "rules/Egern/China.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 229086,
-          "sha256": "887256a0df109d7493a573892d0f1b88af7b07a0e1604cb523c3077ec0204aa6",
-          "semantic_sha256": "20d37d88d4951251ad7a7b1541a1a4d6dc6eb2dac2d64492e655207481daa27c"
+          "bytes": 228967,
+          "sha256": "d64d3544b48b67b39d92d429049a01dea513cee25e17923c74dc54281fe74b5a",
+          "semantic_sha256": "00c41894c20069c195e4e51c11a7eaeb2b0b45aa8559ba0ba4a016fb936f5778"
         },
         "ChinaASN": {
           "file": "rules/Egern/ChinaASN.yaml",
@@ -59500,9 +59500,9 @@
         "ChinaIPs": {
           "file": "rules/Egern/ChinaIPs.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 385273,
-          "sha256": "43ad4af59d027ac31c4a13de50770acafd45b4a6f487982d89a68e55ebcc5e2b",
-          "semantic_sha256": "a7f5d9ab46c2b834cacab9015841ad8a579de181db55ae71de69142c029417ec"
+          "bytes": 385169,
+          "sha256": "7a7a334c034016c12c5195909bcb52b83030ce4e074ab419c1965b9109b2f35b",
+          "semantic_sha256": "a091f6be95b68d9935b43f53fcd476a33607b4979ede9ef22ceb6d538ff5f63b"
         },
         "ChinaIPTV": {
           "file": "rules/Egern/ChinaIPTV.yaml",
@@ -59856,10 +59856,10 @@
         },
         "Copilot": {
           "file": "rules/Egern/Copilot.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 8560,
-          "sha256": "b84b2e55de3720a6a72f92b0bf3c7806669d31c4b2752e1baa18df755249674f",
-          "semantic_sha256": "95e6be0203a516ab56a2b4d10f75c89c222b8b16d448a8b7c4ed97ecfb7f0d3e"
+          "rule_updated_at": "2026-12-01",
+          "bytes": 8601,
+          "sha256": "25eed868fc301f00ff9cd9ca841c06dde8eb00a15c7b412431fa1054abe4d530",
+          "semantic_sha256": "40c4eec532e17d8f29670949d8cd086a1b2d218e3bd372b971ae1637930abb31"
         },
         "CopyManga": {
           "file": "rules/Egern/CopyManga.yaml",
@@ -61117,9 +61117,9 @@
         "GlobalAI": {
           "file": "rules/Egern/GlobalAI.yaml",
           "rule_updated_at": "2026-12-01",
-          "bytes": 9248,
-          "sha256": "c8253edf3c54d4f3c626efa0c6677c1e4c3b33b05dfc185ba9e12ca795c25128",
-          "semantic_sha256": "474e47b32639ee1efc5df715122587ffa698c57b5838c8d710bac9dc3e34c5e2"
+          "bytes": 9289,
+          "sha256": "710c387a8f34426d5efa095d872b724137af872a878be1ae82ef08b1501bac4d",
+          "semantic_sha256": "49207c31e5fa390c8f3ad867177d942bb17e82ea1ce88e1236c77a38f11b19b3"
         },
         "GlobalCDN": {
           "file": "rules/Egern/GlobalCDN.yaml",

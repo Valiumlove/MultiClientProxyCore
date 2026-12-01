@@ -2,7 +2,7 @@
   "client": "Egern",
   "rule_file_extension": "yaml",
   "rule_count": 1186,
-  "total_line_count": 1015836,
+  "total_line_count": 1016156,
   "rules": [
     {
       "name": "115",
@@ -512,11 +512,11 @@
         "ip_cidr_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 197908,
+        "domain_suffix_set": 198063,
         "domain_wildcard_set": 375,
         "ip_cidr_set": 74
       },
-      "total_line_count": 198357,
+      "total_line_count": 198512,
       "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/AdGuardSDNSFilter.yaml"
     },
@@ -529,11 +529,11 @@
         "ip_cidr_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 197908,
+        "domain_suffix_set": 198063,
         "domain_wildcard_set": 375,
         "ip_cidr_set": 74
       },
-      "total_line_count": 198357,
+      "total_line_count": 198512,
       "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/AdGuardSDNSFilterDirect.yaml"
     },
@@ -598,14 +598,14 @@
         "asn_set": 15,
         "domain_keyword_set": 222,
         "domain_set": 1333,
-        "domain_suffix_set": 229901,
+        "domain_suffix_set": 230034,
         "domain_wildcard_set": 22,
         "ip_cidr6_set": 6,
         "ip_cidr_set": 1058,
         "url_regex_set": 16,
         "user_agent_set": 1
       },
-      "total_line_count": 232574,
+      "total_line_count": 232707,
       "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Advertising.yaml"
     },
@@ -624,13 +624,13 @@
       "type_counts": {
         "domain_keyword_set": 164,
         "domain_set": 1157,
-        "domain_suffix_set": 197344,
+        "domain_suffix_set": 197228,
         "domain_wildcard_set": 15,
         "ip_cidr6_set": 4,
         "ip_cidr_set": 232,
         "url_regex_set": 4
       },
-      "total_line_count": 198920,
+      "total_line_count": 198804,
       "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/AdvertisingLite.yaml"
     },
@@ -2861,10 +2861,10 @@
         "domain_suffix_set": 8766,
         "domain_wildcard_set": 2,
         "ip_cidr6_set": 4,
-        "ip_cidr_set": 3896,
+        "ip_cidr_set": 3890,
         "user_agent_set": 31
       },
-      "total_line_count": 12810,
+      "total_line_count": 12804,
       "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/China.yaml"
     },
@@ -2933,9 +2933,9 @@
       ],
       "type_counts": {
         "ip_cidr6_set": 5441,
-        "ip_cidr_set": 12667
+        "ip_cidr_set": 12662
       },
-      "total_line_count": 18108,
+      "total_line_count": 18103,
       "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/ChinaIPs.yaml"
     },
@@ -3489,12 +3489,12 @@
         "asn_set": 3,
         "domain_keyword_set": 5,
         "domain_set": 71,
-        "domain_suffix_set": 309,
+        "domain_suffix_set": 311,
         "ip_cidr6_set": 2,
         "ip_cidr_set": 4
       },
-      "total_line_count": 394,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 396,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/Copilot.yaml"
     },
     {
@@ -5861,12 +5861,12 @@
         "asn_set": 3,
         "domain_keyword_set": 6,
         "domain_set": 90,
-        "domain_suffix_set": 311,
+        "domain_suffix_set": 313,
         "ip_cidr6_set": 2,
         "ip_cidr_set": 4,
         "url_regex_set": 1
       },
-      "total_line_count": 417,
+      "total_line_count": 419,
       "rule_updated_at": "2026-12-01",
       "file": "rules/Egern/GlobalAI.yaml"
     },

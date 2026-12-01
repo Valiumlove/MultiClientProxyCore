@@ -2,7 +2,7 @@
   "client": "SingBox",
   "rule_file_extension": "json",
   "rule_count": 1186,
-  "total_line_count": 1009909,
+  "total_line_count": 1010229,
   "rules": [
     {
       "name": "115",
@@ -507,10 +507,10 @@
         "ip_cidr"
       ],
       "type_counts": {
-        "domain_suffix": 197908,
+        "domain_suffix": 198063,
         "ip_cidr": 74
       },
-      "total_line_count": 197982,
+      "total_line_count": 198137,
       "rule_updated_at": "2026-12-01",
       "file": "rules/SingBox/AdGuardSDNSFilter.json"
     },
@@ -522,10 +522,10 @@
         "ip_cidr"
       ],
       "type_counts": {
-        "domain_suffix": 197908,
+        "domain_suffix": 198063,
         "ip_cidr": 74
       },
-      "total_line_count": 197982,
+      "total_line_count": 198137,
       "rule_updated_at": "2026-12-01",
       "file": "rules/SingBox/AdGuardSDNSFilterDirect.json"
     },
@@ -584,10 +584,10 @@
       "type_counts": {
         "domain": 1333,
         "domain_keyword": 222,
-        "domain_suffix": 229901,
+        "domain_suffix": 230034,
         "ip_cidr": 1064
       },
-      "total_line_count": 232520,
+      "total_line_count": 232653,
       "rule_updated_at": "2026-12-01",
       "file": "rules/SingBox/Advertising.json"
     },
@@ -603,10 +603,10 @@
       "type_counts": {
         "domain": 1157,
         "domain_keyword": 164,
-        "domain_suffix": 197344,
+        "domain_suffix": 197228,
         "ip_cidr": 236
       },
-      "total_line_count": 198901,
+      "total_line_count": 198785,
       "rule_updated_at": "2026-12-01",
       "file": "rules/SingBox/AdvertisingLite.json"
     },
@@ -2820,9 +2820,9 @@
         "domain_keyword": 10,
         "domain_regex": 3,
         "domain_suffix": 8766,
-        "ip_cidr": 3900
+        "ip_cidr": 3894
       },
-      "total_line_count": 12780,
+      "total_line_count": 12774,
       "rule_updated_at": "2026-12-01",
       "file": "rules/SingBox/China.json"
     },
@@ -2887,9 +2887,9 @@
         "ip_cidr"
       ],
       "type_counts": {
-        "ip_cidr": 18108
+        "ip_cidr": 18103
       },
-      "total_line_count": 18108,
+      "total_line_count": 18103,
       "rule_updated_at": "2026-12-01",
       "file": "rules/SingBox/ChinaIPs.json"
     },
@@ -3437,12 +3437,12 @@
       "type_counts": {
         "domain": 71,
         "domain_keyword": 5,
-        "domain_suffix": 309,
+        "domain_suffix": 311,
         "ip_cidr": 6,
         "process_name": 23
       },
-      "total_line_count": 414,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 416,
+      "rule_updated_at": "2026-12-01",
       "file": "rules/SingBox/Copilot.json"
     },
     {
@@ -5800,11 +5800,11 @@
       "type_counts": {
         "domain": 90,
         "domain_keyword": 6,
-        "domain_suffix": 311,
+        "domain_suffix": 313,
         "ip_cidr": 6,
         "process_name": 23
       },
-      "total_line_count": 436,
+      "total_line_count": 438,
       "rule_updated_at": "2026-12-01",
       "file": "rules/SingBox/GlobalAI.json"
     },

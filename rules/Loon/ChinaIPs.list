@@ -2,8 +2,8 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:49
-# IP-CIDR: 12667
+# UPDATED: 2026-12-01 12:32:50
+# IP-CIDR: 12662
 # IP-CIDR6: 5441
 
 IP-CIDR,1.0.1.0/24,no-resolve
@@ -1581,7 +1581,6 @@ IP-CIDR,103.21.240.0/22,no-resolve
 IP-CIDR,103.21.98.0/23,no-resolve
 IP-CIDR,103.210.156.0/22,no-resolve
 IP-CIDR,103.210.160.0/19,no-resolve
-IP-CIDR,103.210.160.0/22,no-resolve
 IP-CIDR,103.210.164.0/22,no-resolve
 IP-CIDR,103.210.168.0/21,no-resolve
 IP-CIDR,103.210.170.0/23,no-resolve
@@ -6230,8 +6229,6 @@ IP-CIDR,134.75.107.10/31,no-resolve
 IP-CIDR,134.75.107.14/31,no-resolve
 IP-CIDR,136.0.131.0/24,no-resolve
 IP-CIDR,136.0.133.0/24,no-resolve
-IP-CIDR,136.143.186.0/23,no-resolve
-IP-CIDR,136.143.188.0/22,no-resolve
 IP-CIDR,136.175.177.145/32,no-resolve
 IP-CIDR,137.59.59.0/24,no-resolve
 IP-CIDR,137.59.88.0/22,no-resolve
@@ -9614,7 +9611,6 @@ IP-CIDR,203.99.30.0/23,no-resolve
 IP-CIDR,203.99.8.0/21,no-resolve
 IP-CIDR,203.99.8.0/23,no-resolve
 IP-CIDR,203.99.80.0/20,no-resolve
-IP-CIDR,204.141.42.0/23,no-resolve
 IP-CIDR,204.217.160.0/23,no-resolve
 IP-CIDR,204.217.163.0/24,no-resolve
 IP-CIDR,204.44.111.103/32,no-resolve
@@ -10268,8 +10264,7 @@ IP-CIDR,219.234.80.0/20,no-resolve
 IP-CIDR,219.234.96.0/19,no-resolve
 IP-CIDR,219.235.0.0/16,no-resolve
 IP-CIDR,219.235.0.0/20,no-resolve
-IP-CIDR,219.235.128.0/20,no-resolve
-IP-CIDR,219.235.144.0/21,no-resolve
+IP-CIDR,219.235.128.0/19,no-resolve
 IP-CIDR,219.235.164.0/23,no-resolve
 IP-CIDR,219.235.192.0/23,no-resolve
 IP-CIDR,219.235.207.0/24,no-resolve
