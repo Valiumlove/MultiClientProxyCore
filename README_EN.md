@@ -10,6 +10,8 @@
 
 **MultiClientProxyCore is a multi-client proxy rule build system: every day it fetches the same rule data directly from the original upstream sources and automatically generates eight ready-to-subscribe rule sets, each in its client's native syntax — with no third-party aggregator in between.**
 
+**🌐 Companion website: [Lanxu Space](https://lanxu-space.pages.dev) — browse rules, modules and icon sets online, with one-click copy.**
+
 > Find it useful? Give it a ⭐ **Star** — it also helps more people discover this repository.
 
 ## Supported clients
@@ -29,7 +31,7 @@
 
 ## Quick start
 
-- 🌐 **Browse online**: [Lanxu Space](https://lanxu-space.pages.dev) — search rules, modules and rewrites in one place, one-click import
+- 🌐 **Browse online**: [Lanxu Space](https://lanxu-space.pages.dev) — search rules, modules, rewrites and icon sets in one place, one-click import
 - 📥 **Subscription URL template**:
 
 ```
