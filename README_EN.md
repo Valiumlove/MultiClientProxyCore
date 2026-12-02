@@ -35,14 +35,17 @@
 - 📥 **Subscription URL template**:
 
 ```
-https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/<Client>/<RuleName>.<ext>
+https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/<Client>/<RuleName>.<ext>
 ```
 
 If `raw.githubusercontent.com` is unstable from your network, use the jsDelivr mirror:
 
 ```
-https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@main/rules/<Client>/<RuleName>.<ext>
+https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@release/rules/<Client>/<RuleName>.<ext>
 ```
+
+> 🗜️ **Binary formats recommended for large sets**: large rule sets such as `Advertising` and `ChinaIPs` also ship as compiled binaries (`.srs` for SingBox, `.mrs` for Mihomo) that load faster and use less memory: `https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/binary/SingBox/<RuleName>.srs` and `.../binary/Mihomo/<RuleName>.mrs`, compiled daily alongside the text versions. Note: rule sets containing keyword/regex entries have no domain `.mrs` (they cannot be represented losslessly) — use the text version for those; see `binary/README.md` for details.
+> Subscription links now point to the `release` artifact branch (the same build output as `main`, synced daily); previously published `main`-branch links keep working and do not need to be replaced.
 
 Full rule link tables per client:
 
@@ -63,8 +66,8 @@ Surge:
 
 ```ini
 [Rule]
-RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Surge/Advertising.list,REJECT
-RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Surge/Direct.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/Surge/Advertising.list,REJECT
+RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/Surge/Direct.list,DIRECT
 ```
 
 Mihomo / Stash:
@@ -74,7 +77,7 @@ rule-providers:
   advertising:
     type: http
     behavior: classical
-    url: "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Mihomo/Advertising.yaml"
+    url: "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/Mihomo/Advertising.yaml"
     path: ./ruleset/advertising.yaml
     interval: 86400
 
@@ -86,7 +89,7 @@ Quantumult X:
 
 ```ini
 [filter_remote]
-https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Advertising.list, tag=Advertising, force-policy=reject, update-interval=86400
+https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/QuantumultX/Advertising.list, tag=Advertising, force-policy=reject, update-interval=86400
 ```
 
 Sing-box:
@@ -96,7 +99,7 @@ Sing-box:
   "type": "remote",
   "tag": "advertising",
   "format": "source",
-  "url": "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Advertising.json",
+  "url": "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/SingBox/Advertising.json",
   "download_detour": "direct"
 }
 ```
@@ -105,7 +108,7 @@ Egern:
 
 ```yaml
 rules:
-  - rule_set: "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Advertising.yaml"
+  - rule_set: "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/Egern/Advertising.yaml"
     policy: Reject
     update_interval: 86400
 ```
