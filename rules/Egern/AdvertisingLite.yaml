@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 10:39:24
+# UPDATED: 2026-12-02 11:21:49
 no_resolve: true
 domain_set:
   - 1oavsblobprodcus350.blob.core.windows.net
@@ -198939,4 +198939,3 @@ url_regex_set:
   - "/\\d+/resolve"
   - "/\\d+/sign_d"
   - "/igd\\.xml"
-  - "^https://goblin\\.hupu\\.com/[^/]+/[^/]+/interfaceAd/"

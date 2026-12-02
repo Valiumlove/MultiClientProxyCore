@@ -1,8 +1,8 @@
 {
   "client": "Egern",
   "rule_file_extension": "yaml",
-  "rule_count": 1186,
-  "total_line_count": 818764,
+  "rule_count": 1184,
+  "total_line_count": 819223,
   "rules": [
     {
       "name": "115",
@@ -84,7 +84,9 @@
       },
       "total_line_count": 15,
       "rule_updated_at": "2026-11-27T09:33:35+08:00",
-      "file": "rules/Egern/1Password.yaml"
+      "file": "rules/Egern/1Password.yaml",
+      "stale": true,
+      "frozen_since": "2026-10-29"
     },
     {
       "name": "2KGames",
@@ -106,10 +108,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 259
+        "domain_suffix_set": 289
       },
-      "total_line_count": 259,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 289,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/360.yaml"
     },
     {
@@ -415,7 +417,10 @@
       },
       "total_line_count": 77,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/AWS.yaml"
+      "file": "rules/Egern/AWS.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 3
+      }
     },
     {
       "name": "AbemaTV",
@@ -626,9 +631,9 @@
         "domain_wildcard_set": 15,
         "ip_cidr6_set": 4,
         "ip_cidr_set": 232,
-        "url_regex_set": 4
+        "url_regex_set": 3
       },
-      "total_line_count": 198929,
+      "total_line_count": 198928,
       "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/AdvertisingLite.yaml"
     },
@@ -643,7 +648,9 @@
       },
       "total_line_count": 1775,
       "rule_updated_at": "2026-11-27T09:55:20+08:00",
-      "file": "rules/Egern/AdvertisingMiTV.yaml"
+      "file": "rules/Egern/AdvertisingMiTV.yaml",
+      "stale": true,
+      "frozen_since": "2026-11-17"
     },
     {
       "name": "Aerogard",
@@ -833,7 +840,10 @@
       },
       "total_line_count": 1628,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/Alibaba.yaml"
+      "file": "rules/Egern/Alibaba.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Aliyun",
@@ -889,7 +899,10 @@
       },
       "total_line_count": 1134,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/Alphabet.yaml"
+      "file": "rules/Egern/Alphabet.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 2
+      }
     },
     {
       "name": "Amazon",
@@ -914,7 +927,11 @@
       },
       "total_line_count": 296,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/Amazon.yaml"
+      "file": "rules/Egern/Amazon.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 3,
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "AmazonCloud",
@@ -948,7 +965,10 @@
       },
       "total_line_count": 27,
       "rule_updated_at": "2026-11-27T09:54:12+08:00",
-      "file": "rules/Egern/AmazonPrimeVideo.yaml"
+      "file": "rules/Egern/AmazonPrimeVideo.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "AnTianKeJi",
@@ -1105,7 +1125,10 @@
       },
       "total_line_count": 49,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/Anthropic.yaml"
+      "file": "rules/Egern/Anthropic.yaml",
+      "dropped": {
+        "PROCESS-NAME": 5
+      }
     },
     {
       "name": "Antivirus",
@@ -1172,7 +1195,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": "2026-11-27T09:54:38+08:00",
-      "file": "rules/Egern/AppStore.yaml"
+      "file": "rules/Egern/AppStore.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Apple",
@@ -1195,7 +1220,10 @@
       },
       "total_line_count": 1922,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/Apple.yaml"
+      "file": "rules/Egern/Apple.yaml",
+      "dropped": {
+        "PROCESS-NAME": 8
+      }
     },
     {
       "name": "Apple APNs",
@@ -1276,7 +1304,10 @@
       },
       "total_line_count": 177,
       "rule_updated_at": "2026-11-27T09:54:45+08:00",
-      "file": "rules/Egern/AppleFirmware.yaml"
+      "file": "rules/Egern/AppleFirmware.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "AppleHardware",
@@ -1390,7 +1421,10 @@
       },
       "total_line_count": 61,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/AppleProxy.yaml"
+      "file": "rules/Egern/AppleProxy.yaml",
+      "dropped": {
+        "PROCESS-NAME": 8
+      }
     },
     {
       "name": "AppleTV",
@@ -1400,11 +1434,11 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_set": 2,
+        "domain_set": 7,
         "domain_suffix_set": 1
       },
-      "total_line_count": 3,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 8,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/AppleTV.yaml"
     },
     {
@@ -1517,7 +1551,9 @@
       },
       "total_line_count": 19,
       "rule_updated_at": "2026-11-27T09:54:43+08:00",
-      "file": "rules/Egern/AsianMedia.yaml"
+      "file": "rules/Egern/AsianMedia.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Asobo",
@@ -1722,10 +1758,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 59
+        "domain_suffix_set": 61
       },
-      "total_line_count": 59,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 61,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/BaiShanYunKeJi.yaml"
     },
     {
@@ -1873,7 +1909,9 @@
       },
       "total_line_count": 7,
       "rule_updated_at": "2026-11-27T09:54:26+08:00",
-      "file": "rules/Egern/BestTV.yaml"
+      "file": "rules/Egern/BestTV.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Bestbuy",
@@ -1942,7 +1980,10 @@
       },
       "total_line_count": 125,
       "rule_updated_at": "2026-11-27T09:55:01+08:00",
-      "file": "rules/Egern/BiliBili.yaml"
+      "file": "rules/Egern/BiliBili.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "BiliBiliGame",
@@ -2191,10 +2232,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 3
+        "domain_suffix_set": 4
       },
-      "total_line_count": 3,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 4,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/Bootcss.yaml"
     },
     {
@@ -2208,7 +2249,9 @@
       },
       "total_line_count": 6,
       "rule_updated_at": "2026-11-27T09:54:36+08:00",
-      "file": "rules/Egern/Brave.yaml"
+      "file": "rules/Egern/Brave.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Bridgestone",
@@ -2262,7 +2305,9 @@
       },
       "total_line_count": 3,
       "rule_updated_at": "2026-11-27T09:54:40+08:00",
-      "file": "rules/Egern/BuBeiDanCi.yaml"
+      "file": "rules/Egern/BuBeiDanCi.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Bushiroad",
@@ -2337,7 +2382,10 @@
       },
       "total_line_count": 1125,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/ByteDance.yaml"
+      "file": "rules/Egern/ByteDance.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "ByteDanceAI",
@@ -2380,7 +2428,10 @@
       },
       "total_line_count": 40,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/CBS.yaml"
+      "file": "rules/Egern/CBS.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "CCB",
@@ -2657,7 +2708,10 @@
       },
       "total_line_count": 5,
       "rule_updated_at": "2026-11-27T09:55:09+08:00",
-      "file": "rules/Egern/CWSeed.yaml"
+      "file": "rules/Egern/CWSeed.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "CableTV",
@@ -2864,7 +2918,10 @@
       },
       "total_line_count": 12893,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/Egern/China.yaml"
+      "file": "rules/Egern/China.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 3
+      }
     },
     {
       "name": "ChinaASN",
@@ -2905,7 +2962,10 @@
       },
       "total_line_count": 312,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/Egern/ChinaGame.yaml"
+      "file": "rules/Egern/ChinaGame.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "ChinaIPTV",
@@ -2920,7 +2980,9 @@
       },
       "total_line_count": 2297,
       "rule_updated_at": "2026-11-27T09:55:13+08:00",
-      "file": "rules/Egern/ChinaIPTV.yaml"
+      "file": "rules/Egern/ChinaIPTV.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "ChinaIPs",
@@ -3062,10 +3124,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 43
+        "domain_suffix_set": 44
       },
-      "total_line_count": 43,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 44,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/ChineseAcademyOfSciences.yaml"
     },
     {
@@ -3444,7 +3506,10 @@
       },
       "total_line_count": 9,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/Container.yaml"
+      "file": "rules/Egern/Container.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "Contentful",
@@ -3486,14 +3551,17 @@
       "type_counts": {
         "asn_set": 3,
         "domain_keyword_set": 5,
-        "domain_set": 71,
+        "domain_set": 73,
         "domain_suffix_set": 311,
         "ip_cidr6_set": 2,
         "ip_cidr_set": 4
       },
-      "total_line_count": 396,
-      "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/Copilot.yaml"
+      "total_line_count": 398,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Egern/Copilot.yaml",
+      "dropped": {
+        "PROCESS-NAME": 23
+      }
     },
     {
       "name": "CopyManga",
@@ -3979,7 +4047,10 @@
       },
       "total_line_count": 718,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/Developer.yaml"
+      "file": "rules/Egern/Developer.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "DeviantArt",
@@ -4109,7 +4180,9 @@
       },
       "total_line_count": 9,
       "rule_updated_at": "2026-11-27T09:54:44+08:00",
-      "file": "rules/Egern/DingDong.yaml"
+      "file": "rules/Egern/DingDong.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "DingTalk",
@@ -4156,7 +4229,10 @@
       },
       "total_line_count": 272,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/Direct.yaml"
+      "file": "rules/Egern/Direct.yaml",
+      "dropped": {
+        "PROCESS-NAME": 36
+      }
     },
     {
       "name": "Discord",
@@ -4227,7 +4303,11 @@
       },
       "total_line_count": 248,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/Disney.yaml"
+      "file": "rules/Egern/Disney.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 1,
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "Disqus",
@@ -4380,7 +4460,10 @@
       },
       "total_line_count": 15,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/Download.yaml"
+      "file": "rules/Egern/Download.yaml",
+      "dropped": {
+        "PROCESS-NAME": 24
+      }
     },
     {
       "name": "Dribbble",
@@ -4834,11 +4917,14 @@
       ],
       "type_counts": {
         "domain_keyword_set": 1,
-        "domain_suffix_set": 16
+        "domain_suffix_set": 32
       },
-      "total_line_count": 17,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/Epic.yaml"
+      "total_line_count": 33,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Egern/Epic.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 3
+      }
     },
     {
       "name": "EpicBrowser",
@@ -5555,7 +5641,10 @@
       },
       "total_line_count": 1207,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/Egern/Game.yaml"
+      "file": "rules/Egern/Game.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 4
+      }
     },
     {
       "name": "GameDownload",
@@ -5631,10 +5720,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 9
+        "domain_suffix_set": 16
       },
-      "total_line_count": 9,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 16,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/GaoDe.yaml"
     },
     {
@@ -5841,7 +5930,10 @@
       },
       "total_line_count": 32483,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/Egern/Global.yaml"
+      "file": "rules/Egern/Global.yaml",
+      "dropped": {
+        "PROCESS-NAME": 8
+      }
     },
     {
       "name": "GlobalAI",
@@ -5858,15 +5950,19 @@
       "type_counts": {
         "asn_set": 3,
         "domain_keyword_set": 6,
-        "domain_set": 90,
-        "domain_suffix_set": 313,
+        "domain_set": 99,
+        "domain_suffix_set": 355,
         "ip_cidr6_set": 2,
         "ip_cidr_set": 4,
         "url_regex_set": 1
       },
-      "total_line_count": 419,
-      "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/GlobalAI.yaml"
+      "total_line_count": 470,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Egern/GlobalAI.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 1,
+        "PROCESS-NAME": 23
+      }
     },
     {
       "name": "GlobalCDN",
@@ -5911,7 +6007,10 @@
       },
       "total_line_count": 887,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/GlobalGame.yaml"
+      "file": "rules/Egern/GlobalGame.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 3
+      }
     },
     {
       "name": "GlobalIPTV",
@@ -5926,7 +6025,9 @@
       },
       "total_line_count": 2814,
       "rule_updated_at": "2026-11-27T09:55:07+08:00",
-      "file": "rules/Egern/GlobalIPTV.yaml"
+      "file": "rules/Egern/GlobalIPTV.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "GlobalMedia",
@@ -5953,7 +6054,10 @@
       },
       "total_line_count": 1684,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/GlobalMedia.yaml"
+      "file": "rules/Egern/GlobalMedia.yaml",
+      "dropped": {
+        "PROCESS-NAME": 3
+      }
     },
     {
       "name": "GlobalNetDisk",
@@ -5968,7 +6072,9 @@
       },
       "total_line_count": 59,
       "rule_updated_at": "2026-11-27T09:26:26+08:00",
-      "file": "rules/Egern/GlobalNetDisk.yaml"
+      "file": "rules/Egern/GlobalNetDisk.yaml",
+      "stale": true,
+      "frozen_since": "2026-10-29"
     },
     {
       "name": "GlobalScholar",
@@ -5983,7 +6089,9 @@
       },
       "total_line_count": 320,
       "rule_updated_at": "2026-11-27T09:55:05+08:00",
-      "file": "rules/Egern/GlobalScholar.yaml"
+      "file": "rules/Egern/GlobalScholar.yaml",
+      "stale": true,
+      "frozen_since": "2026-11-17"
     },
     {
       "name": "GlobalSign",
@@ -6099,7 +6207,11 @@
       },
       "total_line_count": 1375,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/Google.yaml"
+      "file": "rules/Egern/Google.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 2,
+        "PROCESS-NAME": 7
+      }
     },
     {
       "name": "GoogleDeepMind",
@@ -6157,7 +6269,10 @@
       },
       "total_line_count": 8,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/GooglePlay.yaml"
+      "file": "rules/Egern/GooglePlay.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 2
+      }
     },
     {
       "name": "GoogleRegistry",
@@ -6183,7 +6298,9 @@
       },
       "total_line_count": 1,
       "rule_updated_at": "2026-11-27T09:55:13+08:00",
-      "file": "rules/Egern/GoogleVoice.yaml"
+      "file": "rules/Egern/GoogleVoice.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "GovCN",
@@ -6302,22 +6419,10 @@
       },
       "total_line_count": 94,
       "rule_updated_at": "2026-11-27T09:55:17+08:00",
-      "file": "rules/Egern/HBO.yaml"
-    },
-    {
-      "name": "HBOHK",
-      "chinese_name": "HBO(香港)",
-      "types": [
-        "domain_suffix_set",
-        "user_agent_set"
-      ],
-      "type_counts": {
-        "domain_suffix_set": 49,
-        "user_agent_set": 2
-      },
-      "total_line_count": 51,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/HBOHK.yaml"
+      "file": "rules/Egern/HBO.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "HBOUSA",
@@ -6329,11 +6434,11 @@
       ],
       "type_counts": {
         "domain_set": 1,
-        "domain_suffix_set": 49,
-        "user_agent_set": 2
+        "domain_suffix_set": 12,
+        "user_agent_set": 1
       },
-      "total_line_count": 52,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 14,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/HBOUSA.yaml"
     },
     {
@@ -6399,7 +6504,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": "2026-11-27T09:27:55+08:00",
-      "file": "rules/Egern/HKOpenTV.yaml"
+      "file": "rules/Egern/HKOpenTV.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "HKU",
@@ -6880,7 +6987,10 @@
       },
       "total_line_count": 58,
       "rule_updated_at": "2026-11-27T09:54:59+08:00",
-      "file": "rules/Egern/Hulu.yaml"
+      "file": "rules/Egern/Hulu.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "HuluJP",
@@ -6889,24 +6999,11 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 57
+        "domain_suffix_set": 6
       },
-      "total_line_count": 57,
-      "rule_updated_at": "2026-11-27T09:54:08+08:00",
+      "total_line_count": 6,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/HuluJP.yaml"
-    },
-    {
-      "name": "HuluUSA",
-      "chinese_name": "Hulu(美国)",
-      "types": [
-        "domain_suffix_set"
-      ],
-      "type_counts": {
-        "domain_suffix_set": 57
-      },
-      "total_line_count": 57,
-      "rule_updated_at": "2026-11-27T09:54:33+08:00",
-      "file": "rules/Egern/HuluUSA.yaml"
     },
     {
       "name": "HumbleBundle",
@@ -7429,7 +7526,10 @@
       },
       "total_line_count": 4,
       "rule_updated_at": "2026-11-27T09:54:57+08:00",
-      "file": "rules/Egern/JOOX.yaml"
+      "file": "rules/Egern/JOOX.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "JTExpress",
@@ -7576,7 +7676,10 @@
       },
       "total_line_count": 7,
       "rule_updated_at": "2026-11-27T09:55:13+08:00",
-      "file": "rules/Egern/JinJiangWenXue.yaml"
+      "file": "rules/Egern/JinJiangWenXue.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "JingDong",
@@ -7585,10 +7688,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 249
+        "domain_suffix_set": 277
       },
-      "total_line_count": 249,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 277,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/JingDong.yaml"
     },
     {
@@ -7748,11 +7851,11 @@
         "ip_cidr_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 9,
+        "domain_suffix_set": 59,
         "ip_cidr_set": 6
       },
-      "total_line_count": 15,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 65,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/KakaoTalk.yaml"
     },
     {
@@ -8042,11 +8145,11 @@
         "ip_cidr_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 19,
+        "domain_suffix_set": 31,
         "ip_cidr_set": 91
       },
-      "total_line_count": 110,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 122,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/KugouKuwo.yaml"
     },
     {
@@ -8167,7 +8270,10 @@
       },
       "total_line_count": 4,
       "rule_updated_at": "2026-11-27T09:54:31+08:00",
-      "file": "rules/Egern/LastPass.yaml"
+      "file": "rules/Egern/LastPass.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Launchpad",
@@ -8202,10 +8308,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 14
+        "domain_suffix_set": 21
       },
-      "total_line_count": 14,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 21,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/LeTV.yaml"
     },
     {
@@ -8398,7 +8504,10 @@
       },
       "total_line_count": 9,
       "rule_updated_at": "2026-11-27T09:54:19+08:00",
-      "file": "rules/Egern/LineTV.yaml"
+      "file": "rules/Egern/LineTV.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Linguee",
@@ -8582,7 +8691,9 @@
       },
       "total_line_count": 3,
       "rule_updated_at": "2026-11-27T09:54:20+08:00",
-      "file": "rules/Egern/LuckinCoffee.yaml"
+      "file": "rules/Egern/LuckinCoffee.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Lumion",
@@ -8653,7 +8764,10 @@
       },
       "total_line_count": 22,
       "rule_updated_at": "2026-11-27T09:55:12+08:00",
-      "file": "rules/Egern/MEGA.yaml"
+      "file": "rules/Egern/MEGA.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "MIT",
@@ -9109,7 +9223,9 @@
       },
       "total_line_count": 4,
       "rule_updated_at": "2026-11-27T09:54:24+08:00",
-      "file": "rules/Egern/MicrosoftEdge.yaml"
+      "file": "rules/Egern/MicrosoftEdge.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "MicrosoftPKI",
@@ -9586,13 +9702,15 @@
       "name": "NTPService",
       "chinese_name": "NTP服务",
       "types": [
+        "domain_set",
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 86
+        "domain_set": 75,
+        "domain_suffix_set": 126
       },
-      "total_line_count": 86,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 201,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/NTPService.yaml"
     },
     {
@@ -9653,7 +9771,10 @@
       },
       "total_line_count": 249,
       "rule_updated_at": "2026-11-27T09:55:15+08:00",
-      "file": "rules/Egern/Naver.yaml"
+      "file": "rules/Egern/Naver.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "NaverTV",
@@ -9768,7 +9889,11 @@
       },
       "total_line_count": 1620,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/Netflix.yaml"
+      "file": "rules/Egern/Netflix.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 4,
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Netlify",
@@ -9993,7 +10118,9 @@
       },
       "total_line_count": 6,
       "rule_updated_at": "2026-11-27T09:26:43+08:00",
-      "file": "rules/Egern/NowTV.yaml"
+      "file": "rules/Egern/NowTV.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Nurofen",
@@ -10036,7 +10163,10 @@
       },
       "total_line_count": 1,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/OKAApps.yaml"
+      "file": "rules/Egern/OKAApps.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "OKX",
@@ -10159,7 +10289,10 @@
       },
       "total_line_count": 22,
       "rule_updated_at": "2026-11-27T09:54:14+08:00",
-      "file": "rules/Egern/OneDrive.yaml"
+      "file": "rules/Egern/OneDrive.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "OneKey",
@@ -10212,7 +10345,11 @@
       },
       "total_line_count": 53,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/OpenAI.yaml"
+      "file": "rules/Egern/OpenAI.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 1,
+        "PROCESS-NAME": 7
+      }
     },
     {
       "name": "OpenCollective",
@@ -10434,7 +10571,10 @@
       },
       "total_line_count": 33,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/PCCW.yaml"
+      "file": "rules/Egern/PCCW.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "PChomeTW",
@@ -11181,10 +11321,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 53
+        "domain_suffix_set": 54
       },
-      "total_line_count": 53,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 54,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/QiNiuYun.yaml"
     },
     {
@@ -11295,7 +11435,9 @@
       },
       "total_line_count": 6,
       "rule_updated_at": "2026-11-27T09:54:08+08:00",
-      "file": "rules/Egern/QuickConnect.yaml"
+      "file": "rules/Egern/QuickConnect.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Quora",
@@ -11546,7 +11688,10 @@
       "type_counts": {},
       "total_line_count": 0,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/RemoteDesktop.yaml"
+      "file": "rules/Egern/RemoteDesktop.yaml",
+      "dropped": {
+        "PROCESS-NAME": 9
+      }
     },
     {
       "name": "Renren",
@@ -11950,13 +12095,15 @@
       "name": "Scholar",
       "chinese_name": "学术",
       "types": [
+        "domain_set",
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 245
+        "domain_set": 90,
+        "domain_suffix_set": 445
       },
-      "total_line_count": 245,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 535,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/Scholar.yaml"
     },
     {
@@ -12161,10 +12308,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 33
+        "domain_suffix_set": 36
       },
-      "total_line_count": 33,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 36,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/ShiJiChaoXing.yaml"
     },
     {
@@ -12271,7 +12418,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": "2026-11-27T09:54:41+08:00",
-      "file": "rules/Egern/Siri.yaml"
+      "file": "rules/Egern/Siri.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "SitePoint",
@@ -12575,7 +12724,10 @@
       },
       "total_line_count": 3537,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/Speedtest.yaml"
+      "file": "rules/Egern/Speedtest.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "Spiceworks",
@@ -12609,7 +12761,10 @@
       },
       "total_line_count": 39,
       "rule_updated_at": "2026-11-27T09:55:12+08:00",
-      "file": "rules/Egern/Spotify.yaml"
+      "file": "rules/Egern/Spotify.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Springer",
@@ -13180,11 +13335,11 @@
         "user_agent_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 8,
+        "domain_suffix_set": 11,
         "user_agent_set": 1
       },
-      "total_line_count": 9,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 12,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/TaiheMusic.yaml"
     },
     {
@@ -13372,7 +13527,10 @@
       },
       "total_line_count": 63,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Egern/Telegram.yaml"
+      "file": "rules/Egern/Telegram.yaml",
+      "dropped": {
+        "PROCESS-NAME": 6
+      }
     },
     {
       "name": "TempMail",
@@ -13538,7 +13696,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": "2026-11-27T09:54:07+08:00",
-      "file": "rules/Egern/TestFlight.yaml"
+      "file": "rules/Egern/TestFlight.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "TheGuardian",
@@ -13705,10 +13865,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 19
+        "domain_suffix_set": 20
       },
-      "total_line_count": 19,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 20,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/TigerFintech.yaml"
     },
     {
@@ -13728,7 +13888,10 @@
       },
       "total_line_count": 66,
       "rule_updated_at": "2026-11-27T09:55:13+08:00",
-      "file": "rules/Egern/TikTok.yaml"
+      "file": "rules/Egern/TikTok.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Timeweb",
@@ -13931,7 +14094,10 @@
       },
       "total_line_count": 58,
       "rule_updated_at": "2026-11-27T09:54:07+08:00",
-      "file": "rules/Egern/Twitch.yaml"
+      "file": "rules/Egern/Twitch.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Twitter",
@@ -14461,7 +14627,10 @@
       },
       "total_line_count": 16,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/Vimeo.yaml"
+      "file": "rules/Egern/Vimeo.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "VipShop",
@@ -14502,7 +14671,10 @@
       },
       "total_line_count": 6,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/Viu.yaml"
+      "file": "rules/Egern/Viu.yaml",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "ViuTV",
@@ -14517,7 +14689,10 @@
       },
       "total_line_count": 12,
       "rule_updated_at": "2026-11-27T09:54:54+08:00",
-      "file": "rules/Egern/ViuTV.yaml"
+      "file": "rules/Egern/ViuTV.yaml",
+      "dropped": {
+        "PROCESS-NAME": 3
+      }
     },
     {
       "name": "Vivo",
@@ -14710,10 +14885,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 11
+        "domain_suffix_set": 22
       },
-      "total_line_count": 11,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 22,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/WanMeiShiJie.yaml"
     },
     {
@@ -14723,10 +14898,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 189
+        "domain_suffix_set": 193
       },
-      "total_line_count": 189,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 193,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/WangSuKeJi.yaml"
     },
     {
@@ -14794,7 +14969,10 @@
       },
       "total_line_count": 5,
       "rule_updated_at": "2026-11-27T09:54:41+08:00",
-      "file": "rules/Egern/WeTV.yaml"
+      "file": "rules/Egern/WeTV.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "WeatherCN",
@@ -14887,7 +15065,9 @@
       },
       "total_line_count": 4,
       "rule_updated_at": "2026-11-27T09:55:14+08:00",
-      "file": "rules/Egern/Weibo.yaml"
+      "file": "rules/Egern/Weibo.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "WenJuanXing",
@@ -15360,7 +15540,10 @@
       },
       "total_line_count": 195,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/XiaoMi.yaml"
+      "file": "rules/Egern/XiaoMi.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "XiaoYuZhou",
@@ -15408,10 +15591,10 @@
         "domain_suffix_set"
       ],
       "type_counts": {
-        "domain_suffix_set": 29
+        "domain_suffix_set": 46
       },
-      "total_line_count": 29,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 46,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Egern/XieCheng.yaml"
     },
     {
@@ -15451,7 +15634,10 @@
       },
       "total_line_count": 35,
       "rule_updated_at": "2026-11-27T09:54:09+08:00",
-      "file": "rules/Egern/Xunlei.yaml"
+      "file": "rules/Egern/Xunlei.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "YCombinator",
@@ -15789,7 +15975,9 @@
       },
       "total_line_count": 9,
       "rule_updated_at": "2026-11-27T09:25:18+08:00",
-      "file": "rules/Egern/YundaExpress.yaml"
+      "file": "rules/Egern/YundaExpress.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "ZB",
@@ -16221,7 +16409,10 @@
       },
       "total_line_count": 82,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Egern/iQIYI.yaml"
+      "file": "rules/Egern/iQIYI.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "iQIYIIntl",
@@ -16238,7 +16429,10 @@
       },
       "total_line_count": 20,
       "rule_updated_at": "2026-11-27T09:55:01+08:00",
-      "file": "rules/Egern/iQIYIIntl.yaml"
+      "file": "rules/Egern/iQIYIIntl.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "iTalkBB",
@@ -16251,7 +16445,10 @@
       },
       "total_line_count": 3,
       "rule_updated_at": "2026-11-27T09:54:49+08:00",
-      "file": "rules/Egern/iTalkBB.yaml"
+      "file": "rules/Egern/iTalkBB.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "iTunes",

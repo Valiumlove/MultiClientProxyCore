@@ -2,10 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:05
+# UPDATED: 2026-12-02 11:21:42
 # DOMAIN: 21
 # DOMAIN-SUFFIX: 249
 # DOMAIN-KEYWORD: 1
+# DOMAIN-WILDCARD: 5
 # USER-AGENT: 2
 # URL-REGEX: 1
 # IP-CIDR: 17
@@ -283,6 +284,11 @@ DOMAIN-SUFFIX,yamaxun.com
 DOMAIN-SUFFIX,z.cn
 DOMAIN-SUFFIX,zappos
 DOMAIN-KEYWORD,avoddashs
+DOMAIN-WILDCARD,aboutamazon*
+DOMAIN-WILDCARD,amazon.*
+DOMAIN-WILDCARD,amazonaws.*
+DOMAIN-WILDCARD,kindle.*
+DOMAIN-WILDCARD,kindleoasis.*
 USER-AGENT,InstantVideo.US*
 USER-AGENT,Prime%20Video*
 URL-REGEX,^https?:\/\/www\.amazon\.com\/(Amazon-Video|gp\/video)\/

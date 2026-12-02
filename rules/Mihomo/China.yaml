@@ -2,12 +2,13 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 10:39:18
+# UPDATED: 2026-12-02 11:21:43
 # BEHAVIOR: classical
 # DOMAIN: 101
 # DOMAIN-SUFFIX: 8859
 # DOMAIN-KEYWORD: 10
 # DOMAIN-WILDCARD: 2
+# DOMAIN-REGEX: 3
 # IP-CIDR: 3886
 # IP-CIDR6: 4
 
@@ -8984,6 +8985,9 @@ payload:
 - 'DOMAIN-KEYWORD,taobao'
 - 'DOMAIN-WILDCARD,qhimgs?.com'
 - 'DOMAIN-WILDCARD,windows-*.net'
+- 'DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$'
+- 'DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$'
+- 'DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$'
 - 'IP-CIDR,1.1.8.0/24,no-resolve'
 - 'IP-CIDR,1.116.0.0/15,no-resolve'
 - 'IP-CIDR,1.119.0.0/17,no-resolve'

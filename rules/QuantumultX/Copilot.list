@@ -2,8 +2,8 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 12:32:49
-# HOST: 71
+# UPDATED: 2026-12-02 11:21:44
+# HOST: 73
 # HOST-SUFFIX: 311
 # HOST-KEYWORD: 5
 # IP-CIDR: 4
@@ -44,6 +44,8 @@ HOST,cloudcode-pa.googleapis.com,Copilot
 HOST,codewhisperer.us-east-1.amazonaws.com,Copilot
 HOST,cognito-identity.us-east-1.amazonaws.com,Copilot
 HOST,copilot-proxy.githubusercontent.com,Copilot
+HOST,copilot-telemetry-service.githubusercontent.com,Copilot
+HOST,copilot-telemetry.githubusercontent.com,Copilot
 HOST,copilot-workspace.githubnext.com,Copilot
 HOST,copilotprodattachments.blob.core.windows.net,Copilot
 HOST,daily-cloudcode-pa.googleapis.com,Copilot

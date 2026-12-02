@@ -2,7 +2,7 @@
   "version": 1,
   "clients": {
     "Surge": {
-      "rule_count": 1186,
+      "rule_count": 1184,
       "rules": {
         "56": {
           "file": "rules/Surge/56.list",
@@ -27,10 +27,10 @@
         },
         "360": {
           "file": "rules/Surge/360.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 6826,
-          "sha256": "032189ec465daf7ad8c587f53225c3537a3372e050b71b34d94809969ebe7d36",
-          "semantic_sha256": "1c48884b159fbfdd3346c21a672ea8ce3319fcc09889271bca39796fe9fed1b6"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 7589,
+          "sha256": "dd8af95fd6174ca259ab48ca1570c3b160676ac8dea17c8612756b3042a06770",
+          "semantic_sha256": "cd786a24d1c6b45e8bf3b06113fce083fa00297a2de39241a002225814e29e0c"
         },
         "4399": {
           "file": "rules/Surge/4399.list",
@@ -203,16 +203,16 @@
         "AdGuardSDNSFilter": {
           "file": "rules/Surge/AdGuardSDNSFilter.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 6976285,
-          "sha256": "34cd191926c1c097f72c1a968de7c330a4ad75bb9cdbd6fc8418e12f6fae9775",
-          "semantic_sha256": "021fac27560fe14b5269abe66731621b2412645182f00fbd5cc3d2559b18306b"
+          "bytes": 6990841,
+          "sha256": "eb93e53728aeecfc63a415a2385fd8aa1b84ae57f748053c647683b40f4d834b",
+          "semantic_sha256": "bbdab84cacc6c229c53808fc037e56a22c0ed8a4dc06864c8082f57425929d24"
         },
         "AdGuardSDNSFilterDirect": {
           "file": "rules/Surge/AdGuardSDNSFilterDirect.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 6501,
-          "sha256": "6d4479b352b6edbc0b8af2656e7274429743df6668b6a5e989ba62750f497b20",
-          "semantic_sha256": "2d24c5365d438c93fd446ee97989a2c4a85bfc24154db6cdf828b7010f24e799"
+          "bytes": 6898,
+          "sha256": "5ac35857d16f65900b6f7bd65e67dba7c3f1951aebfb9280d9a9c19889c558b1",
+          "semantic_sha256": "31b575fa5d10352ae61eb0b1395f97800f4691de0431e7c2cd81214f4441607c"
         },
         "Adidas": {
           "file": "rules/Surge/Adidas.list",
@@ -238,16 +238,16 @@
         "Advertising": {
           "file": "rules/Surge/Advertising.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 8088624,
-          "sha256": "cb635ca4f6f357c7dba1c5353c89604df4d2a066a3eedf27ed8018d8499b8912",
-          "semantic_sha256": "64104b5accc454dac5838390057642a06ff97ef22b6ac59ed0626b579b68b4f5"
+          "bytes": 8089464,
+          "sha256": "696973180957c7dad493d5e9edcb42990dae0197d099c6d69fad996fe5209928",
+          "semantic_sha256": "68c76e6cf08379ab8bc11f0560f0332964fa660f3c54c696680af56626ab0c15"
         },
         "AdvertisingLite": {
           "file": "rules/Surge/AdvertisingLite.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 6804565,
-          "sha256": "62808e328d0053cd6448953738a896c7905a5a643f08916956dc3f7acdb3f855",
-          "semantic_sha256": "a59192c99572cb6feb06d7b398ffbec4522d3b1ba71acda1f1c4e209a98cadfa"
+          "bytes": 6805091,
+          "sha256": "6b072e7b4d4bf9787fecb2b57e9f238855266801600710bec40df9fe9cb27e8f",
+          "semantic_sha256": "85b4625fcc15cba495a4d7ee3058c85420b89edbcab0278f7031cd097e8fc82c"
         },
         "AdvertisingMiTV": {
           "file": "rules/Surge/AdvertisingMiTV.list",
@@ -391,10 +391,10 @@
         },
         "Amazon": {
           "file": "rules/Surge/Amazon.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 9223,
-          "sha256": "9a5d64688be680d4932cebdbff6f656687dc2cb75b1ff8222022650359eb5de3",
-          "semantic_sha256": "5264a39c60bdd1dc6fa591158529b7f6c2f2118600d15a817521ff02eeb3aa00"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 9381,
+          "sha256": "b9e8ee40e5aa0a90941b81c26541a6cfbae7de98f7bd94aff89f5c2c3a597909",
+          "semantic_sha256": "958bc7e85ed07d7fc4f1b4ca24c842a7a97663ccce35471ed02a4955ca8e7494"
         },
         "AmazonCloud": {
           "file": "rules/Surge/AmazonCloud.list",
@@ -545,10 +545,10 @@
         },
         "Apple": {
           "file": "rules/Surge/Apple.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 62738,
-          "sha256": "8558076b7afef46d2ddb20297511ae54ed8e1eff52a609876774dfc2d693ae7b",
-          "semantic_sha256": "49726eedce080608dcfbd1962fdaccae1e6d673625707fee63b4b732e66d3993"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 63214,
+          "sha256": "1439c833ea3d0524aaa600a3af00db285fde7acf6f841004fc2c84f38fb3bbc6",
+          "semantic_sha256": "a26e06fee919fc7499bdee4e39d57d67a9af56a9a360487a38efc51480893250"
         },
         "Apple APNs": {
           "file": "rules/Surge/Apple APNs.list",
@@ -643,10 +643,10 @@
         },
         "AppleTV": {
           "file": "rules/Surge/AppleTV.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 300,
-          "sha256": "52e96d66ebc969d7f4d79115b37e5d35cf1c44ba1b050bbbba89907a3b2d1b7e",
-          "semantic_sha256": "c2b1111da9cb5c2049e978b95d0ee0223ea037dc59191c05e5a6a91625d3787e"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 454,
+          "sha256": "e069d81106ab125a9210b22b1be55b4d39e0c6e66d6004638c458b0593b4b847",
+          "semantic_sha256": "5a7aa23da42d5ef99b72f981890977dee67c6e652a80b0bbcf2ba22a64bc37f9"
         },
         "AppleUpdate": {
           "file": "rules/Surge/AppleUpdate.list",
@@ -818,10 +818,10 @@
         },
         "BaiShanYunKeJi": {
           "file": "rules/Surge/BaiShanYunKeJi.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1814,
-          "sha256": "9cc26a1f8266fe33922e1e060ce87baa690a81b6f83992f63941b3a3672cb00f",
-          "semantic_sha256": "585613badeece0588f961da8af518432ee1cbbcd72a6a3c2ca593127555d0f85"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1864,
+          "sha256": "833f836dde9fa26ab07e6f2928c93b7d5c4915a89090c8ad6f89a07730403019",
+          "semantic_sha256": "de5f9cd184564096cf192c98c978a96c81b47ac13d1f5b2672356b407dfbe844"
         },
         "Bandcamp": {
           "file": "rules/Surge/Bandcamp.list",
@@ -1077,10 +1077,10 @@
         },
         "Bootcss": {
           "file": "rules/Surge/Bootcss.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 276,
-          "sha256": "753c1769243dfb481dd95d6a5bb307c7cbe880668e936ea99f4b459bc1088ea6",
-          "semantic_sha256": "fe9af7767f08f9190bd098c1fa984bc976b34ed2a0bdb4d13e6d950aa8d64d5f"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 302,
+          "sha256": "4860ba2f292f25c544acd9fd650fd90f0d2a013f1a47d84ab24fda7a2071c866",
+          "semantic_sha256": "13bfaae5132479f99f7bff2910e69c92bb9c14c2f2c310a9508923f53a2119d3"
         },
         "BoXun": {
           "file": "rules/Surge/BoXun.list",
@@ -1323,9 +1323,9 @@
         "China": {
           "file": "rules/Surge/China.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 377815,
-          "sha256": "ff50aa0c34e910dd7026b55bd89c1df48a06eacdd80aa950ce732655acf2ad75",
-          "semantic_sha256": "2d62036f4be5c2e00a37938446c76ce86fad96163eb6f96cb477498229605e9d"
+          "bytes": 377894,
+          "sha256": "70289b77f7f0081d743eb0c855dd4ed26ac7b5aa12aa2f7d272868de3384e00b",
+          "semantic_sha256": "84f1ee7f8043fde36d2c52e149e40151b3294fa792ecd5fb4679771d30d77d0f"
         },
         "ChinaASN": {
           "file": "rules/Surge/ChinaASN.list",
@@ -1420,10 +1420,10 @@
         },
         "ChineseAcademyOfSciences": {
           "file": "rules/Surge/ChineseAcademyOfSciences.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1399,
-          "sha256": "1e424fadb6022e5dc4eec6798586d34387eeda2fa908d98361b5156d22e21393",
-          "semantic_sha256": "5e6794e8c84bd14272d929252e806157f91398cfb4df355046a89cf48143adf4"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1425,
+          "sha256": "860f91410adcd8112793c66e7ae7435e7ef3b39ae4d3e98123ab3e282baef352",
+          "semantic_sha256": "2b5f6361aeddb55c173b4d1445dce2e7ccb01e38febaed3ebcf5e37380d10c41"
         },
         "CHT": {
           "file": "rules/Surge/CHT.list",
@@ -1707,10 +1707,10 @@
         },
         "Copilot": {
           "file": "rules/Surge/Copilot.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 12642,
-          "sha256": "f263657a0049b29fa51a7b72bab20276f912c3f6faa88bd1674b9ce3a036b5d4",
-          "semantic_sha256": "511bcc0618431dda8c347dda6b283b50e98fe9f8480c056ec839e6df7fcac81f"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 12744,
+          "sha256": "78df03c68a4e67be8529b672440e5f3c54e9c609c818735fea8076cd3e7a57fd",
+          "semantic_sha256": "b56009c3bd82879554478a4c6d9234c5768b53f820475418c762d87ca6143dcc"
         },
         "CopyManga": {
           "file": "rules/Surge/CopyManga.list",
@@ -2442,10 +2442,10 @@
         },
         "Epic": {
           "file": "rules/Surge/Epic.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 702,
-          "sha256": "156c283d26bf1b44c6ab2e018fa0d697c7d6b0abffaf05f817d1f71b33db5d40",
-          "semantic_sha256": "cf1462b632c9470e62b9dc9efa756a563a7bb3f66291bc1c5d6eb332007b1749"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1187,
+          "sha256": "2d3d8b68521f83ebfcfaf224e1162166ccab0a9d7786ab5b234e7a3f1e472b6d",
+          "semantic_sha256": "618486f4306992529cb614d27f0a553ae7c6591dd7a81b59bc3489fe11b79e2f"
         },
         "EpicBrowser": {
           "file": "rules/Surge/EpicBrowser.list",
@@ -2855,10 +2855,10 @@
         },
         "GaoDe": {
           "file": "rules/Surge/GaoDe.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 412,
-          "sha256": "80ebf9bc690920148255a67c66fb565e6e0a3657acbcd6462a8e96cc2f42fe22",
-          "semantic_sha256": "d29d4883d8d96ba96315c95b0416880eff29e3147811277792b6bcc0d37b66db"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 637,
+          "sha256": "36ba88df8f3858fb36082758e8dcb510544f18e6ebe7065c8fe9f4e066c60bdd",
+          "semantic_sha256": "0b77dd4b6ada6332b3ef5e42d279d09dfff494d9c2329244adbdc51fbb564ac8"
         },
         "Garena": {
           "file": "rules/Surge/Garena.list",
@@ -2961,16 +2961,16 @@
         "Global": {
           "file": "rules/Surge/Global.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 922320,
-          "sha256": "787084aa01383bd6597e2ccc8ec45a311a4723e0034e02aaf5dc2a6607896925",
-          "semantic_sha256": "a82791ab2ab82f322c30275370d96cc44f450313635be377eec3eac77c41a07b"
+          "bytes": 924576,
+          "sha256": "0c24efa4df95d0716cfd82f9c248063b43dfa29fd35d476361650bbd06bcb385",
+          "semantic_sha256": "aa8e1e4b54d0deb9c4986460b0e8a16a543490975d77ff47a46b0d36e71d1cb3"
         },
         "GlobalAI": {
           "file": "rules/Surge/GlobalAI.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 13479,
-          "sha256": "43773ae98ec36578189311866e0e21cdad619f2d5b67757fa3eb7daf5a766c61",
-          "semantic_sha256": "05eecfd1a814ffab924036629f37bc53dc099505ef1dedb887c6867bbc983496"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 15009,
+          "sha256": "9de1908f6ea1afe92bba79699b60fc8e3d75097632a24fdd0be732176e0f7f72",
+          "semantic_sha256": "a72bf8225d81bfc08794150927fcb078b825f4395a74d4226e026f647b8523e0"
         },
         "GlobalCDN": {
           "file": "rules/Surge/GlobalCDN.list",
@@ -3002,10 +3002,10 @@
         },
         "GlobalMedia": {
           "file": "rules/Surge/GlobalMedia.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 53331,
-          "sha256": "781a2a31dec0a30610be48a614289d4207e7b99d325e3c40aa9dadbeca487685",
-          "semantic_sha256": "a213b8bc575408c961fcf45a8ec5afc5d3974154de379549bf154e123de625cb"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 53564,
+          "sha256": "657718910f91dbbd56015a342c6aace3ee5c5a6e8efb7e79b19288739ee0967c",
+          "semantic_sha256": "7ae15d1d2119ab45af1595c8f309d33b56c43ddd0e37bd2174799ef1635dd1d1"
         },
         "GlobalNetDisk": {
           "file": "rules/Surge/GlobalNetDisk.list",
@@ -3231,19 +3231,12 @@
           "sha256": "80aba330cbba2ff0f629d7ecc5ee7e10b105d5d592a0171cbcad059d565ee1b4",
           "semantic_sha256": "61c13183cf401371d24ee0ac986eed60159dd3fb0c9d82ff976e560ab3ad5805"
         },
-        "HBOHK": {
-          "file": "rules/Surge/HBOHK.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1936,
-          "sha256": "1f547c7f530fc93bfc49ae105dec9fe204dd220a5b7710f39ea63339657f52fa",
-          "semantic_sha256": "0f44db4ba02d2f62fa8bfad2cb6b13615ba164183b978359aa9393edc84b5174"
-        },
         "HBOUSA": {
           "file": "rules/Surge/HBOUSA.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1980,
-          "sha256": "301e5f26dd814f6bc5295f4fbbcad3152d3d1c67ff004933ef01a81639a96992",
-          "semantic_sha256": "78277ffd3f98916d1354fdd758538d95aae03fd33d95799264c998f332ef9b0a"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 669,
+          "sha256": "35edb7c9c022d2850b2eaddd91b8cc6fae0b7a10b736aa2d32edda8d302556ba",
+          "semantic_sha256": "ba5119c5d74b64f011029e805a696d6fe64ca0c1a5287352e339ae15e90f2de6"
         },
         "HCaptcha": {
           "file": "rules/Surge/HCaptcha.list",
@@ -3464,17 +3457,10 @@
         },
         "HuluJP": {
           "file": "rules/Surge/HuluJP.list",
-          "rule_updated_at": null,
-          "bytes": 1840,
-          "sha256": "837282bf33afccb28fe10281619e3ec515436217c462dd1b4fce7cae38caf48f",
-          "semantic_sha256": "6f4ee962726a68c77a330fdb6f09111e2f5fce71b2d5211926133e372f8ca573"
-        },
-        "HuluUSA": {
-          "file": "rules/Surge/HuluUSA.list",
-          "rule_updated_at": null,
-          "bytes": 1841,
-          "sha256": "3fa453ab3491fb00c8e6570ca5854451cb266158a184315b76bb2ee0dae4588a",
-          "semantic_sha256": "6f4ee962726a68c77a330fdb6f09111e2f5fce71b2d5211926133e372f8ca573"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 352,
+          "sha256": "a5832100d078d1b6bdb3dd28f5d144857f1f6d89f3af8b4fa371e02969eb683e",
+          "semantic_sha256": "f6b72f2958a8dd0873238cfa0589d449d3a4fe5ddae6152d8abe58fbaddb139f"
         },
         "HumbleBundle": {
           "file": "rules/Surge/HumbleBundle.list",
@@ -3877,10 +3863,10 @@
         },
         "JingDong": {
           "file": "rules/Surge/JingDong.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 7281,
-          "sha256": "260f9a344a33f59910a1be913cb7267e76a3acb1939443bbd2f3f25811467524",
-          "semantic_sha256": "87b5561543c3c552025e744e38f213685475d099b0062dcd36a5a541abcf8aea"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 8035,
+          "sha256": "f6dd46796e06c33a62a76c1512c3363f9414d38a4d43440281345fe6f0f6ee8d",
+          "semantic_sha256": "18c888812bfa804600651d809f336b45b2a31f27cec8b9f9c6c45faddd394eb7"
         },
         "JingDongCloud": {
           "file": "rules/Surge/JingDongCloud.list",
@@ -3975,10 +3961,10 @@
         },
         "KakaoTalk": {
           "file": "rules/Surge/KakaoTalk.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 655,
-          "sha256": "f7bed2c90d1297def021b576e08084fe34825c4aa703a599879256d754e186c7",
-          "semantic_sha256": "1479e4627ddd1fc8f6a667f3549d06d37efc4e8bc183316f2f835beed4e8d8a0"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 2076,
+          "sha256": "fefee7e6767cf033fbfe21ba138c4fe71ab2c3855212c7d54c3200a753cc4041",
+          "semantic_sha256": "8612d35b066b2e8e88b27fdbf7dcb0a9b6a7f140c24f45366b599fec5a36225d"
         },
         "Kantv": {
           "file": "rules/Surge/Kantv.list",
@@ -4136,10 +4122,10 @@
         },
         "KugouKuwo": {
           "file": "rules/Surge/KugouKuwo.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 3853,
-          "sha256": "c4be0b57b84b59e045c53eec33d19e083700ab8fedc4dd0aafc429870f2bd7ef",
-          "semantic_sha256": "9ba17b680b7f4439062efd85db4f0e8f4726b6282f24d357df6bc540f6e62546"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 4238,
+          "sha256": "4dff9387d5fbd23e74e1c6a50b6b2c884e851845ad8bc0553e0b4554c5c3b95d",
+          "semantic_sha256": "bba9dba3af65259dda1bac0e3dcb3521c5de2d66537e3bc21298d5bbb5c427d9"
         },
         "KuKeMusic": {
           "file": "rules/Surge/KuKeMusic.list",
@@ -4227,10 +4213,10 @@
         },
         "LeTV": {
           "file": "rules/Surge/LeTV.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 564,
-          "sha256": "a7322fd5549492532444dc1dd5acc58253adf7333d57452bdd3c90efe9d57c4d",
-          "semantic_sha256": "80a2afe6022398a3b161a231c55fd0951fd86f8b9587eb501e262e78210c0cb3"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 756,
+          "sha256": "4e12b848bbbfb344949b74c260f39742afcd6cfb54d24ad7ee3f14d8a4a24943",
+          "semantic_sha256": "e20b43715272a1eb8fc7609e743fbc1d0219fe1157f707a89f3c2477ea955129"
         },
         "LG": {
           "file": "rules/Surge/LG.list",
@@ -4619,10 +4605,10 @@
         },
         "Microsoft": {
           "file": "rules/Surge/Microsoft.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 30680,
-          "sha256": "5244b196ed5fd4b4fbd8536d6f09bc33da5f360e69e47395244ddfc37ca20146",
-          "semantic_sha256": "c812698f5e488a781b4cbbb4967afc1b1aabaa98edd18cab2f2697a8b9ee60e1"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 30728,
+          "sha256": "a16f2413256cd32f8b9daeb9577006fe3d8999cc547581223f521f5d0878d530",
+          "semantic_sha256": "23d5c0a729c96cfc67b59536cd2994fed8a9a521a8fd80bcbeb24424a8e28a78"
         },
         "MicrosoftDev": {
           "file": "rules/Surge/MicrosoftDev.list",
@@ -4969,10 +4955,10 @@
         },
         "Netflix": {
           "file": "rules/Surge/Netflix.list",
-          "rule_updated_at": null,
-          "bytes": 57359,
-          "sha256": "5bda11aea46dac3b29598314a6c4903990b81b055ce47d5275a32a9641fbb1a2",
-          "semantic_sha256": "ef43d756033202de2fb7def0966d3523278211dac1e50dc992a95cb6ac816f58"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 57416,
+          "sha256": "8d1a73e9c2b609e2c572ebcc9af1dbd2023ceb5004685b4d93fd32be162da13f",
+          "semantic_sha256": "179a70c903303ee6a50b8167b5437d343a87f66ef7c6e22919db3eefe7664979"
         },
         "Netlify": {
           "file": "rules/Surge/Netlify.list",
@@ -5130,10 +5116,10 @@
         },
         "NTPService": {
           "file": "rules/Surge/NTPService.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2975,
-          "sha256": "01f80f430fe36817892776552ec4b23dbaf85c7404e5d2c0d81dd07d69ab0e57",
-          "semantic_sha256": "8af194e8cacdc326a9fcf797fbbe1f5e18a43f134c5b6a057713dde3d55d44e2"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 6086,
+          "sha256": "ad0d33e250d913b602e41e27cec97dd60eb11c7b805d1a174ea3d09a2434f7e4",
+          "semantic_sha256": "6949bf768985b4277854c461f0fbf339525679bbe3dea80b2d900a375b648f1d"
         },
         "Nurofen": {
           "file": "rules/Surge/Nurofen.list",
@@ -5627,10 +5613,10 @@
         },
         "Privacy": {
           "file": "rules/Surge/Privacy.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 1461954,
-          "sha256": "3c61c8761ec642c7fffbcde50b4c42a09f31c077a6ebd12db1df271abdc276a4",
-          "semantic_sha256": "c88ae984813c660cbf0927533fd62702a6ccf1833e8373c5547d31de110a6249"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1462263,
+          "sha256": "99a9d6dc85267944535dbd63f2853ebaac929905fff8e852aad06a2399d04eb6",
+          "semantic_sha256": "f9f32e333a3dc3d3bd63bb2a3635fa9a73b4fdddb4eed6b01a454ecdfb1e76f9"
         },
         "PrivateTracker": {
           "file": "rules/Surge/PrivateTracker.list",
@@ -5746,10 +5732,10 @@
         },
         "QiNiuYun": {
           "file": "rules/Surge/QiNiuYun.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1585,
-          "sha256": "36f5347137aad19df728f4416bd76b4e04cf4bdff0205d12c4793f067ada8aeb",
-          "semantic_sha256": "21f47bc853d29fda706bc09ef5a9f1ea545de7ca603b191706b82938b532e22b"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1614,
+          "sha256": "ed49cb5f9f7b1e2f05abdff93799317ae343654ede3d972886e4e138effbd329",
+          "semantic_sha256": "df73eb1267f43ba630bc058f4d6147a34074a55568c44e151127669f2e0bacfd"
         },
         "QiXin": {
           "file": "rules/Surge/QiXin.list",
@@ -6068,10 +6054,10 @@
         },
         "Scholar": {
           "file": "rules/Surge/Scholar.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 7094,
-          "sha256": "126e71e2ab39fc9813fbf6bea72d72cf5e2ff88e40c6796b7f2d691aafafb63a",
-          "semantic_sha256": "303b4a5ba258b69c283e772560ec9d7930a5b360e8f1a36aca98b334a5cf2832"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 15350,
+          "sha256": "76a8c70481d21dd826e19a4729ab4c6dc1c4ce889cd1a1289e5e038d8e85b9dd",
+          "semantic_sha256": "8a4928f21923dca43f10032559801631ec6da765b6bad62d2854a732728d69b0"
         },
         "Schoopia": {
           "file": "rules/Surge/Schoopia.list",
@@ -6201,10 +6187,10 @@
         },
         "ShiJiChaoXing": {
           "file": "rules/Surge/ShiJiChaoXing.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1093,
-          "sha256": "d9bfba00f1516740b200d2234dfef4c24f607464ae5dcc7e3a5a24c03126e2ce",
-          "semantic_sha256": "31735c5eb4a82d26d58b43d0c1fe8be8e7ae5620c406bf417f8fc4980f5845c5"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1173,
+          "sha256": "97f0b357ded48b796c566d71b2be95cd90073bb054542475d89e280151fe442b",
+          "semantic_sha256": "c983e31380c893e29ef27c87dc99d5b42caf24db66fb7350ad0035e0c58feae5"
         },
         "ShiNongZhiKe": {
           "file": "rules/Surge/ShiNongZhiKe.list",
@@ -6698,10 +6684,10 @@
         },
         "TaiheMusic": {
           "file": "rules/Surge/TaiheMusic.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 443,
-          "sha256": "46b4c09c03a89b4432af20a25d4cac701ea475a0ef4a6cedf62e388b807f90c4",
-          "semantic_sha256": "c098e81c372f54027a2b4857988decf68bd5084e4b3487f602f24a135f6a16cc"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 527,
+          "sha256": "070272d8dc1afce5a03dabf978c213a201446c0bdd241a137bea0b2b5ed7c9c3",
+          "semantic_sha256": "e18e26043732f0d23b3d4d7136cd2fe3c57830617cd17de014b787fdc0bb6739"
         },
         "TaiKang": {
           "file": "rules/Surge/TaiKang.list",
@@ -6999,10 +6985,10 @@
         },
         "TigerFintech": {
           "file": "rules/Surge/TigerFintech.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 729,
-          "sha256": "928afb7af9feb9b0fda2ed469653d16d0847efd66247d1bf5f41c47e9c81d35e",
-          "semantic_sha256": "b1fae91e860c3db4132a4bfa8a51442e8d7d9905006cfebc55339eff5fd66be6"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 760,
+          "sha256": "d6a8201a15e661f30736f59a0c386e195dda188facfceb1f6efe88fd2553b5bc",
+          "semantic_sha256": "7a3a5a4f1f085bb07a20554d10f107acf7c7725e76e5a109daef9487bcbf4653"
         },
         "TikTok": {
           "file": "rules/Surge/TikTok.list",
@@ -7524,10 +7510,10 @@
         },
         "WangSuKeJi": {
           "file": "rules/Surge/WangSuKeJi.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 5121,
-          "sha256": "9067d5e39766ec9f989157dd840abd324a60d3a675fada35a3831cc512be6f1c",
-          "semantic_sha256": "9e79c0664201b06d64c0ed16ad4460d093ebf2b1035b238979928ad9a115ccda"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 5216,
+          "sha256": "b18db474119a67a076ea0ea2b9cd77216fc2f12349099f83b9190bd26be14be5",
+          "semantic_sha256": "7e73e5174669056da70c0fcb1a87737000b3399c4f2a71802e56a37eaa3d3dac"
         },
         "WangXinKeJi": {
           "file": "rules/Surge/WangXinKeJi.list",
@@ -7545,10 +7531,10 @@
         },
         "WanMeiShiJie": {
           "file": "rules/Surge/WanMeiShiJie.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 508,
-          "sha256": "c6b95691eb1fb7b899d82674e92229fa0b46bca2ca57fd8a1c179dbfee4c9c95",
-          "semantic_sha256": "e5988f1976f94195f28c7468d26cd0472d8e78d3b1aa526d1a71b6919a1aaf48"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 788,
+          "sha256": "36c77177885872eecacc718b60552a5e91b0843ecc9e927c1c7a95b7ea19f42a",
+          "semantic_sha256": "edfc564d905b091850f6667a62a9c63c45367aef3ab2cc9f1fea6077023a4192"
         },
         "WarGaming": {
           "file": "rules/Surge/WarGaming.list",
@@ -7916,10 +7902,10 @@
         },
         "XieCheng": {
           "file": "rules/Surge/XieCheng.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 942,
-          "sha256": "614a008e2194b87e4e9074925e48b9495c542cc2930b1e6a18bb8b7eaa3257d8",
-          "semantic_sha256": "cbe3795b6a257d4b0034758a52efee746db3591a410aa26627b2f3158dffbd08"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1429,
+          "sha256": "1584bc3f2cbf46a0f8834b0deec75e0eefcd9eb16115866ad80876ece641ae64",
+          "semantic_sha256": "bdf7b3187589df11f0d98b29d3543f790738e54c5850516a8dc7f0808c8d6d69"
         },
         "XiMaLaYa": {
           "file": "rules/Surge/XiMaLaYa.list",
@@ -8049,10 +8035,10 @@
         },
         "YouTube": {
           "file": "rules/Surge/YouTube.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 5476,
-          "sha256": "203ca2dd101e2f1a965b3b3f4565a4dab69fb59c17065befa4104e71a72c8f18",
-          "semantic_sha256": "e56c740340d04459b40ce2be9cb651cb0610d71c2dd31670cd5395691c5071dd"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 5581,
+          "sha256": "e02253a0ae64acaabeae34f42742717b1281ff612b2161629c3a9feffd5a6f25",
+          "semantic_sha256": "3145f9a3f2043a83e001a012faddcc527ea9a18b5963aa2bcda4d41a0977cb7b"
         },
         "YouTubeMusic": {
           "file": "rules/Surge/YouTubeMusic.list",
@@ -8309,7 +8295,7 @@
       }
     },
     "Mihomo": {
-      "rule_count": 1186,
+      "rule_count": 1184,
       "rules": {
         "56": {
           "file": "rules/Mihomo/56.yaml",
@@ -8334,10 +8320,10 @@
         },
         "360": {
           "file": "rules/Mihomo/360.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 7893,
-          "sha256": "c57386b3448126eada6525e5abd128b020855429d471c3e8836688c74f9c3d0b",
-          "semantic_sha256": "be03f296c7696ebf574cdfc883ecb087464877227c09174a2f751b5109e40f6e"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 8776,
+          "sha256": "1c23426d809d4dd8ebe12a7ae33e26e35d538fcbc2ca8af9ef881345614c85f5",
+          "semantic_sha256": "be658b7fdd58c236a99a4d00282b21139b776c465f5d3c938f0f8cc838935c98"
         },
         "4399": {
           "file": "rules/Mihomo/4399.yaml",
@@ -8691,17 +8677,17 @@
         },
         "Alphabet": {
           "file": "rules/Mihomo/Alphabet.yaml",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 36863,
-          "sha256": "3ebcdfc1747e507034d3e6a2179b5f18026260f9e27e2d05a16b110eb47d48bf",
-          "semantic_sha256": "d205df4009e232365be476212c07ff7222138963301a7b5c377f749e3db1b75a"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 37035,
+          "sha256": "45933a168c042517c4c7a6f19b2a6403e970607c9fc8feea8e3620c46e4ad0a0",
+          "semantic_sha256": "b014b4a6ecd87c1e9192b6f567ddad115a10e5459fa499a5ce1718d412af9899"
         },
         "Amazon": {
           "file": "rules/Mihomo/Amazon.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 10307,
-          "sha256": "9bb755a6dee566eb123c5b436bf2c9fe5bde8999fffe45fc498ddb2f0fd25d8b",
-          "semantic_sha256": "4f604de4a570d1833b6d7c0146b8bfa28f0e50ad8590afd411ebeef43870e612"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 10499,
+          "sha256": "ae3a2201034a52e4cad7902ea9ee9cc065616579939f9858ebccbd3119755dbd",
+          "semantic_sha256": "a14b35c8a6822be9b3f51bea2c4a815d32666c9f3aa78b5961b6d46b2e5154a5"
         },
         "AmazonCloud": {
           "file": "rules/Mihomo/AmazonCloud.yaml",
@@ -8950,10 +8936,10 @@
         },
         "AppleTV": {
           "file": "rules/Mihomo/AppleTV.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 343,
-          "sha256": "639f0c73d8dc66e49c887ffec4e6755c7a4706a51abd817fb8abfc56220f9936",
-          "semantic_sha256": "9e26c11c2b189558b15d89ea39a696b5aba475f83ef4714313d699509c53f244"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 517,
+          "sha256": "ef23fe74717d01fc1d86d4baace7441fd083294bd485e1912d681c64fa1528b9",
+          "semantic_sha256": "3285fed33f4b0be9ca6c6a64a305726ca82b4f02b29fb89bce8108de6f309ac2"
         },
         "AppleUpdate": {
           "file": "rules/Mihomo/AppleUpdate.yaml",
@@ -9083,10 +9069,10 @@
         },
         "AWS": {
           "file": "rules/Mihomo/AWS.yaml",
-          "rule_updated_at": null,
-          "bytes": 2858,
-          "sha256": "24a27418288dfb12fda029dbf784308f4e04c007fb0b90d8cca2fd167f206e3b",
-          "semantic_sha256": "a748b727dc7e92a6e4b69003c151b62051b0bb603e02b86f7c59c3ad28e159aa"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 3050,
+          "sha256": "993a2f93fd20113190445796d4b8cc4a856d69369aa481bd74fca24a01f69b5e",
+          "semantic_sha256": "08a3a39685ac2e3f529a9013d8fe7dc53887594e8cad17c2ccafed1fc24ceff2"
         },
         "Azure": {
           "file": "rules/Mihomo/Azure.yaml",
@@ -9125,10 +9111,10 @@
         },
         "BaiShanYunKeJi": {
           "file": "rules/Mihomo/BaiShanYunKeJi.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2081,
-          "sha256": "4205b4a1c1bab81a8890b497fa61cfeae3161c4b56bbcd59759d48f572df3f5c",
-          "semantic_sha256": "d61bb323f55bb6820635d4ba5a7698c409f40a76752eeb4a98142b97a1595203"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 2139,
+          "sha256": "4bc831faa3cf4975cd5ea3ef42bd6f8305384438d26d3c1f7c0a9d19ba557ab3",
+          "semantic_sha256": "08fdbefee891cd89357f27031c38c9da916d970bd8356fa1c91d492eb00be560"
         },
         "Bandcamp": {
           "file": "rules/Mihomo/Bandcamp.yaml",
@@ -9384,10 +9370,10 @@
         },
         "Bootcss": {
           "file": "rules/Mihomo/Bootcss.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 319,
-          "sha256": "7de9fee29c0a95397a7a2c8c12063dd6d2e8661073a2653133b6cb584352fb46",
-          "semantic_sha256": "9590d820d2e700cbd8c021ef6532c357e91eee4c0ab6241fa5b4b5bf7d6737b0"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 349,
+          "sha256": "2f3665caec7354911c81958a21e41bea4607dfb2125e650e3b3cd366becf8c28",
+          "semantic_sha256": "0af9c118f20ce74add69cb08c2327125ca28125131bf88c796e7c9caed4fe03b"
         },
         "BoXun": {
           "file": "rules/Mihomo/BoXun.yaml",
@@ -9630,9 +9616,9 @@
         "China": {
           "file": "rules/Mihomo/China.yaml",
           "rule_updated_at": "2026-12-02",
-          "bytes": 428504,
-          "sha256": "154748f1c0ea91d5bdccbbf9ba322527c1c6ab7cf2b2b5a5eb335db2ad2ba02b",
-          "semantic_sha256": "7c60b4a838b1d42d0542c4f02c2bb4a3715084362ed152e8b51a9e2c52d12c04"
+          "bytes": 428679,
+          "sha256": "bd166cb1bee120b14548af872e7402c9564bd5139e2dcdb2f91930920528adf9",
+          "semantic_sha256": "45aec707ce51cbec4a258f662ba670b32b1b4648afca03b3def21de9c6d2c966"
         },
         "ChinaASN": {
           "file": "rules/Mihomo/ChinaASN.yaml",
@@ -9651,9 +9637,9 @@
         "ChinaGame": {
           "file": "rules/Mihomo/ChinaGame.yaml",
           "rule_updated_at": "2026-12-02",
-          "bytes": 9845,
-          "sha256": "1a18cfb35b8461681dba285b89ee67e51b72014ba27945d37c20363a9ee97980",
-          "semantic_sha256": "0ffe357a283d9d2fd5eff4c75a289ffe01bb47b83419840c2b1fc75f2aa98706"
+          "bytes": 9908,
+          "sha256": "c058f721f0c3c054f760b6752b9f24735a95f08ea73c0f3f5c5ce58c94c40653",
+          "semantic_sha256": "3148a04967b8b0a65eaee5e2856f22844ab22cc8591ec116b01e2c1443967721"
         },
         "ChinaIPs": {
           "file": "rules/Mihomo/ChinaIPs.yaml",
@@ -9727,10 +9713,10 @@
         },
         "ChineseAcademyOfSciences": {
           "file": "rules/Mihomo/ChineseAcademyOfSciences.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1602,
-          "sha256": "006e88fa1365f4ca5fbbf5fa4e5e6f0f30885dd35af2174a8bb635b2f2e5ef89",
-          "semantic_sha256": "d567cf0a0114aa9218c743c3b33cdd33be8a9d59efc2c2fe9cb6648f5ff28f4c"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1632,
+          "sha256": "1688c4b2fa4f70c4867460a3e26b1baf636c7452a4d01f954ffa64c618605308",
+          "semantic_sha256": "50e7f73a32e2634c4b84fd99994c25812d55087a1cb6748f182aca7cabaa10a1"
         },
         "CHT": {
           "file": "rules/Mihomo/CHT.yaml",
@@ -9993,10 +9979,10 @@
         },
         "Container": {
           "file": "rules/Mihomo/Container.yaml",
-          "rule_updated_at": null,
-          "bytes": 496,
-          "sha256": "e3541d736039ccdeb2457346a5a9ed0f5df750749a4cf95458b27a87a76a17ca",
-          "semantic_sha256": "5698015f228f956387bbb120a4faf17b725ce4c9aa625b20be101db83ef6eb03"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 569,
+          "sha256": "91ffe387ab5d1c22e9cd73f15cdc5d65a1afd00a09388043c07b598a17145ad1",
+          "semantic_sha256": "fc766a764dfb65bf6219963389aabb757ae887926d3938c3f5dd9f1a6cbe4b75"
         },
         "Contentful": {
           "file": "rules/Mihomo/Contentful.yaml",
@@ -10014,10 +10000,10 @@
         },
         "Copilot": {
           "file": "rules/Mihomo/Copilot.yaml",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 13714,
-          "sha256": "84b829da935fd11853c6c39851d3a73d1d0bd5bcc2cfed75485211fed0302af9",
-          "semantic_sha256": "cf3eff6178370b51c4ace6f147bf445946d5d4bf9100652aa9e5926e5764dc56"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 13824,
+          "sha256": "eec66732f600b25015632c7f56d1bc8966b1865dec62e76b958f3ece1647322c",
+          "semantic_sha256": "cbb618f999bd12e82229bc049583fadddc358092720ce2e0e3e17f7716c191a9"
         },
         "CopyManga": {
           "file": "rules/Mihomo/CopyManga.yaml",
@@ -10266,10 +10252,10 @@
         },
         "Developer": {
           "file": "rules/Mihomo/Developer.yaml",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 24682,
-          "sha256": "13e1d7f82c0897dd4c2b1b8ab22f78bc864053d21fa7b6512b3038241cf2f781",
-          "semantic_sha256": "097b6c89d38e2eb5810b38b3d201cf4ea9f0acf36e92681826991ebd4dd14961"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 24755,
+          "sha256": "a6f2c7ba09c45bb7b33ed6d874f8257ba53475fade5515fa5abf9d47f0cc2051",
+          "semantic_sha256": "4523b81bcb1e50d1f545ace512a020797ae218be825522949ae7387cb1bfc0af"
         },
         "DeviantArt": {
           "file": "rules/Mihomo/DeviantArt.yaml",
@@ -10392,10 +10378,10 @@
         },
         "Disney": {
           "file": "rules/Mihomo/Disney.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 8863,
-          "sha256": "a0cf0147ce4ba36adc2403916f3b20e8c8d2a5ad7e9948cec3c094702640074e",
-          "semantic_sha256": "f6b642c4a39b310468ec9cfcabf9f98422513e19e8935d831d61dd3fed64032f"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 8927,
+          "sha256": "5b5c70a25b0d1381300821c4213d345330c080567d8f39bb291d4ddc590f9cf4",
+          "semantic_sha256": "2ee49c4bd519f2e15264c022812e81c52f351e01e73f455af4f4e2eaed6dfe27"
         },
         "Disqus": {
           "file": "rules/Mihomo/Disqus.yaml",
@@ -10749,10 +10735,10 @@
         },
         "Epic": {
           "file": "rules/Mihomo/Epic.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 801,
-          "sha256": "f2f3399e232de1cc6d4736d7edfb0d9fed9ad1eeb81c5ebe2a7c53097fd63866",
-          "semantic_sha256": "86f1a16f2c2668db1353d65079bf2bc699022d36a0efef363fa094a1c1567418"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1549,
+          "sha256": "a2b4b4536b83b3138acc2f52911aaf5cfbc9b9af682b6e0ae508e9979a2de6f5",
+          "semantic_sha256": "dc4b3e47591eeac8c9f37a63085448c8b0f1c3c585344c61d7f415fd14d58ee6"
         },
         "EpicBrowser": {
           "file": "rules/Mihomo/EpicBrowser.yaml",
@@ -11121,9 +11107,9 @@
         "Game": {
           "file": "rules/Mihomo/Game.yaml",
           "rule_updated_at": "2026-12-02",
-          "bytes": 40594,
-          "sha256": "3f765a2ec05be5f5453c2f19466132941a5dc9a209f1bec5c57308862c376961",
-          "semantic_sha256": "a398b582eebdd921d5ba3181d91bee4731e0c1a33a7f6a15d270aafd3241444e"
+          "bytes": 40838,
+          "sha256": "be00b13794d72717962c787cec191900a5ded328ac63dcab2352b5aacfecd38c",
+          "semantic_sha256": "93e9664ab642c953a3f21be1dcbbb29d77cd69ae5539bddc43d34abce38e498b"
         },
         "GameDownload": {
           "file": "rules/Mihomo/GameDownload.yaml",
@@ -11162,10 +11148,10 @@
         },
         "GaoDe": {
           "file": "rules/Mihomo/GaoDe.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 479,
-          "sha256": "5e3e6546901fd099356828e29a38a0e5e51c1fd85d43b1d8895ba41d68f6ead6",
-          "semantic_sha256": "80cad8e658d2681404e7149618053e9e386a2507a3262bea3e71d5f27f9d7fcd"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 732,
+          "sha256": "b46008b84f57e475caad744250ac8666e0a07a8827fbc4a1755f368b46579664",
+          "semantic_sha256": "5456f795ea8bf8e6136bd0d0f38ad608d93895b9269545ff642d0029f0abf920"
         },
         "Garena": {
           "file": "rules/Mihomo/Garena.yaml",
@@ -11274,10 +11260,10 @@
         },
         "GlobalAI": {
           "file": "rules/Mihomo/GlobalAI.yaml",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 14487,
-          "sha256": "d75060911cf641dde5d037de532b1f5c205cdfaca6279b95b4e98973d80564a8",
-          "semantic_sha256": "b404b12a1808feee773375e4ba9cddf0f2704eedf275a12fd1e891594e0db003"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 16314,
+          "sha256": "6bccd262a224fc8cdb0ba46c34613a6a25289aee65aed818ab2dd40c6c9962c9",
+          "semantic_sha256": "36737a0c3aeee44963bd902e75561d7d3119fe14c559b1d7d2330afd2b44dd2c"
         },
         "GlobalCDN": {
           "file": "rules/Mihomo/GlobalCDN.yaml",
@@ -11295,10 +11281,10 @@
         },
         "GlobalGame": {
           "file": "rules/Mihomo/GlobalGame.yaml",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 30717,
-          "sha256": "e642bf325a3c2c534e63c8f1036e8df75bf1b4be10bbf714c2f86e390edb3f24",
-          "semantic_sha256": "05bad790cf70317a1c105f8b3c51d28054e557fdbaaf0e5b840d5fec42716924"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 30916,
+          "sha256": "785ecf6ae95d9f610e3d38cfdfc808be90bf2fe7414ad87f2194cd0d2f1afc90",
+          "semantic_sha256": "81bf566569814c997f8846a1ff2c0a0c1ffe24e2d5c4066547970a5f3c1cc499"
         },
         "GlobalIPTV": {
           "file": "rules/Mihomo/GlobalIPTV.yaml",
@@ -11386,10 +11372,10 @@
         },
         "Google": {
           "file": "rules/Mihomo/Google.yaml",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 45517,
-          "sha256": "eb5ad76fa3cac0a67d800a2bdb0b21f5333285d329305182d396a1aae0736044",
-          "semantic_sha256": "8d4f79f3e0bf46e035bec3cc2510cd73d0d00a7344f1a1c075fe0ed9b7bfea6d"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 45689,
+          "sha256": "ea8ca38b120314f80aad23fd4fbbc2a1129256d1adde91d33c51580daebf58a3",
+          "semantic_sha256": "623a815fada6d42949ab3623022fd2fe9c566cef146c4d75bc5a79a964b6aef2"
         },
         "GoogleDeepMind": {
           "file": "rules/Mihomo/GoogleDeepMind.yaml",
@@ -11414,10 +11400,10 @@
         },
         "GooglePlay": {
           "file": "rules/Mihomo/GooglePlay.yaml",
-          "rule_updated_at": null,
-          "bytes": 564,
-          "sha256": "0e996d56fa127957cf97ae89746eb94ee09a6b9cab9612700c41e6da44fa71e7",
-          "semantic_sha256": "b664cd5589eb7161540f5492def676daf21890ae95560bba04fec8c3bf61167e"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 736,
+          "sha256": "e352e1a1627035b69824235d2d1725dc8cc37e20b3ae51a78cf51551aa25e98d",
+          "semantic_sha256": "2ab3e6ab74caa8bd821945e50def90bd10b5697f8311d2e259925b97c3174102"
         },
         "GoogleRegistry": {
           "file": "rules/Mihomo/GoogleRegistry.yaml",
@@ -11538,19 +11524,12 @@
           "sha256": "5ea929ec412967e05b63cf9df15f1a34097689ef02fd27dd15d56dba2f122a03",
           "semantic_sha256": "c816b2de912b77412478788b29798c6d30276cc24b3c74dc891f9a65d709f5e5"
         },
-        "HBOHK": {
-          "file": "rules/Mihomo/HBOHK.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2060,
-          "sha256": "10ca2b3644fb202da62f3746bd4979de98a1b7e9201dd40825f6b2da64e267d6",
-          "semantic_sha256": "211937d069fe1d63348b8d19802e9df8e386f293320b84e2fbaea0ee25011f4f"
-        },
         "HBOUSA": {
           "file": "rules/Mihomo/HBOUSA.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2108,
-          "sha256": "a6e87d47377a9cf73424c833088263a88d4cbd00269f24e9202de19a6a5f10bc",
-          "semantic_sha256": "03d533785e93a4dbb3591902b259cdc49df3adab7b27a01e01d2d75ce6ab9ac6"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 717,
+          "sha256": "236595f833c403995c9925b947038622b950d4583c966287be67c335bdfdf0a6",
+          "semantic_sha256": "07d4f4f990a5c34f926b5827f546b73d23cd7cb67d274671e7789db8b443872b"
         },
         "HCaptcha": {
           "file": "rules/Mihomo/HCaptcha.yaml",
@@ -11771,17 +11750,10 @@
         },
         "HuluJP": {
           "file": "rules/Mihomo/HuluJP.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2054,
-          "sha256": "40984f6bc5e48010b43989a0b24704234e5e148f83fd58d30bf2adc582f32e13",
-          "semantic_sha256": "35a48144689dde5b1cb992812a7fbc1b8be02895c9cde235592c6a8b803d2b02"
-        },
-        "HuluUSA": {
-          "file": "rules/Mihomo/HuluUSA.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2055,
-          "sha256": "a805b1986cf13eea8137842633a7d36782fba21192be1b8c379645a0796586eb",
-          "semantic_sha256": "35a48144689dde5b1cb992812a7fbc1b8be02895c9cde235592c6a8b803d2b02"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 407,
+          "sha256": "fa4716a006a8902ea6f48c62a5217f1ddc53ea1980b44c5ad5638aba9645173b",
+          "semantic_sha256": "d624f7c64ca94c1286ff04cde71fb6bf741b22ce0861e988a289773413290d17"
         },
         "HumbleBundle": {
           "file": "rules/Mihomo/HumbleBundle.yaml",
@@ -12184,10 +12156,10 @@
         },
         "JingDong": {
           "file": "rules/Mihomo/JingDong.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 8308,
-          "sha256": "0fdc2557ea4cbe068372ca820161f4e5ea5c5a0cb475f9f798a82cdc11025dcb",
-          "semantic_sha256": "168b120337c8a5a92c7e2ce86853228063d3895f43b33d313c15d86e82310ec3"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 9174,
+          "sha256": "d6e7c84e6778b3bdca1be1fbbab237c6bd006eb1ec4541c90560522ae104f878",
+          "semantic_sha256": "5424d45c0d379b24c9192b3053913a55269bcde0c7289a330bd922cb72f64d7f"
         },
         "JingDongCloud": {
           "file": "rules/Mihomo/JingDongCloud.yaml",
@@ -12282,10 +12254,10 @@
         },
         "KakaoTalk": {
           "file": "rules/Mihomo/KakaoTalk.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 746,
-          "sha256": "c105ba7db18f9f30dd3cf94c598700471b9264398844802be1f671a0ae3367ac",
-          "semantic_sha256": "64e007c6d0e74faf5040dc0dd4f3f2f54519f258ff1419922a6289e462c55fc4"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 2367,
+          "sha256": "d585d01e96adafe7f21c35d289285b69115cc44257c4db8bb192b82f15234e3b",
+          "semantic_sha256": "4d3bb34bb307f7ab136f7650edeff768b5c030406001fbd15eef4fcdad4eb183"
         },
         "Kantv": {
           "file": "rules/Mihomo/Kantv.yaml",
@@ -12443,10 +12415,10 @@
         },
         "KugouKuwo": {
           "file": "rules/Mihomo/KugouKuwo.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 4324,
-          "sha256": "95792381f060f1d64a626468a546c915e093b51c4ecdf2ed471f5ad4bb83a30f",
-          "semantic_sha256": "03d63f041d0d19eff66e6cd2ef870586d7ca9ee1407e94c169f017b8e3aeeb16"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 4757,
+          "sha256": "47143423d78bbc5974016ee7d7ab2ca98314d371780ccf0d0926b7d8c318cf84",
+          "semantic_sha256": "bbd805cf1e380c367bad0dc68b1b6c0b0e4370ed0bb198b22176c3aa3822c88c"
         },
         "KuKeMusic": {
           "file": "rules/Mihomo/KuKeMusic.yaml",
@@ -12534,10 +12506,10 @@
         },
         "LeTV": {
           "file": "rules/Mihomo/LeTV.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 651,
-          "sha256": "2973f507a0c7b3d3aa3478b20ebacf6c7dd8b229c84cb0001446eb4fd43b6770",
-          "semantic_sha256": "14b9317d53b42e39cfe62c96f3ee3fd362e5abb6f1aebf7767b3c9fd44e7607a"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 871,
+          "sha256": "a95e847844d9efda507eed0162c2c477ff480f06b7afaacb2dfad9e715c2bef6",
+          "semantic_sha256": "34f10872d111fa3a703d257499758949eb113096ab7c54ba034d4891539f52cd"
         },
         "LG": {
           "file": "rules/Mihomo/LG.yaml",
@@ -13276,10 +13248,10 @@
         },
         "Netflix": {
           "file": "rules/Mihomo/Netflix.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 63835,
-          "sha256": "937dce287d38f027553df61b870d8ae43c9d998794e85fff55e36296aba83542",
-          "semantic_sha256": "37480bbb2fb74386914e8ee7f7baffc85bfdc0d0f086f8edd6c87962a92ecd12"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 64119,
+          "sha256": "a2f8acc06d59404491bfa37c0384d072322ff601d57a1ec8ce9bb768aa6e003d",
+          "semantic_sha256": "38f51acf66f0240d0bbf7271c1532b0871a2a35b3f2c065a4c7fc30e17c904fa"
         },
         "Netlify": {
           "file": "rules/Mihomo/Netlify.yaml",
@@ -13437,10 +13409,10 @@
         },
         "NTPService": {
           "file": "rules/Mihomo/NTPService.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 3350,
-          "sha256": "43dbf16a24f89ecff86b163ab25482d60baa9b4e4bc9213cd37fcf6427eb393e",
-          "semantic_sha256": "62ae393197b3413637510c725c0b820ef20bf7528145a139eed29e6a160c6df9"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 6921,
+          "sha256": "e39f0a348cc746c1a7e388334a46e53c43c8ed8171e75a62d4835fd4dc939ff7",
+          "semantic_sha256": "9c0ebac107d338b19bc7fa3859024977f61f7eaf6a59077a8a4cccf641f80b09"
         },
         "Nurofen": {
           "file": "rules/Mihomo/Nurofen.yaml",
@@ -13479,10 +13451,10 @@
         },
         "OKAApps": {
           "file": "rules/Mihomo/OKAApps.yaml",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 256,
-          "sha256": "96b9446438fd4cdd26496eb2316001c785d7e8bffcf2e238fdbf74e0a62b6e07",
-          "semantic_sha256": "a0902be2406cd32130c39999e3db5b8c511ac0f77db9057ba22c916c88a90af8"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 317,
+          "sha256": "776543066c3b466b211c67d6660d1f53d6f3432a62aaac2250dcf2e69cec2e34",
+          "semantic_sha256": "70a6bb986c5910baa1ce766ccdbfb1d13c01477dc8d45af77f001d346e22002d"
         },
         "OkJike": {
           "file": "rules/Mihomo/OkJike.yaml",
@@ -13528,10 +13500,10 @@
         },
         "OpenAI": {
           "file": "rules/Mihomo/OpenAI.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2184,
-          "sha256": "0be2f733fafe2904059062f51a7af9fc57fa80c77c6e83e203675fe57988d23f",
-          "semantic_sha256": "f13adf89ec5b67d828d23cc194398a356e2eb628d6e3152a0cedf2ded98e664b"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 2277,
+          "sha256": "0426892d6d7dce56a98f0c67833766f8a28b643eb3734934a596ccf4e8ecb254",
+          "semantic_sha256": "faeb7bfcf720578209e9121748fcb28fa41593e9852a972ed9219336a9cdeaa9"
         },
         "OpenCollective": {
           "file": "rules/Mihomo/OpenCollective.yaml",
@@ -13724,10 +13696,10 @@
         },
         "PCCW": {
           "file": "rules/Mihomo/PCCW.yaml",
-          "rule_updated_at": null,
-          "bytes": 1275,
-          "sha256": "a66915507ddef94d8e346b525383332645ec433ef54d868ad37b689caa1df482",
-          "semantic_sha256": "d711c7655d780fb84fd2c84c0f8fbc321606b5f6d779f2fee8be48e1d0fafd2b"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1335,
+          "sha256": "5e4a0ad53ad20833882a2cb5faa65111efa9dfbad88990a05e0cbbdff13d71a2",
+          "semantic_sha256": "cafdf1a6d1e2a127de687e287edd5c44c9d3f62e7b5df464edfc547d5b54ae28"
         },
         "PChomeTW": {
           "file": "rules/Mihomo/PChomeTW.yaml",
@@ -14053,10 +14025,10 @@
         },
         "QiNiuYun": {
           "file": "rules/Mihomo/QiNiuYun.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1828,
-          "sha256": "25d07dccf040b3ad1daf08549077508513acce7ce9a8a4b158c29724398cdfa3",
-          "semantic_sha256": "cb9413834bba6581b6ef75253ea1788b44a0cf1448116da1e003e88dd0bbd962"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1861,
+          "sha256": "c7e2ebeb8f75e800cdf58ef420b5aea42b9adbbca04b1cd2c863d684ed96ee41",
+          "semantic_sha256": "c241420a4d19e0001903d238235c52d6183e40d9163bb1b04e083879d9374930"
         },
         "QiXin": {
           "file": "rules/Mihomo/QiXin.yaml",
@@ -14375,10 +14347,10 @@
         },
         "Scholar": {
           "file": "rules/Mihomo/Scholar.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 8105,
-          "sha256": "12c1237744de9e0e6186c70817b4d6299d86e52b5374f0ed576d2f7515a921e3",
-          "semantic_sha256": "57200ad31d8fec75926f81384920bcb55f7e72cb1afc7df5f62fcbf8284b58fb"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 17521,
+          "sha256": "be03e52d50d00a0ffb9faa26a1e0e678ce237af7b02184f9f058fbd94063443c",
+          "semantic_sha256": "9764d1d72a6498de985b0eb0ba3384c19c9fc6dc5ebc81775c85ca110d14334b"
         },
         "Schoopia": {
           "file": "rules/Mihomo/Schoopia.yaml",
@@ -14508,10 +14480,10 @@
         },
         "ShiJiChaoXing": {
           "file": "rules/Mihomo/ShiJiChaoXing.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1256,
-          "sha256": "69d73c6beb4718d76157c4759f441fa53b441ce0a502a0d5faeb36e6c8a4732f",
-          "semantic_sha256": "2e6bd0899c38b1015d96b55bd67ce02d8d3b97208929782acef6caa75833ea16"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1348,
+          "sha256": "2fc8d7e8a2822921b2c9af52664e5a95a6204fa6f4d3e024cc9dfb84ad0c4c47",
+          "semantic_sha256": "f706955b9ecc7d500296ced75407a0a234537ee1b8a2022a8016b1e354501aa2"
         },
         "ShiNongZhiKe": {
           "file": "rules/Mihomo/ShiNongZhiKe.yaml",
@@ -14746,10 +14718,10 @@
         },
         "Speedtest": {
           "file": "rules/Mihomo/Speedtest.yaml",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 130316,
-          "sha256": "19ded3a4da3dc2dfbc7ed52b71bbb0d55b314d39513994a1522a228ea08de67e",
-          "semantic_sha256": "e9770186465a4726a72452718a1ae1701b506a718a074d8d8521119f3d3aa095"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 130418,
+          "sha256": "df3fdb6e74bbd1f0b06bf2e4e855a42bb841149be59d0d62e9c419c1acc71b85",
+          "semantic_sha256": "b50a9b33ac4de80d11b57c5d9a5f21d5d86322372f902446d76505a3dcc07fae"
         },
         "Spiceworks": {
           "file": "rules/Mihomo/Spiceworks.yaml",
@@ -15005,10 +14977,10 @@
         },
         "TaiheMusic": {
           "file": "rules/Mihomo/TaiheMusic.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 467,
-          "sha256": "2e914c3ea50773e53acdad4455ab7b6419b06f3589ccc3a15117acaa47b43b8b",
-          "semantic_sha256": "438240ea0a29d898add451c039ec1aa940436b681a86f30da12dfb19eed8374a"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 563,
+          "sha256": "6abab2a75fbbe6806970101ea5ffb03a0291d971da530178756c15f8bbd4d523",
+          "semantic_sha256": "40dfab7b6787daeb56883f9ff8531414ddb04c035a6520c6db6c7602c1dfafbc"
         },
         "TaiKang": {
           "file": "rules/Mihomo/TaiKang.yaml",
@@ -15306,10 +15278,10 @@
         },
         "TigerFintech": {
           "file": "rules/Mihomo/TigerFintech.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 836,
-          "sha256": "37f25bb4cb4c8113ae06290fdadccdc5f16c9f1890ae0cdb821212bf7c05b7ab",
-          "semantic_sha256": "c0a351003df44834a79bf9b35c8350c8de4d61cc3694c036ffdf36787b1e3ce2"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 871,
+          "sha256": "aa41a1ef955caefbeebc2a26d064086e77c80b850135bd1b793ab1a3ce75e300",
+          "semantic_sha256": "f5acee6a27d81c37028f551ffa4eadc9a5b7b05658a3fa15ad6fa45a2088354c"
         },
         "TikTok": {
           "file": "rules/Mihomo/TikTok.yaml",
@@ -15705,10 +15677,10 @@
         },
         "Vimeo": {
           "file": "rules/Mihomo/Vimeo.yaml",
-          "rule_updated_at": null,
-          "bytes": 726,
-          "sha256": "bc6d590928dcce248643499845b3387dddc29118badcd3812086d1329d04a6ff",
-          "semantic_sha256": "520656856d7ec73d3f61867976d45f845010a576940bb0bf77e6fb8ddd74f51f"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 798,
+          "sha256": "21c0acf4d8960b52b63960503d9f109fd542709721eab740a2c57bd07ec77df3",
+          "semantic_sha256": "002a18e5478e6cb151d54dc7945a4e50b4a1d52a6a904866c00d0c2bb3c3c4d4"
         },
         "VipShop": {
           "file": "rules/Mihomo/VipShop.yaml",
@@ -15733,10 +15705,10 @@
         },
         "Viu": {
           "file": "rules/Mihomo/Viu.yaml",
-          "rule_updated_at": "2026-11-27T09:24:35+08:00",
-          "bytes": 434,
-          "sha256": "f23646627bcfff4e7d1f32756406e139697fe560f738b53e0312d2fd67cd8e57",
-          "semantic_sha256": "96d7e7ce2c2fc7ce582e1c4db9e8b86d2a47d26427404d37488e2abb16bb5dc0"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 494,
+          "sha256": "b57a34c0f79b4ddc259d3955cbc35c1e6fbca543d031afc6d544ac4e8cdc4264",
+          "semantic_sha256": "17ed12448a541b212ac95eccbacf97f93a8fcbaffce65e7e0cc73ffd91ae3e85"
         },
         "ViuTV": {
           "file": "rules/Mihomo/ViuTV.yaml",
@@ -15831,10 +15803,10 @@
         },
         "WangSuKeJi": {
           "file": "rules/Mihomo/WangSuKeJi.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 5908,
-          "sha256": "9e703e666bdbd226f0a6acb7aed22733b77b6639f76d5d72d3fad1063bfa720e",
-          "semantic_sha256": "439f6147e398bf2c136180255f9356c053394d895f5841fdc5a00db31618eeb9"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 6019,
+          "sha256": "d3e5499fcc7da13ce3f1852cc1903d9f66cf70756f63e79b03fda5ed139035af",
+          "semantic_sha256": "d3cf8a1c1697590a3de331a3e3bcf69b9f07e28630831074b072b4f8e4080413"
         },
         "WangXinKeJi": {
           "file": "rules/Mihomo/WangXinKeJi.yaml",
@@ -15852,10 +15824,10 @@
         },
         "WanMeiShiJie": {
           "file": "rules/Mihomo/WanMeiShiJie.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 583,
-          "sha256": "c3cb174752f53b326eac91e81c2b7a31392affe3ef274e0672ea36a517dff3f4",
-          "semantic_sha256": "3b599a3cbc2f4fc6b22d78935a7efc16e038df712992aa2427017cedef4b99ed"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 907,
+          "sha256": "1b964c2b51312a6042036b1485e179c664d2af296f2b5cc729cc35ea121440a8",
+          "semantic_sha256": "216bbb1a2f2f596fde9fc3da98e20cbe09e9939b9d2acab99514620fcb72a3cc"
         },
         "WarGaming": {
           "file": "rules/Mihomo/WarGaming.yaml",
@@ -16223,10 +16195,10 @@
         },
         "XieCheng": {
           "file": "rules/Mihomo/XieCheng.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1089,
-          "sha256": "180e687dd069cfdfbf06592b571a72bdd0370e129347da5c53519d00d71630bd",
-          "semantic_sha256": "269f598c72c7f0f753909ad895afa8cf3a7238ff9dfcab38b9752cbf1c910fb8"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1644,
+          "sha256": "cfb08a949430701ecf7fe349fd9455a16cbba9fba831b070968dc8a672e34eaf",
+          "semantic_sha256": "0ad9a6d92f79424a6babe59cf0fd818d0465ff78f48f126c67d885c2191f5542"
         },
         "XiMaLaYa": {
           "file": "rules/Mihomo/XiMaLaYa.yaml",
@@ -16616,7 +16588,7 @@
       }
     },
     "QuantumultX": {
-      "rule_count": 1186,
+      "rule_count": 1184,
       "rules": {
         "56": {
           "file": "rules/QuantumultX/56.list",
@@ -16641,10 +16613,10 @@
         },
         "360": {
           "file": "rules/QuantumultX/360.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 7342,
-          "sha256": "d1764b3741d200d90d854c6806961b030af44473ccea59b871a60df191fb8aaa",
-          "semantic_sha256": "6fcf2e004530b4db8ecf1ef0fc5dc68c0e6438c29418b7dadf0e62268994b5a5"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 8165,
+          "sha256": "6d4d9a28f8ecc504ad74f93a0e04fcdf68e3092e8c1a7f8b22992ec471638cd7",
+          "semantic_sha256": "72f638d756160d6622ff501ae22c2f9a586fbca34fae13e8ceedd9355276c876"
         },
         "4399": {
           "file": "rules/QuantumultX/4399.list",
@@ -17257,10 +17229,10 @@
         },
         "AppleTV": {
           "file": "rules/QuantumultX/AppleTV.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 314,
-          "sha256": "9b69bdbae9248b6e628f7ec5c4db6d2fd761acbec5abee11bb52dc8588ff3f94",
-          "semantic_sha256": "d1371d64f7c405d87a2f4f1553a78efabaa72fe393ff4e9a9211a6b3f2c1ae6e"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 498,
+          "sha256": "c87d87cff5531ba8382e73e7a16be5797c10110a8d3e6da7aff666a0eab593b7",
+          "semantic_sha256": "a5255578364c94083c2cc0f13934db76692e7ba2124639cc4ed3be6605094adb"
         },
         "AppleUpdate": {
           "file": "rules/QuantumultX/AppleUpdate.list",
@@ -17432,10 +17404,10 @@
         },
         "BaiShanYunKeJi": {
           "file": "rules/QuantumultX/BaiShanYunKeJi.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2579,
-          "sha256": "61abf3f68cfdda6ca0cb79d001fbf1bd84c87389a80412ff656272ad6b03d617",
-          "semantic_sha256": "c9ff3e9f3689136d8ef9ab7b5e3980123ad019a793b78824867e663e919ea3b1"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 2655,
+          "sha256": "3f55ff6db2880c56ccf162a4d53dc0d0c03703581b2ca5279a2a877867bc5e62",
+          "semantic_sha256": "5cb088fbd1dba12f3e0e0fc47fab23dcb1ed9a10f37c8f552bc99456701d3d73"
         },
         "Bandcamp": {
           "file": "rules/QuantumultX/Bandcamp.list",
@@ -17691,10 +17663,10 @@
         },
         "Bootcss": {
           "file": "rules/QuantumultX/Bootcss.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 292,
-          "sha256": "023f6a6d1fc6766898ef25246f5a838339d680c32ded43ff1121bd6b0c5f5133",
-          "semantic_sha256": "8950fee776a7bb94ac0625d4bc07750ff790fa9ebbd668057d1d376e0b09408b"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 324,
+          "sha256": "d52aed63994ba20b4f27c147c27984e14c6920958c7be797174d7c591b6b983a",
+          "semantic_sha256": "0a149f9b6f55a6551026904da9c8b73e447ac12532de6f612e178849eb3c780d"
         },
         "BoXun": {
           "file": "rules/QuantumultX/BoXun.list",
@@ -18034,10 +18006,10 @@
         },
         "ChineseAcademyOfSciences": {
           "file": "rules/QuantumultX/ChineseAcademyOfSciences.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2386,
-          "sha256": "d063c2e4cfbde9ad812f4cd82d3695da9397fe4d5f36ebc9c2dde0869069e46c",
-          "semantic_sha256": "22696f88b415099fcb0f5ccb97cd1f7da62ef7eacd5755e31a3416b27cf2339d"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 2435,
+          "sha256": "006b1e7bb402660e255ec0955feb039bcc58675aa0297676b6c90ae7a05ae2ac",
+          "semantic_sha256": "9db25e60190a267b3b1b552cf58169967d6f41b2dac7fa3e645c0f116ceb521d"
         },
         "CHT": {
           "file": "rules/QuantumultX/CHT.list",
@@ -18321,10 +18293,10 @@
         },
         "Copilot": {
           "file": "rules/QuantumultX/Copilot.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 14388,
-          "sha256": "5d2a524dbb1a31249de36c2ede4647efcf2cfb6860c978231f490ca6847544ed",
-          "semantic_sha256": "eac2d28525870c7af209d6692661c96889f7fb471d54f8ca7296d0ba362d0c21"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 14502,
+          "sha256": "1b2ea905a248fd26c509a651ef1f43aba50fb57134a8822f80e50cd3cb395284",
+          "semantic_sha256": "add269f727c4d324b0ff02eb83783eaa24fc33e5d941a7516f97f1f92f6d83be"
         },
         "CopyManga": {
           "file": "rules/QuantumultX/CopyManga.list",
@@ -19056,10 +19028,10 @@
         },
         "Epic": {
           "file": "rules/QuantumultX/Epic.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 749,
-          "sha256": "8b09e65e1a0c7e367e1de03dbd9c38f94e64df3f106ddd3dc2b2d2a9f78f2af1",
-          "semantic_sha256": "aa50807de313744326a7ef8513f152624d153d498bccc79fc0f9c4a5dd6279ba"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1282,
+          "sha256": "98382424d2644e1e0af18266feb582e651999e61c1115def583d6f63a938517d",
+          "semantic_sha256": "ec12b5dc536287ac0b9b60032643812d0172f76a4544f55d2d07341007b5957f"
         },
         "EpicBrowser": {
           "file": "rules/QuantumultX/EpicBrowser.list",
@@ -19469,10 +19441,10 @@
         },
         "GaoDe": {
           "file": "rules/QuantumultX/GaoDe.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 446,
-          "sha256": "ce4b85016529f33ba4f774c87bc54cef04e4c4b5aa26dd61235b59a0e5975343",
-          "semantic_sha256": "173574dc2831c9e9ef2ee1ab0670e2247a4a8b1d7c35951df92bee7a22c95409"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 699,
+          "sha256": "27e3e16f8cf2013abd1611c275fdf1c0631344fcdf421a00c81ded44b0cee350",
+          "semantic_sha256": "f0b81432df4a2ace1e4187a9a4dcdacbc81497e139beb959d18e2b31a3c9e6eb"
         },
         "Garena": {
           "file": "rules/QuantumultX/Garena.list",
@@ -19581,10 +19553,10 @@
         },
         "GlobalAI": {
           "file": "rules/QuantumultX/GlobalAI.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 15623,
-          "sha256": "672254f8230ac2846cb099c568e13bc23e1c0ee72c4d27cbd70292bc30b3725f",
-          "semantic_sha256": "0e19cbeaf12d2db0a83c8069f35bb77b26566a93762ce1ec06b2e824dc626b0e"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 17510,
+          "sha256": "0e361097d28839562f0fc667b86bfb182d728d21b2c6807beb77dc082480ffef",
+          "semantic_sha256": "11a1741663df02163c92a07e11f1afbfd1f2cb5223bfde68c716dca39443ce41"
         },
         "GlobalCDN": {
           "file": "rules/QuantumultX/GlobalCDN.list",
@@ -19845,19 +19817,12 @@
           "sha256": "b9a8344eaabc0a72465e3963fefc9ac46bef988f3456edd2112ae7f6863a904f",
           "semantic_sha256": "3208d0a9fc832caa5102606888bcdcee58cd820cc7f03a9e61d35d2ce5180de2"
         },
-        "HBOHK": {
-          "file": "rules/QuantumultX/HBOHK.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2096,
-          "sha256": "ebe0dc39b53fcf9f535d359fc42f3fefa469715626a38896d8ae625258ec3ff2",
-          "semantic_sha256": "3ddd21b5124e5b44464ea2a7eaba472640628b0d9612dd1cd1f13a5d894f4f7a"
-        },
         "HBOUSA": {
           "file": "rules/QuantumultX/HBOUSA.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2194,
-          "sha256": "85feab10f10caddbf184d0dbb9bcc09a1f18d7bae5784f8e359a7700248b7ac0",
-          "semantic_sha256": "26586552296e6b9de0f8c315dd90660672e148615a59d5d2ef2bdcb70cc7ac2a"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 737,
+          "sha256": "395d1c93e204f019356fb1fc04917623bda0d954a69b6a53f6dfc71a59a4bcde",
+          "semantic_sha256": "50d171b56ab1a8d14d878c4a65785662d0f7a2d1ad19fcd727ed598148e32913"
         },
         "HCaptcha": {
           "file": "rules/QuantumultX/HCaptcha.list",
@@ -20078,17 +20043,10 @@
         },
         "HuluJP": {
           "file": "rules/QuantumultX/HuluJP.list",
-          "rule_updated_at": null,
-          "bytes": 2078,
-          "sha256": "efb14ba39be6780eae51b9f5160a42db1bcda4407eeb46b0b1478b4b963dd2ab",
-          "semantic_sha256": "1207a8f3bb203765f4288d720675144a41c4ed1ad67e73bc099f7ebc5cfd14ec"
-        },
-        "HuluUSA": {
-          "file": "rules/QuantumultX/HuluUSA.list",
-          "rule_updated_at": null,
-          "bytes": 2136,
-          "sha256": "918859b55e0bed06c174759014e519b81137708da7442a21b489fc27d6d817aa",
-          "semantic_sha256": "06ac1490d2cbc9304c713b02c1af14be0ae891df2b91c5558a623a8e68a7c0a2"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 380,
+          "sha256": "d8a011c49b2d9adfedeeb2709549fc261d6ac8fc0f3b948232265c48944e4933",
+          "semantic_sha256": "92cdf72ffe4d2a454fba513cbe41f8f510bff881e007e4ac3c851de1b7afb7a2"
         },
         "HumbleBundle": {
           "file": "rules/QuantumultX/HumbleBundle.list",
@@ -20491,10 +20449,10 @@
         },
         "JingDong": {
           "file": "rules/QuantumultX/JingDong.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 9022,
-          "sha256": "d9d63073ed5bcf2a832151da03f7b40e5ed3d241efbc9e85d996ef3e5003c68f",
-          "semantic_sha256": "22cf385dd0cc51bbcea85e749af4b5c47b46ad668f8319e69e775f0814d18d55"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 9972,
+          "sha256": "c46fa3d608d95a2ed8c2e194c5572d7d8f4085db81ab4066b347b367f1952170",
+          "semantic_sha256": "7fd4763be6880f22ad0bc03a36069da0bdb515e0a0a9a2e34efc7d62bf814d6d"
         },
         "JingDongCloud": {
           "file": "rules/QuantumultX/JingDongCloud.list",
@@ -20589,10 +20547,10 @@
         },
         "KakaoTalk": {
           "file": "rules/QuantumultX/KakaoTalk.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 719,
-          "sha256": "d5ade3c30704e6fddd9785367907ff538ae116a1abda5f026a0314591fce4734",
-          "semantic_sha256": "33625b76db5a7f31f0fe60f9bfdaf7aa4b9a2fd1729e90f5a2ac94c2ceafdd12"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 2540,
+          "sha256": "f3c4209175e5fbe4d53e9d60241c99469bf04ab51e034aeea20ee1b085218688",
+          "semantic_sha256": "b22290bbbe4b2d2549e21b5557632d341714f197bf7a5d7034996a1bb27fc37f"
         },
         "Kantv": {
           "file": "rules/QuantumultX/Kantv.list",
@@ -20750,10 +20708,10 @@
         },
         "KugouKuwo": {
           "file": "rules/QuantumultX/KugouKuwo.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 3912,
-          "sha256": "9a07bbe2bc4d90a0b8f45059e2c7c30c377ff32e3647765ff61cb7a5ce353dff",
-          "semantic_sha256": "d6940de503710e4867199f2c150fd3b08a64b5074607f03a9655f56acd665a0d"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 4393,
+          "sha256": "2054e2fadc8961e43812a91c8f68e6e0ba32c0a651f95c9c1bae88ef100b8caa",
+          "semantic_sha256": "2657ad17437be7df5a466dc63911470e099601ebda3bb0269c5974e87040e730"
         },
         "KuKeMusic": {
           "file": "rules/QuantumultX/KuKeMusic.list",
@@ -20841,10 +20799,10 @@
         },
         "LeTV": {
           "file": "rules/QuantumultX/LeTV.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 604,
-          "sha256": "3acda3ac778c3b3b2bbdcd03263c7ec639da94f07f60ba7c73c3519f4ab46585",
-          "semantic_sha256": "5096c5d86a0a03246825dceb898b904c0c54597dc1309184a926e3f7f7dc623a"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 817,
+          "sha256": "f0861ad5748780acc58b64573784cfd497c6098732a76b1583bdd9790da72e6d",
+          "semantic_sha256": "23fe44a952145bd6206aff6646c745365d2b4f8fb6f8065d364240f0f394fb82"
         },
         "LG": {
           "file": "rules/QuantumultX/LG.list",
@@ -21744,10 +21702,10 @@
         },
         "NTPService": {
           "file": "rules/QuantumultX/NTPService.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 3747,
-          "sha256": "e38506abcdd69781c921ae5424e064ea65d2e1957e1bff0afd3bdfa853841179",
-          "semantic_sha256": "a21a2e3e7a3e7ad75604e33d9bac3809ac1a886f10067f1ffa10ec6c30fb41ea"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 7891,
+          "sha256": "036f93a1d01a89e328942fcb26c684d9bc3f616469530222c96e7bb4ab67a927",
+          "semantic_sha256": "f755e33f80457b874733e1c0b93d3ddaa01c21cbd83beb8bc6546b43d91bc149"
         },
         "Nurofen": {
           "file": "rules/QuantumultX/Nurofen.list",
@@ -22360,10 +22318,10 @@
         },
         "QiNiuYun": {
           "file": "rules/QuantumultX/QiNiuYun.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1954,
-          "sha256": "69c6b559b5b51fba78ac32e5ae230d96109610f8305a978fa13101e601362168",
-          "semantic_sha256": "30e10b9763110974ce9d2242c3a61dc7238bc91b9b1290967b50723fa338478c"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1990,
+          "sha256": "940eda16e72ab4f8f868990e2c0b11ca1eace7dc1357e1bb0f013fda9aacefef",
+          "semantic_sha256": "ca7e9b06e792ad692bbca3eb88564d6d7b7f3fa6de4f07fde9daef32a3b4f309"
         },
         "QiXin": {
           "file": "rules/QuantumultX/QiXin.list",
@@ -22682,10 +22640,10 @@
         },
         "Scholar": {
           "file": "rules/QuantumultX/Scholar.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 8562,
-          "sha256": "3538fe127bc99ff192694747ab971c83bab7bbecaab86843340fd5656de28376",
-          "semantic_sha256": "7ba00a2ff131f0086b35fb69b93b925ac1eb7ede25564761584528292160785f"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 18556,
+          "sha256": "b780c0e0260e993d36c4d1a3130c2500bc0a0506a3a250ddf3835be30a721f1b",
+          "semantic_sha256": "b5b72b3495861cb48cbf7e9cd74140575f4c28440c60ff715b88de0be089b9a8"
         },
         "Schoopia": {
           "file": "rules/QuantumultX/Schoopia.list",
@@ -22815,10 +22773,10 @@
         },
         "ShiJiChaoXing": {
           "file": "rules/QuantumultX/ShiJiChaoXing.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1487,
-          "sha256": "bdf2739ede3b6e66da02958376e32723bf91121887171bdf4ad754433cc1ee2f",
-          "semantic_sha256": "c3adc6e80e744aff2167eeef877bd9f36d7382d5e7a06cba11e77d80b82403b0"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1603,
+          "sha256": "dfca3e35c118bc958ae556cc3a4ae935f734a0e3deb2c92268e28c50f2a51384",
+          "semantic_sha256": "d3748a7feaac08fdf66ce9b6104c94d10e297312a0c8f5a4343b489ed1b28672"
         },
         "ShiNongZhiKe": {
           "file": "rules/QuantumultX/ShiNongZhiKe.list",
@@ -23312,10 +23270,10 @@
         },
         "TaiheMusic": {
           "file": "rules/QuantumultX/TaiheMusic.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 524,
-          "sha256": "0274621b969479c3d79669dfeebe3979bd97018678da434a10fd0db22ce6d3ac",
-          "semantic_sha256": "2b87fc8a1f9cd427a62150258870fddee9f297bfc0cd0fc8cd8ad7cbc245b421"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 635,
+          "sha256": "d4bf7af0f7b09561567b647d4a8333be5fb9508cec75a9a0b8f515adc0dfa7cc",
+          "semantic_sha256": "c1a333bf5f59784f0a122adc9d568e770f69c60d0b5ec296f2d1c83ab9f86f59"
         },
         "TaiKang": {
           "file": "rules/QuantumultX/TaiKang.list",
@@ -23613,10 +23571,10 @@
         },
         "TigerFintech": {
           "file": "rules/QuantumultX/TigerFintech.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 936,
-          "sha256": "f9c053047d819e32cd158cfa68682d664c1ba296aaf94733c856c087205be6b7",
-          "semantic_sha256": "c9e4c91392951f262b8400848a58201e46149ff387585c301bf355216b2147c1"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 978,
+          "sha256": "93fcadc0a80c46073a7c117d53fcb1947181539516123b0c024bb12186de88b6",
+          "semantic_sha256": "99adb15a1a25edabee1b2d97a22f978f2f4d287b9ab9548dfefbcfc78fb21bcb"
         },
         "TikTok": {
           "file": "rules/QuantumultX/TikTok.list",
@@ -24138,10 +24096,10 @@
         },
         "WangSuKeJi": {
           "file": "rules/QuantumultX/WangSuKeJi.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 6820,
-          "sha256": "a7632b43ce11305a0f85ab30eba1d38cdcf363804084bf605dd16d2d32dcf88c",
-          "semantic_sha256": "d80c3a9ca77454b153e9e5d308bab4b0eb8808f1e33ae024733d4efd837d4a05"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 6951,
+          "sha256": "d59023f6561f396d8c95ff8164cf43a76e76ccd635f5f41255483672160c06a7",
+          "semantic_sha256": "e81c3f59af56b04d0a8db5f6566763f68c0df77068fe55b54823544cbc7e5c94"
         },
         "WangXinKeJi": {
           "file": "rules/QuantumultX/WangXinKeJi.list",
@@ -24159,10 +24117,10 @@
         },
         "WanMeiShiJie": {
           "file": "rules/QuantumultX/WanMeiShiJie.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 627,
-          "sha256": "fc1f173b7df206d6805030069e9079981a480d1924abb5342dca08d7bd21cdcf",
-          "semantic_sha256": "3528950d12a6602e65447d8fbf3d068dd67c0d5d99b3b8b8af15530ecb5190fb"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1028,
+          "sha256": "5762ec419ff979b279277f468d40a40f694b3b1a0702d447a274c0c0240fc352",
+          "semantic_sha256": "76fb2fca9ad0d762540163489f1e54bc65f951a5f147733974da2a56937302cf"
         },
         "WarGaming": {
           "file": "rules/QuantumultX/WarGaming.list",
@@ -24530,10 +24488,10 @@
         },
         "XieCheng": {
           "file": "rules/QuantumultX/XieCheng.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1143,
-          "sha256": "ea283360501bb814e99cab97db1d3cd57f5a20eca938c6790cc6537e6c1a8d2a",
-          "semantic_sha256": "27fb0e7e2adebe6898d17ef0d307479b60f35496a86b18ddb364702c5c387b20"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1749,
+          "sha256": "b3a9c63c863398f3326e0aa440d6c0ecb360791f6603f81e8afaa8901fbb9210",
+          "semantic_sha256": "4c5f54fb7a6eab0671346e176b4283e1b739824ce1020070afd1c89d38c336c3"
         },
         "XiMaLaYa": {
           "file": "rules/QuantumultX/XiMaLaYa.list",
@@ -24923,7 +24881,7 @@
       }
     },
     "Loon": {
-      "rule_count": 1186,
+      "rule_count": 1184,
       "rules": {
         "56": {
           "file": "rules/Loon/56.list",
@@ -24948,10 +24906,10 @@
         },
         "360": {
           "file": "rules/Loon/360.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 6826,
-          "sha256": "3acbfe03ef1b52723083811fd1a2b1dda6afe2aef3d11443a359adb535b7d0dd",
-          "semantic_sha256": "1c48884b159fbfdd3346c21a672ea8ce3319fcc09889271bca39796fe9fed1b6"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 7589,
+          "sha256": "a11127b7175ca7e8a0e0c4127ca4326bf2b46ee8aea99a86223096606cf20037",
+          "semantic_sha256": "cd786a24d1c6b45e8bf3b06113fce083fa00297a2de39241a002225814e29e0c"
         },
         "4399": {
           "file": "rules/Loon/4399.list",
@@ -25124,16 +25082,16 @@
         "AdGuardSDNSFilter": {
           "file": "rules/Loon/AdGuardSDNSFilter.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 6976285,
-          "sha256": "e6d35dbe3fafa693121722f1870c04d5dca69ee9a5ae3f7463f8d31f63883bdd",
-          "semantic_sha256": "021fac27560fe14b5269abe66731621b2412645182f00fbd5cc3d2559b18306b"
+          "bytes": 6990841,
+          "sha256": "a0e55c123e3ded9a6daac4d94fb40d8747ed4892e784421622357967c70b7910",
+          "semantic_sha256": "bbdab84cacc6c229c53808fc037e56a22c0ed8a4dc06864c8082f57425929d24"
         },
         "AdGuardSDNSFilterDirect": {
           "file": "rules/Loon/AdGuardSDNSFilterDirect.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 6501,
-          "sha256": "15b87c0698f97fca3003f8786695bb65d56b74117b4cfa74c4afaa9106204b48",
-          "semantic_sha256": "2d24c5365d438c93fd446ee97989a2c4a85bfc24154db6cdf828b7010f24e799"
+          "bytes": 6898,
+          "sha256": "5b328124527e72fd5f1d5ff91cca17769ec616b33e72ba0202bf5a6aff863c78",
+          "semantic_sha256": "31b575fa5d10352ae61eb0b1395f97800f4691de0431e7c2cd81214f4441607c"
         },
         "Adidas": {
           "file": "rules/Loon/Adidas.list",
@@ -25159,16 +25117,16 @@
         "Advertising": {
           "file": "rules/Loon/Advertising.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 8088624,
-          "sha256": "eed01228fb0b49c30df136dd81c41a6bc843b57d2cf240d0c517dae7c1ee13cf",
-          "semantic_sha256": "64104b5accc454dac5838390057642a06ff97ef22b6ac59ed0626b579b68b4f5"
+          "bytes": 8089464,
+          "sha256": "f28aa8daccba5296fb4c0f5c976aeb149e247531bce9538f31eabec936d5b9ce",
+          "semantic_sha256": "68c76e6cf08379ab8bc11f0560f0332964fa660f3c54c696680af56626ab0c15"
         },
         "AdvertisingLite": {
           "file": "rules/Loon/AdvertisingLite.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 6804565,
-          "sha256": "d8888141017ffbf3ca5df329c83c36f7e55ad723c888910cd24b40d7cb17c25c",
-          "semantic_sha256": "a59192c99572cb6feb06d7b398ffbec4522d3b1ba71acda1f1c4e209a98cadfa"
+          "bytes": 6805091,
+          "sha256": "243065d51732248a3c37cead6ca3aee2e5d48776344239a54b8134e6b3647e15",
+          "semantic_sha256": "85b4625fcc15cba495a4d7ee3058c85420b89edbcab0278f7031cd097e8fc82c"
         },
         "AdvertisingMiTV": {
           "file": "rules/Loon/AdvertisingMiTV.list",
@@ -25312,10 +25270,10 @@
         },
         "Amazon": {
           "file": "rules/Loon/Amazon.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 9223,
-          "sha256": "1c189388bf0f60b594a9b0e8a49d51fa95bcd7bcbba2a7e4182829459f324883",
-          "semantic_sha256": "5264a39c60bdd1dc6fa591158529b7f6c2f2118600d15a817521ff02eeb3aa00"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 9381,
+          "sha256": "712021a93cfaf17756e9fee9209dbb3537f3d61ee22bb7ce6c6fd609e833745b",
+          "semantic_sha256": "958bc7e85ed07d7fc4f1b4ca24c842a7a97663ccce35471ed02a4955ca8e7494"
         },
         "AmazonCloud": {
           "file": "rules/Loon/AmazonCloud.list",
@@ -25466,10 +25424,10 @@
         },
         "Apple": {
           "file": "rules/Loon/Apple.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 62738,
-          "sha256": "a8f81818b3651eaf1f838cd3f1fec76fa7f9ba1dee7d32b9b2a6a41a637652df",
-          "semantic_sha256": "49726eedce080608dcfbd1962fdaccae1e6d673625707fee63b4b732e66d3993"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 63214,
+          "sha256": "606f8cdd64ae516b754295d2eea0ebe954e745a180158e5573b15a11b6355ddd",
+          "semantic_sha256": "a26e06fee919fc7499bdee4e39d57d67a9af56a9a360487a38efc51480893250"
         },
         "Apple APNs": {
           "file": "rules/Loon/Apple APNs.list",
@@ -25564,10 +25522,10 @@
         },
         "AppleTV": {
           "file": "rules/Loon/AppleTV.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 300,
-          "sha256": "a4a70348f8285c1eeae23a592f20b362b061b862812b457b5b4987db91079f47",
-          "semantic_sha256": "c2b1111da9cb5c2049e978b95d0ee0223ea037dc59191c05e5a6a91625d3787e"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 454,
+          "sha256": "e5e4157bb6b0dfdb6efe03b233ccde3fb823e15c6ed53fb1f076f729ccbd95e6",
+          "semantic_sha256": "5a7aa23da42d5ef99b72f981890977dee67c6e652a80b0bbcf2ba22a64bc37f9"
         },
         "AppleUpdate": {
           "file": "rules/Loon/AppleUpdate.list",
@@ -25739,10 +25697,10 @@
         },
         "BaiShanYunKeJi": {
           "file": "rules/Loon/BaiShanYunKeJi.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1814,
-          "sha256": "0411c803e1ce0c1a95e1a08e27f59ba56e6117b83095f40d3040facdff47987f",
-          "semantic_sha256": "585613badeece0588f961da8af518432ee1cbbcd72a6a3c2ca593127555d0f85"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1864,
+          "sha256": "324f4852bade3dc708f27444a42840b4db0957d345bf1b3875be7e8550a09c1d",
+          "semantic_sha256": "de5f9cd184564096cf192c98c978a96c81b47ac13d1f5b2672356b407dfbe844"
         },
         "Bandcamp": {
           "file": "rules/Loon/Bandcamp.list",
@@ -25998,10 +25956,10 @@
         },
         "Bootcss": {
           "file": "rules/Loon/Bootcss.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 276,
-          "sha256": "ed5a2209a639be309dabaf58c767ad4c7fc8af3aa00151c7ae8619f69a873247",
-          "semantic_sha256": "fe9af7767f08f9190bd098c1fa984bc976b34ed2a0bdb4d13e6d950aa8d64d5f"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 302,
+          "sha256": "fbcc290395f784a9a1266d753d70f2f98288cfeec63eff80bba252eb26bcbe9a",
+          "semantic_sha256": "13bfaae5132479f99f7bff2910e69c92bb9c14c2f2c310a9508923f53a2119d3"
         },
         "BoXun": {
           "file": "rules/Loon/BoXun.list",
@@ -26244,9 +26202,9 @@
         "China": {
           "file": "rules/Loon/China.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 377815,
-          "sha256": "c358a23607ad5f240bd8d65496e6737891337dab881e06763ce289fe8150501c",
-          "semantic_sha256": "2d62036f4be5c2e00a37938446c76ce86fad96163eb6f96cb477498229605e9d"
+          "bytes": 377894,
+          "sha256": "5e932e288637cd0bed3587eb03e5e69a87f5b83f43eed7858065f094e8b4be8b",
+          "semantic_sha256": "84f1ee7f8043fde36d2c52e149e40151b3294fa792ecd5fb4679771d30d77d0f"
         },
         "ChinaASN": {
           "file": "rules/Loon/ChinaASN.list",
@@ -26341,10 +26299,10 @@
         },
         "ChineseAcademyOfSciences": {
           "file": "rules/Loon/ChineseAcademyOfSciences.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1399,
-          "sha256": "7f7a63b9aa58150df45c952a3c40663e12efaf58e8d4ae35762165c2ab0b89b1",
-          "semantic_sha256": "5e6794e8c84bd14272d929252e806157f91398cfb4df355046a89cf48143adf4"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1425,
+          "sha256": "9ffcc4aea19862f396e38f67524eb890ea19d46d3846ee9ed0917a711e41e146",
+          "semantic_sha256": "2b5f6361aeddb55c173b4d1445dce2e7ccb01e38febaed3ebcf5e37380d10c41"
         },
         "CHT": {
           "file": "rules/Loon/CHT.list",
@@ -26628,10 +26586,10 @@
         },
         "Copilot": {
           "file": "rules/Loon/Copilot.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 12642,
-          "sha256": "75caa5b62fcba7f0af2ae28186453b7ca640b4735cde772eb0563714e5b63a7c",
-          "semantic_sha256": "511bcc0618431dda8c347dda6b283b50e98fe9f8480c056ec839e6df7fcac81f"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 12744,
+          "sha256": "2d89c2e0d143f7551620fab332a3e1d53cd2e07e0fe57ead629480b0fd6803fa",
+          "semantic_sha256": "b56009c3bd82879554478a4c6d9234c5768b53f820475418c762d87ca6143dcc"
         },
         "CopyManga": {
           "file": "rules/Loon/CopyManga.list",
@@ -27363,10 +27321,10 @@
         },
         "Epic": {
           "file": "rules/Loon/Epic.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 702,
-          "sha256": "0116934b1869f601f839428cd573da89eb4db05f23aeeb304065ea2516b85a4b",
-          "semantic_sha256": "cf1462b632c9470e62b9dc9efa756a563a7bb3f66291bc1c5d6eb332007b1749"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1187,
+          "sha256": "b84798b0c98ba054cd197e0b24e98ec0bb4d51eb3da5dfe65f0f841781896297",
+          "semantic_sha256": "618486f4306992529cb614d27f0a553ae7c6591dd7a81b59bc3489fe11b79e2f"
         },
         "EpicBrowser": {
           "file": "rules/Loon/EpicBrowser.list",
@@ -27776,10 +27734,10 @@
         },
         "GaoDe": {
           "file": "rules/Loon/GaoDe.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 412,
-          "sha256": "4fafe8157b73b6e58f7f065ee249ec103c223566798619b3b8e4e778b6ba2912",
-          "semantic_sha256": "d29d4883d8d96ba96315c95b0416880eff29e3147811277792b6bcc0d37b66db"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 637,
+          "sha256": "df6f6a6653ed8887ede16f0d486135deb943de750606f2f67a46be3092200fe8",
+          "semantic_sha256": "0b77dd4b6ada6332b3ef5e42d279d09dfff494d9c2329244adbdc51fbb564ac8"
         },
         "Garena": {
           "file": "rules/Loon/Garena.list",
@@ -27882,16 +27840,16 @@
         "Global": {
           "file": "rules/Loon/Global.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 922320,
-          "sha256": "59256f620a3827551c4a04322284095aded7f8d78b1e02a41b9b7607d52fe7ab",
-          "semantic_sha256": "a82791ab2ab82f322c30275370d96cc44f450313635be377eec3eac77c41a07b"
+          "bytes": 924576,
+          "sha256": "b0ca7f4244f24d15dc561a027787aadb79de9a9b5a15c1c960d5dc81ead9abea",
+          "semantic_sha256": "aa8e1e4b54d0deb9c4986460b0e8a16a543490975d77ff47a46b0d36e71d1cb3"
         },
         "GlobalAI": {
           "file": "rules/Loon/GlobalAI.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 13479,
-          "sha256": "6cc5453e7169ca6b01b1b72a72cf46b8884e515efa337ea89d7830adfb0bf3bf",
-          "semantic_sha256": "05eecfd1a814ffab924036629f37bc53dc099505ef1dedb887c6867bbc983496"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 15009,
+          "sha256": "5b6dd10b4db6b1c47a1382355a6ac061ce1e25abd0da76977d855e5e8bfe6576",
+          "semantic_sha256": "a72bf8225d81bfc08794150927fcb078b825f4395a74d4226e026f647b8523e0"
         },
         "GlobalCDN": {
           "file": "rules/Loon/GlobalCDN.list",
@@ -27923,10 +27881,10 @@
         },
         "GlobalMedia": {
           "file": "rules/Loon/GlobalMedia.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 53331,
-          "sha256": "15b6770c92622a73bd95da11410a9d4065a22bfe97cf05a53311561f23c49db7",
-          "semantic_sha256": "a213b8bc575408c961fcf45a8ec5afc5d3974154de379549bf154e123de625cb"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 53564,
+          "sha256": "d6f88b851303f024a04d0d2958f7b14e88a718b912a7bac85096ce0e46427209",
+          "semantic_sha256": "7ae15d1d2119ab45af1595c8f309d33b56c43ddd0e37bd2174799ef1635dd1d1"
         },
         "GlobalNetDisk": {
           "file": "rules/Loon/GlobalNetDisk.list",
@@ -28152,19 +28110,12 @@
           "sha256": "cac087949db266c31166d8f32b9ae3d20299c5df4d8486f5c731c867cc34c346",
           "semantic_sha256": "61c13183cf401371d24ee0ac986eed60159dd3fb0c9d82ff976e560ab3ad5805"
         },
-        "HBOHK": {
-          "file": "rules/Loon/HBOHK.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1936,
-          "sha256": "952e025ad652a69757bdb4df9224e0bd1d4dd1565b3b10bf0c997f9c4c92a498",
-          "semantic_sha256": "0f44db4ba02d2f62fa8bfad2cb6b13615ba164183b978359aa9393edc84b5174"
-        },
         "HBOUSA": {
           "file": "rules/Loon/HBOUSA.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1980,
-          "sha256": "e6d2dd8c1567838d9577b5f109c8cefa15c4f66db2c55efb9d50d8272d7b10ec",
-          "semantic_sha256": "78277ffd3f98916d1354fdd758538d95aae03fd33d95799264c998f332ef9b0a"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 669,
+          "sha256": "19addc7e3b4e3209c75cb3c9831fff8f53710f8fe7382d328f0a8c7c4abe4f79",
+          "semantic_sha256": "ba5119c5d74b64f011029e805a696d6fe64ca0c1a5287352e339ae15e90f2de6"
         },
         "HCaptcha": {
           "file": "rules/Loon/HCaptcha.list",
@@ -28385,17 +28336,10 @@
         },
         "HuluJP": {
           "file": "rules/Loon/HuluJP.list",
-          "rule_updated_at": null,
-          "bytes": 1840,
-          "sha256": "409e9325ccfc0eb268ac3846467bb96b95a81bdba06f90eda2163c7013cba656",
-          "semantic_sha256": "6f4ee962726a68c77a330fdb6f09111e2f5fce71b2d5211926133e372f8ca573"
-        },
-        "HuluUSA": {
-          "file": "rules/Loon/HuluUSA.list",
-          "rule_updated_at": null,
-          "bytes": 1841,
-          "sha256": "62f9872cb897b15c9feeb72cfc5eee64ffce1fb623450d83c3c2b46f1a6bc243",
-          "semantic_sha256": "6f4ee962726a68c77a330fdb6f09111e2f5fce71b2d5211926133e372f8ca573"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 352,
+          "sha256": "1a392315080e1227b430e9cbe6ddd2d08078248cd7bc7d0752f37a08b63f3d78",
+          "semantic_sha256": "f6b72f2958a8dd0873238cfa0589d449d3a4fe5ddae6152d8abe58fbaddb139f"
         },
         "HumbleBundle": {
           "file": "rules/Loon/HumbleBundle.list",
@@ -28798,10 +28742,10 @@
         },
         "JingDong": {
           "file": "rules/Loon/JingDong.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 7281,
-          "sha256": "fd43e833fc3bdcd94290f9f0a6ddd7f3712f76c8999b8d3c4cf22e1540fd32d7",
-          "semantic_sha256": "87b5561543c3c552025e744e38f213685475d099b0062dcd36a5a541abcf8aea"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 8035,
+          "sha256": "6af632620e7e1c6e521414cd75c425fa2e0f6e27215bdcbb2f5b0a273fe34385",
+          "semantic_sha256": "18c888812bfa804600651d809f336b45b2a31f27cec8b9f9c6c45faddd394eb7"
         },
         "JingDongCloud": {
           "file": "rules/Loon/JingDongCloud.list",
@@ -28896,10 +28840,10 @@
         },
         "KakaoTalk": {
           "file": "rules/Loon/KakaoTalk.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 655,
-          "sha256": "918d64efe9124e31f91fdcdb92c04745cb2eaab7c81e5e899b27116937e9cb6c",
-          "semantic_sha256": "1479e4627ddd1fc8f6a667f3549d06d37efc4e8bc183316f2f835beed4e8d8a0"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 2076,
+          "sha256": "24643f9922e3a4a1feb679d2948326e86729afc19b9acb70471d7cb8cbcfce27",
+          "semantic_sha256": "8612d35b066b2e8e88b27fdbf7dcb0a9b6a7f140c24f45366b599fec5a36225d"
         },
         "Kantv": {
           "file": "rules/Loon/Kantv.list",
@@ -29057,10 +29001,10 @@
         },
         "KugouKuwo": {
           "file": "rules/Loon/KugouKuwo.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 3853,
-          "sha256": "6a666d11697e380da1320406078f31805bc7daeca019097088b863ec3bf35cc3",
-          "semantic_sha256": "9ba17b680b7f4439062efd85db4f0e8f4726b6282f24d357df6bc540f6e62546"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 4238,
+          "sha256": "c74dcdc3ca995e3b4de1ac5f04b1d1932f0b27595adbc64bb741af105299f48d",
+          "semantic_sha256": "bba9dba3af65259dda1bac0e3dcb3521c5de2d66537e3bc21298d5bbb5c427d9"
         },
         "KuKeMusic": {
           "file": "rules/Loon/KuKeMusic.list",
@@ -29148,10 +29092,10 @@
         },
         "LeTV": {
           "file": "rules/Loon/LeTV.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 564,
-          "sha256": "ff68d1607a9a922caba25ce2f1378b8ee62864c8ce5c7f63ec7ad1d4847fb4b9",
-          "semantic_sha256": "80a2afe6022398a3b161a231c55fd0951fd86f8b9587eb501e262e78210c0cb3"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 756,
+          "sha256": "2c2b594157a305da2d50e0de3018594a3c4e5dcd9445b54e03d119e14e808350",
+          "semantic_sha256": "e20b43715272a1eb8fc7609e743fbc1d0219fe1157f707a89f3c2477ea955129"
         },
         "LG": {
           "file": "rules/Loon/LG.list",
@@ -29540,10 +29484,10 @@
         },
         "Microsoft": {
           "file": "rules/Loon/Microsoft.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 30680,
-          "sha256": "b71bd26598e964dcb9c2f6d483c35a500334c08b2d154416471f5541ac481a93",
-          "semantic_sha256": "c812698f5e488a781b4cbbb4967afc1b1aabaa98edd18cab2f2697a8b9ee60e1"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 30728,
+          "sha256": "e042072170bb298b0a5a92b27203b484d25d2a13d791d531d0f3a16b8a0e9a4a",
+          "semantic_sha256": "23d5c0a729c96cfc67b59536cd2994fed8a9a521a8fd80bcbeb24424a8e28a78"
         },
         "MicrosoftDev": {
           "file": "rules/Loon/MicrosoftDev.list",
@@ -29890,10 +29834,10 @@
         },
         "Netflix": {
           "file": "rules/Loon/Netflix.list",
-          "rule_updated_at": null,
-          "bytes": 57359,
-          "sha256": "d38c11609c30992a930fd4d64a3d130caf2f49e33995bc4133d6774f3dfc3513",
-          "semantic_sha256": "ef43d756033202de2fb7def0966d3523278211dac1e50dc992a95cb6ac816f58"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 57416,
+          "sha256": "ef481d6d8115217364723c0d7c11e2ab61aa91619e0fab3f620eb9c6aa1857bd",
+          "semantic_sha256": "179a70c903303ee6a50b8167b5437d343a87f66ef7c6e22919db3eefe7664979"
         },
         "Netlify": {
           "file": "rules/Loon/Netlify.list",
@@ -30051,10 +29995,10 @@
         },
         "NTPService": {
           "file": "rules/Loon/NTPService.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2975,
-          "sha256": "8bf0d6fdb3f782f4da8adc36370323802da6a9aef9e96ccab0c6664e08900cdc",
-          "semantic_sha256": "8af194e8cacdc326a9fcf797fbbe1f5e18a43f134c5b6a057713dde3d55d44e2"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 6086,
+          "sha256": "2b6dad8143bd2d448b77fb2e2c226b6972c2b84ab551c717dfbca8f9a7cbf1cd",
+          "semantic_sha256": "6949bf768985b4277854c461f0fbf339525679bbe3dea80b2d900a375b648f1d"
         },
         "Nurofen": {
           "file": "rules/Loon/Nurofen.list",
@@ -30548,10 +30492,10 @@
         },
         "Privacy": {
           "file": "rules/Loon/Privacy.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 1461954,
-          "sha256": "167c25b466bd434f008383a0be97041636fa291303dfa467d21a23afdcdc1f6b",
-          "semantic_sha256": "c88ae984813c660cbf0927533fd62702a6ccf1833e8373c5547d31de110a6249"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1462263,
+          "sha256": "2eac669687fa59be9845f160d141cf66d2fe45513af35c55bded94138990b1ab",
+          "semantic_sha256": "f9f32e333a3dc3d3bd63bb2a3635fa9a73b4fdddb4eed6b01a454ecdfb1e76f9"
         },
         "PrivateTracker": {
           "file": "rules/Loon/PrivateTracker.list",
@@ -30667,10 +30611,10 @@
         },
         "QiNiuYun": {
           "file": "rules/Loon/QiNiuYun.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1585,
-          "sha256": "1f5af6aaf320eb74be73c400515d743ab51645d4fa6067df14c544f978395aa0",
-          "semantic_sha256": "21f47bc853d29fda706bc09ef5a9f1ea545de7ca603b191706b82938b532e22b"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1614,
+          "sha256": "097b31333a09d08368b8532ce39e571ff70701fbb79838c0be9c8f4789180a3c",
+          "semantic_sha256": "df73eb1267f43ba630bc058f4d6147a34074a55568c44e151127669f2e0bacfd"
         },
         "QiXin": {
           "file": "rules/Loon/QiXin.list",
@@ -30989,10 +30933,10 @@
         },
         "Scholar": {
           "file": "rules/Loon/Scholar.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 7094,
-          "sha256": "0619a5ac9bcd9481693a2877871ed069b4b27d6fc99d3afbe665b3e54d703b8a",
-          "semantic_sha256": "303b4a5ba258b69c283e772560ec9d7930a5b360e8f1a36aca98b334a5cf2832"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 15350,
+          "sha256": "6d92b3e6cba3df04b11adc2d154657c38694829b30b430d5328a41ca14c8232b",
+          "semantic_sha256": "8a4928f21923dca43f10032559801631ec6da765b6bad62d2854a732728d69b0"
         },
         "Schoopia": {
           "file": "rules/Loon/Schoopia.list",
@@ -31122,10 +31066,10 @@
         },
         "ShiJiChaoXing": {
           "file": "rules/Loon/ShiJiChaoXing.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1093,
-          "sha256": "ac2e672869d4416b33534df0ad4cf551bd3800153ed242faea461c3c42001f0b",
-          "semantic_sha256": "31735c5eb4a82d26d58b43d0c1fe8be8e7ae5620c406bf417f8fc4980f5845c5"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1173,
+          "sha256": "16f9cace8963115501c82b3b915f57d97151f8cb2aec73483089e7b2b5c09e44",
+          "semantic_sha256": "c983e31380c893e29ef27c87dc99d5b42caf24db66fb7350ad0035e0c58feae5"
         },
         "ShiNongZhiKe": {
           "file": "rules/Loon/ShiNongZhiKe.list",
@@ -31619,10 +31563,10 @@
         },
         "TaiheMusic": {
           "file": "rules/Loon/TaiheMusic.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 443,
-          "sha256": "8e14139452bc8751af7ee1e9161102c39f3712d2e9f7ae8eb9e2a8498ee91e87",
-          "semantic_sha256": "c098e81c372f54027a2b4857988decf68bd5084e4b3487f602f24a135f6a16cc"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 527,
+          "sha256": "7114ca4d626d9ce0af8c22338b54316584ae4ec3ec0da878f671a95532d07971",
+          "semantic_sha256": "e18e26043732f0d23b3d4d7136cd2fe3c57830617cd17de014b787fdc0bb6739"
         },
         "TaiKang": {
           "file": "rules/Loon/TaiKang.list",
@@ -31920,10 +31864,10 @@
         },
         "TigerFintech": {
           "file": "rules/Loon/TigerFintech.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 729,
-          "sha256": "0470f24083f02de32c457560575ff5e68137ddf12afa0c35dd1f0f1dab27dd68",
-          "semantic_sha256": "b1fae91e860c3db4132a4bfa8a51442e8d7d9905006cfebc55339eff5fd66be6"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 760,
+          "sha256": "d1c4a3ba5992890339f09025611c35d0a90ac6662a41f6d9cde503ba51577b2a",
+          "semantic_sha256": "7a3a5a4f1f085bb07a20554d10f107acf7c7725e76e5a109daef9487bcbf4653"
         },
         "TikTok": {
           "file": "rules/Loon/TikTok.list",
@@ -32445,10 +32389,10 @@
         },
         "WangSuKeJi": {
           "file": "rules/Loon/WangSuKeJi.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 5121,
-          "sha256": "d564e2db0a1da75de5f4705253efe3f0c1275180da16a6a0ad3737354d512f01",
-          "semantic_sha256": "9e79c0664201b06d64c0ed16ad4460d093ebf2b1035b238979928ad9a115ccda"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 5216,
+          "sha256": "13a6dd4008296132b025e0d905bca45977a4f502843ef014bcdd740adf654a01",
+          "semantic_sha256": "7e73e5174669056da70c0fcb1a87737000b3399c4f2a71802e56a37eaa3d3dac"
         },
         "WangXinKeJi": {
           "file": "rules/Loon/WangXinKeJi.list",
@@ -32466,10 +32410,10 @@
         },
         "WanMeiShiJie": {
           "file": "rules/Loon/WanMeiShiJie.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 508,
-          "sha256": "07b7c56a90b5b3c5bf9ccb1198537390bc810d461ca61d010a43f659987b855a",
-          "semantic_sha256": "e5988f1976f94195f28c7468d26cd0472d8e78d3b1aa526d1a71b6919a1aaf48"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 788,
+          "sha256": "f0d2523db2b9f56df0a9092bfd142db80f97417a5fdc82450db96163b5bbba85",
+          "semantic_sha256": "edfc564d905b091850f6667a62a9c63c45367aef3ab2cc9f1fea6077023a4192"
         },
         "WarGaming": {
           "file": "rules/Loon/WarGaming.list",
@@ -32837,10 +32781,10 @@
         },
         "XieCheng": {
           "file": "rules/Loon/XieCheng.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 942,
-          "sha256": "fe2fcd1fb2298acd9ef5397d1a6689b14cf505fa97d3719f4b30e42615db8a5d",
-          "semantic_sha256": "cbe3795b6a257d4b0034758a52efee746db3591a410aa26627b2f3158dffbd08"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1429,
+          "sha256": "4f266bf639e00b62cc75cc4b93063e0caafea8381807a5be8e7e6d3d82ce39df",
+          "semantic_sha256": "bdf7b3187589df11f0d98b29d3543f790738e54c5850516a8dc7f0808c8d6d69"
         },
         "XiMaLaYa": {
           "file": "rules/Loon/XiMaLaYa.list",
@@ -32970,10 +32914,10 @@
         },
         "YouTube": {
           "file": "rules/Loon/YouTube.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 5476,
-          "sha256": "f82cbd7cc4a5f8589f77066bbd388427e0a7020d74b21d86ca0d4d6a8e66f189",
-          "semantic_sha256": "e56c740340d04459b40ce2be9cb651cb0610d71c2dd31670cd5395691c5071dd"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 5581,
+          "sha256": "a54b2a551c93fd64073970216b22934ea53bef05038e2818798ef5d6fe3ebe77",
+          "semantic_sha256": "3145f9a3f2043a83e001a012faddcc527ea9a18b5963aa2bcda4d41a0977cb7b"
         },
         "YouTubeMusic": {
           "file": "rules/Loon/YouTubeMusic.list",
@@ -33230,7 +33174,7 @@
       }
     },
     "Shadowrocket": {
-      "rule_count": 1186,
+      "rule_count": 1184,
       "rules": {
         "56": {
           "file": "rules/Shadowrocket/56.list",
@@ -33255,10 +33199,10 @@
         },
         "360": {
           "file": "rules/Shadowrocket/360.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 6826,
-          "sha256": "c10b91d394c46dcdba89cf053bcf61825cb708fe187a13ac9328ba831b199173",
-          "semantic_sha256": "1c48884b159fbfdd3346c21a672ea8ce3319fcc09889271bca39796fe9fed1b6"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 7589,
+          "sha256": "9acb8a2c3cb1eb88ba3ec4d87eee32762a0e743b1d3af1294c721b1c600c7a22",
+          "semantic_sha256": "cd786a24d1c6b45e8bf3b06113fce083fa00297a2de39241a002225814e29e0c"
         },
         "4399": {
           "file": "rules/Shadowrocket/4399.list",
@@ -33431,16 +33375,16 @@
         "AdGuardSDNSFilter": {
           "file": "rules/Shadowrocket/AdGuardSDNSFilter.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 6976285,
-          "sha256": "c2b1a0b23a837d43b316fd8d9560fe16486b792076f7169540fa50f14f3bcc93",
-          "semantic_sha256": "021fac27560fe14b5269abe66731621b2412645182f00fbd5cc3d2559b18306b"
+          "bytes": 6990841,
+          "sha256": "f302f5207e50913b14f6ec278086912c2b41917ff71ebfe12f285b64f64f0ce0",
+          "semantic_sha256": "bbdab84cacc6c229c53808fc037e56a22c0ed8a4dc06864c8082f57425929d24"
         },
         "AdGuardSDNSFilterDirect": {
           "file": "rules/Shadowrocket/AdGuardSDNSFilterDirect.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 6501,
-          "sha256": "8cc943c2186a8e74a11906b36b505a7a0ed8fdbdcca13be0c1cd1c2a3124523d",
-          "semantic_sha256": "2d24c5365d438c93fd446ee97989a2c4a85bfc24154db6cdf828b7010f24e799"
+          "bytes": 6898,
+          "sha256": "adad68a7b8a39fafac14f4fc561e10c89e1b25e9fa2c1e5508bc1db980fe915d",
+          "semantic_sha256": "31b575fa5d10352ae61eb0b1395f97800f4691de0431e7c2cd81214f4441607c"
         },
         "Adidas": {
           "file": "rules/Shadowrocket/Adidas.list",
@@ -33466,16 +33410,16 @@
         "Advertising": {
           "file": "rules/Shadowrocket/Advertising.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 8088624,
-          "sha256": "2b197a4ab8a4bd408abf8f830e159d3844edc8e4f9fb4082e9cda2c3acd30fbd",
-          "semantic_sha256": "64104b5accc454dac5838390057642a06ff97ef22b6ac59ed0626b579b68b4f5"
+          "bytes": 8089464,
+          "sha256": "52d16fb943d9dd26ef6fcf2969eec81844d79117720baa048cd9f1930ec24e70",
+          "semantic_sha256": "68c76e6cf08379ab8bc11f0560f0332964fa660f3c54c696680af56626ab0c15"
         },
         "AdvertisingLite": {
           "file": "rules/Shadowrocket/AdvertisingLite.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 6804565,
-          "sha256": "1bcb115ef71b493ac75202a9ac97afcb54c3527d5d3b0b4b93c24491abc01ea5",
-          "semantic_sha256": "a59192c99572cb6feb06d7b398ffbec4522d3b1ba71acda1f1c4e209a98cadfa"
+          "bytes": 6805091,
+          "sha256": "d94d775df1209aaf83a0b353a8655313fcba09046350833876e66a83160e82df",
+          "semantic_sha256": "85b4625fcc15cba495a4d7ee3058c85420b89edbcab0278f7031cd097e8fc82c"
         },
         "AdvertisingMiTV": {
           "file": "rules/Shadowrocket/AdvertisingMiTV.list",
@@ -33619,10 +33563,10 @@
         },
         "Amazon": {
           "file": "rules/Shadowrocket/Amazon.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 9223,
-          "sha256": "1eb46f66ce80e612f0e23ea75621773c12bdfbaacf816e927fd56c2f41225ed3",
-          "semantic_sha256": "5264a39c60bdd1dc6fa591158529b7f6c2f2118600d15a817521ff02eeb3aa00"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 9381,
+          "sha256": "09d468e0915c50f34293d8779b376eb18a4718a0aebfdc035bc29bf7ba389ab4",
+          "semantic_sha256": "958bc7e85ed07d7fc4f1b4ca24c842a7a97663ccce35471ed02a4955ca8e7494"
         },
         "AmazonCloud": {
           "file": "rules/Shadowrocket/AmazonCloud.list",
@@ -33773,10 +33717,10 @@
         },
         "Apple": {
           "file": "rules/Shadowrocket/Apple.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 62738,
-          "sha256": "04fdeedf460def843df86c7f6c81b740e536a88352a56e042d8ef4d9293d9cfd",
-          "semantic_sha256": "49726eedce080608dcfbd1962fdaccae1e6d673625707fee63b4b732e66d3993"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 63214,
+          "sha256": "1a1e1ce1b36f4342ffec1a65fcf32ba51bbeb2d6b3e60a42d3e005e403937273",
+          "semantic_sha256": "a26e06fee919fc7499bdee4e39d57d67a9af56a9a360487a38efc51480893250"
         },
         "Apple APNs": {
           "file": "rules/Shadowrocket/Apple APNs.list",
@@ -33871,10 +33815,10 @@
         },
         "AppleTV": {
           "file": "rules/Shadowrocket/AppleTV.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 300,
-          "sha256": "3872e7a0bec3c4d003ad060aac45ac30b51d20b853c1df7f9cee4f886492eb4e",
-          "semantic_sha256": "c2b1111da9cb5c2049e978b95d0ee0223ea037dc59191c05e5a6a91625d3787e"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 454,
+          "sha256": "1efa1f9610695f7d0709210f50302e01fe50169c16ab9ece606e62a8af00e919",
+          "semantic_sha256": "5a7aa23da42d5ef99b72f981890977dee67c6e652a80b0bbcf2ba22a64bc37f9"
         },
         "AppleUpdate": {
           "file": "rules/Shadowrocket/AppleUpdate.list",
@@ -34046,10 +33990,10 @@
         },
         "BaiShanYunKeJi": {
           "file": "rules/Shadowrocket/BaiShanYunKeJi.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1814,
-          "sha256": "654f0892d82ddd2e8c164740881254f451433fea444c4aa4799e3c9f3b18b5f2",
-          "semantic_sha256": "585613badeece0588f961da8af518432ee1cbbcd72a6a3c2ca593127555d0f85"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1864,
+          "sha256": "1f4117f3709ba1c7b3c1851660bf8619a84b48b8445ed51e182c193cbb695162",
+          "semantic_sha256": "de5f9cd184564096cf192c98c978a96c81b47ac13d1f5b2672356b407dfbe844"
         },
         "Bandcamp": {
           "file": "rules/Shadowrocket/Bandcamp.list",
@@ -34305,10 +34249,10 @@
         },
         "Bootcss": {
           "file": "rules/Shadowrocket/Bootcss.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 276,
-          "sha256": "1758a46f80305b1c72a81d5defc12a298c322d330f38c62c004488c231e2a368",
-          "semantic_sha256": "fe9af7767f08f9190bd098c1fa984bc976b34ed2a0bdb4d13e6d950aa8d64d5f"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 302,
+          "sha256": "444a9ae7b4979ddd1f7240ce219477c08af6b4ad18bd44e437af155a7ceb62c7",
+          "semantic_sha256": "13bfaae5132479f99f7bff2910e69c92bb9c14c2f2c310a9508923f53a2119d3"
         },
         "BoXun": {
           "file": "rules/Shadowrocket/BoXun.list",
@@ -34551,9 +34495,9 @@
         "China": {
           "file": "rules/Shadowrocket/China.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 377815,
-          "sha256": "ec201ce937495cebe06cc453656b6addf194a555d57980144bf03756d5782de4",
-          "semantic_sha256": "2d62036f4be5c2e00a37938446c76ce86fad96163eb6f96cb477498229605e9d"
+          "bytes": 377894,
+          "sha256": "ef28912a6f45e7e4fbfc28610fef59c67773a205f3660d64898eebdcb3fe6499",
+          "semantic_sha256": "84f1ee7f8043fde36d2c52e149e40151b3294fa792ecd5fb4679771d30d77d0f"
         },
         "ChinaASN": {
           "file": "rules/Shadowrocket/ChinaASN.list",
@@ -34648,10 +34592,10 @@
         },
         "ChineseAcademyOfSciences": {
           "file": "rules/Shadowrocket/ChineseAcademyOfSciences.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1399,
-          "sha256": "473b830bd4fefd50c446ebe2f47541879d25fc2ca53a2a0da36b1b3a2bc67c37",
-          "semantic_sha256": "5e6794e8c84bd14272d929252e806157f91398cfb4df355046a89cf48143adf4"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1425,
+          "sha256": "b4bea0429d5808eeedb3dcf424b45cd6ca6b0c5ba6b71c468f3f2dd99c18bd15",
+          "semantic_sha256": "2b5f6361aeddb55c173b4d1445dce2e7ccb01e38febaed3ebcf5e37380d10c41"
         },
         "CHT": {
           "file": "rules/Shadowrocket/CHT.list",
@@ -34935,10 +34879,10 @@
         },
         "Copilot": {
           "file": "rules/Shadowrocket/Copilot.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 12642,
-          "sha256": "f64b418c9ff6d8f6849afdd57392689f74c3c5b33a80104eef96bbcbb0f6a324",
-          "semantic_sha256": "511bcc0618431dda8c347dda6b283b50e98fe9f8480c056ec839e6df7fcac81f"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 12744,
+          "sha256": "b7b7604a90aefe0e3d61c749e8a618759ae3679ffafab81dacc15ca34f39d3f3",
+          "semantic_sha256": "b56009c3bd82879554478a4c6d9234c5768b53f820475418c762d87ca6143dcc"
         },
         "CopyManga": {
           "file": "rules/Shadowrocket/CopyManga.list",
@@ -35670,10 +35614,10 @@
         },
         "Epic": {
           "file": "rules/Shadowrocket/Epic.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 702,
-          "sha256": "64f6a911aca9fc0066109e5abd4a1adfe3ba596d4dcd43790efc34d6fe45cfaa",
-          "semantic_sha256": "cf1462b632c9470e62b9dc9efa756a563a7bb3f66291bc1c5d6eb332007b1749"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1187,
+          "sha256": "d8dc5348376920432b5881257679ed47761c8b9cade937361cd0089ad9e56853",
+          "semantic_sha256": "618486f4306992529cb614d27f0a553ae7c6591dd7a81b59bc3489fe11b79e2f"
         },
         "EpicBrowser": {
           "file": "rules/Shadowrocket/EpicBrowser.list",
@@ -36083,10 +36027,10 @@
         },
         "GaoDe": {
           "file": "rules/Shadowrocket/GaoDe.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 412,
-          "sha256": "2536359d8c84a299212607b0df09e930ddc0b72b145b898b60004e3cf9948bb3",
-          "semantic_sha256": "d29d4883d8d96ba96315c95b0416880eff29e3147811277792b6bcc0d37b66db"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 637,
+          "sha256": "c3d3fa1b780fc7d61e0eaaad6de4ba97a9486506a7a467caf138f1373bd8f5e6",
+          "semantic_sha256": "0b77dd4b6ada6332b3ef5e42d279d09dfff494d9c2329244adbdc51fbb564ac8"
         },
         "Garena": {
           "file": "rules/Shadowrocket/Garena.list",
@@ -36189,16 +36133,16 @@
         "Global": {
           "file": "rules/Shadowrocket/Global.list",
           "rule_updated_at": "2026-12-02",
-          "bytes": 922320,
-          "sha256": "59587d554ee6e9d0c3b339c0d4f17de915ab52edf7119dfa63f88da77c8ae567",
-          "semantic_sha256": "a82791ab2ab82f322c30275370d96cc44f450313635be377eec3eac77c41a07b"
+          "bytes": 924576,
+          "sha256": "da44d688e89618c4a0b527aefbb50c60ed9bd73cd013c90e56ff11917267c689",
+          "semantic_sha256": "aa8e1e4b54d0deb9c4986460b0e8a16a543490975d77ff47a46b0d36e71d1cb3"
         },
         "GlobalAI": {
           "file": "rules/Shadowrocket/GlobalAI.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 13479,
-          "sha256": "16fbbdddc2e1cac2fa6d6424747961cab5cd18509b24b1f0093dc08aa185ec06",
-          "semantic_sha256": "05eecfd1a814ffab924036629f37bc53dc099505ef1dedb887c6867bbc983496"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 15009,
+          "sha256": "8804cf4db14d53836b99473b532cefcaa523db7f7c85244bdad30b09cd368dcf",
+          "semantic_sha256": "a72bf8225d81bfc08794150927fcb078b825f4395a74d4226e026f647b8523e0"
         },
         "GlobalCDN": {
           "file": "rules/Shadowrocket/GlobalCDN.list",
@@ -36230,10 +36174,10 @@
         },
         "GlobalMedia": {
           "file": "rules/Shadowrocket/GlobalMedia.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 53331,
-          "sha256": "41511b724ee2c12c01ba7040344e10b0b147ff3c97d5c7efec52f89355386651",
-          "semantic_sha256": "a213b8bc575408c961fcf45a8ec5afc5d3974154de379549bf154e123de625cb"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 53564,
+          "sha256": "448d825b6da21e05f23ed0bb64dcf78cdaf25c48a74ed4ba2a98393cef11cbcb",
+          "semantic_sha256": "7ae15d1d2119ab45af1595c8f309d33b56c43ddd0e37bd2174799ef1635dd1d1"
         },
         "GlobalNetDisk": {
           "file": "rules/Shadowrocket/GlobalNetDisk.list",
@@ -36459,19 +36403,12 @@
           "sha256": "80aba330cbba2ff0f629d7ecc5ee7e10b105d5d592a0171cbcad059d565ee1b4",
           "semantic_sha256": "61c13183cf401371d24ee0ac986eed60159dd3fb0c9d82ff976e560ab3ad5805"
         },
-        "HBOHK": {
-          "file": "rules/Shadowrocket/HBOHK.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1936,
-          "sha256": "72dfc373de30f76cddaa8e3ce7320b2e400171a7307598cb84935666e60eb71a",
-          "semantic_sha256": "0f44db4ba02d2f62fa8bfad2cb6b13615ba164183b978359aa9393edc84b5174"
-        },
         "HBOUSA": {
           "file": "rules/Shadowrocket/HBOUSA.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1980,
-          "sha256": "5e57a453f680f87f20755f6d819cedc7cc01a3122c1fc588be2a83f95f0a6081",
-          "semantic_sha256": "78277ffd3f98916d1354fdd758538d95aae03fd33d95799264c998f332ef9b0a"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 669,
+          "sha256": "d526a609cbf203139401767e4f280d49d8da8be810b2c000a0b61121bd0acad0",
+          "semantic_sha256": "ba5119c5d74b64f011029e805a696d6fe64ca0c1a5287352e339ae15e90f2de6"
         },
         "HCaptcha": {
           "file": "rules/Shadowrocket/HCaptcha.list",
@@ -36692,17 +36629,10 @@
         },
         "HuluJP": {
           "file": "rules/Shadowrocket/HuluJP.list",
-          "rule_updated_at": null,
-          "bytes": 1840,
-          "sha256": "837282bf33afccb28fe10281619e3ec515436217c462dd1b4fce7cae38caf48f",
-          "semantic_sha256": "6f4ee962726a68c77a330fdb6f09111e2f5fce71b2d5211926133e372f8ca573"
-        },
-        "HuluUSA": {
-          "file": "rules/Shadowrocket/HuluUSA.list",
-          "rule_updated_at": null,
-          "bytes": 1841,
-          "sha256": "3fa453ab3491fb00c8e6570ca5854451cb266158a184315b76bb2ee0dae4588a",
-          "semantic_sha256": "6f4ee962726a68c77a330fdb6f09111e2f5fce71b2d5211926133e372f8ca573"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 352,
+          "sha256": "1928ec4236757a07690d997f7fc279ccce95e8e61a4b178dd9d4c6ced1353701",
+          "semantic_sha256": "f6b72f2958a8dd0873238cfa0589d449d3a4fe5ddae6152d8abe58fbaddb139f"
         },
         "HumbleBundle": {
           "file": "rules/Shadowrocket/HumbleBundle.list",
@@ -37105,10 +37035,10 @@
         },
         "JingDong": {
           "file": "rules/Shadowrocket/JingDong.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 7281,
-          "sha256": "24c3cc644cdd3f34dd292d339b0faaa7da37baddbcd1ce873d712cb5e2cc31d7",
-          "semantic_sha256": "87b5561543c3c552025e744e38f213685475d099b0062dcd36a5a541abcf8aea"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 8035,
+          "sha256": "5387aaa52a7fd9d83193239ceb3c99e5d94930d5891b7ecc50bb7826f91df452",
+          "semantic_sha256": "18c888812bfa804600651d809f336b45b2a31f27cec8b9f9c6c45faddd394eb7"
         },
         "JingDongCloud": {
           "file": "rules/Shadowrocket/JingDongCloud.list",
@@ -37203,10 +37133,10 @@
         },
         "KakaoTalk": {
           "file": "rules/Shadowrocket/KakaoTalk.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 655,
-          "sha256": "13c20301b714a51b55926b10c2d48486a201cec7087eacc7be824f705a0452cb",
-          "semantic_sha256": "1479e4627ddd1fc8f6a667f3549d06d37efc4e8bc183316f2f835beed4e8d8a0"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 2076,
+          "sha256": "01b33d854a6d67cc20d0664a2ad9b45d2e4c1373b3933b591d53bd5d8b9f5646",
+          "semantic_sha256": "8612d35b066b2e8e88b27fdbf7dcb0a9b6a7f140c24f45366b599fec5a36225d"
         },
         "Kantv": {
           "file": "rules/Shadowrocket/Kantv.list",
@@ -37364,10 +37294,10 @@
         },
         "KugouKuwo": {
           "file": "rules/Shadowrocket/KugouKuwo.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 3853,
-          "sha256": "1f581355fb4c589eae703d268e69b54e2c90bd3f5340e7c57c62743e931a9dd0",
-          "semantic_sha256": "9ba17b680b7f4439062efd85db4f0e8f4726b6282f24d357df6bc540f6e62546"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 4238,
+          "sha256": "94868687a0ed8711cbb718b12d3914be605c40c3006b9a486c97008901bb2c04",
+          "semantic_sha256": "bba9dba3af65259dda1bac0e3dcb3521c5de2d66537e3bc21298d5bbb5c427d9"
         },
         "KuKeMusic": {
           "file": "rules/Shadowrocket/KuKeMusic.list",
@@ -37455,10 +37385,10 @@
         },
         "LeTV": {
           "file": "rules/Shadowrocket/LeTV.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 564,
-          "sha256": "f8092937df3a5079ce64fb0a9d634fb5adf3a4ff59365beba523d57072e6eebe",
-          "semantic_sha256": "80a2afe6022398a3b161a231c55fd0951fd86f8b9587eb501e262e78210c0cb3"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 756,
+          "sha256": "f502676312948cc2bba63e1e1ccba96dcad66dc2b41a2142fff7ecbfbfd24d2f",
+          "semantic_sha256": "e20b43715272a1eb8fc7609e743fbc1d0219fe1157f707a89f3c2477ea955129"
         },
         "LG": {
           "file": "rules/Shadowrocket/LG.list",
@@ -37847,10 +37777,10 @@
         },
         "Microsoft": {
           "file": "rules/Shadowrocket/Microsoft.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 30680,
-          "sha256": "0f427da1a06eaa089af683220d90274beaeab02fd9cdf85d5487af0fa1e7fff6",
-          "semantic_sha256": "c812698f5e488a781b4cbbb4967afc1b1aabaa98edd18cab2f2697a8b9ee60e1"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 30728,
+          "sha256": "12d053f6d816218c154491fd5015148911d8ac157c7db9d180b69753aa951840",
+          "semantic_sha256": "23d5c0a729c96cfc67b59536cd2994fed8a9a521a8fd80bcbeb24424a8e28a78"
         },
         "MicrosoftDev": {
           "file": "rules/Shadowrocket/MicrosoftDev.list",
@@ -38197,10 +38127,10 @@
         },
         "Netflix": {
           "file": "rules/Shadowrocket/Netflix.list",
-          "rule_updated_at": null,
-          "bytes": 57359,
-          "sha256": "5bda11aea46dac3b29598314a6c4903990b81b055ce47d5275a32a9641fbb1a2",
-          "semantic_sha256": "ef43d756033202de2fb7def0966d3523278211dac1e50dc992a95cb6ac816f58"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 57416,
+          "sha256": "8caa194bc2c38340de6b52ea8baf8c3a430efb722b6555838981d06ec8429dd9",
+          "semantic_sha256": "179a70c903303ee6a50b8167b5437d343a87f66ef7c6e22919db3eefe7664979"
         },
         "Netlify": {
           "file": "rules/Shadowrocket/Netlify.list",
@@ -38358,10 +38288,10 @@
         },
         "NTPService": {
           "file": "rules/Shadowrocket/NTPService.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2975,
-          "sha256": "28da29e111ebe32ed2d8415ecf7b73bfdf7898fce76838f9e000eb0a704c4840",
-          "semantic_sha256": "8af194e8cacdc326a9fcf797fbbe1f5e18a43f134c5b6a057713dde3d55d44e2"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 6086,
+          "sha256": "2299452bc5cfec1c7c45e76cae00d82a1b13bfa6fd6391556e67108c1fbc08d4",
+          "semantic_sha256": "6949bf768985b4277854c461f0fbf339525679bbe3dea80b2d900a375b648f1d"
         },
         "Nurofen": {
           "file": "rules/Shadowrocket/Nurofen.list",
@@ -38855,10 +38785,10 @@
         },
         "Privacy": {
           "file": "rules/Shadowrocket/Privacy.list",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 1461954,
-          "sha256": "4dcd57cc5369b86ac8894e421bcc0d74a033b78d278e9c5a0d1cf7ec51c27702",
-          "semantic_sha256": "c88ae984813c660cbf0927533fd62702a6ccf1833e8373c5547d31de110a6249"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1462263,
+          "sha256": "d8d85325f6569ccb4a5c5d5ed38a62a08bf0500c9f5382a97e14ee738becc6b6",
+          "semantic_sha256": "f9f32e333a3dc3d3bd63bb2a3635fa9a73b4fdddb4eed6b01a454ecdfb1e76f9"
         },
         "PrivateTracker": {
           "file": "rules/Shadowrocket/PrivateTracker.list",
@@ -38974,10 +38904,10 @@
         },
         "QiNiuYun": {
           "file": "rules/Shadowrocket/QiNiuYun.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1585,
-          "sha256": "368ea7b381d20a8875fe8b0fdc48e1e12449d8ccbdc3dfdf9aa704325acb7d2c",
-          "semantic_sha256": "21f47bc853d29fda706bc09ef5a9f1ea545de7ca603b191706b82938b532e22b"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1614,
+          "sha256": "ca5198f6b55359b1089cd1bcb3f5567b62806defd05b6f5a2fe9d15f09d79b9b",
+          "semantic_sha256": "df73eb1267f43ba630bc058f4d6147a34074a55568c44e151127669f2e0bacfd"
         },
         "QiXin": {
           "file": "rules/Shadowrocket/QiXin.list",
@@ -39296,10 +39226,10 @@
         },
         "Scholar": {
           "file": "rules/Shadowrocket/Scholar.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 7094,
-          "sha256": "21b974d13822b30490aa166e658e22b36dd68303ff92adbdfa551236ec04d0b2",
-          "semantic_sha256": "303b4a5ba258b69c283e772560ec9d7930a5b360e8f1a36aca98b334a5cf2832"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 15350,
+          "sha256": "8ad916969ce73e465f9fe81da3c5438eb162545a9e88873fdcaac244f9497c48",
+          "semantic_sha256": "8a4928f21923dca43f10032559801631ec6da765b6bad62d2854a732728d69b0"
         },
         "Schoopia": {
           "file": "rules/Shadowrocket/Schoopia.list",
@@ -39429,10 +39359,10 @@
         },
         "ShiJiChaoXing": {
           "file": "rules/Shadowrocket/ShiJiChaoXing.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1093,
-          "sha256": "08e6491908951e64d3447c1b819d61c9455c185947e883ff87c50bb1550a35c1",
-          "semantic_sha256": "31735c5eb4a82d26d58b43d0c1fe8be8e7ae5620c406bf417f8fc4980f5845c5"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1173,
+          "sha256": "62c7df97bde774cebf8e112ce08e35c475f9c572ff73c2977ee007b352d5b402",
+          "semantic_sha256": "c983e31380c893e29ef27c87dc99d5b42caf24db66fb7350ad0035e0c58feae5"
         },
         "ShiNongZhiKe": {
           "file": "rules/Shadowrocket/ShiNongZhiKe.list",
@@ -39926,10 +39856,10 @@
         },
         "TaiheMusic": {
           "file": "rules/Shadowrocket/TaiheMusic.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 443,
-          "sha256": "d5f87953520d24cb13b7100a3cbba60a7dd7a05a5c110c6379eade48c32228db",
-          "semantic_sha256": "c098e81c372f54027a2b4857988decf68bd5084e4b3487f602f24a135f6a16cc"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 527,
+          "sha256": "2c32538045099ce4adc8552a8987beedc743a7f15bf1e2e90881cce7e51f22a4",
+          "semantic_sha256": "e18e26043732f0d23b3d4d7136cd2fe3c57830617cd17de014b787fdc0bb6739"
         },
         "TaiKang": {
           "file": "rules/Shadowrocket/TaiKang.list",
@@ -40227,10 +40157,10 @@
         },
         "TigerFintech": {
           "file": "rules/Shadowrocket/TigerFintech.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 729,
-          "sha256": "fc13a26254b78b643faf31478a1612a378b2cfeb48aa069d7c48d86922efdd9f",
-          "semantic_sha256": "b1fae91e860c3db4132a4bfa8a51442e8d7d9905006cfebc55339eff5fd66be6"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 760,
+          "sha256": "abe27600566c42f5eacc6dea04bb0f4413c8c1da800ef00e070a6263306b9176",
+          "semantic_sha256": "7a3a5a4f1f085bb07a20554d10f107acf7c7725e76e5a109daef9487bcbf4653"
         },
         "TikTok": {
           "file": "rules/Shadowrocket/TikTok.list",
@@ -40752,10 +40682,10 @@
         },
         "WangSuKeJi": {
           "file": "rules/Shadowrocket/WangSuKeJi.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 5121,
-          "sha256": "49c196e84f5d95ecc93e9c733a23458bb2b92950d7f1a30425d5eebb142fe30f",
-          "semantic_sha256": "9e79c0664201b06d64c0ed16ad4460d093ebf2b1035b238979928ad9a115ccda"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 5216,
+          "sha256": "ec9ba4b8b42a6fc5b0992c523a54a8581364294b1c536a785599c73a6a8b4c11",
+          "semantic_sha256": "7e73e5174669056da70c0fcb1a87737000b3399c4f2a71802e56a37eaa3d3dac"
         },
         "WangXinKeJi": {
           "file": "rules/Shadowrocket/WangXinKeJi.list",
@@ -40773,10 +40703,10 @@
         },
         "WanMeiShiJie": {
           "file": "rules/Shadowrocket/WanMeiShiJie.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 508,
-          "sha256": "84566cab4c0c5360c0348d04d2e284ec3a1820b007f2d4c9607aca00e0fd15fd",
-          "semantic_sha256": "e5988f1976f94195f28c7468d26cd0472d8e78d3b1aa526d1a71b6919a1aaf48"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 788,
+          "sha256": "79b19a39c6eb61f4f8a67a02f4567e858a9fd587253820458445b34433990056",
+          "semantic_sha256": "edfc564d905b091850f6667a62a9c63c45367aef3ab2cc9f1fea6077023a4192"
         },
         "WarGaming": {
           "file": "rules/Shadowrocket/WarGaming.list",
@@ -41144,10 +41074,10 @@
         },
         "XieCheng": {
           "file": "rules/Shadowrocket/XieCheng.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 942,
-          "sha256": "62fac9479a52d09eaf72f16eef39fb9300b50ca0d106a22b372584b0de6293a2",
-          "semantic_sha256": "cbe3795b6a257d4b0034758a52efee746db3591a410aa26627b2f3158dffbd08"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1429,
+          "sha256": "de80e26ba4816b854b71089e591a4c5f63418b385907d13939f3e0a0c93370e4",
+          "semantic_sha256": "bdf7b3187589df11f0d98b29d3543f790738e54c5850516a8dc7f0808c8d6d69"
         },
         "XiMaLaYa": {
           "file": "rules/Shadowrocket/XiMaLaYa.list",
@@ -41277,10 +41207,10 @@
         },
         "YouTube": {
           "file": "rules/Shadowrocket/YouTube.list",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 5476,
-          "sha256": "832c4c7528ee375ef9ba7d98479878b5aadb8109ab1ab34b0d917ad6f02f7448",
-          "semantic_sha256": "e56c740340d04459b40ce2be9cb651cb0610d71c2dd31670cd5395691c5071dd"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 5581,
+          "sha256": "ce4a0fd6d5e0da8a548eae4abb6ab770fc27bf46c157a827b08dfacaef2e67c7",
+          "semantic_sha256": "3145f9a3f2043a83e001a012faddcc527ea9a18b5963aa2bcda4d41a0977cb7b"
         },
         "YouTubeMusic": {
           "file": "rules/Shadowrocket/YouTubeMusic.list",
@@ -41537,7 +41467,7 @@
       }
     },
     "Stash": {
-      "rule_count": 1186,
+      "rule_count": 1184,
       "rules": {
         "56": {
           "file": "rules/Stash/56.yaml",
@@ -41562,10 +41492,10 @@
         },
         "360": {
           "file": "rules/Stash/360.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 7893,
-          "sha256": "ec0b18b02804980f7c87d510eaf15c0839f60761f2fc994bfc186948c0a120fa",
-          "semantic_sha256": "be03f296c7696ebf574cdfc883ecb087464877227c09174a2f751b5109e40f6e"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 8776,
+          "sha256": "d432f1c511ff14cfb59d22821ee1192d2a06458a3e7aba190601446f79b2339a",
+          "semantic_sha256": "be658b7fdd58c236a99a4d00282b21139b776c465f5d3c938f0f8cc838935c98"
         },
         "4399": {
           "file": "rules/Stash/4399.yaml",
@@ -42178,10 +42108,10 @@
         },
         "AppleTV": {
           "file": "rules/Stash/AppleTV.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 343,
-          "sha256": "cc44e080b8201df5b2bdc93ac7a3d2aaef5f210bc8aabb24e403661cee44006c",
-          "semantic_sha256": "9e26c11c2b189558b15d89ea39a696b5aba475f83ef4714313d699509c53f244"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 517,
+          "sha256": "a802a80a3c79c20c166fd41eddcbf7715b116f719310269221f546199407c082",
+          "semantic_sha256": "3285fed33f4b0be9ca6c6a64a305726ca82b4f02b29fb89bce8108de6f309ac2"
         },
         "AppleUpdate": {
           "file": "rules/Stash/AppleUpdate.yaml",
@@ -42353,10 +42283,10 @@
         },
         "BaiShanYunKeJi": {
           "file": "rules/Stash/BaiShanYunKeJi.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2081,
-          "sha256": "da0d23a030877eb6fb2b129add53033fc6f0b4a4d138967baf47f4e6512858d7",
-          "semantic_sha256": "d61bb323f55bb6820635d4ba5a7698c409f40a76752eeb4a98142b97a1595203"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 2139,
+          "sha256": "c8163c117b76299210b370d7c8635fa9105b1d6611fbf95790a6c567fc7adc25",
+          "semantic_sha256": "08fdbefee891cd89357f27031c38c9da916d970bd8356fa1c91d492eb00be560"
         },
         "Bandcamp": {
           "file": "rules/Stash/Bandcamp.yaml",
@@ -42612,10 +42542,10 @@
         },
         "Bootcss": {
           "file": "rules/Stash/Bootcss.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 319,
-          "sha256": "4366375e529a1a585912d4a7f7fbef81cccc40cf7a8d8c4893b3f77f6cd3621d",
-          "semantic_sha256": "9590d820d2e700cbd8c021ef6532c357e91eee4c0ab6241fa5b4b5bf7d6737b0"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 349,
+          "sha256": "da6999ceab288be782c711bfe1d2899537a582448ba20a9a5bf5e90724ce840f",
+          "semantic_sha256": "0af9c118f20ce74add69cb08c2327125ca28125131bf88c796e7c9caed4fe03b"
         },
         "BoXun": {
           "file": "rules/Stash/BoXun.yaml",
@@ -42955,10 +42885,10 @@
         },
         "ChineseAcademyOfSciences": {
           "file": "rules/Stash/ChineseAcademyOfSciences.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1602,
-          "sha256": "e4bed2029a88ed901b6586c73ecf581fccb66f2da2bb6cfa7b2435c9a96c8ff6",
-          "semantic_sha256": "d567cf0a0114aa9218c743c3b33cdd33be8a9d59efc2c2fe9cb6648f5ff28f4c"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1632,
+          "sha256": "d8da1c8260a25fec8a4705a6ad8c89263b0c2718187ebb4e8b7f503036b30c1d",
+          "semantic_sha256": "50e7f73a32e2634c4b84fd99994c25812d55087a1cb6748f182aca7cabaa10a1"
         },
         "CHT": {
           "file": "rules/Stash/CHT.yaml",
@@ -43242,10 +43172,10 @@
         },
         "Copilot": {
           "file": "rules/Stash/Copilot.yaml",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 13714,
-          "sha256": "1343a57602a7208ef7226386a9f02c5e5a12855008cc49f73b93dba28ace74fb",
-          "semantic_sha256": "cf3eff6178370b51c4ace6f147bf445946d5d4bf9100652aa9e5926e5764dc56"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 13824,
+          "sha256": "b0a6963a46d2a2268d88430e6c0637e9b978b2f47b3228a2604f3c7d7c27a8bf",
+          "semantic_sha256": "cbb618f999bd12e82229bc049583fadddc358092720ce2e0e3e17f7716c191a9"
         },
         "CopyManga": {
           "file": "rules/Stash/CopyManga.yaml",
@@ -43977,10 +43907,10 @@
         },
         "Epic": {
           "file": "rules/Stash/Epic.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 801,
-          "sha256": "dc0a5171a19aa8e99dd980dfd3195e1d01660c16f1d08deec0b8933b3fd2c859",
-          "semantic_sha256": "86f1a16f2c2668db1353d65079bf2bc699022d36a0efef363fa094a1c1567418"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1350,
+          "sha256": "f7bc0b93782ed6669314267a58e3335f16a60cab9b632d6b476127e749b9947e",
+          "semantic_sha256": "6d06801bfe2cee8f5539d4a1f176e8eb5e5c4ab123ca798254edacada29d2e86"
         },
         "EpicBrowser": {
           "file": "rules/Stash/EpicBrowser.yaml",
@@ -44390,10 +44320,10 @@
         },
         "GaoDe": {
           "file": "rules/Stash/GaoDe.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 479,
-          "sha256": "9dfc849dfce4ccd35fd50632614230a8a873172e8f2c16d4e81b5833b745fadb",
-          "semantic_sha256": "80cad8e658d2681404e7149618053e9e386a2507a3262bea3e71d5f27f9d7fcd"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 732,
+          "sha256": "7ce90c5cbfc1112e8405160d2df832c11e3320d3af84bb56e08c80243e260bfe",
+          "semantic_sha256": "5456f795ea8bf8e6136bd0d0f38ad608d93895b9269545ff642d0029f0abf920"
         },
         "Garena": {
           "file": "rules/Stash/Garena.yaml",
@@ -44502,10 +44432,10 @@
         },
         "GlobalAI": {
           "file": "rules/Stash/GlobalAI.yaml",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 14487,
-          "sha256": "b1a0b685a39dd50f017de2d6a36b2a1eb975ad02fd1932e77f0f548a0e532849",
-          "semantic_sha256": "b404b12a1808feee773375e4ba9cddf0f2704eedf275a12fd1e891594e0db003"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 16221,
+          "sha256": "53f8df098b3cf53e16e08483ade75441246722bc803df3eea4f54169ac82222b",
+          "semantic_sha256": "6a0fed907517f5c17d526e0490a4fc71288ea487485625e3d107bbf4cd013c86"
         },
         "GlobalCDN": {
           "file": "rules/Stash/GlobalCDN.yaml",
@@ -44766,19 +44696,12 @@
           "sha256": "e23dce6010410c6a5085e665107fd9c143697c09ab3e7c46b4301475c1bb222b",
           "semantic_sha256": "439056f8c176826366f812c9e4405701df74fd61a1404c912d038999304e68fb"
         },
-        "HBOHK": {
-          "file": "rules/Stash/HBOHK.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2125,
-          "sha256": "0c097323f6486a6ceae2c795e7d858980253499e2184f7b51b15ebd01167e1d0",
-          "semantic_sha256": "5b0a53d6163f7b854e47956fffdf075464b46119eaefe4942b63cd665644e170"
-        },
         "HBOUSA": {
           "file": "rules/Stash/HBOUSA.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2173,
-          "sha256": "08fdf2eee05cbe57df2601696fac1944674c39e7cfa507430618e482fe0dcf71",
-          "semantic_sha256": "7366dfacd539d42529993808c0dcacbfdb7c5a20fb4b9d6f7992e2dd0e436d97"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 756,
+          "sha256": "d0e1d00b108ec2120e727f4e5fd697b9cf67cde3fe73cd5067728fd236086f02",
+          "semantic_sha256": "f07f0afed6739616d096e6e09e206def838ce33dba7d3b695f7d60d9136e0946"
         },
         "HCaptcha": {
           "file": "rules/Stash/HCaptcha.yaml",
@@ -44999,17 +44922,10 @@
         },
         "HuluJP": {
           "file": "rules/Stash/HuluJP.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2054,
-          "sha256": "00d918400b8c357f20545b5291c1c98ca6b389bc81031872341244e53118f5a9",
-          "semantic_sha256": "35a48144689dde5b1cb992812a7fbc1b8be02895c9cde235592c6a8b803d2b02"
-        },
-        "HuluUSA": {
-          "file": "rules/Stash/HuluUSA.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2055,
-          "sha256": "5b50355637d1d9ab858cf2a9fb389f99f28fdbf79a83195c4456e2fe77c641a9",
-          "semantic_sha256": "35a48144689dde5b1cb992812a7fbc1b8be02895c9cde235592c6a8b803d2b02"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 407,
+          "sha256": "e2dbfc1d02e7053c57b5fc702756a02c6b4576fb369c34479172fff78cd8092b",
+          "semantic_sha256": "d624f7c64ca94c1286ff04cde71fb6bf741b22ce0861e988a289773413290d17"
         },
         "HumbleBundle": {
           "file": "rules/Stash/HumbleBundle.yaml",
@@ -45412,10 +45328,10 @@
         },
         "JingDong": {
           "file": "rules/Stash/JingDong.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 8308,
-          "sha256": "d882cd153141a92fe2825c518700cc9818b67fa8d696a6c1dd2ddb8ef1db257a",
-          "semantic_sha256": "168b120337c8a5a92c7e2ce86853228063d3895f43b33d313c15d86e82310ec3"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 9174,
+          "sha256": "5de015d26a9636bab50bf2d3dd49dc3f3729126d644bdfe87075bfdc6f207cd1",
+          "semantic_sha256": "5424d45c0d379b24c9192b3053913a55269bcde0c7289a330bd922cb72f64d7f"
         },
         "JingDongCloud": {
           "file": "rules/Stash/JingDongCloud.yaml",
@@ -45510,10 +45426,10 @@
         },
         "KakaoTalk": {
           "file": "rules/Stash/KakaoTalk.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 746,
-          "sha256": "d5a17c105ff07dd4a72bc3efae35ad595c3deac22ace540de2777b974489a172",
-          "semantic_sha256": "64e007c6d0e74faf5040dc0dd4f3f2f54519f258ff1419922a6289e462c55fc4"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 2367,
+          "sha256": "ab15b1756ad987355dfe0bab37003c98db250018c8efca2d5b191677cb23ab72",
+          "semantic_sha256": "4d3bb34bb307f7ab136f7650edeff768b5c030406001fbd15eef4fcdad4eb183"
         },
         "Kantv": {
           "file": "rules/Stash/Kantv.yaml",
@@ -45671,10 +45587,10 @@
         },
         "KugouKuwo": {
           "file": "rules/Stash/KugouKuwo.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 4324,
-          "sha256": "0d8c48b22c492fafa2652ebd01898d46ffc4c8e89228801c078b193c5d4c7228",
-          "semantic_sha256": "03d63f041d0d19eff66e6cd2ef870586d7ca9ee1407e94c169f017b8e3aeeb16"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 4757,
+          "sha256": "9b2af139646fdcc6f61a01d5354143c91e4079e1e190af13216063ba26a5bb79",
+          "semantic_sha256": "bbd805cf1e380c367bad0dc68b1b6c0b0e4370ed0bb198b22176c3aa3822c88c"
         },
         "KuKeMusic": {
           "file": "rules/Stash/KuKeMusic.yaml",
@@ -45762,10 +45678,10 @@
         },
         "LeTV": {
           "file": "rules/Stash/LeTV.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 651,
-          "sha256": "041811e2704b8e627fd01d12def743fab457465542deb9af7717e613b0a69c9f",
-          "semantic_sha256": "14b9317d53b42e39cfe62c96f3ee3fd362e5abb6f1aebf7767b3c9fd44e7607a"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 871,
+          "sha256": "ba6da688b073862b59d1ce730db627a049078eef3d0cd3aeb6e20e592d9e4ba1",
+          "semantic_sha256": "34f10872d111fa3a703d257499758949eb113096ab7c54ba034d4891539f52cd"
         },
         "LG": {
           "file": "rules/Stash/LG.yaml",
@@ -46665,10 +46581,10 @@
         },
         "NTPService": {
           "file": "rules/Stash/NTPService.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 3350,
-          "sha256": "bcd1f29dca50b1ff4ef357a52b801ab0719f8154e580d2aa1b9486ade67e9c72",
-          "semantic_sha256": "62ae393197b3413637510c725c0b820ef20bf7528145a139eed29e6a160c6df9"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 6921,
+          "sha256": "8b2d9f25081c802fdd07a6ea673faed15fa056735ee46ac72fde2a1d45493356",
+          "semantic_sha256": "9c0ebac107d338b19bc7fa3859024977f61f7eaf6a59077a8a4cccf641f80b09"
         },
         "Nurofen": {
           "file": "rules/Stash/Nurofen.yaml",
@@ -47281,10 +47197,10 @@
         },
         "QiNiuYun": {
           "file": "rules/Stash/QiNiuYun.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1828,
-          "sha256": "6b310f4ac85ee1027462aa0864328ada3ee712bd47c8379afa925d5a002d166d",
-          "semantic_sha256": "cb9413834bba6581b6ef75253ea1788b44a0cf1448116da1e003e88dd0bbd962"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1861,
+          "sha256": "f74169bf4ef4ce6c1a3550e1fd7bca030807308a94e998b25f10a4bb6bd87393",
+          "semantic_sha256": "c241420a4d19e0001903d238235c52d6183e40d9163bb1b04e083879d9374930"
         },
         "QiXin": {
           "file": "rules/Stash/QiXin.yaml",
@@ -47603,10 +47519,10 @@
         },
         "Scholar": {
           "file": "rules/Stash/Scholar.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 8105,
-          "sha256": "daa426eee29ef828958aa8a9b49875853cefbd39d35a831f29951bd334af7088",
-          "semantic_sha256": "57200ad31d8fec75926f81384920bcb55f7e72cb1afc7df5f62fcbf8284b58fb"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 17521,
+          "sha256": "d8473da3113ca107c71472967932ba972bede56295a02296a0aec8336f8bac43",
+          "semantic_sha256": "9764d1d72a6498de985b0eb0ba3384c19c9fc6dc5ebc81775c85ca110d14334b"
         },
         "Schoopia": {
           "file": "rules/Stash/Schoopia.yaml",
@@ -47736,10 +47652,10 @@
         },
         "ShiJiChaoXing": {
           "file": "rules/Stash/ShiJiChaoXing.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1256,
-          "sha256": "e6eb53daeb5c486ae355355a13410e77febc5c0a2c6345e7a6b633285928bd72",
-          "semantic_sha256": "2e6bd0899c38b1015d96b55bd67ce02d8d3b97208929782acef6caa75833ea16"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1348,
+          "sha256": "d7543caa6cf3083b1602fdcea2ffd09b6fa2a93a216786d3e86b36929a6d4793",
+          "semantic_sha256": "f706955b9ecc7d500296ced75407a0a234537ee1b8a2022a8016b1e354501aa2"
         },
         "ShiNongZhiKe": {
           "file": "rules/Stash/ShiNongZhiKe.yaml",
@@ -48233,10 +48149,10 @@
         },
         "TaiheMusic": {
           "file": "rules/Stash/TaiheMusic.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 510,
-          "sha256": "39f748f7505f7c78a1b9541d905f6ad49035fab1280a260e7ce161e7d986960f",
-          "semantic_sha256": "7dbbda689880a4833c860b3cdb3e686ee3610e02b71381fd802347c9e58bfa06"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 606,
+          "sha256": "404b400e484425c5a3f15fec1ad0d37f4a38a8bf656a2506c863e30268ae3124",
+          "semantic_sha256": "3a783d44395e7af6956eb5fbf76b9fd9b73161738255fcc08d3a9b09c9ef880c"
         },
         "TaiKang": {
           "file": "rules/Stash/TaiKang.yaml",
@@ -48534,10 +48450,10 @@
         },
         "TigerFintech": {
           "file": "rules/Stash/TigerFintech.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 836,
-          "sha256": "3f29fd6880ee5638891ddf971ad980ffeb76bdca7b07c716ad537d293d305ac3",
-          "semantic_sha256": "c0a351003df44834a79bf9b35c8350c8de4d61cc3694c036ffdf36787b1e3ce2"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 871,
+          "sha256": "faf3873e281cc19ad1e47ffcacd6efcb663e86dbe63182ab6bcd46118eac0248",
+          "semantic_sha256": "f5acee6a27d81c37028f551ffa4eadc9a5b7b05658a3fa15ad6fa45a2088354c"
         },
         "TikTok": {
           "file": "rules/Stash/TikTok.yaml",
@@ -49059,10 +48975,10 @@
         },
         "WangSuKeJi": {
           "file": "rules/Stash/WangSuKeJi.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 5908,
-          "sha256": "b8d853765954de7382f1d4fc83e0b0cfd0054764876c1b753f5d750a7d88b91d",
-          "semantic_sha256": "439f6147e398bf2c136180255f9356c053394d895f5841fdc5a00db31618eeb9"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 6019,
+          "sha256": "d5fa7e8b1218f1d455a913918bac1618fa41051e73715e915997d17dafa2cf1c",
+          "semantic_sha256": "d3cf8a1c1697590a3de331a3e3bcf69b9f07e28630831074b072b4f8e4080413"
         },
         "WangXinKeJi": {
           "file": "rules/Stash/WangXinKeJi.yaml",
@@ -49080,10 +48996,10 @@
         },
         "WanMeiShiJie": {
           "file": "rules/Stash/WanMeiShiJie.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 583,
-          "sha256": "f51d5f5b909a65b2cdc615d2106ca625f0f96787dceed1a7d0f85af545a97627",
-          "semantic_sha256": "3b599a3cbc2f4fc6b22d78935a7efc16e038df712992aa2427017cedef4b99ed"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 907,
+          "sha256": "367be8b6a99cc409e1501f8b236163451c21102f38597eca3e3acfa0896cea27",
+          "semantic_sha256": "216bbb1a2f2f596fde9fc3da98e20cbe09e9939b9d2acab99514620fcb72a3cc"
         },
         "WarGaming": {
           "file": "rules/Stash/WarGaming.yaml",
@@ -49451,10 +49367,10 @@
         },
         "XieCheng": {
           "file": "rules/Stash/XieCheng.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1089,
-          "sha256": "1fa8891d43b7f1cc95ee3fa70b8295f89ee37fb540df1d81a6dd36b34febc490",
-          "semantic_sha256": "269f598c72c7f0f753909ad895afa8cf3a7238ff9dfcab38b9752cbf1c910fb8"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1644,
+          "sha256": "02891494e4dde07f2ad7029b85b1fd9b28f9197a97c34b235039bc2c3eec32f6",
+          "semantic_sha256": "0ad9a6d92f79424a6babe59cf0fd818d0465ff78f48f126c67d885c2191f5542"
         },
         "XiMaLaYa": {
           "file": "rules/Stash/XiMaLaYa.yaml",
@@ -49844,7 +49760,7 @@
       }
     },
     "SingBox": {
-      "rule_count": 1186,
+      "rule_count": 1184,
       "rules": {
         "56": {
           "file": "rules/SingBox/56.json",
@@ -49869,10 +49785,10 @@
         },
         "360": {
           "file": "rules/SingBox/360.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 5937,
-          "sha256": "d7d999303f47ef532a66ee7b4e6ee86262678b23eb68bdbb88ae3f2b83e49b97",
-          "semantic_sha256": "d7d999303f47ef532a66ee7b4e6ee86262678b23eb68bdbb88ae3f2b83e49b97"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 6610,
+          "sha256": "b05750f91e3b2f086c7b4d98e78999a925b4e6a32e8175c743d4372583caab72",
+          "semantic_sha256": "b05750f91e3b2f086c7b4d98e78999a925b4e6a32e8175c743d4372583caab72"
         },
         "4399": {
           "file": "rules/SingBox/4399.json",
@@ -50485,10 +50401,10 @@
         },
         "AppleTV": {
           "file": "rules/SingBox/AppleTV.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 205,
-          "sha256": "518ecda13766bdd0a0615099e7ee6aed6fd3ce6b8e6690bc3d235861e3ccc56f",
-          "semantic_sha256": "518ecda13766bdd0a0615099e7ee6aed6fd3ce6b8e6690bc3d235861e3ccc56f"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 379,
+          "sha256": "ba76618ece16311660c7a333f4e4cecb039c82f4327c207e2e2e503369144554",
+          "semantic_sha256": "ba76618ece16311660c7a333f4e4cecb039c82f4327c207e2e2e503369144554"
         },
         "AppleUpdate": {
           "file": "rules/SingBox/AppleUpdate.json",
@@ -50660,10 +50576,10 @@
         },
         "BaiShanYunKeJi": {
           "file": "rules/SingBox/BaiShanYunKeJi.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1515,
-          "sha256": "b373cffd022e1dd9c348194b414124362e2fb1911307133a6068b512f1b226a2",
-          "semantic_sha256": "b373cffd022e1dd9c348194b414124362e2fb1911307133a6068b512f1b226a2"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1559,
+          "sha256": "3b9aa800d0e5c843f09461d83ee09a48745f385da2e5ecad0f37067ffbb1840a",
+          "semantic_sha256": "3b9aa800d0e5c843f09461d83ee09a48745f385da2e5ecad0f37067ffbb1840a"
         },
         "Bandcamp": {
           "file": "rules/SingBox/Bandcamp.json",
@@ -50919,10 +50835,10 @@
         },
         "Bootcss": {
           "file": "rules/SingBox/Bootcss.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 153,
-          "sha256": "95f7493486a2e3494ffa18a3971f0c8f529ccf7aae9abf207abd8296d9e4692d",
-          "semantic_sha256": "95f7493486a2e3494ffa18a3971f0c8f529ccf7aae9abf207abd8296d9e4692d"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 176,
+          "sha256": "83592b4e7ba4bf78e6c5881090f564e5c752962ec09f2916775b7a5f4a2e62f6",
+          "semantic_sha256": "83592b4e7ba4bf78e6c5881090f564e5c752962ec09f2916775b7a5f4a2e62f6"
         },
         "BoXun": {
           "file": "rules/SingBox/BoXun.json",
@@ -51262,10 +51178,10 @@
         },
         "ChineseAcademyOfSciences": {
           "file": "rules/SingBox/ChineseAcademyOfSciences.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1138,
-          "sha256": "4d658388c1a88b3ec5fd08da0ba069d9becc8189b9c0a3324c334b332f9f63be",
-          "semantic_sha256": "4d658388c1a88b3ec5fd08da0ba069d9becc8189b9c0a3324c334b332f9f63be"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1161,
+          "sha256": "0e763c5e1661604298a47e9944973f6e5a49aa307a9007372cbd2b9ea33e5c39",
+          "semantic_sha256": "0e763c5e1661604298a47e9944973f6e5a49aa307a9007372cbd2b9ea33e5c39"
         },
         "CHT": {
           "file": "rules/SingBox/CHT.json",
@@ -51549,10 +51465,10 @@
         },
         "Copilot": {
           "file": "rules/SingBox/Copilot.json",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 11715,
-          "sha256": "b0a1324153330002d429b16a717ffcf567e89e6b55aca3ff7ba17b6ba80621fb",
-          "semantic_sha256": "b0a1324153330002d429b16a717ffcf567e89e6b55aca3ff7ba17b6ba80621fb"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 11825,
+          "sha256": "41eba6e188568b24663dd2a8e6a4e71ee868eb56ad50b199a9b7d8c8578b59df",
+          "semantic_sha256": "41eba6e188568b24663dd2a8e6a4e71ee868eb56ad50b199a9b7d8c8578b59df"
         },
         "CopyManga": {
           "file": "rules/SingBox/CopyManga.json",
@@ -52284,10 +52200,10 @@
         },
         "Epic": {
           "file": "rules/SingBox/Epic.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 552,
-          "sha256": "3f583503f686e4bfddf67922a985b203dbb1d11dd470f2714faea90a4586eee4",
-          "semantic_sha256": "3f583503f686e4bfddf67922a985b203dbb1d11dd470f2714faea90a4586eee4"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1197,
+          "sha256": "dfd92a7dffe0e5e7d1229f5cb87b0ead4e6deae30a17624caf194e40441abcac",
+          "semantic_sha256": "dfd92a7dffe0e5e7d1229f5cb87b0ead4e6deae30a17624caf194e40441abcac"
         },
         "EpicBrowser": {
           "file": "rules/SingBox/EpicBrowser.json",
@@ -52697,10 +52613,10 @@
         },
         "GaoDe": {
           "file": "rules/SingBox/GaoDe.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 273,
-          "sha256": "23a723d16b70618882366c2940da11b32dd3380f5839eac422fdb06668f00447",
-          "semantic_sha256": "23a723d16b70618882366c2940da11b32dd3380f5839eac422fdb06668f00447"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 476,
+          "sha256": "a074994a5b585f255ca26331e02c9a2fe9fd79fc0ea71c9e1bdac56a8af46653",
+          "semantic_sha256": "a074994a5b585f255ca26331e02c9a2fe9fd79fc0ea71c9e1bdac56a8af46653"
         },
         "Garena": {
           "file": "rules/SingBox/Garena.json",
@@ -52809,10 +52725,10 @@
         },
         "GlobalAI": {
           "file": "rules/SingBox/GlobalAI.json",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 12465,
-          "sha256": "6d35558be0b59ca931441e52ec01e577087b8db7326bc1d74b292bd7a39e7f47",
-          "semantic_sha256": "6d35558be0b59ca931441e52ec01e577087b8db7326bc1d74b292bd7a39e7f47"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 14011,
+          "sha256": "cab56ca2ce38159340beabec15752843bb4b3c562947efb91afd04465026faf0",
+          "semantic_sha256": "cab56ca2ce38159340beabec15752843bb4b3c562947efb91afd04465026faf0"
         },
         "GlobalCDN": {
           "file": "rules/SingBox/GlobalCDN.json",
@@ -53073,19 +52989,12 @@
           "sha256": "0e2cc82bc41fa607a3ab9a52ae9ae8b00b98df68fb3cf78aeb1cd0f591747252",
           "semantic_sha256": "0e2cc82bc41fa607a3ab9a52ae9ae8b00b98df68fb3cf78aeb1cd0f591747252"
         },
-        "HBOHK": {
-          "file": "rules/SingBox/HBOHK.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1631,
-          "sha256": "12d194667a3b17dad88cb7a716a75706897ca64e59d5c01562c377f01a4bc4ac",
-          "semantic_sha256": "12d194667a3b17dad88cb7a716a75706897ca64e59d5c01562c377f01a4bc4ac"
-        },
         "HBOUSA": {
           "file": "rules/SingBox/HBOUSA.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1692,
-          "sha256": "1325fd6e0c17b372dcb13de858799f372e7999498da2092761c56b9bebdfd653",
-          "semantic_sha256": "1325fd6e0c17b372dcb13de858799f372e7999498da2092761c56b9bebdfd653"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 502,
+          "sha256": "91e3aa4db789bf843ae0d03d26c354ca6fb62919da70f32ae1437f5193dfd75f",
+          "semantic_sha256": "91e3aa4db789bf843ae0d03d26c354ca6fb62919da70f32ae1437f5193dfd75f"
         },
         "HCaptcha": {
           "file": "rules/SingBox/HCaptcha.json",
@@ -53306,17 +53215,10 @@
         },
         "HuluJP": {
           "file": "rules/SingBox/HuluJP.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1567,
-          "sha256": "463623bf3c47b85c9346667e94843394f6ba15d6ad03a39529f8956ed87d48df",
-          "semantic_sha256": "463623bf3c47b85c9346667e94843394f6ba15d6ad03a39529f8956ed87d48df"
-        },
-        "HuluUSA": {
-          "file": "rules/SingBox/HuluUSA.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1567,
-          "sha256": "463623bf3c47b85c9346667e94843394f6ba15d6ad03a39529f8956ed87d48df",
-          "semantic_sha256": "463623bf3c47b85c9346667e94843394f6ba15d6ad03a39529f8956ed87d48df"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 221,
+          "sha256": "f1a7edab14b11030c200d850ed56189b7c0b0b70253690ea527e21fbd69c65cd",
+          "semantic_sha256": "f1a7edab14b11030c200d850ed56189b7c0b0b70253690ea527e21fbd69c65cd"
         },
         "HumbleBundle": {
           "file": "rules/SingBox/HumbleBundle.json",
@@ -53719,10 +53621,10 @@
         },
         "JingDong": {
           "file": "rules/SingBox/JingDong.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 6417,
-          "sha256": "9d21d30380919993031b482d8f8962a60711258bf867212379b96f1669b99b24",
-          "semantic_sha256": "9d21d30380919993031b482d8f8962a60711258bf867212379b96f1669b99b24"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 7087,
+          "sha256": "6832aa67ba1e20248eff69b7367e44eb9ccf5dd655d567b80b9f8a5fa3fa0de3",
+          "semantic_sha256": "6832aa67ba1e20248eff69b7367e44eb9ccf5dd655d567b80b9f8a5fa3fa0de3"
         },
         "JingDongCloud": {
           "file": "rules/SingBox/JingDongCloud.json",
@@ -53817,10 +53719,10 @@
         },
         "KakaoTalk": {
           "file": "rules/SingBox/KakaoTalk.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 478,
-          "sha256": "d7c55a3fd7773a2292ecc50c56351ab0620ef207d7053bce42bbdaee46a0c54a",
-          "semantic_sha256": "d7c55a3fd7773a2292ecc50c56351ab0620ef207d7053bce42bbdaee46a0c54a"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1748,
+          "sha256": "eb04d6bd1ba619f7851cb06e2003752fe6864c9c8fa175c61d98b3cc78178759",
+          "semantic_sha256": "eb04d6bd1ba619f7851cb06e2003752fe6864c9c8fa175c61d98b3cc78178759"
         },
         "Kantv": {
           "file": "rules/SingBox/Kantv.json",
@@ -53978,10 +53880,10 @@
         },
         "KugouKuwo": {
           "file": "rules/SingBox/KugouKuwo.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2964,
-          "sha256": "ac5b51e4ebdbc2c8978257aeaac6ea4edeb7aa2ef815fcc0c3270243ee6bcabf",
-          "semantic_sha256": "ac5b51e4ebdbc2c8978257aeaac6ea4edeb7aa2ef815fcc0c3270243ee6bcabf"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 3313,
+          "sha256": "cf83e013c9003dfa5641439cc89a3dd78e9e712c37296dabeda524b41cf3f890",
+          "semantic_sha256": "cf83e013c9003dfa5641439cc89a3dd78e9e712c37296dabeda524b41cf3f890"
         },
         "KuKeMusic": {
           "file": "rules/SingBox/KuKeMusic.json",
@@ -54069,10 +53971,10 @@
         },
         "LeTV": {
           "file": "rules/SingBox/LeTV.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 410,
-          "sha256": "8a0c4972b81bcd1acd411a94ec928c2d64ff35aed02f33d4bf6afffde0e2fa86",
-          "semantic_sha256": "8a0c4972b81bcd1acd411a94ec928c2d64ff35aed02f33d4bf6afffde0e2fa86"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 581,
+          "sha256": "7708e40392fc4e77dbca477d528043f8fe3dfc2f00ee39330c5a91e77330d18a",
+          "semantic_sha256": "7708e40392fc4e77dbca477d528043f8fe3dfc2f00ee39330c5a91e77330d18a"
         },
         "LG": {
           "file": "rules/SingBox/LG.json",
@@ -54972,10 +54874,10 @@
         },
         "NTPService": {
           "file": "rules/SingBox/NTPService.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2599,
-          "sha256": "c1175367759fba1866cb11cd0f1e8f966fadfdb8fde7cff81ba00eba7d18fc5d",
-          "semantic_sha256": "c1175367759fba1866cb11cd0f1e8f966fadfdb8fde7cff81ba00eba7d18fc5d"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 5902,
+          "sha256": "3df0963b35de3333c09866ff92c17f1e59925df7463399fa1f85d4a7657cc0e7",
+          "semantic_sha256": "3df0963b35de3333c09866ff92c17f1e59925df7463399fa1f85d4a7657cc0e7"
         },
         "Nurofen": {
           "file": "rules/SingBox/Nurofen.json",
@@ -55588,10 +55490,10 @@
         },
         "QiNiuYun": {
           "file": "rules/SingBox/QiNiuYun.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1310,
-          "sha256": "3c68202bb9439e644bda2842c37b9db7d628e5e1931710d363d0f1611cc14032",
-          "semantic_sha256": "3c68202bb9439e644bda2842c37b9db7d628e5e1931710d363d0f1611cc14032"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1336,
+          "sha256": "82cbee63040ad3236a5145ba9419722e33d11878ce916bff090507746c0bb112",
+          "semantic_sha256": "82cbee63040ad3236a5145ba9419722e33d11878ce916bff090507746c0bb112"
         },
         "QiXin": {
           "file": "rules/SingBox/QiXin.json",
@@ -55910,10 +55812,10 @@
         },
         "Scholar": {
           "file": "rules/SingBox/Scholar.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 6243,
-          "sha256": "7f364e145abe31be9fdfdf9c90d3c5205ab8a1cbe6f0dd38058b2e2622ffb065",
-          "semantic_sha256": "7f364e145abe31be9fdfdf9c90d3c5205ab8a1cbe6f0dd38058b2e2622ffb065"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 14272,
+          "sha256": "a67250176a9aa1127d538c8559e00c66a19137823774f32d50fb59f36cf503ea",
+          "semantic_sha256": "a67250176a9aa1127d538c8559e00c66a19137823774f32d50fb59f36cf503ea"
         },
         "Schoopia": {
           "file": "rules/SingBox/Schoopia.json",
@@ -56043,10 +55945,10 @@
         },
         "ShiJiChaoXing": {
           "file": "rules/SingBox/ShiJiChaoXing.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 873,
-          "sha256": "dd0460cad631c459287e44fa4560f929762ae1370752481146104532a71cab42",
-          "semantic_sha256": "dd0460cad631c459287e44fa4560f929762ae1370752481146104532a71cab42"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 944,
+          "sha256": "d16def4d93f87c95ff1ac48bab48aa6ce368dc720aeb30715bd66a156bd87b3e",
+          "semantic_sha256": "d16def4d93f87c95ff1ac48bab48aa6ce368dc720aeb30715bd66a156bd87b3e"
         },
         "ShiNongZhiKe": {
           "file": "rules/SingBox/ShiNongZhiKe.json",
@@ -56540,10 +56442,10 @@
         },
         "TaiheMusic": {
           "file": "rules/SingBox/TaiheMusic.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 263,
-          "sha256": "1e0d842693bdc95b366fcad5811e914c48218c4dac32392a8dde5a2505736e3b",
-          "semantic_sha256": "1e0d842693bdc95b366fcad5811e914c48218c4dac32392a8dde5a2505736e3b"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 337,
+          "sha256": "3f23edcb4585e71a10a13d8ee0a08736b9db2b4aba8b9f7e5072ebba7d7af3a1",
+          "semantic_sha256": "3f23edcb4585e71a10a13d8ee0a08736b9db2b4aba8b9f7e5072ebba7d7af3a1"
         },
         "TaiKang": {
           "file": "rules/SingBox/TaiKang.json",
@@ -56841,10 +56743,10 @@
         },
         "TigerFintech": {
           "file": "rules/SingBox/TigerFintech.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 552,
-          "sha256": "acfcd18ba5dab61563524108834ece053413899065efd6869c42ceb81fd04ef4",
-          "semantic_sha256": "acfcd18ba5dab61563524108834ece053413899065efd6869c42ceb81fd04ef4"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 580,
+          "sha256": "6d77cc567c008f54988ec59ed9dfc68594ebd1fb3662ebaf303fad5b72ad78a3",
+          "semantic_sha256": "6d77cc567c008f54988ec59ed9dfc68594ebd1fb3662ebaf303fad5b72ad78a3"
         },
         "TikTok": {
           "file": "rules/SingBox/TikTok.json",
@@ -57366,10 +57268,10 @@
         },
         "WangSuKeJi": {
           "file": "rules/SingBox/WangSuKeJi.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 4435,
-          "sha256": "f25204db94afae82db903ea8d13a1dded421ee08df048456d712c22649eb3974",
-          "semantic_sha256": "f25204db94afae82db903ea8d13a1dded421ee08df048456d712c22649eb3974"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 4518,
+          "sha256": "9fe6d1703b9b7c21cfc43a0dac1d5a3a75eeb63610ae6b5f452c97ff6f9d4495",
+          "semantic_sha256": "9fe6d1703b9b7c21cfc43a0dac1d5a3a75eeb63610ae6b5f452c97ff6f9d4495"
         },
         "WangXinKeJi": {
           "file": "rules/SingBox/WangXinKeJi.json",
@@ -57387,10 +57289,10 @@
         },
         "WanMeiShiJie": {
           "file": "rules/SingBox/WanMeiShiJie.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 355,
-          "sha256": "27b66dcf82aee0f1bf0ac4f100284d6cf14acf043a9e5aeee959e3b8e6dc9ac7",
-          "semantic_sha256": "27b66dcf82aee0f1bf0ac4f100284d6cf14acf043a9e5aeee959e3b8e6dc9ac7"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 602,
+          "sha256": "329d8cf1ddf559bf37e4dfbf311eaf190f88c4c78a2ce848983e8fb1347d020b",
+          "semantic_sha256": "329d8cf1ddf559bf37e4dfbf311eaf190f88c4c78a2ce848983e8fb1347d020b"
         },
         "WarGaming": {
           "file": "rules/SingBox/WarGaming.json",
@@ -57758,10 +57660,10 @@
         },
         "XieCheng": {
           "file": "rules/SingBox/XieCheng.json",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 739,
-          "sha256": "7a1d1e26f437423a83456753bb32ad01d45d800aa775b615e36eeffdf1828a8a",
-          "semantic_sha256": "7a1d1e26f437423a83456753bb32ad01d45d800aa775b615e36eeffdf1828a8a"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1175,
+          "sha256": "ac26138f794966f716dba4e9981b48dc3317c1b5cb9761094ef179dc624aa5e8",
+          "semantic_sha256": "ac26138f794966f716dba4e9981b48dc3317c1b5cb9761094ef179dc624aa5e8"
         },
         "XiMaLaYa": {
           "file": "rules/SingBox/XiMaLaYa.json",
@@ -58151,7 +58053,7 @@
       }
     },
     "Egern": {
-      "rule_count": 1186,
+      "rule_count": 1184,
       "rules": {
         "56": {
           "file": "rules/Egern/56.yaml",
@@ -58176,10 +58078,10 @@
         },
         "360": {
           "file": "rules/Egern/360.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 4233,
-          "sha256": "7f802a2333de0f6f54f880b053bb581dbf96bf171a440b927a76b37160f90059",
-          "semantic_sha256": "f8ce40bf1d60bd584a65ed388362da37da75fc89cfdf3eb728d596786c52e254"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 4696,
+          "sha256": "ebc9575937c00671341c74d2feb509db0dad82ae6f9354df97ccf1addefed916",
+          "semantic_sha256": "b036bc9069c2e6d84adb1689cf08970436f15bac456acb6761d2fe9df42a1b52"
         },
         "4399": {
           "file": "rules/Egern/4399.yaml",
@@ -58394,9 +58296,9 @@
         "AdvertisingLite": {
           "file": "rules/Egern/AdvertisingLite.yaml",
           "rule_updated_at": "2026-12-02",
-          "bytes": 4822593,
-          "sha256": "79a8b51e8fe663313745b17925eadfe109b1205cc9f8046351dd2e6daa26b9a9",
-          "semantic_sha256": "5fb873afb5c2c097b83aa6bb052263e68fa8d6fd8522abf4937b970685ede9cb"
+          "bytes": 4822533,
+          "sha256": "4fba1c758676d75fee2de5b004d73b6968ac6e55e835af0b57a517c3663777eb",
+          "semantic_sha256": "ea51fff0f4e660ffa201a759e7972d0fdea366750c0f94a028343181d664c21a"
         },
         "AdvertisingMiTV": {
           "file": "rules/Egern/AdvertisingMiTV.yaml",
@@ -58792,10 +58694,10 @@
         },
         "AppleTV": {
           "file": "rules/Egern/AppleTV.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 283,
-          "sha256": "6413d5fd55d247914e569e7196f7e0205c715b5be431e496c960432114695537",
-          "semantic_sha256": "583d89a6118556032d768dbc97bc6b103e63aa72eb21adc5efd7a6dd2d59a77b"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 422,
+          "sha256": "4dbdcb3ffcb62964a5a467ea6be691033ed22d19d7fa15b5ad3ec1a0b8f8cf9f",
+          "semantic_sha256": "87e919517ff346953163cb85cd49ead138e0d0b71122db0da5c37043256cdfc3"
         },
         "AppleUpdate": {
           "file": "rules/Egern/AppleUpdate.yaml",
@@ -58967,10 +58869,10 @@
         },
         "BaiShanYunKeJi": {
           "file": "rules/Egern/BaiShanYunKeJi.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1222,
-          "sha256": "1a82220aad2a2ca32d927cca4155b3a859b4ecbb0531aada9def04da943c1721",
-          "semantic_sha256": "4091934effa130b275cc949784dc615c2aea0007a13f2790fd7214b1e1ec976c"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1252,
+          "sha256": "089ffdb6ea25d6fe5a4a08f20b614638da654e060d65d533b62bde1246e1eabd",
+          "semantic_sha256": "642ad36cad42c1fe5eee4011f4f6171fd2cb0dc33c9bb156b40e69ec366ac708"
         },
         "Bandcamp": {
           "file": "rules/Egern/Bandcamp.yaml",
@@ -59226,10 +59128,10 @@
         },
         "Bootcss": {
           "file": "rules/Egern/Bootcss.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 245,
-          "sha256": "ae3080a8743cf1e2225f45f21e0983e3209f88f76c84ec9f2fddd6027de8e937",
-          "semantic_sha256": "b0114c53a6edffecc68ea8a2bb6c90707607eb4e5ba13cf9c0fcde34bbd8b920"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 261,
+          "sha256": "233bf2e028aafaa19fbcae7f0c7b2990c84cbba3f6a1eb7ed2ea2c2520cfd873",
+          "semantic_sha256": "7ece4c23d85a2289e0c75ab54f6f17567bdbefac13bbf3c2cba6b5c92b80aa0a"
         },
         "BoXun": {
           "file": "rules/Egern/BoXun.yaml",
@@ -59569,10 +59471,10 @@
         },
         "ChineseAcademyOfSciences": {
           "file": "rules/Egern/ChineseAcademyOfSciences.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 967,
-          "sha256": "6869c4542b086e9facdf274b927bc27b7d7580b3b9c09025e1ca8b0867e457f2",
-          "semantic_sha256": "4e9a0cf23bfe6414135182ec13c273d235d9f85c09fde53c56d7be0e88067772"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 983,
+          "sha256": "bf8dfa71ac38722089b5600991f24cf45615027d322b85287bcaab87af7f681d",
+          "semantic_sha256": "faab08f554cc50ad505078d459e0a2e0f8b72b0c6d46193525b8ea2cf40907a3"
         },
         "CHT": {
           "file": "rules/Egern/CHT.yaml",
@@ -59856,10 +59758,10 @@
         },
         "Copilot": {
           "file": "rules/Egern/Copilot.yaml",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 8601,
-          "sha256": "25eed868fc301f00ff9cd9ca841c06dde8eb00a15c7b412431fa1054abe4d530",
-          "semantic_sha256": "40c4eec532e17d8f29670949d8cd086a1b2d218e3bd372b971ae1637930abb31"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 8697,
+          "sha256": "492483fb23610a73ecdb03ad780eb7e999fab1a103cf45b679bafe3ac45fc372",
+          "semantic_sha256": "a8ff2c3d35c5dd501661c6b8e7db1d5b977ad7e060058f2de68c6df289a45921"
         },
         "CopyManga": {
           "file": "rules/Egern/CopyManga.yaml",
@@ -60591,10 +60493,10 @@
         },
         "Epic": {
           "file": "rules/Egern/Epic.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 529,
-          "sha256": "2c91347b748fe0aeb8367d51aebdeb9ef64232bf19e1dcbe75693b3af79279da",
-          "semantic_sha256": "d671279ad7ea34e115eab56d21fbb578ed833bf0d9f0dc4e90ed771cdd6350da"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 854,
+          "sha256": "b9f7bab90ad15c47c9a5ffb84ff3badf1e7034d0fa1d730d6f1fa76f869407ad",
+          "semantic_sha256": "15c526354b6d3c083e6b084c45290cc67c77e0834a0b2e8208581650926d45c7"
         },
         "EpicBrowser": {
           "file": "rules/Egern/EpicBrowser.yaml",
@@ -61004,10 +60906,10 @@
         },
         "GaoDe": {
           "file": "rules/Egern/GaoDe.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 321,
-          "sha256": "4ae9e3c8218330c5af9af0bf6c41087dd3a2de8babbf89d9fbb88fa0044811a7",
-          "semantic_sha256": "78f76d273f8c76c8f77387641c637a3961651f859a21ef603a3873ac08a685ea"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 475,
+          "sha256": "060e60dff20ccc307797d7c7ea543609630dc42c03018636ac21efb4cd064953",
+          "semantic_sha256": "f9cd74521c266441c8bbc23736cb0370e00b0f4f3eb00790345eb08a1528e431"
         },
         "Garena": {
           "file": "rules/Egern/Garena.yaml",
@@ -61116,10 +61018,10 @@
         },
         "GlobalAI": {
           "file": "rules/Egern/GlobalAI.yaml",
-          "rule_updated_at": "2026-12-01",
-          "bytes": 9289,
-          "sha256": "710c387a8f34426d5efa095d872b724137af872a878be1ae82ef08b1501bac4d",
-          "semantic_sha256": "49207c31e5fa390c8f3ad867177d942bb17e82ea1ce88e1236c77a38f11b19b3"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 10372,
+          "sha256": "fe8b953895ad86e205d79fa6e3effdede4ba05423829b4557828d979ec5e15eb",
+          "semantic_sha256": "e80ac6405c60f9f0c5596782b9e43ec228f7eaba2f770f4d77ec8b28f444e9f8"
         },
         "GlobalCDN": {
           "file": "rules/Egern/GlobalCDN.yaml",
@@ -61380,19 +61282,12 @@
           "sha256": "058ee7f24ae43940aa309cd137d9e744e2d15c07553b85eec3a523e80c4e60d9",
           "semantic_sha256": "fc5af6d0474db48f31c395b8157b506933bc6fb27344e82c7b33b71a0697c7ca"
         },
-        "HBOHK": {
-          "file": "rules/Egern/HBOHK.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1388,
-          "sha256": "b04cfec702133c7829b57fb5bd538006bc4c515b4a293715b1b3b6d16cd0a828",
-          "semantic_sha256": "ea98848b22a82697350060a75341a17a5fb6eac52d3dc339a3c406a8bf79c524"
-        },
         "HBOUSA": {
           "file": "rules/Egern/HBOUSA.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1429,
-          "sha256": "b5606b91f1bb710a3b5e7a35692c7d43bc15b7f3f205b2ab18fb1a74a489d6e8",
-          "semantic_sha256": "d3a98f61c77d2b9e48332de123e90a75255aa2c96de8ce5c96fec1c4e728b8d6"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 539,
+          "sha256": "32793949966452babda9019f618c5486de2e15aa85d82fd6091475fe09dba6bb",
+          "semantic_sha256": "baaba8bd3e88a145c966d35b264951cd2a254d6337cf06b22edb14302c5f51a9"
         },
         "HCaptcha": {
           "file": "rules/Egern/HCaptcha.yaml",
@@ -61613,17 +61508,10 @@
         },
         "HuluJP": {
           "file": "rules/Egern/HuluJP.yaml",
-          "rule_updated_at": "2026-11-27T09:54:08+08:00",
-          "bytes": 1223,
-          "sha256": "0949660b61ba3709a05e50ab836d9c37f19e2a2ed21cdb2bc85c4be582535e91",
-          "semantic_sha256": "f00d4c9dac22ea81cc417237000e96d256bc14467ce33c2bb39b12d7d51f701d"
-        },
-        "HuluUSA": {
-          "file": "rules/Egern/HuluUSA.yaml",
-          "rule_updated_at": "2026-11-27T09:54:33+08:00",
-          "bytes": 1224,
-          "sha256": "9266e8fa8ba6d950b357bb2484b97a74514d193a78ad1ea0ea69850298ce90d4",
-          "semantic_sha256": "f00d4c9dac22ea81cc417237000e96d256bc14467ce33c2bb39b12d7d51f701d"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 291,
+          "sha256": "2d7829e8d43a89f2697f188783fcb862852aae81c8118be193024c6c69b4ffbe",
+          "semantic_sha256": "40dd0c3690a5f744ed7aa50ed8329bf1ed070d26a3b98bf9a1b828ea9ce6568d"
         },
         "HumbleBundle": {
           "file": "rules/Egern/HumbleBundle.yaml",
@@ -62026,10 +61914,10 @@
         },
         "JingDong": {
           "file": "rules/Egern/JingDong.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 4788,
-          "sha256": "67b033d0dca11cbfb8a857a66c27d940644f6d03ade136c9269be10bbd3d3d49",
-          "semantic_sha256": "06f459e6f059547ff3b83fa3cfbbe98cb117f4bdf9387fd3b9416dc57b4f4d48"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 5262,
+          "sha256": "621b4e5a9dad2dbd469131b47bcb96bee259e53e15d619a66ac94a468256560c",
+          "semantic_sha256": "c7445bceb255c465d8aedd800081b8d19863bd7eefea41177899cda90f5eb73b"
         },
         "JingDongCloud": {
           "file": "rules/Egern/JingDongCloud.yaml",
@@ -62124,10 +62012,10 @@
         },
         "KakaoTalk": {
           "file": "rules/Egern/KakaoTalk.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 491,
-          "sha256": "4c537b6d16aaa2b90258531df1533a5a738136ffda14ebb743984fd2b6b93e4f",
-          "semantic_sha256": "7f7e8f2381f48bdde6647f950788fb4adc9bcdb6ff2dcd3efcc3cc2f6d1524e6"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1411,
+          "sha256": "eb504f918a35d71718950b2a1a934c0dcbba184d1b9583d97f131aee07dfc66b",
+          "semantic_sha256": "dfae6f9c6a2e20aa24ec49813feef8e3a0723eb88c5013182dabeb662c0cfa06"
         },
         "Kantv": {
           "file": "rules/Egern/Kantv.yaml",
@@ -62285,10 +62173,10 @@
         },
         "KugouKuwo": {
           "file": "rules/Egern/KugouKuwo.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2312,
-          "sha256": "5b6082e9dd7eaeeb39f8a6e6a557d8a04181e941856f347381c873812458a74f",
-          "semantic_sha256": "e452663c867eaf8b3898a4a3a4878189552c916a9940568828a469cada9d74ec"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 2577,
+          "sha256": "fd92e4ed175f3377044007208930eef437be15fe30dd96e8987f3e5f2a3f378c",
+          "semantic_sha256": "576dd7798f113cebffa4d7e995adc4f8962898e33dc34e07b373e5da7b7072db"
         },
         "KuKeMusic": {
           "file": "rules/Egern/KuKeMusic.yaml",
@@ -62376,10 +62264,10 @@
         },
         "LeTV": {
           "file": "rules/Egern/LeTV.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 422,
-          "sha256": "8349ea5a57db3b573104618a6cb88484ab5e2477a1858a97a3a8ce32887b5b98",
-          "semantic_sha256": "5535224855160851d547d9f7902de8049ed15fbe7843cf88102cabaf49ec44d8"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 544,
+          "sha256": "62cc912b9031c9d4e8f68695ec137199e2bcf9a176f8c3254fbe576b3d2635bd",
+          "semantic_sha256": "c379bf6b87676b9f70bbabdb8573d785816d1c223dce197c351f1819089be247"
         },
         "LG": {
           "file": "rules/Egern/LG.yaml",
@@ -63279,10 +63167,10 @@
         },
         "NTPService": {
           "file": "rules/Egern/NTPService.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 2113,
-          "sha256": "74efe3acfeed470688897e3f2104297e30d16a0575c7f147433eafa0e1fe32b1",
-          "semantic_sha256": "caaaf257241fe58348d39317dc904d8ab67c6660c843b80bf33aaf1e04cea4d2"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 4597,
+          "sha256": "7b81e0b0a84e63e0bf85e75fbe59246f97d12bd5c05bb0f12c2330e2a31d47e7",
+          "semantic_sha256": "755a1312a4aee4aa25d425b9306c11430d298f88ed51d402d225ec9b176d6ab8"
         },
         "Nurofen": {
           "file": "rules/Egern/Nurofen.yaml",
@@ -63895,10 +63783,10 @@
         },
         "QiNiuYun": {
           "file": "rules/Egern/QiNiuYun.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 1053,
-          "sha256": "060d83a657110c5d5572d229bf3eb188724dad58e3f0acf8a940ce37e0db8f38",
-          "semantic_sha256": "4363c8fe5e5688e47f76d59479d08f87c1d5f888fae3a665c58e7b3bdfca4e81"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 1072,
+          "sha256": "ca04ce510a5089fe8681c72a50ece7d8885b0a90313ed29be73c1cf9f696dd6a",
+          "semantic_sha256": "6f77474e62596a279d09059d958e4a490a338055e5f4755a82a0924b196adc36"
         },
         "QiXin": {
           "file": "rules/Egern/QiXin.yaml",
@@ -64217,10 +64105,10 @@
         },
         "Scholar": {
           "file": "rules/Egern/Scholar.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 4641,
-          "sha256": "684dad25944ce96c4756f9731af33709a7d210e7a78d70308b89c57cf6f9b2ed",
-          "semantic_sha256": "c52507af3ddf8ea533fdbc0de63887d386fcebfcb16e5b933908b72c0cacb769"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 10626,
+          "sha256": "982d4fe09118a30aa86d8473177e36fd24c195b87d373d1ed44a5ef07f794a7c",
+          "semantic_sha256": "9419f96fbae92db6c304392165ab66125a40dc3eaf7bb1e4e066e5814e7b46c4"
         },
         "Schoopia": {
           "file": "rules/Egern/Schoopia.yaml",
@@ -64350,10 +64238,10 @@
         },
         "ShiJiChaoXing": {
           "file": "rules/Egern/ShiJiChaoXing.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 761,
-          "sha256": "29e421eddfaa334ae1b7b9ead3dfe5820f43e019fc2dfea852cf47e10e8b13b4",
-          "semantic_sha256": "2fdfb9cdab71c0c68a8e0350f1beb309f29f8b51a27ae0765e8866cca01b43ba"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 811,
+          "sha256": "41eec8dbdbea684cab8e086ab0289edfd554a62363f139f7ecf0c1ee3d6445c4",
+          "semantic_sha256": "b08b196ed9787932070fd67cf995eca296fce02e91f91a6bb5fc4d61fc3048da"
         },
         "ShiNongZhiKe": {
           "file": "rules/Egern/ShiNongZhiKe.yaml",
@@ -64847,10 +64735,10 @@
         },
         "TaiheMusic": {
           "file": "rules/Egern/TaiheMusic.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 355,
-          "sha256": "51d454c069307774ae7fd2c344d472dbd656a63037d73d8fb3ba7746f8b52f3e",
-          "semantic_sha256": "90d48502b6d9f4a5ac95b60cb12a18705d3b4dfb5a4e1a7db12ff69cd4c7707a"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 408,
+          "sha256": "ff826259a306546ae8e4f1e7773e34cdad18aeb0bf6a1d9f140da2a1ba71f9c2",
+          "semantic_sha256": "36ff343e93cb2202fd26c51a4a9ecc2f4ce9306945223878e219f3b26cf01dd4"
         },
         "TaiKang": {
           "file": "rules/Egern/TaiKang.yaml",
@@ -65148,10 +65036,10 @@
         },
         "TigerFintech": {
           "file": "rules/Egern/TigerFintech.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 537,
-          "sha256": "98458ac8dbeb672a7d76e21cf3bf99d780751c1fc98f3dfbcc20215d7d56485f",
-          "semantic_sha256": "8676d5c9957e8d8d9bda913a6e8da62624c71b3185bda4bcb25175819646d955"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 558,
+          "sha256": "a833d9b5f03995bc7fb89e0f63af6cf9db0413462369c1ac0c13f337cdcb9e98",
+          "semantic_sha256": "d44c8012505f0ae9e0ff7e1ad85ac495b9b5b96c96a8749893681fe6ca2dc879"
         },
         "TikTok": {
           "file": "rules/Egern/TikTok.yaml",
@@ -65673,10 +65561,10 @@
         },
         "WangSuKeJi": {
           "file": "rules/Egern/WangSuKeJi.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 3228,
-          "sha256": "62c09b2e2dd82463c6fea0f5930b34431b3c2240edc4bad756b63675ca952387",
-          "semantic_sha256": "48c54567b3af7494906661ae31ffc34b378b626495b050be10a71ea1bfc3ba2d"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 3283,
+          "sha256": "0ffdb2190b9a75ab79abb1479a6be186c553c4e80b15349350c4bfe0b224571c",
+          "semantic_sha256": "f0ac734a624372fcf3f4052d9e90abd151109d243afb8c6c823e554d247efd6c"
         },
         "WangXinKeJi": {
           "file": "rules/Egern/WangXinKeJi.yaml",
@@ -65694,10 +65582,10 @@
         },
         "WanMeiShiJie": {
           "file": "rules/Egern/WanMeiShiJie.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 396,
-          "sha256": "1cbdbc881bd32eb42c71bf3d3ffaf18a267d07d00f526c34f8ab8ff9cf9d363c",
-          "semantic_sha256": "e126370495335405d5ad285107a734fa19750b0a198c67a1edf65abc2c7054a4"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 566,
+          "sha256": "5746ae2c6db56eb03300535043963b656e7147f23d7635c2471548130a4476d2",
+          "semantic_sha256": "c8a9d0f2879b4424826b0bf7f0cf2e6999968113a3ba88bf7f0530d6e6b55d2b"
         },
         "WarGaming": {
           "file": "rules/Egern/WarGaming.yaml",
@@ -66065,10 +65953,10 @@
         },
         "XieCheng": {
           "file": "rules/Egern/XieCheng.yaml",
-          "rule_updated_at": "2026-11-28",
-          "bytes": 650,
-          "sha256": "7951d375e685619026213fc6b2a3632e02826b296ca7f15170a8ce1004a45e8b",
-          "semantic_sha256": "057a4b17ca5d38769adf96c8fe53fdc3add50f631db73a590decdd042bdf680e"
+          "rule_updated_at": "2026-12-02",
+          "bytes": 967,
+          "sha256": "81735fb4f64371c5057954777b8b8c645c8252c1f598b310190cdfc7c406fe35",
+          "semantic_sha256": "23f59f1e6a605d77508df93bec2c10b4533b8f3004ff6d9433af615a8131dcdf"
         },
         "XiMaLaYa": {
           "file": "rules/Egern/XiMaLaYa.yaml",

@@ -2,10 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:05
+# UPDATED: 2026-12-02 11:21:42
 # DOMAIN: 121
 # DOMAIN-SUFFIX: 788
 # DOMAIN-KEYWORD: 49
+# DOMAIN-WILDCARD: 1
 # USER-AGENT: 3
 
 DOMAIN,aurora-customization-usw2.lithium.com
@@ -966,6 +967,7 @@ DOMAIN-KEYWORD,xbox
 DOMAIN-KEYWORD,xbox360
 DOMAIN-KEYWORD,xboxlive
 DOMAIN-KEYWORD,xboxone
+DOMAIN-WILDCARD,onedrive.*
 USER-AGENT,Microsoft*
 USER-AGENT,OneDrive*
 USER-AGENT,OneDriveiOSApp*

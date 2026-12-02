@@ -2,10 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:06
+# UPDATED: 2026-12-02 11:21:43
 # BEHAVIOR: classical
 # DOMAIN: 6
 # DOMAIN-SUFFIX: 242
+# DOMAIN-REGEX: 1
 
 payload:
 - 'DOMAIN,disney.my.sentry.io'
@@ -256,3 +257,4 @@ payload:
 - 'DOMAIN-SUFFIX,watchdisneyfe.com'
 - 'DOMAIN-SUFFIX,watchespn.com'
 - 'DOMAIN-SUFFIX,wwwhuluplus.com'
+- 'DOMAIN-REGEX,^hses[1-7]?\.akamaized\.net$'

@@ -2,9 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 12:32:49
-# HOST: 90
-# HOST-SUFFIX: 313
+# UPDATED: 2026-12-02 11:21:44
+# HOST: 99
+# HOST-SUFFIX: 355
 # HOST-KEYWORD: 6
 # IP-CIDR: 4
 # IP6-CIDR: 2
@@ -56,6 +56,8 @@ HOST,cloudcode-pa.googleapis.com,GlobalAI
 HOST,codewhisperer.us-east-1.amazonaws.com,GlobalAI
 HOST,cognito-identity.us-east-1.amazonaws.com,GlobalAI
 HOST,copilot-proxy.githubusercontent.com,GlobalAI
+HOST,copilot-telemetry-service.githubusercontent.com,GlobalAI
+HOST,copilot-telemetry.githubusercontent.com,GlobalAI
 HOST,copilot-workspace.githubnext.com,GlobalAI
 HOST,copilotprodattachments.blob.core.windows.net,GlobalAI
 HOST,daily-cloudcode-pa.googleapis.com,GlobalAI
@@ -68,6 +70,7 @@ HOST,gateway.bingviz.microsoft.net,GlobalAI
 HOST,gateway.bingviz.microsoftapp.net,GlobalAI
 HOST,geminiweb-pa.clients.google.com,GlobalAI
 HOST,geminiweb-pa.clients6.google.com,GlobalAI
+HOST,http-intake.logs.us5.datadoghq.com,GlobalAI
 HOST,hunyuan.tencentcloudapi.com,GlobalAI
 HOST,idetoolkits-hostedfiles.amazonaws.com,GlobalAI
 HOST,idetoolkits.amazonwebservices.com,GlobalAI
@@ -77,10 +80,16 @@ HOST,llama.developer.meta.com,GlobalAI
 HOST,location.microsoft.com,GlobalAI
 HOST,notebooklm-pa.googleapis.com,GlobalAI
 HOST,notebooklm.googleapis.com,GlobalAI
+HOST,o1158394.ingest.us.sentry.io,GlobalAI
+HOST,o33249.ingest.sentry.io,GlobalAI
+HOST,o33249.ingest.us.sentry.io,GlobalAI
 HOST,odc.officeapps.live.com,GlobalAI
 HOST,openai-api.arkoselabs.com,GlobalAI
+HOST,openai.qualtrics.com,GlobalAI
+HOST,openaiapi-site.azureedge.net,GlobalAI
 HOST,openaiassets.blob.core.windows.net,GlobalAI
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,GlobalAI
+HOST,openaicom.imgix.net,GlobalAI
 HOST,openaicomproductionae4b.blob.core.windows.net,GlobalAI
 HOST,openrouter.ai,GlobalAI
 HOST,ppl-ai-file-upload.s3.amazonaws.com,GlobalAI
@@ -101,12 +110,15 @@ HOST,sydney.bing.com,GlobalAI
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,GlobalAI
 HOST,yiyan.baidu.com,GlobalAI
 HOST-SUFFIX,abtestvm-sg.bytedance.com,GlobalAI
+HOST-SUFFIX,agentclientprotocol.com,GlobalAI
 HOST-SUFFIX,ai.cloudflare.com,GlobalAI
 HOST-SUFFIX,ai.com,GlobalAI
 HOST-SUFFIX,ai.google.dev,GlobalAI
+HOST-SUFFIX,ai.meta.com,GlobalAI
 HOST-SUFFIX,ai.studio,GlobalAI
 HOST-SUFFIX,aicode.googleapis.com,GlobalAI
 HOST-SUFFIX,aida.googleapis.com,GlobalAI
+HOST-SUFFIX,aidemos.meta.com,GlobalAI
 HOST-SUFFIX,aisandbox-pa.googleapis.com,GlobalAI
 HOST-SUFFIX,aistudio.google.com,GlobalAI
 HOST-SUFFIX,algolia.net,GlobalAI
@@ -120,8 +132,11 @@ HOST-SUFFIX,antigravity-unleash.goog,GlobalAI
 HOST-SUFFIX,antigravity.google,GlobalAI
 HOST-SUFFIX,antigravity.google.com,GlobalAI
 HOST-SUFFIX,antspace.dev,GlobalAI
+HOST-SUFFIX,anythingllm.com,GlobalAI
 HOST-SUFFIX,api.microsoftapp.net,GlobalAI
 HOST-SUFFIX,api.statsig.com,GlobalAI
+HOST-SUFFIX,arena.ai,GlobalAI
+HOST-SUFFIX,artificialanalysis.ai,GlobalAI
 HOST-SUFFIX,atmeta.com,GlobalAI
 HOST-SUFFIX,augmentcode.com,GlobalAI
 HOST-SUFFIX,auth0.com,GlobalAI
@@ -162,6 +177,7 @@ HOST-SUFFIX,claudemcpcontent.com,GlobalAI
 HOST-SUFFIX,claudepages.dev,GlobalAI
 HOST-SUFFIX,claudestudio.com,GlobalAI
 HOST-SUFFIX,claudeusercontent.com,GlobalAI
+HOST-SUFFIX,clawhub.ai,GlobalAI
 HOST-SUFFIX,client-api.arkoselabs.com,GlobalAI
 HOST-SUFFIX,cline.bot,GlobalAI
 HOST-SUFFIX,clipdrop.co,GlobalAI
@@ -169,14 +185,20 @@ HOST-SUFFIX,cloudcode-pa.googleapis.com,GlobalAI
 HOST-SUFFIX,codeium.com,GlobalAI
 HOST-SUFFIX,codeiumdata.com,GlobalAI
 HOST-SUFFIX,coderabbit.ai,GlobalAI
+HOST-SUFFIX,coderabbit.gallery.vsassets.io,GlobalAI
 HOST-SUFFIX,cody.dev,GlobalAI
 HOST-SUFFIX,cohere.ai,GlobalAI
 HOST-SUFFIX,cohere.com,GlobalAI
 HOST-SUFFIX,comfy.org,GlobalAI
+HOST-SUFFIX,comfyci.org,GlobalAI
 HOST-SUFFIX,comfyregistry.org,GlobalAI
 HOST-SUFFIX,commandcode.ai,GlobalAI
 HOST-SUFFIX,console.aws.a2z.com,GlobalAI
+HOST-SUFFIX,context7.com,GlobalAI
 HOST-SUFFIX,continue.dev,GlobalAI
+HOST-SUFFIX,copilot-stg.com,GlobalAI
+HOST-SUFFIX,copilot.cloud.microsoft,GlobalAI
+HOST-SUFFIX,copilot.com,GlobalAI
 HOST-SUFFIX,copilot.microsoft.com,GlobalAI
 HOST-SUFFIX,coze.cn,GlobalAI
 HOST-SUFFIX,coze.com,GlobalAI
@@ -200,19 +222,26 @@ HOST-SUFFIX,deepmind.com,GlobalAI
 HOST-SUFFIX,deepmind.google,GlobalAI
 HOST-SUFFIX,deepseek.com,GlobalAI
 HOST-SUFFIX,deepseeksvc.com,GlobalAI
+HOST-SUFFIX,deepwiki.com,GlobalAI
+HOST-SUFFIX,deepwiki.org,GlobalAI
 HOST-SUFFIX,descript.com,GlobalAI
 HOST-SUFFIX,devin.ai,GlobalAI
 HOST-SUFFIX,diabrowser.com,GlobalAI
 HOST-SUFFIX,diabrowser.engineering,GlobalAI
 HOST-SUFFIX,dify.ai,GlobalAI
+HOST-SUFFIX,dola.com,GlobalAI
 HOST-SUFFIX,doubao.com,GlobalAI
 HOST-SUFFIX,doudou.com,GlobalAI
+HOST-SUFFIX,dreamgen.com,GlobalAI
 HOST-SUFFIX,duck.ai,GlobalAI
 HOST-SUFFIX,edgeservices.bing.com,GlobalAI
 HOST-SUFFIX,eigent.ai,GlobalAI
 HOST-SUFFIX,elevenlabs.com,GlobalAI
 HOST-SUFFIX,elevenlabs.io,GlobalAI
 HOST-SUFFIX,elevenlabsusercontent.com,GlobalAI
+HOST-SUFFIX,envato-static.com,GlobalAI
+HOST-SUFFIX,envato.com,GlobalAI
+HOST-SUFFIX,envatousercontent.com,GlobalAI
 HOST-SUFFIX,events.statsigapi.net,GlobalAI
 HOST-SUFFIX,factory.ai,GlobalAI
 HOST-SUFFIX,featuregates.org,GlobalAI
@@ -223,6 +252,7 @@ HOST-SUFFIX,flow.google,GlobalAI
 HOST-SUFFIX,flow.google.com,GlobalAI
 HOST-SUFFIX,g.ai,GlobalAI
 HOST-SUFFIX,gamma.app,GlobalAI
+HOST-SUFFIX,gateway.ai.cloudflare.com,GlobalAI
 HOST-SUFFIX,geller-pa.googleapis.com,GlobalAI
 HOST-SUFFIX,gemini.google,GlobalAI
 HOST-SUFFIX,gemini.google.com,GlobalAI
@@ -262,6 +292,7 @@ HOST-SUFFIX,jules.google,GlobalAI
 HOST-SUFFIX,jules.google.com,GlobalAI
 HOST-SUFFIX,kilo.ai,GlobalAI
 HOST-SUFFIX,kilo.codes,GlobalAI
+HOST-SUFFIX,kimi.ai,GlobalAI
 HOST-SUFFIX,kimi.com,GlobalAI
 HOST-SUFFIX,kiro.dev,GlobalAI
 HOST-SUFFIX,labs.google,GlobalAI
@@ -273,13 +304,16 @@ HOST-SUFFIX,lcicat.org,GlobalAI
 HOST-SUFFIX,lcicollections.org,GlobalAI
 HOST-SUFFIX,leonardo.ai,GlobalAI
 HOST-SUFFIX,lf3-static.bytednsdoc.com,GlobalAI
+HOST-SUFFIX,liveperson.net,GlobalAI
 HOST-SUFFIX,llama.com,GlobalAI
 HOST-SUFFIX,llamameta.net,GlobalAI
 HOST-SUFFIX,lmarena.ai,GlobalAI
 HOST-SUFFIX,lmstudio.ai,GlobalAI
 HOST-SUFFIX,lovable.dev,GlobalAI
 HOST-SUFFIX,lovart.ai,GlobalAI
+HOST-SUFFIX,lpsnmedia.net,GlobalAI
 HOST-SUFFIX,lumalabs.ai,GlobalAI
+HOST-SUFFIX,magnific.com,GlobalAI
 HOST-SUFFIX,makersuite.google.com,GlobalAI
 HOST-SUFFIX,manus.im,GlobalAI
 HOST-SUFFIX,manuscdn.com,GlobalAI
@@ -296,6 +330,7 @@ HOST-SUFFIX,metaaiusercontent.com,GlobalAI
 HOST-SUFFIX,metaaivm.com,GlobalAI
 HOST-SUFFIX,miaibox.com,GlobalAI
 HOST-SUFFIX,midjourney.com,GlobalAI
+HOST-SUFFIX,minimax.io,GlobalAI
 HOST-SUFFIX,mistral.ai,GlobalAI
 HOST-SUFFIX,modelcontextprotocol.com,GlobalAI
 HOST-SUFFIX,modelcontextprotocol.io,GlobalAI
@@ -305,12 +340,16 @@ HOST-SUFFIX,modelscope.cn,GlobalAI
 HOST-SUFFIX,modelscope.com,GlobalAI
 HOST-SUFFIX,moonshot.ai,GlobalAI
 HOST-SUFFIX,moonshot.cn,GlobalAI
+HOST-SUFFIX,mozilla.ai,GlobalAI
 HOST-SUFFIX,muse.ai,GlobalAI
 HOST-SUFFIX,muthos.com,GlobalAI
 HOST-SUFFIX,notebook.google,GlobalAI
 HOST-SUFFIX,notebook.google.com,GlobalAI
 HOST-SUFFIX,notebooklm.google,GlobalAI
 HOST-SUFFIX,notebooklm.google.com,GlobalAI
+HOST-SUFFIX,notegpt.io,GlobalAI
+HOST-SUFFIX,nousresearch.com,GlobalAI
+HOST-SUFFIX,novelai.net,GlobalAI
 HOST-SUFFIX,novita.ai,GlobalAI
 HOST-SUFFIX,oaistatic.com,GlobalAI
 HOST-SUFFIX,oaistatsig.com,GlobalAI
@@ -328,12 +367,15 @@ HOST-SUFFIX,openart.ai,GlobalAI
 HOST-SUFFIX,openclaw.ai,GlobalAI
 HOST-SUFFIX,opencode.ai,GlobalAI
 HOST-SUFFIX,openrouter.ai,GlobalAI
+HOST-SUFFIX,openspec.dev,GlobalAI
 HOST-SUFFIX,otter.ai,GlobalAI
+HOST-SUFFIX,oystermercury.top,GlobalAI
 HOST-SUFFIX,perplexity.ai,GlobalAI
 HOST-SUFFIX,perplexity.com,GlobalAI
 HOST-SUFFIX,phind.com,GlobalAI
 HOST-SUFFIX,pi.ai,GlobalAI
 HOST-SUFFIX,pika.art,GlobalAI
+HOST-SUFFIX,plannotator.ai,GlobalAI
 HOST-SUFFIX,poe.com,GlobalAI
 HOST-SUFFIX,poecdn.net,GlobalAI
 HOST-SUFFIX,ppio.cn,GlobalAI
@@ -363,12 +405,14 @@ HOST-SUFFIX,runwayml.com,GlobalAI
 HOST-SUFFIX,segment.io,GlobalAI
 HOST-SUFFIX,sentry.io,GlobalAI
 HOST-SUFFIX,sf16-short-sg.bytedapm.com,GlobalAI
+HOST-SUFFIX,sider.ai,GlobalAI
 HOST-SUFFIX,siliconflow.cn,GlobalAI
 HOST-SUFFIX,siliconflow.com,GlobalAI
 HOST-SUFFIX,sillylittleguy.org,GlobalAI
 HOST-SUFFIX,sora.com,GlobalAI
 HOST-SUFFIX,sourcegraph.com,GlobalAI
 HOST-SUFFIX,spacexsi.com,GlobalAI
+HOST-SUFFIX,spicywriter.com,GlobalAI
 HOST-SUFFIX,sso.amazonaws.com,GlobalAI
 HOST-SUFFIX,stability.ai,GlobalAI
 HOST-SUFFIX,starling.zijieapi.com,GlobalAI
@@ -380,8 +424,12 @@ HOST-SUFFIX,stripe.com,GlobalAI
 HOST-SUFFIX,suno.ai,GlobalAI
 HOST-SUFFIX,suno.com,GlobalAI
 HOST-SUFFIX,synthesia.io,GlobalAI
+HOST-SUFFIX,syntx.ai,GlobalAI
 HOST-SUFFIX,tabnine.com,GlobalAI
+HOST-SUFFIX,talkai.info,GlobalAI
+HOST-SUFFIX,tapnow.ai,GlobalAI
 HOST-SUFFIX,tcwqqdy.guru,GlobalAI
+HOST-SUFFIX,themeforest.net,GlobalAI
 HOST-SUFFIX,together.ai,GlobalAI
 HOST-SUFFIX,together.xyz,GlobalAI
 HOST-SUFFIX,tongyi.aliyun.com,GlobalAI
@@ -391,11 +439,14 @@ HOST-SUFFIX,trae.ai,GlobalAI
 HOST-SUFFIX,trae.cn,GlobalAI
 HOST-SUFFIX,trae.com.cn,GlobalAI
 HOST-SUFFIX,trae.guru,GlobalAI
+HOST-SUFFIX,tripo3d.ai,GlobalAI
 HOST-SUFFIX,tron-sg.bytelemon.com,GlobalAI
 HOST-SUFFIX,turn.livekit.cloud,GlobalAI
+HOST-SUFFIX,typesafe.ai,GlobalAI
 HOST-SUFFIX,udio.com,GlobalAI
 HOST-SUFFIX,v0.app,GlobalAI
 HOST-SUFFIX,v0.dev,GlobalAI
+HOST-SUFFIX,vibes.ai,GlobalAI
 HOST-SUFFIX,windsurf.build,GlobalAI
 HOST-SUFFIX,windsurf.com,GlobalAI
 HOST-SUFFIX,x.ai,GlobalAI

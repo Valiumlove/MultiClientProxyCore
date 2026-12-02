@@ -2,10 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:47
+# UPDATED: 2026-12-02 11:21:43
 # BEHAVIOR: classical
 # DOMAIN: 96
 # DOMAIN-SUFFIX: 622
+# DOMAIN-REGEX: 1
 
 payload:
 - 'DOMAIN,amp.akamaized.net'
@@ -726,3 +727,4 @@ payload:
 - 'DOMAIN-SUFFIX,youtrack.cloud'
 - 'DOMAIN-SUFFIX,ziglang.org'
 - 'DOMAIN-SUFFIX,zsh.org'
+- 'DOMAIN-REGEX,.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$'

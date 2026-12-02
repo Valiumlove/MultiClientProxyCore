@@ -2,16 +2,23 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:10
+# UPDATED: 2026-12-02 11:21:48
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 14
+# DOMAIN-SUFFIX: 21
 
 payload:
 - 'DOMAIN-SUFFIX,api.mob.app.letv.com'
+- 'DOMAIN-SUFFIX,apple.www.letv.com'
+- 'DOMAIN-SUFFIX,ark.letv.com'
+- 'DOMAIN-SUFFIX,dc.letv.com'
+- 'DOMAIN-SUFFIX,g3.letv.com'
 - 'DOMAIN-SUFFIX,le.com'
+- 'DOMAIN-SUFFIX,leautolink.com'
 - 'DOMAIN-SUFFIX,lecloud.com'
+- 'DOMAIN-SUFFIX,lecloudapi.com'
 - 'DOMAIN-SUFFIX,lelecdn.com'
 - 'DOMAIN-SUFFIX,lemall.com'
+- 'DOMAIN-SUFFIX,leso.cn'
 - 'DOMAIN-SUFFIX,letv.com'
 - 'DOMAIN-SUFFIX,letv8.com'
 - 'DOMAIN-SUFFIX,letvcdn.com'

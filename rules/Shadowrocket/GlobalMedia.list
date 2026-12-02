@@ -2,10 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:51
+# UPDATED: 2026-12-02 11:21:47
 # DOMAIN: 77
 # DOMAIN-SUFFIX: 1089
 # DOMAIN-KEYWORD: 25
+# DOMAIN-WILDCARD: 7
 # USER-AGENT: 19
 # URL-REGEX: 1
 # IP-CIDR: 266
@@ -1204,6 +1205,13 @@ DOMAIN-KEYWORD,ttvnw
 DOMAIN-KEYWORD,uk-live
 DOMAIN-KEYWORD,voddazn
 DOMAIN-KEYWORD,youtube
+DOMAIN-WILDCARD,netflixdnstest*.com
+DOMAIN-WILDCARD,youtube.*
+DOMAIN-WILDCARD,youtube.co.*
+DOMAIN-WILDCARD,youtube.com.*
+DOMAIN-WILDCARD,youtubego.*
+DOMAIN-WILDCARD,youtubego.co.*
+DOMAIN-WILDCARD,youtubego.com.*
 USER-AGENT,Argo*
 USER-AGENT,BBCiPlayer*
 USER-AGENT,DAZN*

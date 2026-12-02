@@ -2,10 +2,14 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:12
+# UPDATED: 2026-12-02 11:21:50
 no_resolve: true
 domain_suffix_set:
   - 2496.cn
+  - ads.service.kugou.com
+  - adserviceretry.kglink.cn
+  - adserviceretry.kugou.com
+  - fanxingliveshow.com
   - gouwo.com
   - kgimg.com
   - kglink.cn
@@ -17,7 +21,15 @@ domain_suffix_set:
   - kugoo.com
   - kugou.com
   - kugou.net
+  - kugouaudio.com
   - kugouipv6.com
+  - kugoukid.com
+  - kugouliveshow.com
+  - kugouringtone.com
+  - kugousenior.com
+  - kugoustore.com
+  - kugouvoice.com
+  - kugouyouth.com
   - kumi.com
   - kuwo.cn
   - shuoba.com

@@ -2,11 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:47
+# UPDATED: 2026-12-02 11:21:43
 # BEHAVIOR: classical
 # DOMAIN: 241
 # DOMAIN-SUFFIX: 1123
 # DOMAIN-KEYWORD: 6
+# DOMAIN-REGEX: 2
 # IP-CIDR: 4
 # IP-CIDR6: 1
 
@@ -1381,6 +1382,8 @@ payload:
 - 'DOMAIN-KEYWORD,google'
 - 'DOMAIN-KEYWORD,googlesource'
 - 'DOMAIN-KEYWORD,recaptcha'
+- 'DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$'
+- 'DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$'
 - 'IP-CIDR,172.110.32.0/21,no-resolve'
 - 'IP-CIDR,173.194.0.0/16,no-resolve'
 - 'IP-CIDR,216.73.80.0/20,no-resolve'

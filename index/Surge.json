@@ -1,8 +1,8 @@
 {
   "client": "Surge",
   "rule_file_extension": "list",
-  "rule_count": 1186,
-  "total_line_count": 818450,
+  "rule_count": 1184,
+  "total_line_count": 819430,
   "rules": [
     {
       "name": "115",
@@ -84,7 +84,9 @@
       },
       "total_line_count": 15,
       "rule_updated_at": "2026-11-27T09:33:36+08:00",
-      "file": "rules/Surge/1Password.list"
+      "file": "rules/Surge/1Password.list",
+      "stale": true,
+      "frozen_since": "2026-10-29"
     },
     {
       "name": "2KGames",
@@ -106,10 +108,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 259
+        "DOMAIN-SUFFIX": 289
       },
-      "total_line_count": 259,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 289,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/360.list"
     },
     {
@@ -415,7 +417,10 @@
       },
       "total_line_count": 77,
       "rule_updated_at": null,
-      "file": "rules/Surge/AWS.list"
+      "file": "rules/Surge/AWS.list",
+      "dropped": {
+        "DOMAIN-REGEX": 3
+      }
     },
     {
       "name": "AbemaTV",
@@ -508,13 +513,15 @@
       "chinese_name": "AdGuard DNS Filter",
       "types": [
         "DOMAIN-SUFFIX",
+        "DOMAIN-WILDCARD",
         "IP-CIDR"
       ],
       "type_counts": {
         "DOMAIN-SUFFIX": 198423,
+        "DOMAIN-WILDCARD": 375,
         "IP-CIDR": 74
       },
-      "total_line_count": 198497,
+      "total_line_count": 198872,
       "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/AdGuardSDNSFilter.list"
     },
@@ -522,12 +529,14 @@
       "name": "AdGuardSDNSFilterDirect",
       "chinese_name": "AdGuardS DNS Filter Direct",
       "types": [
-        "DOMAIN-SUFFIX"
+        "DOMAIN-SUFFIX",
+        "DOMAIN-WILDCARD"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 183
+        "DOMAIN-SUFFIX": 183,
+        "DOMAIN-WILDCARD": 10
       },
-      "total_line_count": 183,
+      "total_line_count": 193,
       "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/AdGuardSDNSFilterDirect.list"
     },
@@ -581,6 +590,7 @@
         "DOMAIN",
         "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX",
+        "DOMAIN-WILDCARD",
         "IP-ASN",
         "IP-CIDR",
         "IP-CIDR6",
@@ -591,13 +601,14 @@
         "DOMAIN": 1333,
         "DOMAIN-KEYWORD": 222,
         "DOMAIN-SUFFIX": 230359,
+        "DOMAIN-WILDCARD": 22,
         "IP-ASN": 15,
         "IP-CIDR": 1058,
         "IP-CIDR6": 6,
         "URL-REGEX": 16,
         "USER-AGENT": 1
       },
-      "total_line_count": 233010,
+      "total_line_count": 233032,
       "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/Advertising.list"
     },
@@ -608,6 +619,7 @@
         "DOMAIN",
         "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX",
+        "DOMAIN-WILDCARD",
         "IP-CIDR",
         "IP-CIDR6",
         "URL-REGEX"
@@ -616,11 +628,12 @@
         "DOMAIN": 1157,
         "DOMAIN-KEYWORD": 164,
         "DOMAIN-SUFFIX": 197353,
+        "DOMAIN-WILDCARD": 15,
         "IP-CIDR": 232,
         "IP-CIDR6": 4,
-        "URL-REGEX": 4
+        "URL-REGEX": 3
       },
-      "total_line_count": 198914,
+      "total_line_count": 198928,
       "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/AdvertisingLite.list"
     },
@@ -635,7 +648,9 @@
       },
       "total_line_count": 1775,
       "rule_updated_at": null,
-      "file": "rules/Surge/AdvertisingMiTV.list"
+      "file": "rules/Surge/AdvertisingMiTV.list",
+      "stale": true,
+      "frozen_since": "2026-11-17"
     },
     {
       "name": "Aerogard",
@@ -883,7 +898,10 @@
       },
       "total_line_count": 1134,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Surge/Alphabet.list"
+      "file": "rules/Surge/Alphabet.list",
+      "dropped": {
+        "DOMAIN-REGEX": 2
+      }
     },
     {
       "name": "Amazon",
@@ -892,6 +910,7 @@
         "DOMAIN",
         "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX",
+        "DOMAIN-WILDCARD",
         "IP-CIDR",
         "PROCESS-NAME",
         "URL-REGEX",
@@ -901,14 +920,18 @@
         "DOMAIN": 21,
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 249,
+        "DOMAIN-WILDCARD": 5,
         "IP-CIDR": 17,
         "PROCESS-NAME": 1,
         "URL-REGEX": 1,
         "USER-AGENT": 2
       },
-      "total_line_count": 292,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/Surge/Amazon.list"
+      "total_line_count": 297,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Surge/Amazon.list",
+      "dropped": {
+        "DOMAIN-REGEX": 3
+      }
     },
     {
       "name": "AmazonCloud",
@@ -1170,7 +1193,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/Surge/AppStore.list"
+      "file": "rules/Surge/AppStore.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Apple",
@@ -1179,6 +1204,7 @@
         "DOMAIN",
         "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX",
+        "DOMAIN-WILDCARD",
         "IP-CIDR",
         "IP-CIDR6",
         "PROCESS-NAME"
@@ -1187,12 +1213,13 @@
         "DOMAIN": 260,
         "DOMAIN-KEYWORD": 4,
         "DOMAIN-SUFFIX": 1630,
+        "DOMAIN-WILDCARD": 15,
         "IP-CIDR": 10,
         "IP-CIDR6": 3,
         "PROCESS-NAME": 8
       },
-      "total_line_count": 1915,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 1930,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/Apple.list"
     },
     {
@@ -1402,11 +1429,11 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN": 2,
+        "DOMAIN": 7,
         "DOMAIN-SUFFIX": 1
       },
-      "total_line_count": 3,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 8,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/AppleTV.list"
     },
     {
@@ -1519,7 +1546,9 @@
       },
       "total_line_count": 19,
       "rule_updated_at": null,
-      "file": "rules/Surge/AsianMedia.list"
+      "file": "rules/Surge/AsianMedia.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Asobo",
@@ -1724,10 +1753,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 59
+        "DOMAIN-SUFFIX": 61
       },
-      "total_line_count": 59,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 61,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/BaiShanYunKeJi.list"
     },
     {
@@ -1875,7 +1904,9 @@
       },
       "total_line_count": 7,
       "rule_updated_at": null,
-      "file": "rules/Surge/BestTV.list"
+      "file": "rules/Surge/BestTV.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Bestbuy",
@@ -2195,10 +2226,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 3
+        "DOMAIN-SUFFIX": 4
       },
-      "total_line_count": 3,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 4,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/Bootcss.list"
     },
     {
@@ -2212,7 +2243,9 @@
       },
       "total_line_count": 6,
       "rule_updated_at": null,
-      "file": "rules/Surge/Brave.list"
+      "file": "rules/Surge/Brave.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Bridgestone",
@@ -2266,7 +2299,9 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/Surge/BuBeiDanCi.list"
+      "file": "rules/Surge/BuBeiDanCi.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Bushiroad",
@@ -2858,6 +2893,7 @@
         "DOMAIN",
         "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX",
+        "DOMAIN-WILDCARD",
         "IP-CIDR",
         "IP-CIDR6",
         "USER-AGENT"
@@ -2866,13 +2902,17 @@
         "DOMAIN": 101,
         "DOMAIN-KEYWORD": 10,
         "DOMAIN-SUFFIX": 8859,
+        "DOMAIN-WILDCARD": 2,
         "IP-CIDR": 3886,
         "IP-CIDR6": 4,
         "USER-AGENT": 31
       },
-      "total_line_count": 12891,
+      "total_line_count": 12893,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/Surge/China.list"
+      "file": "rules/Surge/China.list",
+      "dropped": {
+        "DOMAIN-REGEX": 3
+      }
     },
     {
       "name": "ChinaASN",
@@ -2913,7 +2953,10 @@
       },
       "total_line_count": 312,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/Surge/ChinaGame.list"
+      "file": "rules/Surge/ChinaGame.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "ChinaIPTV",
@@ -2928,7 +2971,9 @@
       },
       "total_line_count": 2297,
       "rule_updated_at": null,
-      "file": "rules/Surge/ChinaIPTV.list"
+      "file": "rules/Surge/ChinaIPTV.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "ChinaIPs",
@@ -3070,10 +3115,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 43
+        "DOMAIN-SUFFIX": 44
       },
-      "total_line_count": 43,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 44,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/ChineseAcademyOfSciences.list"
     },
     {
@@ -3452,7 +3497,10 @@
       },
       "total_line_count": 9,
       "rule_updated_at": null,
-      "file": "rules/Surge/Container.list"
+      "file": "rules/Surge/Container.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "Contentful",
@@ -3493,7 +3541,7 @@
         "PROCESS-NAME"
       ],
       "type_counts": {
-        "DOMAIN": 71,
+        "DOMAIN": 73,
         "DOMAIN-KEYWORD": 5,
         "DOMAIN-SUFFIX": 311,
         "IP-ASN": 3,
@@ -3501,8 +3549,8 @@
         "IP-CIDR6": 2,
         "PROCESS-NAME": 23
       },
-      "total_line_count": 419,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 421,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/Copilot.list"
     },
     {
@@ -3989,7 +4037,10 @@
       },
       "total_line_count": 718,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Surge/Developer.list"
+      "file": "rules/Surge/Developer.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "DeviantArt",
@@ -4119,7 +4170,9 @@
       },
       "total_line_count": 9,
       "rule_updated_at": null,
-      "file": "rules/Surge/DingDong.list"
+      "file": "rules/Surge/DingDong.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "DingTalk",
@@ -4241,7 +4294,10 @@
       },
       "total_line_count": 250,
       "rule_updated_at": null,
-      "file": "rules/Surge/Disney.list"
+      "file": "rules/Surge/Disney.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "Disqus",
@@ -4850,11 +4906,14 @@
       ],
       "type_counts": {
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 16
+        "DOMAIN-SUFFIX": 32
       },
-      "total_line_count": 17,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/Surge/Epic.list"
+      "total_line_count": 33,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Surge/Epic.list",
+      "dropped": {
+        "DOMAIN-REGEX": 3
+      }
     },
     {
       "name": "EpicBrowser",
@@ -5571,7 +5630,10 @@
       },
       "total_line_count": 1207,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/Surge/Game.list"
+      "file": "rules/Surge/Game.list",
+      "dropped": {
+        "DOMAIN-REGEX": 4
+      }
     },
     {
       "name": "GameDownload",
@@ -5647,10 +5709,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 9
+        "DOMAIN-SUFFIX": 16
       },
-      "total_line_count": 9,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 16,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/GaoDe.list"
     },
     {
@@ -5843,6 +5905,7 @@
         "DOMAIN",
         "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX",
+        "DOMAIN-WILDCARD",
         "IP-CIDR",
         "PROCESS-NAME",
         "USER-AGENT"
@@ -5851,11 +5914,12 @@
         "DOMAIN": 4219,
         "DOMAIN-KEYWORD": 44,
         "DOMAIN-SUFFIX": 28156,
+        "DOMAIN-WILDCARD": 61,
         "IP-CIDR": 1,
         "PROCESS-NAME": 8,
         "USER-AGENT": 2
       },
-      "total_line_count": 32430,
+      "total_line_count": 32491,
       "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/Global.list"
     },
@@ -5873,18 +5937,21 @@
         "URL-REGEX"
       ],
       "type_counts": {
-        "DOMAIN": 90,
+        "DOMAIN": 99,
         "DOMAIN-KEYWORD": 6,
-        "DOMAIN-SUFFIX": 313,
+        "DOMAIN-SUFFIX": 355,
         "IP-ASN": 3,
         "IP-CIDR": 4,
         "IP-CIDR6": 2,
         "PROCESS-NAME": 23,
         "URL-REGEX": 1
       },
-      "total_line_count": 442,
-      "rule_updated_at": "2026-12-01",
-      "file": "rules/Surge/GlobalAI.list"
+      "total_line_count": 493,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Surge/GlobalAI.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "GlobalCDN",
@@ -5929,7 +5996,10 @@
       },
       "total_line_count": 887,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Surge/GlobalGame.list"
+      "file": "rules/Surge/GlobalGame.list",
+      "dropped": {
+        "DOMAIN-REGEX": 3
+      }
     },
     {
       "name": "GlobalIPTV",
@@ -5944,7 +6014,9 @@
       },
       "total_line_count": 2814,
       "rule_updated_at": null,
-      "file": "rules/Surge/GlobalIPTV.list"
+      "file": "rules/Surge/GlobalIPTV.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "GlobalMedia",
@@ -5953,6 +6025,7 @@
         "DOMAIN",
         "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX",
+        "DOMAIN-WILDCARD",
         "IP-CIDR",
         "IP-CIDR6",
         "PROCESS-NAME",
@@ -5963,14 +6036,15 @@
         "DOMAIN": 77,
         "DOMAIN-KEYWORD": 25,
         "DOMAIN-SUFFIX": 1089,
+        "DOMAIN-WILDCARD": 7,
         "IP-CIDR": 266,
         "IP-CIDR6": 200,
         "PROCESS-NAME": 3,
         "URL-REGEX": 1,
         "USER-AGENT": 19
       },
-      "total_line_count": 1680,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 1687,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/GlobalMedia.list"
     },
     {
@@ -5986,7 +6060,9 @@
       },
       "total_line_count": 59,
       "rule_updated_at": "2026-11-27T09:26:27+08:00",
-      "file": "rules/Surge/GlobalNetDisk.list"
+      "file": "rules/Surge/GlobalNetDisk.list",
+      "stale": true,
+      "frozen_since": "2026-10-29"
     },
     {
       "name": "GlobalScholar",
@@ -6001,7 +6077,9 @@
       },
       "total_line_count": 320,
       "rule_updated_at": null,
-      "file": "rules/Surge/GlobalScholar.list"
+      "file": "rules/Surge/GlobalScholar.list",
+      "stale": true,
+      "frozen_since": "2026-11-17"
     },
     {
       "name": "GlobalSign",
@@ -6119,7 +6197,10 @@
       },
       "total_line_count": 1382,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Surge/Google.list"
+      "file": "rules/Surge/Google.list",
+      "dropped": {
+        "DOMAIN-REGEX": 2
+      }
     },
     {
       "name": "GoogleDeepMind",
@@ -6177,7 +6258,10 @@
       },
       "total_line_count": 8,
       "rule_updated_at": null,
-      "file": "rules/Surge/GooglePlay.list"
+      "file": "rules/Surge/GooglePlay.list",
+      "dropped": {
+        "DOMAIN-REGEX": 2
+      }
     },
     {
       "name": "GoogleRegistry",
@@ -6203,7 +6287,9 @@
       },
       "total_line_count": 1,
       "rule_updated_at": null,
-      "file": "rules/Surge/GoogleVoice.list"
+      "file": "rules/Surge/GoogleVoice.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "GovCN",
@@ -6327,39 +6413,20 @@
       "file": "rules/Surge/HBO.list"
     },
     {
-      "name": "HBOHK",
-      "chinese_name": "HBO(香港)",
-      "types": [
-        "DOMAIN-SUFFIX",
-        "PROCESS-NAME",
-        "USER-AGENT"
-      ],
-      "type_counts": {
-        "DOMAIN-SUFFIX": 49,
-        "PROCESS-NAME": 1,
-        "USER-AGENT": 2
-      },
-      "total_line_count": 52,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/Surge/HBOHK.list"
-    },
-    {
       "name": "HBOUSA",
       "chinese_name": "HBO(美国)",
       "types": [
         "DOMAIN",
         "DOMAIN-SUFFIX",
-        "PROCESS-NAME",
         "USER-AGENT"
       ],
       "type_counts": {
         "DOMAIN": 1,
-        "DOMAIN-SUFFIX": 49,
-        "PROCESS-NAME": 1,
-        "USER-AGENT": 2
+        "DOMAIN-SUFFIX": 12,
+        "USER-AGENT": 1
       },
-      "total_line_count": 53,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 14,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/HBOUSA.list"
     },
     {
@@ -6425,7 +6492,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": "2026-11-27T09:27:56+08:00",
-      "file": "rules/Surge/HKOpenTV.list"
+      "file": "rules/Surge/HKOpenTV.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "HKU",
@@ -6914,31 +6983,14 @@
       "name": "HuluJP",
       "chinese_name": "Hulu(日本)",
       "types": [
-        "DOMAIN-SUFFIX",
-        "PROCESS-NAME"
+        "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 57,
-        "PROCESS-NAME": 1
+        "DOMAIN-SUFFIX": 6
       },
-      "total_line_count": 58,
-      "rule_updated_at": null,
+      "total_line_count": 6,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/HuluJP.list"
-    },
-    {
-      "name": "HuluUSA",
-      "chinese_name": "Hulu(美国)",
-      "types": [
-        "DOMAIN-SUFFIX",
-        "PROCESS-NAME"
-      ],
-      "type_counts": {
-        "DOMAIN-SUFFIX": 57,
-        "PROCESS-NAME": 1
-      },
-      "total_line_count": 58,
-      "rule_updated_at": null,
-      "file": "rules/Surge/HuluUSA.list"
     },
     {
       "name": "HumbleBundle",
@@ -7621,10 +7673,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 249
+        "DOMAIN-SUFFIX": 277
       },
-      "total_line_count": 249,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 277,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/JingDong.list"
     },
     {
@@ -7784,11 +7836,11 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 9,
+        "DOMAIN-SUFFIX": 59,
         "IP-CIDR": 6
       },
-      "total_line_count": 15,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 65,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/KakaoTalk.list"
     },
     {
@@ -8078,11 +8130,11 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 19,
+        "DOMAIN-SUFFIX": 31,
         "IP-CIDR": 91
       },
-      "total_line_count": 110,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 122,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/KugouKuwo.list"
     },
     {
@@ -8240,10 +8292,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 14
+        "DOMAIN-SUFFIX": 21
       },
-      "total_line_count": 14,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 21,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/LeTV.list"
     },
     {
@@ -8622,7 +8674,9 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/Surge/LuckinCoffee.list"
+      "file": "rules/Surge/LuckinCoffee.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Lumion",
@@ -9111,16 +9165,18 @@
         "DOMAIN",
         "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX",
+        "DOMAIN-WILDCARD",
         "USER-AGENT"
       ],
       "type_counts": {
         "DOMAIN": 121,
         "DOMAIN-KEYWORD": 49,
         "DOMAIN-SUFFIX": 788,
+        "DOMAIN-WILDCARD": 1,
         "USER-AGENT": 3
       },
-      "total_line_count": 961,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 962,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/Microsoft.list"
     },
     {
@@ -9149,7 +9205,9 @@
       },
       "total_line_count": 4,
       "rule_updated_at": null,
-      "file": "rules/Surge/MicrosoftEdge.list"
+      "file": "rules/Surge/MicrosoftEdge.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "MicrosoftPKI",
@@ -9626,13 +9684,15 @@
       "name": "NTPService",
       "chinese_name": "NTP服务",
       "types": [
+        "DOMAIN",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 86
+        "DOMAIN": 75,
+        "DOMAIN-SUFFIX": 126
       },
-      "total_line_count": 86,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 201,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/NTPService.list"
     },
     {
@@ -9794,6 +9854,7 @@
         "DOMAIN",
         "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX",
+        "DOMAIN-WILDCARD",
         "IP-CIDR",
         "IP-CIDR6",
         "PROCESS-NAME",
@@ -9803,14 +9864,18 @@
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 4,
         "DOMAIN-SUFFIX": 28,
+        "DOMAIN-WILDCARD": 1,
         "IP-CIDR": 1386,
         "IP-CIDR6": 199,
         "PROCESS-NAME": 1,
         "USER-AGENT": 1
       },
-      "total_line_count": 1620,
-      "rule_updated_at": null,
-      "file": "rules/Surge/Netflix.list"
+      "total_line_count": 1621,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Surge/Netflix.list",
+      "dropped": {
+        "DOMAIN-REGEX": 4
+      }
     },
     {
       "name": "Netlify",
@@ -10035,7 +10100,9 @@
       },
       "total_line_count": 6,
       "rule_updated_at": "2026-11-27T09:26:44+08:00",
-      "file": "rules/Surge/NowTV.list"
+      "file": "rules/Surge/NowTV.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Nurofen",
@@ -10078,7 +10145,10 @@
       },
       "total_line_count": 1,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Surge/OKAApps.list"
+      "file": "rules/Surge/OKAApps.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "OKX",
@@ -10258,7 +10328,10 @@
       },
       "total_line_count": 60,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Surge/OpenAI.list"
+      "file": "rules/Surge/OpenAI.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "OpenCollective",
@@ -10480,7 +10553,10 @@
       },
       "total_line_count": 33,
       "rule_updated_at": null,
-      "file": "rules/Surge/PCCW.list"
+      "file": "rules/Surge/PCCW.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "PChomeTW",
@@ -11033,16 +11109,18 @@
         "DOMAIN",
         "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX",
+        "DOMAIN-WILDCARD",
         "IP-CIDR"
       ],
       "type_counts": {
         "DOMAIN": 13,
         "DOMAIN-KEYWORD": 2,
         "DOMAIN-SUFFIX": 40389,
+        "DOMAIN-WILDCARD": 8,
         "IP-CIDR": 9
       },
-      "total_line_count": 40413,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 40421,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/Privacy.list"
     },
     {
@@ -11225,10 +11303,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 53
+        "DOMAIN-SUFFIX": 54
       },
-      "total_line_count": 53,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 54,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/QiNiuYun.list"
     },
     {
@@ -11339,7 +11417,9 @@
       },
       "total_line_count": 6,
       "rule_updated_at": null,
-      "file": "rules/Surge/QuickConnect.list"
+      "file": "rules/Surge/QuickConnect.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Quora",
@@ -11998,13 +12078,15 @@
       "name": "Scholar",
       "chinese_name": "学术",
       "types": [
+        "DOMAIN",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 245
+        "DOMAIN": 90,
+        "DOMAIN-SUFFIX": 445
       },
-      "total_line_count": 245,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 535,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/Scholar.list"
     },
     {
@@ -12209,10 +12291,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 33
+        "DOMAIN-SUFFIX": 36
       },
-      "total_line_count": 33,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 36,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/ShiJiChaoXing.list"
     },
     {
@@ -12319,7 +12401,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/Surge/Siri.list"
+      "file": "rules/Surge/Siri.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "SitePoint",
@@ -12623,7 +12707,10 @@
       },
       "total_line_count": 3537,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Surge/Speedtest.list"
+      "file": "rules/Surge/Speedtest.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "Spiceworks",
@@ -13230,11 +13317,11 @@
         "USER-AGENT"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 8,
+        "DOMAIN-SUFFIX": 11,
         "USER-AGENT": 1
       },
-      "total_line_count": 9,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 12,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/TaiheMusic.list"
     },
     {
@@ -13590,7 +13677,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/Surge/TestFlight.list"
+      "file": "rules/Surge/TestFlight.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "TheGuardian",
@@ -13757,10 +13846,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 19
+        "DOMAIN-SUFFIX": 20
       },
-      "total_line_count": 19,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 20,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/TigerFintech.list"
     },
     {
@@ -14517,7 +14606,10 @@
       },
       "total_line_count": 16,
       "rule_updated_at": null,
-      "file": "rules/Surge/Vimeo.list"
+      "file": "rules/Surge/Vimeo.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "VipShop",
@@ -14558,7 +14650,10 @@
       },
       "total_line_count": 6,
       "rule_updated_at": "2026-11-27T09:24:35+08:00",
-      "file": "rules/Surge/Viu.list"
+      "file": "rules/Surge/Viu.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "ViuTV",
@@ -14768,10 +14863,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 11
+        "DOMAIN-SUFFIX": 22
       },
-      "total_line_count": 11,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 22,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/WanMeiShiJie.list"
     },
     {
@@ -14781,10 +14876,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 189
+        "DOMAIN-SUFFIX": 193
       },
-      "total_line_count": 189,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 193,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/WangSuKeJi.list"
     },
     {
@@ -14947,7 +15042,9 @@
       },
       "total_line_count": 4,
       "rule_updated_at": null,
-      "file": "rules/Surge/Weibo.list"
+      "file": "rules/Surge/Weibo.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "WenJuanXing",
@@ -15470,10 +15567,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 29
+        "DOMAIN-SUFFIX": 46
       },
-      "total_line_count": 29,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 46,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/XieCheng.list"
     },
     {
@@ -15727,6 +15824,7 @@
         "DOMAIN",
         "DOMAIN-KEYWORD",
         "DOMAIN-SUFFIX",
+        "DOMAIN-WILDCARD",
         "IP-CIDR",
         "IP-CIDR6",
         "USER-AGENT"
@@ -15735,12 +15833,13 @@
         "DOMAIN": 3,
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 181,
+        "DOMAIN-WILDCARD": 3,
         "IP-CIDR": 2,
         "IP-CIDR6": 1,
         "USER-AGENT": 2
       },
-      "total_line_count": 190,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 193,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Surge/YouTube.list"
     },
     {
@@ -15851,7 +15950,9 @@
       },
       "total_line_count": 9,
       "rule_updated_at": "2026-11-27T09:25:19+08:00",
-      "file": "rules/Surge/YundaExpress.list"
+      "file": "rules/Surge/YundaExpress.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "ZB",

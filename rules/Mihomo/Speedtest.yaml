@@ -2,11 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:47
+# UPDATED: 2026-12-02 11:21:43
 # BEHAVIOR: classical
 # DOMAIN: 3405
 # DOMAIN-SUFFIX: 130
 # DOMAIN-KEYWORD: 1
+# DOMAIN-REGEX: 1
 
 payload:
 - 'DOMAIN,1010.hkspeedtest.com'
@@ -3545,3 +3546,4 @@ payload:
 - 'DOMAIN-SUFFIX,wifiman.me'
 - 'DOMAIN-SUFFIX,wifiman.ubncloud.com'
 - 'DOMAIN-KEYWORD,speedtest'
+- 'DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$'

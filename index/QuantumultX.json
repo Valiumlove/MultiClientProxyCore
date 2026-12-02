@@ -1,8 +1,8 @@
 {
   "client": "QuantumultX",
   "rule_file_extension": "list",
-  "rule_count": 1186,
-  "total_line_count": 818730,
+  "rule_count": 1184,
+  "total_line_count": 819190,
   "rules": [
     {
       "name": "115",
@@ -84,7 +84,9 @@
       },
       "total_line_count": 15,
       "rule_updated_at": "2026-11-27T09:33:35+08:00",
-      "file": "rules/QuantumultX/1Password.list"
+      "file": "rules/QuantumultX/1Password.list",
+      "stale": true,
+      "frozen_since": "2026-10-29"
     },
     {
       "name": "2KGames",
@@ -106,10 +108,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 259
+        "HOST-SUFFIX": 289
       },
-      "total_line_count": 259,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 289,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/360.list"
     },
     {
@@ -415,7 +417,10 @@
       },
       "total_line_count": 77,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/AWS.list"
+      "file": "rules/QuantumultX/AWS.list",
+      "dropped": {
+        "DOMAIN-REGEX": 3
+      }
     },
     {
       "name": "AbemaTV",
@@ -603,7 +608,10 @@
       },
       "total_line_count": 233016,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/QuantumultX/Advertising.list"
+      "file": "rules/QuantumultX/Advertising.list",
+      "dropped": {
+        "URL-REGEX": 16
+      }
     },
     {
       "name": "AdvertisingLite",
@@ -626,7 +634,10 @@
       },
       "total_line_count": 198925,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/QuantumultX/AdvertisingLite.list"
+      "file": "rules/QuantumultX/AdvertisingLite.list",
+      "dropped": {
+        "URL-REGEX": 3
+      }
     },
     {
       "name": "AdvertisingMiTV",
@@ -639,7 +650,9 @@
       },
       "total_line_count": 1775,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/AdvertisingMiTV.list"
+      "file": "rules/QuantumultX/AdvertisingMiTV.list",
+      "stale": true,
+      "frozen_since": "2026-11-17"
     },
     {
       "name": "Aerogard",
@@ -829,7 +842,10 @@
       },
       "total_line_count": 1628,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/Alibaba.list"
+      "file": "rules/QuantumultX/Alibaba.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Aliyun",
@@ -885,7 +901,10 @@
       },
       "total_line_count": 1134,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/Alphabet.list"
+      "file": "rules/QuantumultX/Alphabet.list",
+      "dropped": {
+        "DOMAIN-REGEX": 2
+      }
     },
     {
       "name": "Amazon",
@@ -908,7 +927,12 @@
       },
       "total_line_count": 295,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/QuantumultX/Amazon.list"
+      "file": "rules/QuantumultX/Amazon.list",
+      "dropped": {
+        "DOMAIN-REGEX": 3,
+        "URL-REGEX": 1,
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "AmazonCloud",
@@ -942,7 +966,10 @@
       },
       "total_line_count": 27,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/AmazonPrimeVideo.list"
+      "file": "rules/QuantumultX/AmazonPrimeVideo.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "AnTianKeJi",
@@ -1099,7 +1126,10 @@
       },
       "total_line_count": 49,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/Anthropic.list"
+      "file": "rules/QuantumultX/Anthropic.list",
+      "dropped": {
+        "PROCESS-NAME": 5
+      }
     },
     {
       "name": "Antivirus",
@@ -1166,7 +1196,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/AppStore.list"
+      "file": "rules/QuantumultX/AppStore.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Apple",
@@ -1189,7 +1221,10 @@
       },
       "total_line_count": 1922,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/Apple.list"
+      "file": "rules/QuantumultX/Apple.list",
+      "dropped": {
+        "PROCESS-NAME": 8
+      }
     },
     {
       "name": "Apple APNs",
@@ -1270,7 +1305,10 @@
       },
       "total_line_count": 177,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/AppleFirmware.list"
+      "file": "rules/QuantumultX/AppleFirmware.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "AppleHardware",
@@ -1384,7 +1422,10 @@
       },
       "total_line_count": 61,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/AppleProxy.list"
+      "file": "rules/QuantumultX/AppleProxy.list",
+      "dropped": {
+        "PROCESS-NAME": 8
+      }
     },
     {
       "name": "AppleTV",
@@ -1394,11 +1435,11 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST": 2,
+        "HOST": 7,
         "HOST-SUFFIX": 1
       },
-      "total_line_count": 3,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 8,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/AppleTV.list"
     },
     {
@@ -1511,7 +1552,9 @@
       },
       "total_line_count": 19,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/AsianMedia.list"
+      "file": "rules/QuantumultX/AsianMedia.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Asobo",
@@ -1716,10 +1759,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 59
+        "HOST-SUFFIX": 61
       },
-      "total_line_count": 59,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 61,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/BaiShanYunKeJi.list"
     },
     {
@@ -1867,7 +1910,9 @@
       },
       "total_line_count": 7,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/BestTV.list"
+      "file": "rules/QuantumultX/BestTV.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Bestbuy",
@@ -1936,7 +1981,10 @@
       },
       "total_line_count": 125,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/BiliBili.list"
+      "file": "rules/QuantumultX/BiliBili.list",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "BiliBiliGame",
@@ -2185,10 +2233,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 3
+        "HOST-SUFFIX": 4
       },
-      "total_line_count": 3,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 4,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/Bootcss.list"
     },
     {
@@ -2202,7 +2250,9 @@
       },
       "total_line_count": 6,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/Brave.list"
+      "file": "rules/QuantumultX/Brave.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Bridgestone",
@@ -2256,7 +2306,9 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/BuBeiDanCi.list"
+      "file": "rules/QuantumultX/BuBeiDanCi.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Bushiroad",
@@ -2331,7 +2383,10 @@
       },
       "total_line_count": 1125,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/ByteDance.list"
+      "file": "rules/QuantumultX/ByteDance.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "ByteDanceAI",
@@ -2374,7 +2429,10 @@
       },
       "total_line_count": 40,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/QuantumultX/CBS.list"
+      "file": "rules/QuantumultX/CBS.list",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "CCB",
@@ -2651,7 +2709,10 @@
       },
       "total_line_count": 5,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/CWSeed.list"
+      "file": "rules/QuantumultX/CWSeed.list",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "CableTV",
@@ -2858,7 +2919,10 @@
       },
       "total_line_count": 12893,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/QuantumultX/China.list"
+      "file": "rules/QuantumultX/China.list",
+      "dropped": {
+        "DOMAIN-REGEX": 3
+      }
     },
     {
       "name": "ChinaASN",
@@ -2899,7 +2963,10 @@
       },
       "total_line_count": 312,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/QuantumultX/ChinaGame.list"
+      "file": "rules/QuantumultX/ChinaGame.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "ChinaIPTV",
@@ -2914,7 +2981,9 @@
       },
       "total_line_count": 2297,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/ChinaIPTV.list"
+      "file": "rules/QuantumultX/ChinaIPTV.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "ChinaIPs",
@@ -3056,10 +3125,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 43
+        "HOST-SUFFIX": 44
       },
-      "total_line_count": 43,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 44,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/ChineseAcademyOfSciences.list"
     },
     {
@@ -3438,7 +3507,10 @@
       },
       "total_line_count": 9,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/Container.list"
+      "file": "rules/QuantumultX/Container.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "Contentful",
@@ -3478,16 +3550,19 @@
         "IP6-CIDR"
       ],
       "type_counts": {
-        "HOST": 71,
+        "HOST": 73,
         "HOST-KEYWORD": 5,
         "HOST-SUFFIX": 311,
         "IP-ASN": 3,
         "IP-CIDR": 4,
         "IP6-CIDR": 2
       },
-      "total_line_count": 396,
-      "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/Copilot.list"
+      "total_line_count": 398,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/QuantumultX/Copilot.list",
+      "dropped": {
+        "PROCESS-NAME": 23
+      }
     },
     {
       "name": "CopyManga",
@@ -3973,7 +4048,10 @@
       },
       "total_line_count": 718,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/Developer.list"
+      "file": "rules/QuantumultX/Developer.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "DeviantArt",
@@ -4103,7 +4181,9 @@
       },
       "total_line_count": 9,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/DingDong.list"
+      "file": "rules/QuantumultX/DingDong.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "DingTalk",
@@ -4148,7 +4228,11 @@
       },
       "total_line_count": 270,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/Direct.list"
+      "file": "rules/QuantumultX/Direct.list",
+      "dropped": {
+        "PROCESS-NAME": 36,
+        "URL-REGEX": 2
+      }
     },
     {
       "name": "Discord",
@@ -4219,7 +4303,11 @@
       },
       "total_line_count": 248,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/Disney.list"
+      "file": "rules/QuantumultX/Disney.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1,
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "Disqus",
@@ -4370,7 +4458,11 @@
       },
       "total_line_count": 7,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/QuantumultX/Download.list"
+      "file": "rules/QuantumultX/Download.list",
+      "dropped": {
+        "PROCESS-NAME": 24,
+        "URL-REGEX": 8
+      }
     },
     {
       "name": "Dribbble",
@@ -4824,11 +4916,14 @@
       ],
       "type_counts": {
         "HOST-KEYWORD": 1,
-        "HOST-SUFFIX": 16
+        "HOST-SUFFIX": 32
       },
-      "total_line_count": 17,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/QuantumultX/Epic.list"
+      "total_line_count": 33,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/QuantumultX/Epic.list",
+      "dropped": {
+        "DOMAIN-REGEX": 3
+      }
     },
     {
       "name": "EpicBrowser",
@@ -5545,7 +5640,10 @@
       },
       "total_line_count": 1207,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/QuantumultX/Game.list"
+      "file": "rules/QuantumultX/Game.list",
+      "dropped": {
+        "DOMAIN-REGEX": 4
+      }
     },
     {
       "name": "GameDownload",
@@ -5621,10 +5719,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 9
+        "HOST-SUFFIX": 16
       },
-      "total_line_count": 9,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 16,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/GaoDe.list"
     },
     {
@@ -5831,7 +5929,10 @@
       },
       "total_line_count": 32483,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/QuantumultX/Global.list"
+      "file": "rules/QuantumultX/Global.list",
+      "dropped": {
+        "PROCESS-NAME": 8
+      }
     },
     {
       "name": "GlobalAI",
@@ -5845,16 +5946,21 @@
         "IP6-CIDR"
       ],
       "type_counts": {
-        "HOST": 90,
+        "HOST": 99,
         "HOST-KEYWORD": 6,
-        "HOST-SUFFIX": 313,
+        "HOST-SUFFIX": 355,
         "IP-ASN": 3,
         "IP-CIDR": 4,
         "IP6-CIDR": 2
       },
-      "total_line_count": 418,
-      "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/GlobalAI.list"
+      "total_line_count": 469,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/QuantumultX/GlobalAI.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1,
+        "PROCESS-NAME": 23,
+        "URL-REGEX": 1
+      }
     },
     {
       "name": "GlobalCDN",
@@ -5899,7 +6005,10 @@
       },
       "total_line_count": 887,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/GlobalGame.list"
+      "file": "rules/QuantumultX/GlobalGame.list",
+      "dropped": {
+        "DOMAIN-REGEX": 3
+      }
     },
     {
       "name": "GlobalIPTV",
@@ -5914,7 +6023,9 @@
       },
       "total_line_count": 2814,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/GlobalIPTV.list"
+      "file": "rules/QuantumultX/GlobalIPTV.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "GlobalMedia",
@@ -5939,7 +6050,11 @@
       },
       "total_line_count": 1683,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/GlobalMedia.list"
+      "file": "rules/QuantumultX/GlobalMedia.list",
+      "dropped": {
+        "URL-REGEX": 1,
+        "PROCESS-NAME": 3
+      }
     },
     {
       "name": "GlobalNetDisk",
@@ -5954,7 +6069,9 @@
       },
       "total_line_count": 59,
       "rule_updated_at": "2026-11-27T09:26:26+08:00",
-      "file": "rules/QuantumultX/GlobalNetDisk.list"
+      "file": "rules/QuantumultX/GlobalNetDisk.list",
+      "stale": true,
+      "frozen_since": "2026-10-29"
     },
     {
       "name": "GlobalScholar",
@@ -5969,7 +6086,9 @@
       },
       "total_line_count": 320,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/GlobalScholar.list"
+      "file": "rules/QuantumultX/GlobalScholar.list",
+      "stale": true,
+      "frozen_since": "2026-11-17"
     },
     {
       "name": "GlobalSign",
@@ -6085,7 +6204,11 @@
       },
       "total_line_count": 1375,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/Google.list"
+      "file": "rules/QuantumultX/Google.list",
+      "dropped": {
+        "DOMAIN-REGEX": 2,
+        "PROCESS-NAME": 7
+      }
     },
     {
       "name": "GoogleDeepMind",
@@ -6143,7 +6266,10 @@
       },
       "total_line_count": 8,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/GooglePlay.list"
+      "file": "rules/QuantumultX/GooglePlay.list",
+      "dropped": {
+        "DOMAIN-REGEX": 2
+      }
     },
     {
       "name": "GoogleRegistry",
@@ -6169,7 +6295,9 @@
       },
       "total_line_count": 1,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/GoogleVoice.list"
+      "file": "rules/QuantumultX/GoogleVoice.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "GovCN",
@@ -6288,22 +6416,10 @@
       },
       "total_line_count": 94,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/HBO.list"
-    },
-    {
-      "name": "HBOHK",
-      "chinese_name": "HBO(香港)",
-      "types": [
-        "HOST-SUFFIX",
-        "USER-AGENT"
-      ],
-      "type_counts": {
-        "HOST-SUFFIX": 49,
-        "USER-AGENT": 2
-      },
-      "total_line_count": 51,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/QuantumultX/HBOHK.list"
+      "file": "rules/QuantumultX/HBO.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "HBOUSA",
@@ -6315,11 +6431,11 @@
       ],
       "type_counts": {
         "HOST": 1,
-        "HOST-SUFFIX": 49,
-        "USER-AGENT": 2
+        "HOST-SUFFIX": 12,
+        "USER-AGENT": 1
       },
-      "total_line_count": 52,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 14,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/HBOUSA.list"
     },
     {
@@ -6385,7 +6501,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": "2026-11-27T09:27:56+08:00",
-      "file": "rules/QuantumultX/HKOpenTV.list"
+      "file": "rules/QuantumultX/HKOpenTV.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "HKU",
@@ -6866,7 +6984,10 @@
       },
       "total_line_count": 58,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/Hulu.list"
+      "file": "rules/QuantumultX/Hulu.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "HuluJP",
@@ -6875,24 +6996,11 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 57
+        "HOST-SUFFIX": 6
       },
-      "total_line_count": 57,
-      "rule_updated_at": null,
+      "total_line_count": 6,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/HuluJP.list"
-    },
-    {
-      "name": "HuluUSA",
-      "chinese_name": "Hulu(美国)",
-      "types": [
-        "HOST-SUFFIX"
-      ],
-      "type_counts": {
-        "HOST-SUFFIX": 57
-      },
-      "total_line_count": 57,
-      "rule_updated_at": null,
-      "file": "rules/QuantumultX/HuluUSA.list"
     },
     {
       "name": "HumbleBundle",
@@ -7415,7 +7523,10 @@
       },
       "total_line_count": 4,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/JOOX.list"
+      "file": "rules/QuantumultX/JOOX.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "JTExpress",
@@ -7562,7 +7673,10 @@
       },
       "total_line_count": 7,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/JinJiangWenXue.list"
+      "file": "rules/QuantumultX/JinJiangWenXue.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "JingDong",
@@ -7571,10 +7685,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 249
+        "HOST-SUFFIX": 277
       },
-      "total_line_count": 249,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 277,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/JingDong.list"
     },
     {
@@ -7734,11 +7848,11 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 9,
+        "HOST-SUFFIX": 59,
         "IP-CIDR": 6
       },
-      "total_line_count": 15,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 65,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/KakaoTalk.list"
     },
     {
@@ -8028,11 +8142,11 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 19,
+        "HOST-SUFFIX": 31,
         "IP-CIDR": 91
       },
-      "total_line_count": 110,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 122,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/KugouKuwo.list"
     },
     {
@@ -8153,7 +8267,10 @@
       },
       "total_line_count": 4,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/LastPass.list"
+      "file": "rules/QuantumultX/LastPass.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Launchpad",
@@ -8188,10 +8305,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 14
+        "HOST-SUFFIX": 21
       },
-      "total_line_count": 14,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 21,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/LeTV.list"
     },
     {
@@ -8384,7 +8501,10 @@
       },
       "total_line_count": 9,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/LineTV.list"
+      "file": "rules/QuantumultX/LineTV.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Linguee",
@@ -8568,7 +8688,9 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/LuckinCoffee.list"
+      "file": "rules/QuantumultX/LuckinCoffee.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Lumion",
@@ -8639,7 +8761,10 @@
       },
       "total_line_count": 22,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/MEGA.list"
+      "file": "rules/QuantumultX/MEGA.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "MIT",
@@ -9095,7 +9220,9 @@
       },
       "total_line_count": 4,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/MicrosoftEdge.list"
+      "file": "rules/QuantumultX/MicrosoftEdge.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "MicrosoftPKI",
@@ -9572,13 +9699,15 @@
       "name": "NTPService",
       "chinese_name": "NTP服务",
       "types": [
+        "HOST",
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 86
+        "HOST": 75,
+        "HOST-SUFFIX": 126
       },
-      "total_line_count": 86,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 201,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/NTPService.list"
     },
     {
@@ -9639,7 +9768,10 @@
       },
       "total_line_count": 249,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/Naver.list"
+      "file": "rules/QuantumultX/Naver.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "NaverTV",
@@ -9754,7 +9886,11 @@
       },
       "total_line_count": 1620,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/Netflix.list"
+      "file": "rules/QuantumultX/Netflix.list",
+      "dropped": {
+        "DOMAIN-REGEX": 4,
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Netlify",
@@ -9979,7 +10115,9 @@
       },
       "total_line_count": 6,
       "rule_updated_at": "2026-11-27T09:26:43+08:00",
-      "file": "rules/QuantumultX/NowTV.list"
+      "file": "rules/QuantumultX/NowTV.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Nurofen",
@@ -10022,7 +10160,10 @@
       },
       "total_line_count": 1,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/OKAApps.list"
+      "file": "rules/QuantumultX/OKAApps.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "OKX",
@@ -10145,7 +10286,10 @@
       },
       "total_line_count": 22,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/OneDrive.list"
+      "file": "rules/QuantumultX/OneDrive.list",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "OneKey",
@@ -10198,7 +10342,11 @@
       },
       "total_line_count": 53,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/OpenAI.list"
+      "file": "rules/QuantumultX/OpenAI.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1,
+        "PROCESS-NAME": 7
+      }
     },
     {
       "name": "OpenCollective",
@@ -10420,7 +10568,10 @@
       },
       "total_line_count": 33,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/PCCW.list"
+      "file": "rules/QuantumultX/PCCW.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "PChomeTW",
@@ -11167,10 +11318,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 53
+        "HOST-SUFFIX": 54
       },
-      "total_line_count": 53,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 54,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/QiNiuYun.list"
     },
     {
@@ -11281,7 +11432,9 @@
       },
       "total_line_count": 6,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/QuickConnect.list"
+      "file": "rules/QuantumultX/QuickConnect.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Quora",
@@ -11532,7 +11685,10 @@
       "type_counts": {},
       "total_line_count": 0,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/QuantumultX/RemoteDesktop.list"
+      "file": "rules/QuantumultX/RemoteDesktop.list",
+      "dropped": {
+        "PROCESS-NAME": 9
+      }
     },
     {
       "name": "Renren",
@@ -11936,13 +12092,15 @@
       "name": "Scholar",
       "chinese_name": "学术",
       "types": [
+        "HOST",
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 245
+        "HOST": 90,
+        "HOST-SUFFIX": 445
       },
-      "total_line_count": 245,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 535,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/Scholar.list"
     },
     {
@@ -12147,10 +12305,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 33
+        "HOST-SUFFIX": 36
       },
-      "total_line_count": 33,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 36,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/ShiJiChaoXing.list"
     },
     {
@@ -12257,7 +12415,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/Siri.list"
+      "file": "rules/QuantumultX/Siri.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "SitePoint",
@@ -12561,7 +12721,10 @@
       },
       "total_line_count": 3537,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/Speedtest.list"
+      "file": "rules/QuantumultX/Speedtest.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "Spiceworks",
@@ -12595,7 +12758,10 @@
       },
       "total_line_count": 39,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/Spotify.list"
+      "file": "rules/QuantumultX/Spotify.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Springer",
@@ -13166,11 +13332,11 @@
         "USER-AGENT"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 8,
+        "HOST-SUFFIX": 11,
         "USER-AGENT": 1
       },
-      "total_line_count": 9,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 12,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/TaiheMusic.list"
     },
     {
@@ -13358,7 +13524,10 @@
       },
       "total_line_count": 63,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/QuantumultX/Telegram.list"
+      "file": "rules/QuantumultX/Telegram.list",
+      "dropped": {
+        "PROCESS-NAME": 6
+      }
     },
     {
       "name": "TempMail",
@@ -13524,7 +13693,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/TestFlight.list"
+      "file": "rules/QuantumultX/TestFlight.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "TheGuardian",
@@ -13691,10 +13862,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 19
+        "HOST-SUFFIX": 20
       },
-      "total_line_count": 19,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 20,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/TigerFintech.list"
     },
     {
@@ -13714,7 +13885,10 @@
       },
       "total_line_count": 66,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/TikTok.list"
+      "file": "rules/QuantumultX/TikTok.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Timeweb",
@@ -13917,7 +14091,10 @@
       },
       "total_line_count": 58,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/Twitch.list"
+      "file": "rules/QuantumultX/Twitch.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Twitter",
@@ -14447,7 +14624,10 @@
       },
       "total_line_count": 16,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/Vimeo.list"
+      "file": "rules/QuantumultX/Vimeo.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "VipShop",
@@ -14488,7 +14668,10 @@
       },
       "total_line_count": 6,
       "rule_updated_at": "2026-11-27T09:24:34+08:00",
-      "file": "rules/QuantumultX/Viu.list"
+      "file": "rules/QuantumultX/Viu.list",
+      "dropped": {
+        "DOMAIN-REGEX": 1
+      }
     },
     {
       "name": "ViuTV",
@@ -14503,7 +14686,10 @@
       },
       "total_line_count": 12,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/ViuTV.list"
+      "file": "rules/QuantumultX/ViuTV.list",
+      "dropped": {
+        "PROCESS-NAME": 3
+      }
     },
     {
       "name": "Vivo",
@@ -14696,10 +14882,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 11
+        "HOST-SUFFIX": 22
       },
-      "total_line_count": 11,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 22,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/WanMeiShiJie.list"
     },
     {
@@ -14709,10 +14895,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 189
+        "HOST-SUFFIX": 193
       },
-      "total_line_count": 189,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 193,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/WangSuKeJi.list"
     },
     {
@@ -14780,7 +14966,10 @@
       },
       "total_line_count": 5,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/WeTV.list"
+      "file": "rules/QuantumultX/WeTV.list",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "WeatherCN",
@@ -14873,7 +15062,9 @@
       },
       "total_line_count": 4,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/Weibo.list"
+      "file": "rules/QuantumultX/Weibo.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "WenJuanXing",
@@ -15346,7 +15537,10 @@
       },
       "total_line_count": 195,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/QuantumultX/XiaoMi.list"
+      "file": "rules/QuantumultX/XiaoMi.list",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "XiaoYuZhou",
@@ -15394,10 +15588,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 29
+        "HOST-SUFFIX": 46
       },
-      "total_line_count": 29,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 46,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/XieCheng.list"
     },
     {
@@ -15437,7 +15631,10 @@
       },
       "total_line_count": 35,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/Xunlei.list"
+      "file": "rules/QuantumultX/Xunlei.list",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "YCombinator",
@@ -15775,7 +15972,9 @@
       },
       "total_line_count": 9,
       "rule_updated_at": "2026-11-27T09:25:18+08:00",
-      "file": "rules/QuantumultX/YundaExpress.list"
+      "file": "rules/QuantumultX/YundaExpress.list",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "ZB",
@@ -16205,7 +16404,11 @@
       },
       "total_line_count": 81,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/iQIYI.list"
+      "file": "rules/QuantumultX/iQIYI.list",
+      "dropped": {
+        "URL-REGEX": 1,
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "iQIYIIntl",
@@ -16222,7 +16425,10 @@
       },
       "total_line_count": 20,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/iQIYIIntl.list"
+      "file": "rules/QuantumultX/iQIYIIntl.list",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "iTalkBB",
@@ -16235,7 +16441,10 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/QuantumultX/iTalkBB.list"
+      "file": "rules/QuantumultX/iTalkBB.list",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "iTunes",

@@ -2,10 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:47
+# UPDATED: 2026-12-02 11:21:43
 # BEHAVIOR: classical
 # DOMAIN: 97
 # DOMAIN-SUFFIX: 790
+# DOMAIN-REGEX: 3
 
 payload:
 - 'DOMAIN,a.ppy.sh'
@@ -895,3 +896,6 @@ payload:
 - 'DOMAIN-SUFFIX,zynga.com'
 - 'DOMAIN-SUFFIX,zyngaplayersupport.com'
 - 'DOMAIN-SUFFIX,zyngapoker.com'
+- 'DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$'
+- 'DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$'
+- 'DOMAIN-REGEX,^epicgames-download\d\.akamaized\.net$'

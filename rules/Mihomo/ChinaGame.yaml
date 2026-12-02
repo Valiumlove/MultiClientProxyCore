@@ -2,10 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 10:39:18
+# UPDATED: 2026-12-02 11:21:43
 # BEHAVIOR: classical
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 310
+# DOMAIN-REGEX: 1
 
 payload:
 - 'DOMAIN,end-api.shallow.ink'
@@ -320,3 +321,4 @@ payload:
 - 'DOMAIN-SUFFIX,zt-g.com'
 - 'DOMAIN-SUFFIX,ztgame.com'
 - 'DOMAIN-SUFFIX,zx.com'
+- 'DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$'

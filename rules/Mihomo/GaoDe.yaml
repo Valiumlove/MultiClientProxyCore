@@ -2,17 +2,24 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:06
+# UPDATED: 2026-12-02 11:21:43
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 9
+# DOMAIN-SUFFIX: 16
 
 payload:
 - 'DOMAIN-SUFFIX,a-map.cn'
 - 'DOMAIN-SUFFIX,a-map.co'
 - 'DOMAIN-SUFFIX,a-map.link'
 - 'DOMAIN-SUFFIX,a-map.vip'
+- 'DOMAIN-SUFFIX,acloudrender.com'
+- 'DOMAIN-SUFFIX,adashx.ut.amap.com'
 - 'DOMAIN-SUFFIX,amap.com'
+- 'DOMAIN-SUFFIX,amap.net'
 - 'DOMAIN-SUFFIX,amapauto.com'
 - 'DOMAIN-SUFFIX,anav.com'
 - 'DOMAIN-SUFFIX,autonavi.com'
+- 'DOMAIN-SUFFIX,dualstack-logs.amap.com'
 - 'DOMAIN-SUFFIX,gaode.com'
+- 'DOMAIN-SUFFIX,logs.amap.com'
+- 'DOMAIN-SUFFIX,optimus-ads.amap.com'
+- 'DOMAIN-SUFFIX,v6-adashx.ut.amap.com'

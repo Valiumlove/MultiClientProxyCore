@@ -1,8 +1,8 @@
 {
   "client": "SingBox",
   "rule_file_extension": "json",
-  "rule_count": 1186,
-  "total_line_count": 813202,
+  "rule_count": 1184,
+  "total_line_count": 813665,
   "rules": [
     {
       "name": "115",
@@ -84,7 +84,9 @@
       },
       "total_line_count": 15,
       "rule_updated_at": null,
-      "file": "rules/SingBox/1Password.json"
+      "file": "rules/SingBox/1Password.json",
+      "stale": true,
+      "frozen_since": "2026-10-29"
     },
     {
       "name": "2KGames",
@@ -106,10 +108,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 259
+        "domain_suffix": 289
       },
-      "total_line_count": 259,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 289,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/360.json"
     },
     {
@@ -430,7 +432,10 @@
       },
       "total_line_count": 23,
       "rule_updated_at": null,
-      "file": "rules/SingBox/AbemaTV.json"
+      "file": "rules/SingBox/AbemaTV.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "AcFun",
@@ -445,7 +450,10 @@
       },
       "total_line_count": 10,
       "rule_updated_at": null,
-      "file": "rules/SingBox/AcFun.json"
+      "file": "rules/SingBox/AcFun.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "AccuWeather",
@@ -512,7 +520,10 @@
       },
       "total_line_count": 198497,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/SingBox/AdGuardSDNSFilter.json"
+      "file": "rules/SingBox/AdGuardSDNSFilter.json",
+      "dropped": {
+        "DOMAIN-WILDCARD": 375
+      }
     },
     {
       "name": "AdGuardSDNSFilterDirect",
@@ -525,7 +536,10 @@
       },
       "total_line_count": 183,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/SingBox/AdGuardSDNSFilterDirect.json"
+      "file": "rules/SingBox/AdGuardSDNSFilterDirect.json",
+      "dropped": {
+        "DOMAIN-WILDCARD": 10
+      }
     },
     {
       "name": "Adidas",
@@ -587,7 +601,13 @@
       },
       "total_line_count": 232978,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/SingBox/Advertising.json"
+      "file": "rules/SingBox/Advertising.json",
+      "dropped": {
+        "URL-REGEX": 16,
+        "USER-AGENT": 1,
+        "IP-ASN": 15,
+        "DOMAIN-WILDCARD": 22
+      }
     },
     {
       "name": "AdvertisingLite",
@@ -606,7 +626,11 @@
       },
       "total_line_count": 198910,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/SingBox/AdvertisingLite.json"
+      "file": "rules/SingBox/AdvertisingLite.json",
+      "dropped": {
+        "DOMAIN-WILDCARD": 15,
+        "URL-REGEX": 3
+      }
     },
     {
       "name": "AdvertisingMiTV",
@@ -619,7 +643,9 @@
       },
       "total_line_count": 1775,
       "rule_updated_at": null,
-      "file": "rules/SingBox/AdvertisingMiTV.json"
+      "file": "rules/SingBox/AdvertisingMiTV.json",
+      "stale": true,
+      "frozen_since": "2026-11-17"
     },
     {
       "name": "Aerogard",
@@ -846,7 +872,10 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/SingBox/All4.json"
+      "file": "rules/SingBox/All4.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Alphabet",
@@ -886,7 +915,12 @@
       },
       "total_line_count": 292,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/Amazon.json"
+      "file": "rules/SingBox/Amazon.json",
+      "dropped": {
+        "URL-REGEX": 1,
+        "USER-AGENT": 2,
+        "DOMAIN-WILDCARD": 5
+      }
     },
     {
       "name": "AmazonCloud",
@@ -918,7 +952,10 @@
       },
       "total_line_count": 26,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/AmazonPrimeVideo.json"
+      "file": "rules/SingBox/AmazonPrimeVideo.json",
+      "dropped": {
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "AnTianKeJi",
@@ -1073,7 +1110,10 @@
       },
       "total_line_count": 53,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/SingBox/Anthropic.json"
+      "file": "rules/SingBox/Anthropic.json",
+      "dropped": {
+        "IP-ASN": 1
+      }
     },
     {
       "name": "Antivirus",
@@ -1140,7 +1180,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/SingBox/AppStore.json"
+      "file": "rules/SingBox/AppStore.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Apple",
@@ -1161,7 +1203,10 @@
       },
       "total_line_count": 1915,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/SingBox/Apple.json"
+      "file": "rules/SingBox/Apple.json",
+      "dropped": {
+        "DOMAIN-WILDCARD": 15
+      }
     },
     {
       "name": "Apple APNs",
@@ -1193,7 +1238,10 @@
       },
       "total_line_count": 35,
       "rule_updated_at": null,
-      "file": "rules/SingBox/AppleCDN.json"
+      "file": "rules/SingBox/AppleCDN.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "AppleDev",
@@ -1354,7 +1402,10 @@
       },
       "total_line_count": 64,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/SingBox/AppleProxy.json"
+      "file": "rules/SingBox/AppleProxy.json",
+      "dropped": {
+        "USER-AGENT": 5
+      }
     },
     {
       "name": "AppleTV",
@@ -1364,11 +1415,11 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain": 2,
+        "domain": 7,
         "domain_suffix": 1
       },
-      "total_line_count": 3,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 8,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/AppleTV.json"
     },
     {
@@ -1481,7 +1532,9 @@
       },
       "total_line_count": 19,
       "rule_updated_at": null,
-      "file": "rules/SingBox/AsianMedia.json"
+      "file": "rules/SingBox/AsianMedia.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Asobo",
@@ -1593,7 +1646,10 @@
       },
       "total_line_count": 40,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/BBC.json"
+      "file": "rules/SingBox/BBC.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "BJYouth",
@@ -1660,7 +1716,10 @@
       },
       "total_line_count": 6,
       "rule_updated_at": null,
-      "file": "rules/SingBox/Bahamut.json"
+      "file": "rules/SingBox/Bahamut.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "BaiFenDian",
@@ -1682,10 +1741,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 59
+        "domain_suffix": 61
       },
-      "total_line_count": 59,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 61,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/BaiShanYunKeJi.json"
     },
     {
@@ -1831,7 +1890,9 @@
       },
       "total_line_count": 7,
       "rule_updated_at": null,
-      "file": "rules/SingBox/BestTV.json"
+      "file": "rules/SingBox/BestTV.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Bestbuy",
@@ -2151,10 +2212,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 3
+        "domain_suffix": 4
       },
-      "total_line_count": 3,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 4,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/Bootcss.json"
     },
     {
@@ -2168,7 +2229,9 @@
       },
       "total_line_count": 6,
       "rule_updated_at": null,
-      "file": "rules/SingBox/Brave.json"
+      "file": "rules/SingBox/Brave.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Bridgestone",
@@ -2222,7 +2285,9 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/SingBox/BuBeiDanCi.json"
+      "file": "rules/SingBox/BuBeiDanCi.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Bushiroad",
@@ -2297,7 +2362,10 @@
       },
       "total_line_count": 1125,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/SingBox/ByteDance.json"
+      "file": "rules/SingBox/ByteDance.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "ByteDanceAI",
@@ -2340,7 +2408,10 @@
       },
       "total_line_count": 41,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/CBS.json"
+      "file": "rules/SingBox/CBS.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "CCB",
@@ -2822,7 +2893,11 @@
       },
       "total_line_count": 12863,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/SingBox/China.json"
+      "file": "rules/SingBox/China.json",
+      "dropped": {
+        "USER-AGENT": 31,
+        "DOMAIN-WILDCARD": 2
+      }
     },
     {
       "name": "ChinaASN",
@@ -2831,7 +2906,10 @@
       "type_counts": {},
       "total_line_count": 0,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/ChinaASN.json"
+      "file": "rules/SingBox/ChinaASN.json",
+      "dropped": {
+        "IP-ASN": 5076
+      }
     },
     {
       "name": "ChinaBroadnet",
@@ -2876,7 +2954,9 @@
       },
       "total_line_count": 2297,
       "rule_updated_at": null,
-      "file": "rules/SingBox/ChinaIPTV.json"
+      "file": "rules/SingBox/ChinaIPTV.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "ChinaIPs",
@@ -2908,7 +2988,10 @@
       },
       "total_line_count": 226,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/ChinaMedia.json"
+      "file": "rules/SingBox/ChinaMedia.json",
+      "dropped": {
+        "USER-AGENT": 13
+      }
     },
     {
       "name": "ChinaMobile",
@@ -3012,10 +3095,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 43
+        "domain_suffix": 44
       },
-      "total_line_count": 43,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 44,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/ChineseAcademyOfSciences.json"
     },
     {
@@ -3433,15 +3516,18 @@
         "process_name"
       ],
       "type_counts": {
-        "domain": 71,
+        "domain": 73,
         "domain_keyword": 5,
         "domain_suffix": 311,
         "ip_cidr": 6,
         "process_name": 23
       },
-      "total_line_count": 416,
-      "rule_updated_at": "2026-12-01",
-      "file": "rules/SingBox/Copilot.json"
+      "total_line_count": 418,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/SingBox/Copilot.json",
+      "dropped": {
+        "IP-ASN": 3
+      }
     },
     {
       "name": "CopyManga",
@@ -3616,7 +3702,10 @@
       },
       "total_line_count": 26,
       "rule_updated_at": null,
-      "file": "rules/SingBox/DAZN.json"
+      "file": "rules/SingBox/DAZN.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "DDNS",
@@ -3852,7 +3941,10 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/SingBox/Deezer.json"
+      "file": "rules/SingBox/Deezer.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Dell",
@@ -4055,7 +4147,9 @@
       },
       "total_line_count": 9,
       "rule_updated_at": null,
-      "file": "rules/SingBox/DingDong.json"
+      "file": "rules/SingBox/DingDong.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "DingTalk",
@@ -4100,7 +4194,11 @@
       },
       "total_line_count": 305,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/SingBox/Direct.json"
+      "file": "rules/SingBox/Direct.json",
+      "dropped": {
+        "USER-AGENT": 1,
+        "URL-REGEX": 2
+      }
     },
     {
       "name": "Discord",
@@ -4141,7 +4239,10 @@
       },
       "total_line_count": 12,
       "rule_updated_at": null,
-      "file": "rules/SingBox/DiscoveryPlus.json"
+      "file": "rules/SingBox/DiscoveryPlus.json",
+      "dropped": {
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "Discuz",
@@ -4326,7 +4427,10 @@
       },
       "total_line_count": 31,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/Download.json"
+      "file": "rules/SingBox/Download.json",
+      "dropped": {
+        "URL-REGEX": 8
+      }
     },
     {
       "name": "Dribbble",
@@ -4776,14 +4880,16 @@
       "chinese_name": "Epic Games",
       "types": [
         "domain_keyword",
+        "domain_regex",
         "domain_suffix"
       ],
       "type_counts": {
         "domain_keyword": 1,
-        "domain_suffix": 16
+        "domain_regex": 3,
+        "domain_suffix": 32
       },
-      "total_line_count": 17,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 36,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/Epic.json"
     },
     {
@@ -4948,7 +5054,10 @@
       },
       "total_line_count": 591,
       "rule_updated_at": null,
-      "file": "rules/SingBox/Facebook.json"
+      "file": "rules/SingBox/Facebook.json",
+      "dropped": {
+        "IP-ASN": 1
+      }
     },
     {
       "name": "FamilyMart",
@@ -5361,7 +5470,10 @@
       },
       "total_line_count": 261,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/Fox.json"
+      "file": "rules/SingBox/Fox.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Framer",
@@ -5575,10 +5687,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 9
+        "domain_suffix": 16
       },
-      "total_line_count": 9,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 16,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/GaoDe.json"
     },
     {
@@ -5783,7 +5895,11 @@
       },
       "total_line_count": 32428,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/SingBox/Global.json"
+      "file": "rules/SingBox/Global.json",
+      "dropped": {
+        "USER-AGENT": 2,
+        "DOMAIN-WILDCARD": 61
+      }
     },
     {
       "name": "GlobalAI",
@@ -5791,20 +5907,26 @@
       "types": [
         "domain",
         "domain_keyword",
+        "domain_regex",
         "domain_suffix",
         "ip_cidr",
         "process_name"
       ],
       "type_counts": {
-        "domain": 90,
+        "domain": 99,
         "domain_keyword": 6,
-        "domain_suffix": 313,
+        "domain_regex": 1,
+        "domain_suffix": 355,
         "ip_cidr": 6,
         "process_name": 23
       },
-      "total_line_count": 438,
-      "rule_updated_at": "2026-12-01",
-      "file": "rules/SingBox/GlobalAI.json"
+      "total_line_count": 490,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/SingBox/GlobalAI.json",
+      "dropped": {
+        "IP-ASN": 3,
+        "URL-REGEX": 1
+      }
     },
     {
       "name": "GlobalCDN",
@@ -5864,7 +5986,9 @@
       },
       "total_line_count": 2814,
       "rule_updated_at": null,
-      "file": "rules/SingBox/GlobalIPTV.json"
+      "file": "rules/SingBox/GlobalIPTV.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "GlobalMedia",
@@ -5885,7 +6009,12 @@
       },
       "total_line_count": 1660,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/SingBox/GlobalMedia.json"
+      "file": "rules/SingBox/GlobalMedia.json",
+      "dropped": {
+        "URL-REGEX": 1,
+        "USER-AGENT": 19,
+        "DOMAIN-WILDCARD": 7
+      }
     },
     {
       "name": "GlobalNetDisk",
@@ -5900,7 +6029,9 @@
       },
       "total_line_count": 59,
       "rule_updated_at": null,
-      "file": "rules/SingBox/GlobalNetDisk.json"
+      "file": "rules/SingBox/GlobalNetDisk.json",
+      "stale": true,
+      "frozen_since": "2026-10-29"
     },
     {
       "name": "GlobalScholar",
@@ -5915,7 +6046,9 @@
       },
       "total_line_count": 320,
       "rule_updated_at": null,
-      "file": "rules/SingBox/GlobalScholar.json"
+      "file": "rules/SingBox/GlobalScholar.json",
+      "stale": true,
+      "frozen_since": "2026-11-17"
     },
     {
       "name": "GlobalSign",
@@ -6119,7 +6252,9 @@
       },
       "total_line_count": 1,
       "rule_updated_at": null,
-      "file": "rules/SingBox/GoogleVoice.json"
+      "file": "rules/SingBox/GoogleVoice.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "GovCN",
@@ -6238,39 +6373,28 @@
       },
       "total_line_count": 93,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/HBO.json"
-    },
-    {
-      "name": "HBOHK",
-      "chinese_name": "HBO(香港)",
-      "types": [
-        "domain_suffix",
-        "process_name"
-      ],
-      "type_counts": {
-        "domain_suffix": 49,
-        "process_name": 1
-      },
-      "total_line_count": 50,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/HBOHK.json"
+      "file": "rules/SingBox/HBO.json",
+      "dropped": {
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "HBOUSA",
       "chinese_name": "HBO(美国)",
       "types": [
         "domain",
-        "domain_suffix",
-        "process_name"
+        "domain_suffix"
       ],
       "type_counts": {
         "domain": 1,
-        "domain_suffix": 49,
-        "process_name": 1
+        "domain_suffix": 12
       },
-      "total_line_count": 51,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/HBOUSA.json"
+      "total_line_count": 13,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/SingBox/HBOUSA.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "HCaptcha",
@@ -6335,7 +6459,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/SingBox/HKOpenTV.json"
+      "file": "rules/SingBox/HKOpenTV.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "HKU",
@@ -6428,7 +6554,10 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/SingBox/HWTV.json"
+      "file": "rules/SingBox/HWTV.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Haier",
@@ -6818,31 +6947,14 @@
       "name": "HuluJP",
       "chinese_name": "Hulu(日本)",
       "types": [
-        "domain_suffix",
-        "process_name"
+        "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 57,
-        "process_name": 1
+        "domain_suffix": 6
       },
-      "total_line_count": 58,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 6,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/HuluJP.json"
-    },
-    {
-      "name": "HuluUSA",
-      "chinese_name": "Hulu(美国)",
-      "types": [
-        "domain_suffix",
-        "process_name"
-      ],
-      "type_counts": {
-        "domain_suffix": 57,
-        "process_name": 1
-      },
-      "total_line_count": 58,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/HuluUSA.json"
     },
     {
       "name": "HumbleBundle",
@@ -6870,7 +6982,10 @@
       },
       "total_line_count": 14,
       "rule_updated_at": null,
-      "file": "rules/SingBox/HunanTV.json"
+      "file": "rules/SingBox/HunanTV.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Hupu",
@@ -7080,7 +7195,10 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/SingBox/ITV.json"
+      "file": "rules/SingBox/ITV.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "IXsystems",
@@ -7361,7 +7479,10 @@
       },
       "total_line_count": 3,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/JOOX.json"
+      "file": "rules/SingBox/JOOX.json",
+      "dropped": {
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "JTExpress",
@@ -7519,10 +7640,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 249
+        "domain_suffix": 277
       },
-      "total_line_count": 249,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 277,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/JingDong.json"
     },
     {
@@ -7680,11 +7801,11 @@
         "ip_cidr"
       ],
       "type_counts": {
-        "domain_suffix": 9,
+        "domain_suffix": 59,
         "ip_cidr": 6
       },
-      "total_line_count": 15,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 65,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/KakaoTalk.json"
     },
     {
@@ -7972,11 +8093,11 @@
         "ip_cidr"
       ],
       "type_counts": {
-        "domain_suffix": 19,
+        "domain_suffix": 31,
         "ip_cidr": 91
       },
-      "total_line_count": 110,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 122,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/KugouKuwo.json"
     },
     {
@@ -8093,7 +8214,10 @@
       },
       "total_line_count": 4,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/LastPass.json"
+      "file": "rules/SingBox/LastPass.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Launchpad",
@@ -8128,10 +8252,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 14
+        "domain_suffix": 21
       },
-      "total_line_count": 14,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 21,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/LeTV.json"
     },
     {
@@ -8324,7 +8448,10 @@
       },
       "total_line_count": 9,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/LineTV.json"
+      "file": "rules/SingBox/LineTV.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Linguee",
@@ -8508,7 +8635,9 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/SingBox/LuckinCoffee.json"
+      "file": "rules/SingBox/LuckinCoffee.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Lumion",
@@ -9003,7 +9132,11 @@
       },
       "total_line_count": 958,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/Microsoft.json"
+      "file": "rules/SingBox/Microsoft.json",
+      "dropped": {
+        "USER-AGENT": 3,
+        "DOMAIN-WILDCARD": 1
+      }
     },
     {
       "name": "MicrosoftDev",
@@ -9031,7 +9164,9 @@
       },
       "total_line_count": 4,
       "rule_updated_at": null,
-      "file": "rules/SingBox/MicrosoftEdge.json"
+      "file": "rules/SingBox/MicrosoftEdge.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "MicrosoftPKI",
@@ -9089,7 +9224,10 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/SingBox/Migu.json"
+      "file": "rules/SingBox/Migu.json",
+      "dropped": {
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "MikroTik",
@@ -9368,7 +9506,10 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/SingBox/My5.json"
+      "file": "rules/SingBox/My5.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "MyFonts",
@@ -9504,13 +9645,15 @@
       "name": "NTPService",
       "chinese_name": "NTP服务",
       "types": [
+        "domain",
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 86
+        "domain": 75,
+        "domain_suffix": 126
       },
-      "total_line_count": 86,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 201,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/NTPService.json"
     },
     {
@@ -9569,7 +9712,10 @@
       },
       "total_line_count": 249,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/Naver.json"
+      "file": "rules/SingBox/Naver.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "NaverTV",
@@ -9582,7 +9728,10 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/SingBox/NaverTV.json"
+      "file": "rules/SingBox/NaverTV.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Neowin",
@@ -9642,7 +9791,10 @@
       },
       "total_line_count": 50,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/SingBox/NetEaseMusic.json"
+      "file": "rules/SingBox/NetEaseMusic.json",
+      "dropped": {
+        "USER-AGENT": 3
+      }
     },
     {
       "name": "NeteaseCloud",
@@ -9678,7 +9830,11 @@
       },
       "total_line_count": 1623,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/Netflix.json"
+      "file": "rules/SingBox/Netflix.json",
+      "dropped": {
+        "DOMAIN-WILDCARD": 1,
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Netlify",
@@ -9771,7 +9927,10 @@
       },
       "total_line_count": 12,
       "rule_updated_at": null,
-      "file": "rules/SingBox/Niconico.json"
+      "file": "rules/SingBox/Niconico.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Nike",
@@ -9901,7 +10060,9 @@
       },
       "total_line_count": 6,
       "rule_updated_at": null,
-      "file": "rules/SingBox/NowTV.json"
+      "file": "rules/SingBox/NowTV.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Nurofen",
@@ -10124,7 +10285,10 @@
       },
       "total_line_count": 60,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/OpenAI.json"
+      "file": "rules/SingBox/OpenAI.json",
+      "dropped": {
+        "IP-ASN": 1
+      }
     },
     {
       "name": "OpenCollective",
@@ -10327,7 +10491,10 @@
       },
       "total_line_count": 1,
       "rule_updated_at": null,
-      "file": "rules/SingBox/PBS.json"
+      "file": "rules/SingBox/PBS.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "PCCW",
@@ -10437,7 +10604,10 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/SingBox/Pandora.json"
+      "file": "rules/SingBox/Pandora.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "PandoraTV",
@@ -10523,7 +10693,10 @@
       },
       "total_line_count": 248,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/PayPal.json"
+      "file": "rules/SingBox/PayPal.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Pearson",
@@ -10903,7 +11076,10 @@
       },
       "total_line_count": 40413,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/SingBox/Privacy.json"
+      "file": "rules/SingBox/Privacy.json",
+      "dropped": {
+        "DOMAIN-WILDCARD": 8
+      }
     },
     {
       "name": "PrivateTracker",
@@ -11085,10 +11261,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 53
+        "domain_suffix": 54
       },
-      "total_line_count": 53,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 54,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/QiNiuYun.json"
     },
     {
@@ -11199,7 +11375,9 @@
       },
       "total_line_count": 6,
       "rule_updated_at": null,
-      "file": "rules/SingBox/QuickConnect.json"
+      "file": "rules/SingBox/QuickConnect.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Quora",
@@ -11858,13 +12036,15 @@
       "name": "Scholar",
       "chinese_name": "学术",
       "types": [
+        "domain",
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 245
+        "domain": 90,
+        "domain_suffix": 445
       },
-      "total_line_count": 245,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 535,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/Scholar.json"
     },
     {
@@ -12069,10 +12249,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 33
+        "domain_suffix": 36
       },
-      "total_line_count": 33,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 36,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/ShiJiChaoXing.json"
     },
     {
@@ -12179,7 +12359,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/SingBox/Siri.json"
+      "file": "rules/SingBox/Siri.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "SitePoint",
@@ -12384,7 +12566,10 @@
       },
       "total_line_count": 4,
       "rule_updated_at": null,
-      "file": "rules/SingBox/SoundCloud.json"
+      "file": "rules/SingBox/SoundCloud.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "SourceForge",
@@ -12481,7 +12666,10 @@
       },
       "total_line_count": 3537,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/SingBox/Speedtest.json"
+      "file": "rules/SingBox/Speedtest.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Spiceworks",
@@ -12515,7 +12703,10 @@
       },
       "total_line_count": 39,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/Spotify.json"
+      "file": "rules/SingBox/Spotify.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Springer",
@@ -12958,7 +13149,10 @@
       },
       "total_line_count": 4,
       "rule_updated_at": null,
-      "file": "rules/SingBox/TIDAL.json"
+      "file": "rules/SingBox/TIDAL.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "TMDB",
@@ -13001,7 +13195,10 @@
       },
       "total_line_count": 20,
       "rule_updated_at": null,
-      "file": "rules/SingBox/TVB.json"
+      "file": "rules/SingBox/TVB.json",
+      "dropped": {
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "TVDB",
@@ -13027,7 +13224,10 @@
       },
       "total_line_count": 6,
       "rule_updated_at": null,
-      "file": "rules/SingBox/TVer.json"
+      "file": "rules/SingBox/TVer.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "TWCA",
@@ -13068,7 +13268,10 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/SingBox/TaiWanGood.json"
+      "file": "rules/SingBox/TaiWanGood.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "TaiheMusic",
@@ -13077,11 +13280,14 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 8
+        "domain_suffix": 11
       },
-      "total_line_count": 8,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/TaiheMusic.json"
+      "total_line_count": 11,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/SingBox/TaiheMusic.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Tailscale",
@@ -13264,7 +13470,10 @@
       },
       "total_line_count": 64,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/SingBox/Telegram.json"
+      "file": "rules/SingBox/Telegram.json",
+      "dropped": {
+        "IP-ASN": 5
+      }
     },
     {
       "name": "TempMail",
@@ -13294,7 +13503,10 @@
       },
       "total_line_count": 2778,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/SingBox/Tencent.json"
+      "file": "rules/SingBox/Tencent.json",
+      "dropped": {
+        "USER-AGENT": 5
+      }
     },
     {
       "name": "TencentCloud",
@@ -13426,7 +13638,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/SingBox/TestFlight.json"
+      "file": "rules/SingBox/TestFlight.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "TheGuardian",
@@ -13593,10 +13807,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 19
+        "domain_suffix": 20
       },
-      "total_line_count": 19,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 20,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/TigerFintech.json"
     },
     {
@@ -13616,7 +13830,10 @@
       },
       "total_line_count": 66,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/TikTok.json"
+      "file": "rules/SingBox/TikTok.json",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Timeweb",
@@ -14604,10 +14821,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 11
+        "domain_suffix": 22
       },
-      "total_line_count": 11,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 22,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/WanMeiShiJie.json"
     },
     {
@@ -14617,10 +14834,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 189
+        "domain_suffix": 193
       },
-      "total_line_count": 189,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 193,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/WangSuKeJi.json"
     },
     {
@@ -14783,7 +15000,9 @@
       },
       "total_line_count": 4,
       "rule_updated_at": null,
-      "file": "rules/SingBox/Weibo.json"
+      "file": "rules/SingBox/Weibo.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "WenJuanXing",
@@ -15187,7 +15406,10 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/SingBox/XiamiMusic.json"
+      "file": "rules/SingBox/XiamiMusic.json",
+      "dropped": {
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "XianYu",
@@ -15304,10 +15526,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 29
+        "domain_suffix": 46
       },
-      "total_line_count": 29,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 46,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/XieCheng.json"
     },
     {
@@ -15569,7 +15791,11 @@
       },
       "total_line_count": 188,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/YouTube.json"
+      "file": "rules/SingBox/YouTube.json",
+      "dropped": {
+        "USER-AGENT": 2,
+        "DOMAIN-WILDCARD": 3
+      }
     },
     {
       "name": "YouTubeMusic",
@@ -15612,7 +15838,10 @@
       },
       "total_line_count": 60,
       "rule_updated_at": null,
-      "file": "rules/SingBox/Youku.json"
+      "file": "rules/SingBox/Youku.json",
+      "dropped": {
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "YuKeTang",
@@ -15677,7 +15906,9 @@
       },
       "total_line_count": 9,
       "rule_updated_at": null,
-      "file": "rules/SingBox/YundaExpress.json"
+      "file": "rules/SingBox/YundaExpress.json",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "ZB",
@@ -16107,7 +16338,11 @@
       },
       "total_line_count": 76,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/SingBox/iQIYI.json"
+      "file": "rules/SingBox/iQIYI.json",
+      "dropped": {
+        "URL-REGEX": 1,
+        "USER-AGENT": 6
+      }
     },
     {
       "name": "iQIYIIntl",

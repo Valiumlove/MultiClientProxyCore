@@ -2,10 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:05
+# UPDATED: 2026-12-02 11:21:42
 # DOMAIN: 3
 # DOMAIN-SUFFIX: 181
 # DOMAIN-KEYWORD: 1
+# DOMAIN-WILDCARD: 3
 # USER-AGENT: 2
 # IP-CIDR: 2
 # IP-CIDR6: 1
@@ -195,6 +196,9 @@ DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,yt3.ggpht.com
 DOMAIN-SUFFIX,ytimg.com
 DOMAIN-KEYWORD,youtube
+DOMAIN-WILDCARD,youtube.*
+DOMAIN-WILDCARD,youtube.*.*
+DOMAIN-WILDCARD,youtube.com.*
 USER-AGENT,*youtube*
 USER-AGENT,YouTube*
 IP-CIDR,172.110.32.0/21,no-resolve

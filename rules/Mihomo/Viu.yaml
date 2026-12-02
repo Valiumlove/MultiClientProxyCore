@@ -2,10 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 09:40:19
+# UPDATED: 2026-12-02 11:21:43
 # BEHAVIOR: classical
 # DOMAIN: 4
 # DOMAIN-SUFFIX: 2
+# DOMAIN-REGEX: 1
 
 payload:
 - 'DOMAIN,api.viu.now.com'
@@ -14,3 +15,4 @@ payload:
 - 'DOMAIN,dfp6rglgjqszk.cloudfront.net'
 - 'DOMAIN-SUFFIX,viu.com'
 - 'DOMAIN-SUFFIX,viu.tv'
+- 'DOMAIN-REGEX,^ewcdn[0-9]+\.nowe\.com$'

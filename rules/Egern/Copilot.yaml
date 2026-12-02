@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 12:32:54
+# UPDATED: 2026-12-02 11:21:50
 no_resolve: true
 domain_set:
   - ai.developer.meta.com
@@ -39,6 +39,8 @@ domain_set:
   - codewhisperer.us-east-1.amazonaws.com
   - cognito-identity.us-east-1.amazonaws.com
   - copilot-proxy.githubusercontent.com
+  - copilot-telemetry-service.githubusercontent.com
+  - copilot-telemetry.githubusercontent.com
   - copilot-workspace.githubnext.com
   - copilotprodattachments.blob.core.windows.net
   - daily-cloudcode-pa.googleapis.com

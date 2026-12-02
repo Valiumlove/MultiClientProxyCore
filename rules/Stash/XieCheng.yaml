@@ -2,11 +2,18 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:10
+# UPDATED: 2026-12-02 11:21:48
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 29
+# DOMAIN-SUFFIX: 46
 
 payload:
+- 'DOMAIN-SUFFIX,ak-p.tripcdn.com'
+- 'DOMAIN-SUFFIX,ak-s-cw.tripcdn.com'
+- 'DOMAIN-SUFFIX,ak-s.tripcdn.com'
+- 'DOMAIN-SUFFIX,akatest.tripcdn.com'
+- 'DOMAIN-SUFFIX,aw-d.tripcdn.com'
+- 'DOMAIN-SUFFIX,aw-p.tripcdn.com'
+- 'DOMAIN-SUFFIX,aw-s.tripcdn.com'
 - 'DOMAIN-SUFFIX,c-ctrip.com'
 - 'DOMAIN-SUFFIX,colinker.com'
 - 'DOMAIN-SUFFIX,ctrip.cn'
@@ -19,6 +26,10 @@ payload:
 - 'DOMAIN-SUFFIX,ctrip.sg'
 - 'DOMAIN-SUFFIX,ctripbiz.com'
 - 'DOMAIN-SUFFIX,ctripbuy.hk'
+- 'DOMAIN-SUFFIX,ctripgslb.cn'
+- 'DOMAIN-SUFFIX,ctripgslb.com'
+- 'DOMAIN-SUFFIX,ctripgslb.com.cn'
+- 'DOMAIN-SUFFIX,ctripgslb.net'
 - 'DOMAIN-SUFFIX,ctripteam.com'
 - 'DOMAIN-SUFFIX,doticloud.com'
 - 'DOMAIN-SUFFIX,easytrip.com'
@@ -26,6 +37,11 @@ payload:
 - 'DOMAIN-SUFFIX,hhtravel.com.tw'
 - 'DOMAIN-SUFFIX,izuchebao.com'
 - 'DOMAIN-SUFFIX,lvtds.com'
+- 'DOMAIN-SUFFIX,opsai.cn'
+- 'DOMAIN-SUFFIX,qunaer.com'
+- 'DOMAIN-SUFFIX,qunar.com'
+- 'DOMAIN-SUFFIX,qunarcdn.com'
+- 'DOMAIN-SUFFIX,qunarzz.com'
 - 'DOMAIN-SUFFIX,shuntu.cn'
 - 'DOMAIN-SUFFIX,skysea.com'
 - 'DOMAIN-SUFFIX,suanya.cn'
@@ -34,5 +50,6 @@ payload:
 - 'DOMAIN-SUFFIX,toptown.cn'
 - 'DOMAIN-SUFFIX,toursbms.com'
 - 'DOMAIN-SUFFIX,trip.com'
+- 'DOMAIN-SUFFIX,tripcdn.cn'
 - 'DOMAIN-SUFFIX,tripcdn.com'
 - 'DOMAIN-SUFFIX,vipdlt.com'

@@ -2,10 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 10:39:21
+# UPDATED: 2026-12-02 11:21:46
 # DOMAIN: 1333
 # DOMAIN-SUFFIX: 230359
 # DOMAIN-KEYWORD: 222
+# DOMAIN-WILDCARD: 22
 # USER-AGENT: 1
 # URL-REGEX: 16
 # IP-CIDR: 1058
@@ -231927,6 +231928,28 @@ DOMAIN-KEYWORD,wxsnsdy
 DOMAIN-KEYWORD,xxshuyuan
 DOMAIN-KEYWORD,zjtoolbar
 DOMAIN-KEYWORD,zymerget
+DOMAIN-WILDCARD,*-pcdn-*.biliapi.net
+DOMAIN-WILDCARD,*.ad.*.prod.hosts.ooklaserver.net
+DOMAIN-WILDCARD,*.tracking.*.miui.com
+DOMAIN-WILDCARD,ads-*.tiktok.com
+DOMAIN-WILDCARD,ads-*.xhscdn.com
+DOMAIN-WILDCARD,adv0*.msa.cdn.mediaset.net
+DOMAIN-WILDCARD,analytics-*.aasaam.com
+DOMAIN-WILDCARD,beacons*.gvt?.com
+DOMAIN-WILDCARD,dyp2p-*.douyucdn.cn
+DOMAIN-WILDCARD,f-log*.grammarly.io
+DOMAIN-WILDCARD,info.*.aleragroup.com
+DOMAIN-WILDCARD,log*-normal-*.tiktokv.com
+DOMAIN-WILDCARD,mon-*.byteoversea.com
+DOMAIN-WILDCARD,p2p*.qq.com
+DOMAIN-WILDCARD,p2p-*.douyucdn.cn
+DOMAIN-WILDCARD,p2pchunk-*.douyucdn.cn
+DOMAIN-WILDCARD,p2plive-*.douyucdn.cn
+DOMAIN-WILDCARD,pixel*.adswizz.com
+DOMAIN-WILDCARD,stun*.douyucdn.cn
+DOMAIN-WILDCARD,tracking.*.miui.com
+DOMAIN-WILDCARD,upos-sz-302*.bilivideo.com
+DOMAIN-WILDCARD,v*.thenewstack.io
 USER-AGENT,AVOS*
 URL-REGEX,/\d+/resolve
 URL-REGEX,/\d+/sign_d

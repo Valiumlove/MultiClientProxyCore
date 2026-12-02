@@ -2,10 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:46
+# UPDATED: 2026-12-02 11:21:42
 # DOMAIN: 260
 # DOMAIN-SUFFIX: 1630
 # DOMAIN-KEYWORD: 4
+# DOMAIN-WILDCARD: 15
 # IP-CIDR: 10
 # IP-CIDR6: 3
 # PROCESS-NAME: 8
@@ -1904,6 +1905,21 @@ DOMAIN-KEYWORD,apple.com.akadns.net
 DOMAIN-KEYWORD,icloud.com.akadns.net
 DOMAIN-KEYWORD,icoudo
 DOMAIN-KEYWORD,icoudos
+DOMAIN-WILDCARD,*-content.icloud.com.cn
+DOMAIN-WILDCARD,apple.*
+DOMAIN-WILDCARD,apple.com.*
+DOMAIN-WILDCARD,appleworldwidedeveloper.*.net
+DOMAIN-WILDCARD,imac.*
+DOMAIN-WILDCARD,init*.push-apple.com.akadns.net
+DOMAIN-WILDCARD,init*.push.apple.com
+DOMAIN-WILDCARD,ipad.*
+DOMAIN-WILDCARD,ipadair.*
+DOMAIN-WILDCARD,ipadmini.*
+DOMAIN-WILDCARD,iphone.*
+DOMAIN-WILDCARD,ipod.*
+DOMAIN-WILDCARD,macbook.*
+DOMAIN-WILDCARD,macbookair.*
+DOMAIN-WILDCARD,macbookpro.*
 IP-CIDR,139.178.128.0/18,no-resolve
 IP-CIDR,144.178.0.0/19,no-resolve
 IP-CIDR,144.178.36.0/22,no-resolve

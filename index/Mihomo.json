@@ -1,8 +1,8 @@
 {
   "client": "Mihomo",
   "rule_file_extension": "yaml",
-  "rule_count": 1186,
-  "total_line_count": 818585,
+  "rule_count": 1184,
+  "total_line_count": 819088,
   "rules": [
     {
       "name": "115",
@@ -84,7 +84,9 @@
       },
       "total_line_count": 15,
       "rule_updated_at": "2026-11-27T09:33:36+08:00",
-      "file": "rules/Mihomo/1Password.yaml"
+      "file": "rules/Mihomo/1Password.yaml",
+      "stale": true,
+      "frozen_since": "2026-10-29"
     },
     {
       "name": "2KGames",
@@ -106,10 +108,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 259
+        "DOMAIN-SUFFIX": 289
       },
-      "total_line_count": 259,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 289,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/360.yaml"
     },
     {
@@ -408,13 +410,15 @@
       "name": "AWS",
       "chinese_name": "Amazon Web Services",
       "types": [
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
+        "DOMAIN-REGEX": 3,
         "DOMAIN-SUFFIX": 77
       },
-      "total_line_count": 77,
-      "rule_updated_at": null,
+      "total_line_count": 80,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/AWS.yaml"
     },
     {
@@ -430,7 +434,10 @@
       },
       "total_line_count": 23,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/AbemaTV.yaml"
+      "file": "rules/Mihomo/AbemaTV.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "AcFun",
@@ -445,7 +452,10 @@
       },
       "total_line_count": 10,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/AcFun.yaml"
+      "file": "rules/Mihomo/AcFun.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "AccuWeather",
@@ -597,7 +607,11 @@
       },
       "total_line_count": 233015,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/Mihomo/Advertising.yaml"
+      "file": "rules/Mihomo/Advertising.yaml",
+      "dropped": {
+        "URL-REGEX": 16,
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "AdvertisingLite",
@@ -620,7 +634,10 @@
       },
       "total_line_count": 198925,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/Mihomo/AdvertisingLite.yaml"
+      "file": "rules/Mihomo/AdvertisingLite.yaml",
+      "dropped": {
+        "URL-REGEX": 3
+      }
     },
     {
       "name": "AdvertisingMiTV",
@@ -633,7 +650,9 @@
       },
       "total_line_count": 1775,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/AdvertisingMiTV.yaml"
+      "file": "rules/Mihomo/AdvertisingMiTV.yaml",
+      "stale": true,
+      "frozen_since": "2026-11-17"
     },
     {
       "name": "Aerogard",
@@ -823,7 +842,10 @@
       },
       "total_line_count": 1628,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Mihomo/Alibaba.yaml"
+      "file": "rules/Mihomo/Alibaba.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Aliyun",
@@ -862,21 +884,26 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/All4.yaml"
+      "file": "rules/Mihomo/All4.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Alphabet",
       "chinese_name": "Alphabet 集团",
       "types": [
         "DOMAIN",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
         "DOMAIN": 239,
+        "DOMAIN-REGEX": 2,
         "DOMAIN-SUFFIX": 895
       },
-      "total_line_count": 1134,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 1136,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/Alphabet.yaml"
     },
     {
@@ -885,6 +912,7 @@
       "types": [
         "DOMAIN",
         "DOMAIN-KEYWORD",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX",
         "DOMAIN-WILDCARD",
         "IP-CIDR"
@@ -892,13 +920,19 @@
       "type_counts": {
         "DOMAIN": 21,
         "DOMAIN-KEYWORD": 1,
+        "DOMAIN-REGEX": 3,
         "DOMAIN-SUFFIX": 249,
         "DOMAIN-WILDCARD": 5,
         "IP-CIDR": 17
       },
-      "total_line_count": 293,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/Amazon.yaml"
+      "total_line_count": 296,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Mihomo/Amazon.yaml",
+      "dropped": {
+        "URL-REGEX": 1,
+        "PROCESS-NAME": 1,
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "AmazonCloud",
@@ -930,7 +964,11 @@
       },
       "total_line_count": 25,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/AmazonPrimeVideo.yaml"
+      "file": "rules/Mihomo/AmazonPrimeVideo.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1,
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "AnTianKeJi",
@@ -1087,7 +1125,10 @@
       },
       "total_line_count": 49,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Mihomo/Anthropic.yaml"
+      "file": "rules/Mihomo/Anthropic.yaml",
+      "dropped": {
+        "PROCESS-NAME": 5
+      }
     },
     {
       "name": "Antivirus",
@@ -1154,7 +1195,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/AppStore.yaml"
+      "file": "rules/Mihomo/AppStore.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Apple",
@@ -1177,7 +1220,10 @@
       },
       "total_line_count": 1922,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Mihomo/Apple.yaml"
+      "file": "rules/Mihomo/Apple.yaml",
+      "dropped": {
+        "PROCESS-NAME": 8
+      }
     },
     {
       "name": "Apple APNs",
@@ -1211,7 +1257,10 @@
       },
       "total_line_count": 35,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/AppleCDN.yaml"
+      "file": "rules/Mihomo/AppleCDN.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "AppleDev",
@@ -1256,7 +1305,10 @@
       },
       "total_line_count": 177,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/AppleFirmware.yaml"
+      "file": "rules/Mihomo/AppleFirmware.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "AppleHardware",
@@ -1368,7 +1420,11 @@
       },
       "total_line_count": 56,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Mihomo/AppleProxy.yaml"
+      "file": "rules/Mihomo/AppleProxy.yaml",
+      "dropped": {
+        "USER-AGENT": 5,
+        "PROCESS-NAME": 8
+      }
     },
     {
       "name": "AppleTV",
@@ -1378,11 +1434,11 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN": 2,
+        "DOMAIN": 7,
         "DOMAIN-SUFFIX": 1
       },
-      "total_line_count": 3,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 8,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/AppleTV.yaml"
     },
     {
@@ -1495,7 +1551,9 @@
       },
       "total_line_count": 19,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/AsianMedia.yaml"
+      "file": "rules/Mihomo/AsianMedia.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Asobo",
@@ -1607,7 +1665,10 @@
       },
       "total_line_count": 40,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/BBC.yaml"
+      "file": "rules/Mihomo/BBC.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "BJYouth",
@@ -1674,7 +1735,10 @@
       },
       "total_line_count": 6,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/Bahamut.yaml"
+      "file": "rules/Mihomo/Bahamut.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "BaiFenDian",
@@ -1696,10 +1760,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 59
+        "DOMAIN-SUFFIX": 61
       },
-      "total_line_count": 59,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 61,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/BaiShanYunKeJi.yaml"
     },
     {
@@ -1847,7 +1911,9 @@
       },
       "total_line_count": 7,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/BestTV.yaml"
+      "file": "rules/Mihomo/BestTV.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Bestbuy",
@@ -1916,7 +1982,10 @@
       },
       "total_line_count": 125,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/BiliBili.yaml"
+      "file": "rules/Mihomo/BiliBili.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "BiliBiliGame",
@@ -2165,10 +2234,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 3
+        "DOMAIN-SUFFIX": 4
       },
-      "total_line_count": 3,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 4,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/Bootcss.yaml"
     },
     {
@@ -2182,7 +2251,9 @@
       },
       "total_line_count": 6,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/Brave.yaml"
+      "file": "rules/Mihomo/Brave.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Bridgestone",
@@ -2236,7 +2307,9 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/BuBeiDanCi.yaml"
+      "file": "rules/Mihomo/BuBeiDanCi.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Bushiroad",
@@ -2309,7 +2382,11 @@
       },
       "total_line_count": 1124,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Mihomo/ByteDance.yaml"
+      "file": "rules/Mihomo/ByteDance.yaml",
+      "dropped": {
+        "USER-AGENT": 1,
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "ByteDanceAI",
@@ -2350,7 +2427,11 @@
       },
       "total_line_count": 39,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/CBS.yaml"
+      "file": "rules/Mihomo/CBS.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2,
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "CCB",
@@ -2627,7 +2708,10 @@
       },
       "total_line_count": 5,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/CWSeed.yaml"
+      "file": "rules/Mihomo/CWSeed.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "CableTV",
@@ -2817,6 +2901,7 @@
       "types": [
         "DOMAIN",
         "DOMAIN-KEYWORD",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX",
         "DOMAIN-WILDCARD",
         "IP-CIDR",
@@ -2825,14 +2910,18 @@
       "type_counts": {
         "DOMAIN": 101,
         "DOMAIN-KEYWORD": 10,
+        "DOMAIN-REGEX": 3,
         "DOMAIN-SUFFIX": 8859,
         "DOMAIN-WILDCARD": 2,
         "IP-CIDR": 3886,
         "IP-CIDR6": 4
       },
-      "total_line_count": 12862,
+      "total_line_count": 12865,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/Mihomo/China.yaml"
+      "file": "rules/Mihomo/China.yaml",
+      "dropped": {
+        "USER-AGENT": 31
+      }
     },
     {
       "name": "ChinaASN",
@@ -2865,13 +2954,15 @@
       "chinese_name": "中国游戏",
       "types": [
         "DOMAIN",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
         "DOMAIN": 2,
+        "DOMAIN-REGEX": 1,
         "DOMAIN-SUFFIX": 310
       },
-      "total_line_count": 312,
+      "total_line_count": 313,
       "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/ChinaGame.yaml"
     },
@@ -2888,7 +2979,9 @@
       },
       "total_line_count": 2297,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/ChinaIPTV.yaml"
+      "file": "rules/Mihomo/ChinaIPTV.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "ChinaIPs",
@@ -2924,7 +3017,10 @@
       },
       "total_line_count": 226,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/ChinaMedia.yaml"
+      "file": "rules/Mihomo/ChinaMedia.yaml",
+      "dropped": {
+        "USER-AGENT": 13
+      }
     },
     {
       "name": "ChinaMobile",
@@ -3028,10 +3124,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 43
+        "DOMAIN-SUFFIX": 44
       },
-      "total_line_count": 43,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 44,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/ChineseAcademyOfSciences.yaml"
     },
     {
@@ -3403,13 +3499,15 @@
       "name": "Container",
       "chinese_name": "容器与云原生",
       "types": [
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
+        "DOMAIN-REGEX": 1,
         "DOMAIN-SUFFIX": 9
       },
-      "total_line_count": 9,
-      "rule_updated_at": null,
+      "total_line_count": 10,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/Container.yaml"
     },
     {
@@ -3450,16 +3548,19 @@
         "IP-CIDR6"
       ],
       "type_counts": {
-        "DOMAIN": 71,
+        "DOMAIN": 73,
         "DOMAIN-KEYWORD": 5,
         "DOMAIN-SUFFIX": 311,
         "IP-ASN": 3,
         "IP-CIDR": 4,
         "IP-CIDR6": 2
       },
-      "total_line_count": 396,
-      "rule_updated_at": "2026-12-01",
-      "file": "rules/Mihomo/Copilot.yaml"
+      "total_line_count": 398,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Mihomo/Copilot.yaml",
+      "dropped": {
+        "PROCESS-NAME": 23
+      }
     },
     {
       "name": "CopyManga",
@@ -3634,7 +3735,10 @@
       },
       "total_line_count": 26,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/DAZN.yaml"
+      "file": "rules/Mihomo/DAZN.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "DDNS",
@@ -3870,7 +3974,10 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/Deezer.yaml"
+      "file": "rules/Mihomo/Deezer.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Dell",
@@ -3933,14 +4040,16 @@
       "chinese_name": "开发者",
       "types": [
         "DOMAIN",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
         "DOMAIN": 96,
+        "DOMAIN-REGEX": 1,
         "DOMAIN-SUFFIX": 622
       },
-      "total_line_count": 718,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 719,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/Developer.yaml"
     },
     {
@@ -4071,7 +4180,9 @@
       },
       "total_line_count": 9,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/DingDong.yaml"
+      "file": "rules/Mihomo/DingDong.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "DingTalk",
@@ -4114,7 +4225,12 @@
       },
       "total_line_count": 269,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Mihomo/Direct.yaml"
+      "file": "rules/Mihomo/Direct.yaml",
+      "dropped": {
+        "USER-AGENT": 1,
+        "PROCESS-NAME": 36,
+        "URL-REGEX": 2
+      }
     },
     {
       "name": "Discord",
@@ -4155,7 +4271,10 @@
       },
       "total_line_count": 12,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/DiscoveryPlus.yaml"
+      "file": "rules/Mihomo/DiscoveryPlus.yaml",
+      "dropped": {
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "Discuz",
@@ -4175,15 +4294,20 @@
       "chinese_name": "Disney",
       "types": [
         "DOMAIN",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
         "DOMAIN": 6,
+        "DOMAIN-REGEX": 1,
         "DOMAIN-SUFFIX": 242
       },
-      "total_line_count": 248,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/Disney.yaml"
+      "total_line_count": 249,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Mihomo/Disney.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "Disqus",
@@ -4334,7 +4458,11 @@
       },
       "total_line_count": 7,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/Download.yaml"
+      "file": "rules/Mihomo/Download.yaml",
+      "dropped": {
+        "PROCESS-NAME": 24,
+        "URL-REGEX": 8
+      }
     },
     {
       "name": "Dribbble",
@@ -4784,14 +4912,16 @@
       "chinese_name": "Epic Games",
       "types": [
         "DOMAIN-KEYWORD",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
         "DOMAIN-KEYWORD": 1,
-        "DOMAIN-SUFFIX": 16
+        "DOMAIN-REGEX": 3,
+        "DOMAIN-SUFFIX": 32
       },
-      "total_line_count": 17,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 36,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/Epic.yaml"
     },
     {
@@ -5371,7 +5501,10 @@
       },
       "total_line_count": 261,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/Fox.yaml"
+      "file": "rules/Mihomo/Fox.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Framer",
@@ -5498,14 +5631,16 @@
       "types": [
         "DOMAIN",
         "DOMAIN-KEYWORD",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
         "DOMAIN": 101,
         "DOMAIN-KEYWORD": 1,
+        "DOMAIN-REGEX": 4,
         "DOMAIN-SUFFIX": 1105
       },
-      "total_line_count": 1207,
+      "total_line_count": 1211,
       "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/Game.yaml"
     },
@@ -5583,10 +5718,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 9
+        "DOMAIN-SUFFIX": 16
       },
-      "total_line_count": 9,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 16,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/GaoDe.yaml"
     },
     {
@@ -5791,7 +5926,11 @@
       },
       "total_line_count": 32481,
       "rule_updated_at": "2026-12-02",
-      "file": "rules/Mihomo/Global.yaml"
+      "file": "rules/Mihomo/Global.yaml",
+      "dropped": {
+        "USER-AGENT": 2,
+        "PROCESS-NAME": 8
+      }
     },
     {
       "name": "GlobalAI",
@@ -5799,22 +5938,28 @@
       "types": [
         "DOMAIN",
         "DOMAIN-KEYWORD",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX",
         "IP-ASN",
         "IP-CIDR",
         "IP-CIDR6"
       ],
       "type_counts": {
-        "DOMAIN": 90,
+        "DOMAIN": 99,
         "DOMAIN-KEYWORD": 6,
-        "DOMAIN-SUFFIX": 313,
+        "DOMAIN-REGEX": 1,
+        "DOMAIN-SUFFIX": 355,
         "IP-ASN": 3,
         "IP-CIDR": 4,
         "IP-CIDR6": 2
       },
-      "total_line_count": 418,
-      "rule_updated_at": "2026-12-01",
-      "file": "rules/Mihomo/GlobalAI.yaml"
+      "total_line_count": 470,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Mihomo/GlobalAI.yaml",
+      "dropped": {
+        "PROCESS-NAME": 23,
+        "URL-REGEX": 1
+      }
     },
     {
       "name": "GlobalCDN",
@@ -5851,14 +5996,16 @@
       "chinese_name": "全球游戏",
       "types": [
         "DOMAIN",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
         "DOMAIN": 97,
+        "DOMAIN-REGEX": 3,
         "DOMAIN-SUFFIX": 790
       },
-      "total_line_count": 887,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 890,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/GlobalGame.yaml"
     },
     {
@@ -5874,7 +6021,9 @@
       },
       "total_line_count": 2814,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/GlobalIPTV.yaml"
+      "file": "rules/Mihomo/GlobalIPTV.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "GlobalMedia",
@@ -5897,7 +6046,12 @@
       },
       "total_line_count": 1664,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Mihomo/GlobalMedia.yaml"
+      "file": "rules/Mihomo/GlobalMedia.yaml",
+      "dropped": {
+        "URL-REGEX": 1,
+        "PROCESS-NAME": 3,
+        "USER-AGENT": 19
+      }
     },
     {
       "name": "GlobalNetDisk",
@@ -5912,7 +6066,9 @@
       },
       "total_line_count": 59,
       "rule_updated_at": "2026-11-27T09:26:27+08:00",
-      "file": "rules/Mihomo/GlobalNetDisk.yaml"
+      "file": "rules/Mihomo/GlobalNetDisk.yaml",
+      "stale": true,
+      "frozen_since": "2026-10-29"
     },
     {
       "name": "GlobalScholar",
@@ -5927,7 +6083,9 @@
       },
       "total_line_count": 320,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/GlobalScholar.yaml"
+      "file": "rules/Mihomo/GlobalScholar.yaml",
+      "stale": true,
+      "frozen_since": "2026-11-17"
     },
     {
       "name": "GlobalSign",
@@ -6030,6 +6188,7 @@
       "types": [
         "DOMAIN",
         "DOMAIN-KEYWORD",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX",
         "IP-CIDR",
         "IP-CIDR6"
@@ -6037,13 +6196,17 @@
       "type_counts": {
         "DOMAIN": 241,
         "DOMAIN-KEYWORD": 6,
+        "DOMAIN-REGEX": 2,
         "DOMAIN-SUFFIX": 1123,
         "IP-CIDR": 4,
         "IP-CIDR6": 1
       },
-      "total_line_count": 1375,
-      "rule_updated_at": "2026-12-01",
-      "file": "rules/Mihomo/Google.yaml"
+      "total_line_count": 1377,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Mihomo/Google.yaml",
+      "dropped": {
+        "PROCESS-NAME": 7
+      }
     },
     {
       "name": "GoogleDeepMind",
@@ -6093,14 +6256,16 @@
       "chinese_name": "Google Play 商店",
       "types": [
         "DOMAIN",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
         "DOMAIN": 1,
+        "DOMAIN-REGEX": 2,
         "DOMAIN-SUFFIX": 7
       },
-      "total_line_count": 8,
-      "rule_updated_at": null,
+      "total_line_count": 10,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/GooglePlay.yaml"
     },
     {
@@ -6127,7 +6292,9 @@
       },
       "total_line_count": 1,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/GoogleVoice.yaml"
+      "file": "rules/Mihomo/GoogleVoice.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "GovCN",
@@ -6244,20 +6411,11 @@
       },
       "total_line_count": 92,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/HBO.yaml"
-    },
-    {
-      "name": "HBOHK",
-      "chinese_name": "HBO(香港)",
-      "types": [
-        "DOMAIN-SUFFIX"
-      ],
-      "type_counts": {
-        "DOMAIN-SUFFIX": 49
-      },
-      "total_line_count": 49,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/HBOHK.yaml"
+      "file": "rules/Mihomo/HBO.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1,
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "HBOUSA",
@@ -6268,11 +6426,14 @@
       ],
       "type_counts": {
         "DOMAIN": 1,
-        "DOMAIN-SUFFIX": 49
+        "DOMAIN-SUFFIX": 12
       },
-      "total_line_count": 50,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/HBOUSA.yaml"
+      "total_line_count": 13,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Mihomo/HBOUSA.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "HCaptcha",
@@ -6337,7 +6498,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": "2026-11-27T09:27:56+08:00",
-      "file": "rules/Mihomo/HKOpenTV.yaml"
+      "file": "rules/Mihomo/HKOpenTV.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "HKU",
@@ -6430,7 +6593,10 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/HWTV.yaml"
+      "file": "rules/Mihomo/HWTV.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Haier",
@@ -6816,7 +6982,10 @@
       },
       "total_line_count": 58,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/Hulu.yaml"
+      "file": "rules/Mihomo/Hulu.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "HuluJP",
@@ -6825,24 +6994,11 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 57
+        "DOMAIN-SUFFIX": 6
       },
-      "total_line_count": 57,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 6,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/HuluJP.yaml"
-    },
-    {
-      "name": "HuluUSA",
-      "chinese_name": "Hulu(美国)",
-      "types": [
-        "DOMAIN-SUFFIX"
-      ],
-      "type_counts": {
-        "DOMAIN-SUFFIX": 57
-      },
-      "total_line_count": 57,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/HuluUSA.yaml"
     },
     {
       "name": "HumbleBundle",
@@ -6870,7 +7026,10 @@
       },
       "total_line_count": 14,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/HunanTV.yaml"
+      "file": "rules/Mihomo/HunanTV.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Hupu",
@@ -7080,7 +7239,10 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/ITV.yaml"
+      "file": "rules/Mihomo/ITV.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "IXsystems",
@@ -7359,7 +7521,11 @@
       },
       "total_line_count": 2,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/JOOX.yaml"
+      "file": "rules/Mihomo/JOOX.yaml",
+      "dropped": {
+        "USER-AGENT": 2,
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "JTExpress",
@@ -7506,7 +7672,10 @@
       },
       "total_line_count": 7,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/JinJiangWenXue.yaml"
+      "file": "rules/Mihomo/JinJiangWenXue.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "JingDong",
@@ -7515,10 +7684,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 249
+        "DOMAIN-SUFFIX": 277
       },
-      "total_line_count": 249,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 277,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/JingDong.yaml"
     },
     {
@@ -7678,11 +7847,11 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 9,
+        "DOMAIN-SUFFIX": 59,
         "IP-CIDR": 6
       },
-      "total_line_count": 15,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 65,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/KakaoTalk.yaml"
     },
     {
@@ -7972,11 +8141,11 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 19,
+        "DOMAIN-SUFFIX": 31,
         "IP-CIDR": 91
       },
-      "total_line_count": 110,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 122,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/KugouKuwo.yaml"
     },
     {
@@ -8095,7 +8264,11 @@
       },
       "total_line_count": 3,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/LastPass.yaml"
+      "file": "rules/Mihomo/LastPass.yaml",
+      "dropped": {
+        "USER-AGENT": 1,
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Launchpad",
@@ -8130,10 +8303,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 14
+        "DOMAIN-SUFFIX": 21
       },
-      "total_line_count": 14,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 21,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/LeTV.yaml"
     },
     {
@@ -8324,7 +8497,11 @@
       },
       "total_line_count": 8,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/LineTV.yaml"
+      "file": "rules/Mihomo/LineTV.yaml",
+      "dropped": {
+        "USER-AGENT": 1,
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Linguee",
@@ -8508,7 +8685,9 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/LuckinCoffee.yaml"
+      "file": "rules/Mihomo/LuckinCoffee.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Lumion",
@@ -8579,7 +8758,10 @@
       },
       "total_line_count": 22,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/MEGA.yaml"
+      "file": "rules/Mihomo/MEGA.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "MIT",
@@ -9005,7 +9187,10 @@
       },
       "total_line_count": 959,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/Microsoft.yaml"
+      "file": "rules/Mihomo/Microsoft.yaml",
+      "dropped": {
+        "USER-AGENT": 3
+      }
     },
     {
       "name": "MicrosoftDev",
@@ -9033,7 +9218,9 @@
       },
       "total_line_count": 4,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/MicrosoftEdge.yaml"
+      "file": "rules/Mihomo/MicrosoftEdge.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "MicrosoftPKI",
@@ -9091,7 +9278,10 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/Migu.yaml"
+      "file": "rules/Mihomo/Migu.yaml",
+      "dropped": {
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "MikroTik",
@@ -9370,7 +9560,10 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/My5.yaml"
+      "file": "rules/Mihomo/My5.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "MyFonts",
@@ -9506,13 +9699,15 @@
       "name": "NTPService",
       "chinese_name": "NTP服务",
       "types": [
+        "DOMAIN",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 86
+        "DOMAIN": 75,
+        "DOMAIN-SUFFIX": 126
       },
-      "total_line_count": 86,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 201,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/NTPService.yaml"
     },
     {
@@ -9571,7 +9766,11 @@
       },
       "total_line_count": 248,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/Naver.yaml"
+      "file": "rules/Mihomo/Naver.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1,
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "NaverTV",
@@ -9584,7 +9783,10 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/NaverTV.yaml"
+      "file": "rules/Mihomo/NaverTV.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Neowin",
@@ -9644,7 +9846,10 @@
       },
       "total_line_count": 50,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Mihomo/NetEaseMusic.yaml"
+      "file": "rules/Mihomo/NetEaseMusic.yaml",
+      "dropped": {
+        "USER-AGENT": 3
+      }
     },
     {
       "name": "NeteaseCloud",
@@ -9665,6 +9870,7 @@
       "types": [
         "DOMAIN",
         "DOMAIN-KEYWORD",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX",
         "DOMAIN-WILDCARD",
         "IP-CIDR",
@@ -9673,14 +9879,19 @@
       "type_counts": {
         "DOMAIN": 1,
         "DOMAIN-KEYWORD": 4,
+        "DOMAIN-REGEX": 4,
         "DOMAIN-SUFFIX": 28,
         "DOMAIN-WILDCARD": 1,
         "IP-CIDR": 1386,
         "IP-CIDR6": 199
       },
-      "total_line_count": 1619,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/Netflix.yaml"
+      "total_line_count": 1623,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Mihomo/Netflix.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1,
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Netlify",
@@ -9773,7 +9984,10 @@
       },
       "total_line_count": 12,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/Niconico.yaml"
+      "file": "rules/Mihomo/Niconico.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Nike",
@@ -9903,7 +10117,9 @@
       },
       "total_line_count": 6,
       "rule_updated_at": "2026-11-27T09:26:43+08:00",
-      "file": "rules/Mihomo/NowTV.yaml"
+      "file": "rules/Mihomo/NowTV.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Nurofen",
@@ -9939,13 +10155,15 @@
       "name": "OKAApps",
       "chinese_name": "OKA Apps",
       "types": [
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
+        "DOMAIN-REGEX": 1,
         "DOMAIN-SUFFIX": 1
       },
-      "total_line_count": 1,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 2,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/OKAApps.yaml"
     },
     {
@@ -10069,7 +10287,10 @@
       },
       "total_line_count": 22,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/OneDrive.yaml"
+      "file": "rules/Mihomo/OneDrive.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "OneKey",
@@ -10107,6 +10328,7 @@
       "types": [
         "DOMAIN",
         "DOMAIN-KEYWORD",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX",
         "IP-ASN",
         "IP-CIDR",
@@ -10115,14 +10337,18 @@
       "type_counts": {
         "DOMAIN": 12,
         "DOMAIN-KEYWORD": 4,
+        "DOMAIN-REGEX": 1,
         "DOMAIN-SUFFIX": 32,
         "IP-ASN": 1,
         "IP-CIDR": 3,
         "IP-CIDR6": 1
       },
-      "total_line_count": 53,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/OpenAI.yaml"
+      "total_line_count": 54,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Mihomo/OpenAI.yaml",
+      "dropped": {
+        "PROCESS-NAME": 7
+      }
     },
     {
       "name": "OpenCollective",
@@ -10327,21 +10553,26 @@
       },
       "total_line_count": 1,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/PBS.yaml"
+      "file": "rules/Mihomo/PBS.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "PCCW",
       "chinese_name": "电讯盈科",
       "types": [
         "DOMAIN",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
         "DOMAIN": 4,
+        "DOMAIN-REGEX": 1,
         "DOMAIN-SUFFIX": 29
       },
-      "total_line_count": 33,
-      "rule_updated_at": null,
+      "total_line_count": 34,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/PCCW.yaml"
     },
     {
@@ -10435,7 +10666,10 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/Pandora.yaml"
+      "file": "rules/Mihomo/Pandora.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "PandoraTV",
@@ -10521,7 +10755,10 @@
       },
       "total_line_count": 248,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/PayPal.yaml"
+      "file": "rules/Mihomo/PayPal.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Pearson",
@@ -11085,10 +11322,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 53
+        "DOMAIN-SUFFIX": 54
       },
-      "total_line_count": 53,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 54,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/QiNiuYun.yaml"
     },
     {
@@ -11199,7 +11436,9 @@
       },
       "total_line_count": 6,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/QuickConnect.yaml"
+      "file": "rules/Mihomo/QuickConnect.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "Quora",
@@ -11450,7 +11689,10 @@
       "type_counts": {},
       "total_line_count": 0,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/RemoteDesktop.yaml"
+      "file": "rules/Mihomo/RemoteDesktop.yaml",
+      "dropped": {
+        "PROCESS-NAME": 9
+      }
     },
     {
       "name": "Renren",
@@ -11854,13 +12096,15 @@
       "name": "Scholar",
       "chinese_name": "学术",
       "types": [
+        "DOMAIN",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 245
+        "DOMAIN": 90,
+        "DOMAIN-SUFFIX": 445
       },
-      "total_line_count": 245,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 535,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/Scholar.yaml"
     },
     {
@@ -12065,10 +12309,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 33
+        "DOMAIN-SUFFIX": 36
       },
-      "total_line_count": 33,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 36,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/ShiJiChaoXing.yaml"
     },
     {
@@ -12175,7 +12419,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/Siri.yaml"
+      "file": "rules/Mihomo/Siri.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "SitePoint",
@@ -12380,7 +12626,10 @@
       },
       "total_line_count": 4,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/SoundCloud.yaml"
+      "file": "rules/Mihomo/SoundCloud.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "SourceForge",
@@ -12466,16 +12715,21 @@
       "types": [
         "DOMAIN",
         "DOMAIN-KEYWORD",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
         "DOMAIN": 3405,
         "DOMAIN-KEYWORD": 1,
+        "DOMAIN-REGEX": 1,
         "DOMAIN-SUFFIX": 130
       },
-      "total_line_count": 3536,
-      "rule_updated_at": "2026-12-01",
-      "file": "rules/Mihomo/Speedtest.yaml"
+      "total_line_count": 3537,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Mihomo/Speedtest.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Spiceworks",
@@ -12507,7 +12761,11 @@
       },
       "total_line_count": 38,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/Spotify.yaml"
+      "file": "rules/Mihomo/Spotify.yaml",
+      "dropped": {
+        "USER-AGENT": 1,
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Springer",
@@ -12950,7 +13208,10 @@
       },
       "total_line_count": 4,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/TIDAL.yaml"
+      "file": "rules/Mihomo/TIDAL.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "TMDB",
@@ -12993,7 +13254,10 @@
       },
       "total_line_count": 20,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/TVB.yaml"
+      "file": "rules/Mihomo/TVB.yaml",
+      "dropped": {
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "TVDB",
@@ -13019,7 +13283,10 @@
       },
       "total_line_count": 6,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/TVer.yaml"
+      "file": "rules/Mihomo/TVer.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "TWCA",
@@ -13060,7 +13327,10 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/TaiWanGood.yaml"
+      "file": "rules/Mihomo/TaiWanGood.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "TaiheMusic",
@@ -13069,11 +13339,14 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 8
+        "DOMAIN-SUFFIX": 11
       },
-      "total_line_count": 8,
-      "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/TaiheMusic.yaml"
+      "total_line_count": 11,
+      "rule_updated_at": "2026-12-02",
+      "file": "rules/Mihomo/TaiheMusic.yaml",
+      "dropped": {
+        "USER-AGENT": 1
+      }
     },
     {
       "name": "Tailscale",
@@ -13260,7 +13533,10 @@
       },
       "total_line_count": 63,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Mihomo/Telegram.yaml"
+      "file": "rules/Mihomo/Telegram.yaml",
+      "dropped": {
+        "PROCESS-NAME": 6
+      }
     },
     {
       "name": "TempMail",
@@ -13290,7 +13566,10 @@
       },
       "total_line_count": 2778,
       "rule_updated_at": "2026-12-01",
-      "file": "rules/Mihomo/Tencent.yaml"
+      "file": "rules/Mihomo/Tencent.yaml",
+      "dropped": {
+        "USER-AGENT": 5
+      }
     },
     {
       "name": "TencentCloud",
@@ -13424,7 +13703,9 @@
       },
       "total_line_count": 2,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/TestFlight.yaml"
+      "file": "rules/Mihomo/TestFlight.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "TheGuardian",
@@ -13591,10 +13872,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 19
+        "DOMAIN-SUFFIX": 20
       },
-      "total_line_count": 19,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 20,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/TigerFintech.yaml"
     },
     {
@@ -13612,7 +13893,11 @@
       },
       "total_line_count": 65,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/TikTok.yaml"
+      "file": "rules/Mihomo/TikTok.yaml",
+      "dropped": {
+        "USER-AGENT": 1,
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Timeweb",
@@ -13815,7 +14100,10 @@
       },
       "total_line_count": 58,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/Twitch.yaml"
+      "file": "rules/Mihomo/Twitch.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "Twitter",
@@ -14338,13 +14626,15 @@
       "name": "Vimeo",
       "chinese_name": "Vimeo",
       "types": [
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
+        "DOMAIN-REGEX": 1,
         "DOMAIN-SUFFIX": 16
       },
-      "total_line_count": 16,
-      "rule_updated_at": null,
+      "total_line_count": 17,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/Vimeo.yaml"
     },
     {
@@ -14378,14 +14668,16 @@
       "chinese_name": "Viu视频",
       "types": [
         "DOMAIN",
+        "DOMAIN-REGEX",
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
         "DOMAIN": 4,
+        "DOMAIN-REGEX": 1,
         "DOMAIN-SUFFIX": 2
       },
-      "total_line_count": 6,
-      "rule_updated_at": "2026-11-27T09:24:35+08:00",
+      "total_line_count": 7,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/Viu.yaml"
     },
     {
@@ -14401,7 +14693,10 @@
       },
       "total_line_count": 12,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/ViuTV.yaml"
+      "file": "rules/Mihomo/ViuTV.yaml",
+      "dropped": {
+        "PROCESS-NAME": 3
+      }
     },
     {
       "name": "Vivo",
@@ -14594,10 +14889,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 11
+        "DOMAIN-SUFFIX": 22
       },
-      "total_line_count": 11,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 22,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/WanMeiShiJie.yaml"
     },
     {
@@ -14607,10 +14902,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 189
+        "DOMAIN-SUFFIX": 193
       },
-      "total_line_count": 189,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 193,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/WangSuKeJi.yaml"
     },
     {
@@ -14678,7 +14973,10 @@
       },
       "total_line_count": 5,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/WeTV.yaml"
+      "file": "rules/Mihomo/WeTV.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "WeatherCN",
@@ -14771,7 +15069,9 @@
       },
       "total_line_count": 4,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/Weibo.yaml"
+      "file": "rules/Mihomo/Weibo.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "WenJuanXing",
@@ -15175,7 +15475,10 @@
       },
       "total_line_count": 3,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/XiamiMusic.yaml"
+      "file": "rules/Mihomo/XiamiMusic.yaml",
+      "dropped": {
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "XianYu",
@@ -15242,7 +15545,10 @@
       },
       "total_line_count": 195,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/XiaoMi.yaml"
+      "file": "rules/Mihomo/XiaoMi.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "XiaoYuZhou",
@@ -15290,10 +15596,10 @@
         "DOMAIN-SUFFIX"
       ],
       "type_counts": {
-        "DOMAIN-SUFFIX": 29
+        "DOMAIN-SUFFIX": 46
       },
-      "total_line_count": 29,
-      "rule_updated_at": "2026-11-28",
+      "total_line_count": 46,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/Mihomo/XieCheng.yaml"
     },
     {
@@ -15333,7 +15639,10 @@
       },
       "total_line_count": 35,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/Xunlei.yaml"
+      "file": "rules/Mihomo/Xunlei.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "YCombinator",
@@ -15559,7 +15868,10 @@
       },
       "total_line_count": 191,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/YouTube.yaml"
+      "file": "rules/Mihomo/YouTube.yaml",
+      "dropped": {
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "YouTubeMusic",
@@ -15602,7 +15914,10 @@
       },
       "total_line_count": 60,
       "rule_updated_at": null,
-      "file": "rules/Mihomo/Youku.yaml"
+      "file": "rules/Mihomo/Youku.yaml",
+      "dropped": {
+        "USER-AGENT": 2
+      }
     },
     {
       "name": "YuKeTang",
@@ -15667,7 +15982,9 @@
       },
       "total_line_count": 9,
       "rule_updated_at": "2026-11-27T09:25:19+08:00",
-      "file": "rules/Mihomo/YundaExpress.yaml"
+      "file": "rules/Mihomo/YundaExpress.yaml",
+      "stale": true,
+      "frozen_since": "2026-08-27"
     },
     {
       "name": "ZB",
@@ -16095,7 +16412,12 @@
       },
       "total_line_count": 75,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/iQIYI.yaml"
+      "file": "rules/Mihomo/iQIYI.yaml",
+      "dropped": {
+        "URL-REGEX": 1,
+        "PROCESS-NAME": 1,
+        "USER-AGENT": 6
+      }
     },
     {
       "name": "iQIYIIntl",
@@ -16112,7 +16434,10 @@
       },
       "total_line_count": 20,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/iQIYIIntl.yaml"
+      "file": "rules/Mihomo/iQIYIIntl.yaml",
+      "dropped": {
+        "PROCESS-NAME": 2
+      }
     },
     {
       "name": "iTalkBB",
@@ -16125,7 +16450,10 @@
       },
       "total_line_count": 3,
       "rule_updated_at": "2026-11-28",
-      "file": "rules/Mihomo/iTalkBB.yaml"
+      "file": "rules/Mihomo/iTalkBB.yaml",
+      "dropped": {
+        "PROCESS-NAME": 1
+      }
     },
     {
       "name": "iTunes",
