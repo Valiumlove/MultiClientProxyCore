@@ -2,12 +2,16 @@ name: 自建上游抓取
 
 on:
   schedule:
-    # 每天 00:00 UTC（北京时间 08:00）自动抓取
-    - cron: "0 0 * * *"
+    # 每天 00:17 UTC（北京时间 08:17）自动抓取，避开整点拥堵
+    - cron: "17 0 * * *"
   workflow_dispatch:
     inputs:
       force_rewrite:
         description: "强制重写全部规则文件（只换文件头，正文不变）"
+        type: boolean
+        default: false
+      force:
+        description: "强制接受新版（越过丢失/缩水/失败率闸门）"
         type: boolean
         default: false
 
@@ -27,19 +31,20 @@ jobs:
       TZ: UTC
     steps:
       - name: 检出仓库
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 1
 
       - name: 准备 Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: 从上游构建规则
         env:
+          GITHUB_TOKEN: ${{ github.token }}
           FORCE_REWRITE: ${{ inputs.force_rewrite && '1' || '' }}
-        run: node scripts/build.mjs
+        run: node scripts/build.mjs ${{ inputs.force && '--force' || '' }}
 
       - name: 提交并推送
         shell: bash
