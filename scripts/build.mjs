@@ -1,9 +1,9 @@
 // build.mjs — MultiClientProxyCore 自建规则流水线（零依赖，Node 20+）
 // 不再依赖 magicrule.pages.dev：按 config/providers.json 的种子表，
-// 直接抓取各规则的原始上游（v2fly / LM-Firefly / ACL4SSR / Sukka 等 34 个来源），
+// 直接抓取各规则的原始上游（v2fly / LM-Firefly / ACL4SSR / Sukka 等 33 个来源），
 // 解析 6 种语法为统一规则模型，再按 8 个客户端各自的语法输出。
 // 用法：node scripts/build.mjs [--only Surge] [--rules 115,Apple] [--out <dir>]
-import { mkdir, writeFile, readFile, access, appendFile } from "node:fs/promises";
+import { mkdir, writeFile, readFile, access, appendFile, readdir, rm } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { createHash } from "node:crypto";
 
@@ -225,7 +225,7 @@ async function parseDLC(cat, out = []) {
 function kebab(name) {
   return name.replace(/([a-z0-9])([A-Z])/g, "$1-$2").replace(/([A-Z]+)([A-Z][a-z])/g, "$1-$2").toLowerCase();
 }
-const DLC_OVERRIDES = { China: "geolocation-cn", Game: "category-games", Developer: "category-dev", BiliBiliGame: "bilibili-game", ByteDanceAI: "bytedance-ai-!cn", CSPAN: "c-span", CityUHK: "cityu-hk", DoH: "category-doh", ECommerce: "category-ecommerce", Gemini: "google-gemini", GoogleDeepMind: "google-deepmind", JetBrainsAI: "jetbrains-ai", NICru: "nic-ru", NPM: "npmjs", Showtime: "showtimeanytime", SingTaoNews: "singtaonewscorp", VoIP: "category-voip", WholeFoods: "wholefoodsmarket", ChinaGame: "category-games-cn", GlobalGame: "category-games-!cn", GlobalCDN: "category-cdn-!cn", AndroidDownload: "category-android-app-download", PasswordManager: "category-password-management", Grok: "xai", SocialMediaGlobal: "category-social-media-!cn", URLShortener: "shorturl" };
+const DLC_OVERRIDES = { "360": "qihoo360", AppleTV: "apple-tvplus", BaiShanYunKeJi: "baishancloud", Bootcss: "bootcdn", ChineseAcademyOfSciences: "cas", Copilot: "github-copilot", Epic: "epicgames", GaoDe: "amap", GlobalAI: "category-ai-!cn", JingDong: "jd", KakaoTalk: "kakao", KugouKuwo: "kugou", LeTV: "le", NTPService: "category-ntp", QiNiuYun: "qiniu", Scholar: "category-scholar-!cn", ShiJiChaoXing: "chaoxing", TaiheMusic: "taihe", TigerFintech: "itiger", WangSuKeJi: "wangsu", WanMeiShiJie: "wanmei", XieCheng: "ctrip", China: "geolocation-cn", Game: "category-games", Developer: "category-dev", BiliBiliGame: "bilibili-game", ByteDanceAI: "bytedance-ai-!cn", CSPAN: "c-span", CityUHK: "cityu-hk", DoH: "category-doh", ECommerce: "category-ecommerce", Gemini: "google-gemini", GoogleDeepMind: "google-deepmind", JetBrainsAI: "jetbrains-ai", NICru: "nic-ru", NPM: "npmjs", Showtime: "showtimeanytime", SingTaoNews: "singtaonewscorp", VoIP: "category-voip", WholeFoods: "wholefoodsmarket", ChinaGame: "category-games-cn", GlobalGame: "category-games-!cn", GlobalCDN: "category-cdn-!cn", AndroidDownload: "category-android-app-download", PasswordManager: "category-password-management", Grok: "xai", SocialMediaGlobal: "category-social-media-!cn", URLShortener: "shorturl" };
 let dlcTreePromise = null;
 async function resolveDlcCategory(ruleName) {
   if (!dlcFileSet) {
@@ -247,7 +247,8 @@ async function resolveDlcCategory(ruleName) {
 async function fetchProvider(url, ruleName) {
   if (url === "https://github.com/v2fly/domain-list-community") {
     const cat = await resolveDlcCategory(ruleName);
-    if (!cat) return [];
+    // 分类无法解析时整条规则构建失败、沿用旧版，不再静默返回空——旧行为会让多来源规则悄悄缺一整块 DLC 内容
+    if (!cat) throw new Error(`DLC 分类无法解析: ${ruleName}`);
     return parseDLC(cat);
   }
   const text = await fetchText(url);
@@ -283,7 +284,7 @@ function header(name, counts, extra = []) {
 const pick = (model, types) => types.filter((t) => model.has(t)).map((t) => [t, model.get(t)]);
 
 function emitSurgeLike(name, model) {
-  const order = ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "USER-AGENT", "URL-REGEX", "IP-CIDR", "IP-CIDR6", "IP-ASN", "PROCESS-NAME"];
+  const order = ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD", "USER-AGENT", "URL-REGEX", "IP-CIDR", "IP-CIDR6", "IP-ASN", "PROCESS-NAME"];
   const groups = pick(model, order);
   const counts = groups.map(([t, v]) => [t, v.length]);
   const head = header(name, counts);
@@ -302,8 +303,8 @@ function emitQX(name, model) {
   return { text: [...header(name, counts), "", ...body, ""].join("\n"), counts: Object.fromEntries(counts), lines: body.length };
 }
 
-function emitClash(name, model, keepUA) {
-  const order = ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6", "IP-ASN", ...(keepUA ? ["USER-AGENT"] : [])];
+function emitClash(name, model, keepUA, keepRegex = false) {
+  const order = ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD", ...(keepRegex ? ["DOMAIN-REGEX"] : []), "IP-CIDR", "IP-CIDR6", "IP-ASN", ...(keepUA ? ["USER-AGENT"] : [])];
   const groups = pick(model, order);
   const counts = groups.map(([t, v]) => [t, v.length]);
   const body = [];
@@ -351,8 +352,15 @@ const EMITTERS = {
   Surge: emitSurgeLike, Loon: emitSurgeLike, Shadowrocket: emitSurgeLike,
   QuantumultX: emitQX,
   Stash: (n, m) => emitClash(n, m, true),
-  Mihomo: (n, m) => emitClash(n, m, false),
+  Mihomo: (n, m) => emitClash(n, m, false, true), // Mihomo classical 支持 DOMAIN-REGEX
   Egern: emitEgern, SingBox: emitSingBox,
+};
+
+// 各输出器返回的计数键名 → 统一模型类型（SingBox 的 ip_cidr 合并计数在 emit 处单独处理）
+const EMITTED_KEY_TO_MODEL = {
+  QuantumultX: Object.fromEntries(QX_ORDER.map(([m, q]) => [q, m])),
+  Egern: Object.fromEntries(EGERN_SETS.map(([m, s]) => [s, m])),
+  SingBox: { domain: "DOMAIN", domain_suffix: "DOMAIN-SUFFIX", domain_keyword: "DOMAIN-KEYWORD", domain_regex: "DOMAIN-REGEX", process_name: "PROCESS-NAME" },
 };
 
 // ---------- 主流程 ----------
@@ -473,6 +481,14 @@ function readmeFor(client, ext, indexRules, totalLines) {
   ].join("\n");
 }
 
+// 沿用规则的冻结起始日：优先沿用上次索引已记录的 frozen_since，否则取其 Surge 文件头的 UPDATED 日期
+const frozenSince = new Map();
+for (const n of failedRules) {
+  if (!prevCover.has(n)) continue;
+  if (prevCover.get(n).frozen_since) { frozenSince.set(n, prevCover.get(n).frozen_since); continue; }
+  try { const head = await readFile(join(OUT, "rules", "Surge", `${n}.list`), "utf-8"); const m = head.match(/# UPDATED: ([0-9]{4}-[0-9]{2}-[0-9]{2})/); if (m) frozenSince.set(n, m[1]); } catch {}
+}
+
 for (const client of clients) {
   const ext = EXT[client];
   const indexRules = [];
@@ -483,7 +499,11 @@ for (const client of clients) {
     if (!model) {
       const prevEntry = (prevIndexes[client]?.rules || []).find((r) => r.name === name);
       if (prevEntry) {
-        indexRules.push(prevEntry); // 沿用旧索引条目，文件保持不动
+        // 沿用旧索引条目，文件保持不动；同时如实标记 stale 与冻结起始日，索引消费者可见
+        const carriedEntry = { ...prevEntry, stale: true };
+        const fsince = prevEntry.frozen_since || frozenSince.get(name);
+        if (fsince) carriedEntry.frozen_since = fsince;
+        indexRules.push(carriedEntry);
         const prevSt = prevState?.clients?.[client]?.rules?.[name];
         stateRules[name] = prevSt || { file: prevEntry.file, rule_updated_at: prevEntry.rule_updated_at ?? null, bytes: 0, sha256: "", semantic_sha256: "" };
         if (FORCE_REWRITE) {
@@ -506,6 +526,18 @@ for (const client of clients) {
       continue;
     }
     const { text, counts, lines } = EMITTERS[client](name, model);
+    // 输出丢弃可见化：模型中有、但该客户端输出器未输出的条目（多因其语法不支持该类型），记入索引 dropped
+    const keyMap = EMITTED_KEY_TO_MODEL[client] || {};
+    const emittedByModel = {};
+    for (const [k, n] of Object.entries(counts)) { const t = keyMap[k] || k; emittedByModel[t] = (emittedByModel[t] || 0) + n; }
+    if (client === "SingBox") { // ip_cidr 合并 IP-CIDR 与 IP-CIDR6，差额按合并口径记在 IP-CIDR 名下
+      const joint = (model.get("IP-CIDR")?.length || 0) + (model.get("IP-CIDR6")?.length || 0);
+      const dj = Math.max(joint - (counts.ip_cidr || 0), 0);
+      emittedByModel["IP-CIDR"] = (model.get("IP-CIDR")?.length || 0) - dj;
+      emittedByModel["IP-CIDR6"] = model.get("IP-CIDR6")?.length || 0;
+    }
+    const dropped = {};
+    for (const [t, vals] of model) { const d = vals.length - (emittedByModel[t] || 0); if (d > 0) dropped[t] = d; }
     const rel = `rules/${client}/${name}.${ext}`;
     const p = join(OUT, rel);
     await mkdir(dirname(p), { recursive: true });
@@ -529,7 +561,9 @@ for (const client of clients) {
     }
     const types = Object.keys(counts).sort();
     const typeCounts = {}; for (const t of types) typeCounts[t] = counts[t];
-    indexRules.push({ name, chinese_name: seed[name].chinese_name || "", types, type_counts: typeCounts, total_line_count: lines, rule_updated_at: updatedAt, file: rel });
+    const entry = { name, chinese_name: seed[name].chinese_name || "", types, type_counts: typeCounts, total_line_count: lines, rule_updated_at: updatedAt, file: rel };
+    if (Object.keys(dropped).length) entry.dropped = dropped;
+    indexRules.push(entry);
     stateRules[name] = { file: rel, rule_updated_at: updatedAt, bytes: Buffer.byteLength(finalText), sha256: sha(finalText), semantic_sha256: semantic };
     totalLines += lines; totalBytes += Buffer.byteLength(finalText);
   }
@@ -541,6 +575,15 @@ for (const client of clients) {
   state.clients[client] = { rule_count: indexRules.length, rules: stateRules };
   summary.clients.push({ client, rule_count: indexRules.length, total_line_count: totalLines, bytes: totalBytes, failed });
   console.log(`${client}: ${indexRules.length} 条规则，${totalLines} 行`);
+}
+// 孤儿文件清理（仅全量构建）：已从 providers.json 移除的规则，其旧文件同步删除，
+// 保证“索引里没有的规则、目录里也不存在”；子集构建不做清理，避免误删
+if (!ONLY_RULES && !ONLY_CLIENT) {
+  for (const client of clients) {
+    const dir = join(OUT, "rules", client);
+    const keep = new Set(ruleNames.map((n) => `${n}.${EXT[client]}`)); keep.add("README.md");
+    for (const f of await readdir(dir)) if (!keep.has(f)) { await rm(join(dir, f)); console.log(`清理孤儿文件: rules/${client}/${f}`); }
+  }
 }
 await writeFile(join(OUT, "index", "summary.json"), JSON.stringify(summary, null, 2) + "\n");
 await writeFile(join(OUT, "state.json"), JSON.stringify(state, null, 2) + "\n");
