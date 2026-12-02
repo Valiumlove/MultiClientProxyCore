@@ -2,7 +2,7 @@
   "client": "QuantumultX",
   "rule_file_extension": "list",
   "rule_count": 1186,
-  "total_line_count": 1016122,
+  "total_line_count": 818730,
   "rules": [
     {
       "name": "115",
@@ -512,12 +512,12 @@
         "IP-CIDR"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 198063,
+        "HOST-SUFFIX": 198423,
         "HOST-WILDCARD": 375,
         "IP-CIDR": 74
       },
-      "total_line_count": 198512,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 198872,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/AdGuardSDNSFilter.list"
     },
     {
@@ -525,16 +525,14 @@
       "chinese_name": "AdGuardS DNS Filter Direct",
       "types": [
         "HOST-SUFFIX",
-        "HOST-WILDCARD",
-        "IP-CIDR"
+        "HOST-WILDCARD"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 198063,
-        "HOST-WILDCARD": 375,
-        "IP-CIDR": 74
+        "HOST-SUFFIX": 183,
+        "HOST-WILDCARD": 10
       },
-      "total_line_count": 198512,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 193,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/AdGuardSDNSFilterDirect.list"
     },
     {
@@ -596,15 +594,15 @@
       "type_counts": {
         "HOST": 1333,
         "HOST-KEYWORD": 222,
-        "HOST-SUFFIX": 230034,
+        "HOST-SUFFIX": 230359,
         "HOST-WILDCARD": 22,
         "IP-ASN": 15,
         "IP-CIDR": 1058,
         "IP6-CIDR": 6,
         "USER-AGENT": 1
       },
-      "total_line_count": 232691,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 233016,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/Advertising.list"
     },
     {
@@ -621,13 +619,13 @@
       "type_counts": {
         "HOST": 1157,
         "HOST-KEYWORD": 164,
-        "HOST-SUFFIX": 197228,
+        "HOST-SUFFIX": 197353,
         "HOST-WILDCARD": 15,
         "IP-CIDR": 232,
         "IP6-CIDR": 4
       },
-      "total_line_count": 198800,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 198925,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/AdvertisingLite.list"
     },
     {
@@ -2398,10 +2396,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 49
+        "HOST-SUFFIX": 52
       },
-      "total_line_count": 49,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 52,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/CCTV.list"
     },
     {
@@ -2517,10 +2515,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 39
+        "HOST-SUFFIX": 22
       },
-      "total_line_count": 39,
-      "rule_updated_at": null,
+      "total_line_count": 22,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/CMB.list"
     },
     {
@@ -2852,14 +2850,14 @@
       "type_counts": {
         "HOST": 101,
         "HOST-KEYWORD": 10,
-        "HOST-SUFFIX": 8766,
+        "HOST-SUFFIX": 8859,
         "HOST-WILDCARD": 2,
-        "IP-CIDR": 3890,
+        "IP-CIDR": 3886,
         "IP6-CIDR": 4,
         "USER-AGENT": 31
       },
-      "total_line_count": 12804,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 12893,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/China.list"
     },
     {
@@ -2897,10 +2895,10 @@
       ],
       "type_counts": {
         "HOST": 2,
-        "HOST-SUFFIX": 297
+        "HOST-SUFFIX": 310
       },
-      "total_line_count": 299,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 312,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/ChinaGame.list"
     },
     {
@@ -2926,11 +2924,11 @@
         "IP6-CIDR"
       ],
       "type_counts": {
-        "IP-CIDR": 12662,
+        "IP-CIDR": 12665,
         "IP6-CIDR": 5441
       },
-      "total_line_count": 18103,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 18106,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/ChinaIPs.list"
     },
     {
@@ -2991,10 +2989,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 19
+        "HOST-SUFFIX": 20
       },
-      "total_line_count": 19,
-      "rule_updated_at": "2026-11-27T09:31:00+08:00",
+      "total_line_count": 20,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/ChinaPost.list"
     },
     {
@@ -3017,10 +3015,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 92
+        "HOST-SUFFIX": 93
       },
-      "total_line_count": 92,
-      "rule_updated_at": null,
+      "total_line_count": 93,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/ChinaTelecom.list"
     },
     {
@@ -5543,10 +5541,10 @@
       "type_counts": {
         "HOST": 101,
         "HOST-KEYWORD": 1,
-        "HOST-SUFFIX": 1092
+        "HOST-SUFFIX": 1105
       },
-      "total_line_count": 1194,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 1207,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/Game.list"
     },
     {
@@ -5824,15 +5822,15 @@
         "USER-AGENT"
       ],
       "type_counts": {
-        "HOST": 4221,
+        "HOST": 4219,
         "HOST-KEYWORD": 44,
-        "HOST-SUFFIX": 28154,
+        "HOST-SUFFIX": 28156,
         "HOST-WILDCARD": 61,
         "IP-CIDR": 1,
         "USER-AGENT": 2
       },
       "total_line_count": 32483,
-      "rule_updated_at": "2026-12-01",
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/Global.list"
     },
     {
@@ -6491,10 +6489,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 4
+        "HOST-SUFFIX": 7
       },
-      "total_line_count": 4,
-      "rule_updated_at": null,
+      "total_line_count": 7,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/Haier.list"
     },
     {
@@ -6933,10 +6931,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 12
+        "HOST-SUFFIX": 13
       },
-      "total_line_count": 12,
-      "rule_updated_at": null,
+      "total_line_count": 13,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/Hupu.list"
     },
     {
@@ -8797,10 +8795,10 @@
       ],
       "type_counts": {
         "HOST": 48,
-        "HOST-SUFFIX": 252
+        "HOST-SUFFIX": 253
       },
-      "total_line_count": 300,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 301,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/Mailru.list"
     },
     {
@@ -9138,10 +9136,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 10
+        "HOST-SUFFIX": 13
       },
-      "total_line_count": 10,
-      "rule_updated_at": null,
+      "total_line_count": 13,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/Midea.list"
     },
     {
@@ -15409,10 +15407,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 12
+        "HOST-SUFFIX": 15
       },
-      "total_line_count": 12,
-      "rule_updated_at": null,
+      "total_line_count": 15,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/XueErSi.list"
     },
     {
@@ -15599,10 +15597,10 @@
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST-SUFFIX": 7
+        "HOST-SUFFIX": 9
       },
-      "total_line_count": 7,
-      "rule_updated_at": "2026-11-27T09:32:57+08:00",
+      "total_line_count": 9,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/Yokaverse.list"
     },
     {
@@ -16151,15 +16149,13 @@
       "name": "iCloud",
       "chinese_name": "iCloud",
       "types": [
-        "HOST",
         "HOST-SUFFIX"
       ],
       "type_counts": {
-        "HOST": 1,
-        "HOST-SUFFIX": 57
+        "HOST-SUFFIX": 56
       },
-      "total_line_count": 58,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 56,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/QuantumultX/iCloud.list"
     },
     {

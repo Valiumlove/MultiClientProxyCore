@@ -2,7 +2,7 @@
   "client": "SingBox",
   "rule_file_extension": "json",
   "rule_count": 1186,
-  "total_line_count": 1010229,
+  "total_line_count": 813202,
   "rules": [
     {
       "name": "115",
@@ -507,26 +507,24 @@
         "ip_cidr"
       ],
       "type_counts": {
-        "domain_suffix": 198063,
+        "domain_suffix": 198423,
         "ip_cidr": 74
       },
-      "total_line_count": 198137,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 198497,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/AdGuardSDNSFilter.json"
     },
     {
       "name": "AdGuardSDNSFilterDirect",
       "chinese_name": "AdGuardS DNS Filter Direct",
       "types": [
-        "domain_suffix",
-        "ip_cidr"
+        "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 198063,
-        "ip_cidr": 74
+        "domain_suffix": 183
       },
-      "total_line_count": 198137,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 183,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/AdGuardSDNSFilterDirect.json"
     },
     {
@@ -584,11 +582,11 @@
       "type_counts": {
         "domain": 1333,
         "domain_keyword": 222,
-        "domain_suffix": 230034,
+        "domain_suffix": 230359,
         "ip_cidr": 1064
       },
-      "total_line_count": 232653,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 232978,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/Advertising.json"
     },
     {
@@ -603,11 +601,11 @@
       "type_counts": {
         "domain": 1157,
         "domain_keyword": 164,
-        "domain_suffix": 197228,
+        "domain_suffix": 197353,
         "ip_cidr": 236
       },
-      "total_line_count": 198785,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 198910,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/AdvertisingLite.json"
     },
     {
@@ -2364,10 +2362,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 49
+        "domain_suffix": 52
       },
-      "total_line_count": 49,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 52,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/CCTV.json"
     },
     {
@@ -2483,10 +2481,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 39
+        "domain_suffix": 22
       },
-      "total_line_count": 39,
-      "rule_updated_at": null,
+      "total_line_count": 22,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/CMB.json"
     },
     {
@@ -2819,11 +2817,11 @@
         "domain": 101,
         "domain_keyword": 10,
         "domain_regex": 3,
-        "domain_suffix": 8766,
-        "ip_cidr": 3894
+        "domain_suffix": 8859,
+        "ip_cidr": 3890
       },
-      "total_line_count": 12774,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 12863,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/China.json"
     },
     {
@@ -2859,10 +2857,10 @@
       "type_counts": {
         "domain": 2,
         "domain_regex": 1,
-        "domain_suffix": 297
+        "domain_suffix": 310
       },
-      "total_line_count": 300,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 313,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/ChinaGame.json"
     },
     {
@@ -2887,10 +2885,10 @@
         "ip_cidr"
       ],
       "type_counts": {
-        "ip_cidr": 18103
+        "ip_cidr": 18106
       },
-      "total_line_count": 18103,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 18106,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/ChinaIPs.json"
     },
     {
@@ -2947,10 +2945,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 19
+        "domain_suffix": 20
       },
-      "total_line_count": 19,
-      "rule_updated_at": null,
+      "total_line_count": 20,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/ChinaPost.json"
     },
     {
@@ -2973,10 +2971,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 92
+        "domain_suffix": 93
       },
-      "total_line_count": 92,
-      "rule_updated_at": null,
+      "total_line_count": 93,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/ChinaTelecom.json"
     },
     {
@@ -5497,10 +5495,10 @@
         "domain": 101,
         "domain_keyword": 1,
         "domain_regex": 4,
-        "domain_suffix": 1092
+        "domain_suffix": 1105
       },
-      "total_line_count": 1198,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 1211,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/Game.json"
     },
     {
@@ -5777,14 +5775,14 @@
         "process_name"
       ],
       "type_counts": {
-        "domain": 4221,
+        "domain": 4219,
         "domain_keyword": 44,
-        "domain_suffix": 28154,
+        "domain_suffix": 28156,
         "ip_cidr": 1,
         "process_name": 8
       },
       "total_line_count": 32428,
-      "rule_updated_at": "2026-12-01",
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/Global.json"
     },
     {
@@ -6439,10 +6437,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 4
+        "domain_suffix": 7
       },
-      "total_line_count": 4,
-      "rule_updated_at": null,
+      "total_line_count": 7,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/Haier.json"
     },
     {
@@ -6881,10 +6879,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 12
+        "domain_suffix": 13
       },
-      "total_line_count": 12,
-      "rule_updated_at": null,
+      "total_line_count": 13,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/Hupu.json"
     },
     {
@@ -8737,10 +8735,10 @@
       ],
       "type_counts": {
         "domain": 48,
-        "domain_suffix": 252
+        "domain_suffix": 253
       },
-      "total_line_count": 300,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 301,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/Mailru.json"
     },
     {
@@ -9074,10 +9072,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 10
+        "domain_suffix": 13
       },
-      "total_line_count": 10,
-      "rule_updated_at": null,
+      "total_line_count": 13,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/Midea.json"
     },
     {
@@ -15319,10 +15317,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 12
+        "domain_suffix": 15
       },
-      "total_line_count": 12,
-      "rule_updated_at": null,
+      "total_line_count": 15,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/XueErSi.json"
     },
     {
@@ -15509,10 +15507,10 @@
         "domain_suffix"
       ],
       "type_counts": {
-        "domain_suffix": 7
+        "domain_suffix": 9
       },
-      "total_line_count": 7,
-      "rule_updated_at": null,
+      "total_line_count": 9,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/Yokaverse.json"
     },
     {
@@ -16053,15 +16051,13 @@
       "name": "iCloud",
       "chinese_name": "iCloud",
       "types": [
-        "domain",
         "domain_suffix"
       ],
       "type_counts": {
-        "domain": 1,
-        "domain_suffix": 57
+        "domain_suffix": 56
       },
-      "total_line_count": 58,
-      "rule_updated_at": "2026-12-01",
+      "total_line_count": 56,
+      "rule_updated_at": "2026-12-02",
       "file": "rules/SingBox/iCloud.json"
     },
     {

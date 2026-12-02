@@ -2,9 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 12:32:53
+# UPDATED: 2026-12-02 10:39:22
 # BEHAVIOR: classical
-# IP-CIDR: 12662
+# IP-CIDR: 12665
 # IP-CIDR6: 5441
 
 payload:
@@ -3734,6 +3734,7 @@ payload:
 - 'IP-CIDR,107.168.4.0/23,no-resolve'
 - 'IP-CIDR,107.176.0.0/15,no-resolve'
 - 'IP-CIDR,107.190.229.0/24,no-resolve'
+- 'IP-CIDR,108.165.28.0/22,no-resolve'
 - 'IP-CIDR,109.118.6.20/32,no-resolve'
 - 'IP-CIDR,109.118.6.23/32,no-resolve'
 - 'IP-CIDR,109.134.14.71/32,no-resolve'
@@ -5944,6 +5945,7 @@ payload:
 - 'IP-CIDR,123.49.192.0/19,no-resolve'
 - 'IP-CIDR,123.49.192.0/23,no-resolve'
 - 'IP-CIDR,123.49.194.0/24,no-resolve'
+- 'IP-CIDR,123.49.195.0/24,no-resolve'
 - 'IP-CIDR,123.49.197.0/24,no-resolve'
 - 'IP-CIDR,123.49.198.0/23,no-resolve'
 - 'IP-CIDR,123.49.200.0/21,no-resolve'
@@ -10266,7 +10268,8 @@ payload:
 - 'IP-CIDR,219.234.96.0/19,no-resolve'
 - 'IP-CIDR,219.235.0.0/16,no-resolve'
 - 'IP-CIDR,219.235.0.0/20,no-resolve'
-- 'IP-CIDR,219.235.128.0/19,no-resolve'
+- 'IP-CIDR,219.235.128.0/20,no-resolve'
+- 'IP-CIDR,219.235.144.0/21,no-resolve'
 - 'IP-CIDR,219.235.164.0/23,no-resolve'
 - 'IP-CIDR,219.235.192.0/23,no-resolve'
 - 'IP-CIDR,219.235.207.0/24,no-resolve'

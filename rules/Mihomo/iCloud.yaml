@@ -2,13 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:47
+# UPDATED: 2026-12-02 10:39:18
 # BEHAVIOR: classical
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 57
+# DOMAIN-SUFFIX: 56
 
 payload:
-- 'DOMAIN,www-cdn.icloud.com.akadns.net'
 - 'DOMAIN-SUFFIX,apple-icloud.cn'
 - 'DOMAIN-SUFFIX,appleicloud.cn'
 - 'DOMAIN-SUFFIX,applemx-icloud.com'
@@ -64,5 +62,4 @@ payload:
 - 'DOMAIN-SUFFIX,me.com'
 - 'DOMAIN-SUFFIX,myicloud.net'
 - 'DOMAIN-SUFFIX,mylcloud.net'
-- 'DOMAIN-SUFFIX,www-cdn.icloud.com.akadns.net'
 - 'DOMAIN-SUFFIX,wwwicloud.com'

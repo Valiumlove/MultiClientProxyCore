@@ -2,13 +2,16 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-12 19:45:45
+# UPDATED: 2026-12-02 10:39:18
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 10
+# DOMAIN-SUFFIX: 13
 
 payload:
+- 'DOMAIN-SUFFIX,hualingdq.com.cn'
 - 'DOMAIN-SUFFIX,irsnp.com'
+- 'DOMAIN-SUFFIX,littleswan.com'
 - 'DOMAIN-SUFFIX,mdcdn.cn'
+- 'DOMAIN-SUFFIX,meizgd.com'
 - 'DOMAIN-SUFFIX,midea.cn'
 - 'DOMAIN-SUFFIX,midea.com'
 - 'DOMAIN-SUFFIX,midea.com.cn'
