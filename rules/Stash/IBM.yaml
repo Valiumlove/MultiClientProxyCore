@@ -2,9 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:10
+# UPDATED: 2026-12-02 12:06:29
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/IBM.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/IBM.list
+# LICENSE: MIT; 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 21
+# DOMAIN-SUFFIX: 20
 
 payload:
 - 'DOMAIN-SUFFIX,appdomain.cloud'
@@ -17,7 +19,6 @@ payload:
 - 'DOMAIN-SUFFIX,ibm.eu'
 - 'DOMAIN-SUFFIX,ibm.net'
 - 'DOMAIN-SUFFIX,ibm.us'
-- 'DOMAIN-SUFFIX,nic.ibm'
 - 'DOMAIN-SUFFIX,nomadproject.io'
 - 'DOMAIN-SUFFIX,packer.io'
 - 'DOMAIN-SUFFIX,s-bluemix.net'

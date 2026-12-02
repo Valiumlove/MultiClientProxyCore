@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-12 19:44:59
-# DOMAIN-SUFFIX: 55
+# UPDATED: 2026-12-02 12:06:26
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ChinaMobile.list
+# LICENSE: MIT; 未声明许可证
+# DOMAIN-SUFFIX: 53
 # IP-CIDR: 1
 
 DOMAIN-SUFFIX,10086.cn
@@ -57,8 +59,6 @@ DOMAIN-SUFFIX,mnc004.mcc460.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mnc007.mcc460.pub.3gppnetwork.org
 DOMAIN-SUFFIX,monternet.com
 DOMAIN-SUFFIX,online-cmcc.cn
-DOMAIN-SUFFIX,speedtest.hk.chinamobile.com
-DOMAIN-SUFFIX,speedtestbb.hk.chinamobile.com
 DOMAIN-SUFFIX,warmchina121.com
 DOMAIN-SUFFIX,zdsdp.com
 IP-CIDR,117.161.2.5/32,no-resolve

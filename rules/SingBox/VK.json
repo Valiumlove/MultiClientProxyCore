@@ -2,26 +2,10 @@
   "version": 5,
   "rules": [
     {
-      "domain": [
-        "adblogger.vk.com",
-        "adblogger.vk.ru",
-        "ads.vk.com",
-        "ads.vk.ru",
-        "adv.vk.ru",
-        "advk.vk.ru",
-        "analytics.vk.ru",
-        "stats.vk-portal.net",
-        "target.vk.com"
-      ],
       "domain_suffix": [
-        "adv.vk.com",
-        "analytics.vk.com",
         "cdn-vk.net",
         "cdn-vk.ru",
-        "ms.vk.com",
-        "ms.vk.ru",
         "mvk.com",
-        "target.vk.ru",
         "userapi.com",
         "userapi.ru",
         "vk-analytics.ru",

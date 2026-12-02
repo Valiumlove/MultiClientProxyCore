@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:13:31
-# HOST: 51
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Bilibili.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Bilibili.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/BiliBili.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# HOST: 49
 # HOST-SUFFIX: 67
 # IP-CIDR: 7
 
@@ -56,8 +58,6 @@ HOST,3geauymtsgrzdnqbofa5dy.ourdvsss.com,BiliBili
 HOST,3geauymtsgrzdrcbzfahue.ourdvsss.com,BiliBili
 HOST,3geauymtsgrzdrcbzfahuk.ourdvsss.com,BiliBili
 HOST,4go41hcjtgazdoctqge4o.ourdvsss.com,BiliBili
-HOST,apiintl.biliapi.net,BiliBili
-HOST,upos-hz-mirrorakam.akamaized.net,BiliBili
 HOST-SUFFIX,acg.tv,BiliBili
 HOST-SUFFIX,acgvideo.com,BiliBili
 HOST-SUFFIX,animetamashi.cn,BiliBili

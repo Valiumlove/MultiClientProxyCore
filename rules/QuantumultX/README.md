@@ -4,7 +4,7 @@
 
 - 原始地址前缀：`https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/`
 - 国内镜像（jsDelivr）：`https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@main/rules/QuantumultX/`
-- 规则数：**1184** · 总行数：**819190**
+- 规则数：**1184** · 总行数：**782883**
 
 ## 常用规则（可直接复制）
 
@@ -117,7 +117,7 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | APKPure | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Apkpure.list) |
 | App Store | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AppStore.list) |
 | Apple | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Apple.list) |
-| Apple APNs | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Apple APNs.list) |
+| Apple APNs | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AppleAPNs.list) |
 | Apple CDN | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AppleCDN.list) |
 | Apple开发者 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AppleDev.list) |
 | Apple 直连 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AppleDirect.list) |
@@ -140,8 +140,8 @@ https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Qua
 | 朝日新闻 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Asahi.list) |
 | 亚洲媒体 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AsianMedia.list) |
 | Asobo游戏工作室 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Asobo.list) |
-| 刺客教条 奥德赛 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Assassin'sCreed-Odyssey.list) |
-| 刺客教条 起源 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Assassin'sCreed-Origins.list) |
+| 刺客教条 奥德赛 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AssassinsCreed-Odyssey.list) |
+| 刺客教条 起源 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/AssassinsCreed-Origins.list) |
 | Atlassian | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Atlassian.list) |
 | Autodesk 欧特克 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Autodesk.list) |
 | Aviasales机票 | [raw](https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Aviasales.list) |

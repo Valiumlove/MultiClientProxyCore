@@ -1,22 +1,24 @@
-# NAME: Apple APNs
+# NAME: AppleAPNs
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-18 22:30:35
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://raw.githubusercontent.com/ttyyss2233/Tool/main/shadowrocket/rules/apns.list
+# LICENSE: 未声明许可证
 # HOST-SUFFIX: 2
 # HOST-KEYWORD: 1
 # IP-CIDR: 5
 # IP6-CIDR: 4
 
-HOST-SUFFIX,akadns.net,Apple APNs
-HOST-SUFFIX,push.apple.com,Apple APNs
-HOST-KEYWORD,apple.com.edgekey.net,Apple APNs
-IP-CIDR,17.188.128.0/18,Apple APNs
-IP-CIDR,17.188.20.0/23,Apple APNs
-IP-CIDR,17.249.0.0/16,Apple APNs
-IP-CIDR,17.252.0.0/16,Apple APNs
-IP-CIDR,17.57.144.0/22,Apple APNs
-IP6-CIDR,2403:300:a42::/48,Apple APNs
-IP6-CIDR,2403:300:a51::/48,Apple APNs
-IP6-CIDR,2620:149:a44::/48,Apple APNs
-IP6-CIDR,2a01:b740:a42::/48,Apple APNs
+HOST-SUFFIX,akadns.net,AppleAPNs
+HOST-SUFFIX,push.apple.com,AppleAPNs
+HOST-KEYWORD,apple.com.edgekey.net,AppleAPNs
+IP-CIDR,17.188.128.0/18,AppleAPNs
+IP-CIDR,17.188.20.0/23,AppleAPNs
+IP-CIDR,17.249.0.0/16,AppleAPNs
+IP-CIDR,17.252.0.0/16,AppleAPNs
+IP-CIDR,17.57.144.0/22,AppleAPNs
+IP6-CIDR,2403:300:a42::/48,AppleAPNs
+IP6-CIDR,2403:300:a51::/48,AppleAPNs
+IP6-CIDR,2620:149:a44::/48,AppleAPNs
+IP6-CIDR,2a01:b740:a42::/48,AppleAPNs

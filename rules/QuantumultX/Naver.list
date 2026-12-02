@@ -2,9 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:17:28
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Naver.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Naver.list
+# LICENSE: MIT; 未声明许可证
 # HOST: 2
-# HOST-SUFFIX: 52
+# HOST-SUFFIX: 51
 # USER-AGENT: 1
 # IP-CIDR: 144
 # IP6-CIDR: 50
@@ -25,7 +27,6 @@ HOST-SUFFIX,line-cdn.net,Naver
 HOST-SUFFIX,line-scdn.net,Naver
 HOST-SUFFIX,line.biz,Naver
 HOST-SUFFIX,line.me,Naver
-HOST-SUFFIX,line.naver.jp,Naver
 HOST-SUFFIX,linecorp.com,Naver
 HOST-SUFFIX,linefriends.com,Naver
 HOST-SUFFIX,linefriends.com.tw,Naver

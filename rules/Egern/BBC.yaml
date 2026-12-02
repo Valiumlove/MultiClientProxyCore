@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:12
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/BBC.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/BBC.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 domain_set:
   - aod-dash-uk-live.akamaized.net
   - aod-hls-uk-live.akamaized.net
@@ -12,15 +14,11 @@ domain_set:
   - ve-dash-uk-live.akamaized.net
   - ve-uhd-push-uk-live.akamaized.net
   - vod-dash-uk-live.akamaized.net
-  - vod-dash-uk-live.bbcfmt.hs.llnwd.net
   - vod-dash-ww-live.akamaized.net
-  - vod-dash-ww-live.bbcfmt.s.llnwi.net
   - vod-hls-uk-live.akamaized.net
   - vod-sub-uk-live.akamaized.net
   - vod-thumb-uk-live.akamaized.net
-  - vod-thumb-uk-live.bbcfmt.hs.llnwd.net
   - vod-thumb-ww-live.akamaized.net
-  - vod-thumb-ww-live.bbcfmt.s.llnwi.net
   - vs-cmaf-push-uk-live.akamaized.net
   - vs-cmaf-pushb-ww-live.akamaized.net
   - vs-hls-push-uk-live.akamaized.net

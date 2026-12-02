@@ -2,14 +2,14 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-12 19:47:13
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 552
+# UPDATED: 2026-12-02 12:06:27
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Facebook.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Facebook.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Facebook.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Facebook.list https://raw.githubusercontent.com/tkzc11/QX-Rules/main/Meta.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# DOMAIN-SUFFIX: 548
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 36
 # IP-ASN: 1
 
-DOMAIN,fbcdn-a.akamaihd.net
 DOMAIN-SUFFIX,aboutfacebook.com
 DOMAIN-SUFFIX,accessfacebookfromschool.com
 DOMAIN-SUFFIX,accountkit.com
@@ -20,7 +20,6 @@ DOMAIN-SUFFIX,acheter-followers-instagram.com
 DOMAIN-SUFFIX,acheterdesfollowersinstagram.com
 DOMAIN-SUFFIX,acheterfollowersinstagram.com
 DOMAIN-SUFFIX,advancediddetection.com
-DOMAIN-SUFFIX,analytics.facebook.com
 DOMAIN-SUFFIX,askfacebook.net
 DOMAIN-SUFFIX,askfacebook.org
 DOMAIN-SUFFIX,atdmt2.com
@@ -45,7 +44,6 @@ DOMAIN-SUFFIX,como-hackearfacebook.com
 DOMAIN-SUFFIX,componentkit.org
 DOMAIN-SUFFIX,crowdtangle.com
 DOMAIN-SUFFIX,dacebook.com
-DOMAIN-SUFFIX,developers.facebook.com
 DOMAIN-SUFFIX,dlfacebook.com
 DOMAIN-SUFFIX,dotfacebook.com
 DOMAIN-SUFFIX,dotfacebook.net
@@ -367,7 +365,6 @@ DOMAIN-SUFFIX,flow.dev
 DOMAIN-SUFFIX,flow.org
 DOMAIN-SUFFIX,flowtype.org
 DOMAIN-SUFFIX,fmcebook.com
-DOMAIN-SUFFIX,fna.fbcdn.net
 DOMAIN-SUFFIX,fnacebook.com
 DOMAIN-SUFFIX,fosebook.com
 DOMAIN-SUFFIX,fpacebook.com
@@ -513,7 +510,6 @@ DOMAIN-SUFFIX,opencreate.org
 DOMAIN-SUFFIX,opengraphprotocol.com
 DOMAIN-SUFFIX,opengraphprotocol.org
 DOMAIN-SUFFIX,parse.com
-DOMAIN-SUFFIX,pixel.facebook.com
 DOMAIN-SUFFIX,powersunitedvr.com
 DOMAIN-SUFFIX,pyrobot.org
 DOMAIN-SUFFIX,reachtheworldonfacebook.com

@@ -2,10 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:47
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/NetEaseMusic.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/NetEaseMusic.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/NeteaseMusic.list https://raw.githubusercontent.com/Mazetsz/ACL4SSR/master/Clash/NetEaseCloudMusic.list https://ruleset.skk.moe/List/non_ip/neteasemusic.conf
+# LICENSE: CC BY-SA 4.0; 未声明许可证; AGPL-3.0
 # BEHAVIOR: classical
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 13
+# DOMAIN-SUFFIX: 9
 # IP-CIDR: 35
 
 payload:
@@ -13,11 +15,7 @@ payload:
 - 'DOMAIN,netease.ugcvideoss.ourdvs.com'
 - 'DOMAIN-SUFFIX,163yun.com'
 - 'DOMAIN-SUFFIX,api.iplay.163.com'
-- 'DOMAIN-SUFFIX,apm.music.163.com'
-- 'DOMAIN-SUFFIX,apm3.music.163.com'
 - 'DOMAIN-SUFFIX,hz.netease.com'
-- 'DOMAIN-SUFFIX,interface.music.163.com'
-- 'DOMAIN-SUFFIX,interface3.music.163.com'
 - 'DOMAIN-SUFFIX,mam.netease.com'
 - 'DOMAIN-SUFFIX,music.126.com'
 - 'DOMAIN-SUFFIX,music.126.net'

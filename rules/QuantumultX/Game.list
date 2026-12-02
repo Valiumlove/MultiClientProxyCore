@@ -2,15 +2,15 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 10:39:19
-# HOST: 101
-# HOST-SUFFIX: 1105
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Games/GamesAll.list
+# LICENSE: MIT
+# HOST: 95
+# HOST-SUFFIX: 1097
 # HOST-KEYWORD: 1
 
 HOST,a.ppy.sh,Game
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Game
-HOST,alibaba.cdn.steampipe.steamcontent.com,Game
-HOST,api.steampowered.com,Game
 HOST,assets.ppy.sh,Game
 HOST,avatargarenanow-a.akamaihd.net,Game
 HOST,blizzard.nefficient.co.kr,Game
@@ -58,12 +58,9 @@ HOST,pubg1.battleye.com,Game
 HOST,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com,Game
 HOST,roblox-poc.global.ssl.fastly.net,Game
 HOST,robloxcorp.s.llnwi.net,Game
-HOST,rtm.tnt-ea.com,Game
 HOST,sentry.ppy.sh,Game
 HOST,spectator.ppy.sh,Game
-HOST,ssl-lvlt.cdn.ea.com,Game
 HOST,steambroadcast.akamaized.net,Game
-HOST,steamcdn-a.akamaihd.net,Game
 HOST,steamcloudsweden.blob.core.windows.net,Game
 HOST,steamcommunity-a.akamaihd.net,Game
 HOST,steamcommunity-a.akamaihd.net.edgesuite.net,Game
@@ -76,7 +73,6 @@ HOST,steamugcquincy.blob.core.windows.net,Game
 HOST,steamusercontent-a.akamaihd.net,Game
 HOST,steamuserimages-a.akamaihd.net,Game
 HOST,steamvideo-a.akamaihd.net,Game
-HOST,supercell.helpshift.com,Game
 HOST,supercell.zendesk.com,Game
 HOST,ubisoft-orbit-savegames.s3.amazonaws.com,Game
 HOST,ubisoft-uplay-savegames.s3.amazonaws.com,Game
@@ -184,7 +180,6 @@ HOST-SUFFIX,anthemgame.com,Game
 HOST-SUFFIX,anthemthegame.com,Game
 HOST-SUFFIX,anticheatexpert.com,Game
 HOST-SUFFIX,apexlegends.com,Game
-HOST-SUFFIX,api-priconne-redive.cygames.jp,Game
 HOST-SUFFIX,appeeres.com,Game
 HOST-SUFFIX,arcaea.cn,Game
 HOST-SUFFIX,arcraiders.com,Game
@@ -239,7 +234,6 @@ HOST-SUFFIX,blizzardgearstore.com,Game
 HOST-SUFFIX,blox.com,Game
 HOST-SUFFIX,bluearchive-cn.com,Game
 HOST-SUFFIX,bluearchive.jp,Game
-HOST-SUFFIX,bluearchive.nexon.com,Game
 HOST-SUFFIX,blz-contentstack.com,Game
 HOST-SUFFIX,bohemia.net,Game
 HOST-SUFFIX,boombeach.com,Game
@@ -290,7 +284,6 @@ HOST-SUFFIX,crossout.net,Game
 HOST-SUFFIX,crsed.net,Game
 HOST-SUFFIX,crysis.jp,Game
 HOST-SUFFIX,csgo.com.cn,Game
-HOST-SUFFIX,csgo.wmsj.cn,Game
 HOST-SUFFIX,cubicmotion.com,Game
 HOST-SUFFIX,cubicodyssey.game,Game
 HOST-SUFFIX,curseforge.com,Game
@@ -326,7 +319,6 @@ HOST-SUFFIX,donkeykongcountryreturns.com,Game
 HOST-SUFFIX,doom.com,Game
 HOST-SUFFIX,dota2.com,Game
 HOST-SUFFIX,dota2.com.cn,Game
-HOST-SUFFIX,dota2.wmsj.cn,Game
 HOST-SUFFIX,dragonage.com,Game
 HOST-SUFFIX,dragonagekeep.com,Game
 HOST-SUFFIX,dragonagemovie.com,Game
@@ -503,7 +495,6 @@ HOST-SUFFIX,ihykb.com,Game
 HOST-SUFFIX,img4399.com,Game
 HOST-SUFFIX,industrialtoys.com,Game
 HOST-SUFFIX,infinityward.com,Game
-HOST-SUFFIX,insights-collector.gog.com,Game
 HOST-SUFFIX,instituteofwar.org,Game
 HOST-SUFFIX,itch.io,Game
 HOST-SUFFIX,itch.zone,Game
@@ -565,8 +556,6 @@ HOST-SUFFIX,limbuscompany.global,Game
 HOST-SUFFIX,limbuscompanyapi.com,Game
 HOST-SUFFIX,limbuscompanycdn.org,Game
 HOST-SUFFIX,lingxigames.com,Game
-HOST-SUFFIX,log-upload-os.hoyoverse.com,Game
-HOST-SUFFIX,log-upload.mihoyo.com,Game
 HOST-SUFFIX,lol-europe.com,Game
 HOST-SUFFIX,lolclub.org,Game
 HOST-SUFFIX,lolespor.com,Game
@@ -736,7 +725,6 @@ HOST-SUFFIX,nzsiteres.com,Game
 HOST-SUFFIX,octavedge.com,Game
 HOST-SUFFIX,offworldindustries.com,Game
 HOST-SUFFIX,offworldindustries.net,Game
-HOST-SUFFIX,omotenashi.cygames.jp,Game
 HOST-SUFFIX,op.gg,Game
 HOST-SUFFIX,optifine.net,Game
 HOST-SUFFIX,origin.com,Game

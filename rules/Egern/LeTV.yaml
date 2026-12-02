@@ -2,13 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 11:21:50
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/LeTV.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/LeTV.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 domain_suffix_set:
-  - api.mob.app.letv.com
-  - apple.www.letv.com
-  - ark.letv.com
-  - dc.letv.com
-  - g3.letv.com
   - le.com
   - leautolink.com
   - lecloud.com

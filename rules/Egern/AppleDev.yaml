@@ -2,23 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:07:19
-domain_set:
-  - appleworldwidedeveloper.hb-api.omtrdc.net
-  - appleworldwidedeveloper.sc.omtrdc.net
-  - cdn-cn.apple-mapkit.com
-  - cdn-cn1.apple-mapkit.com
-  - cdn-cn2.apple-mapkit.com
-  - cdn-cn3.apple-mapkit.com
-  - cdn-cn4.apple-mapkit.com
-  - cdn.apple-mapkit.com
-  - cdn1.apple-mapkit.com
-  - cdn2.apple-mapkit.com
-  - cdn3.apple-mapkit.com
-  - cdn4.apple-mapkit.com
-  - notary-submissions-prod.s3-accelerate.amazonaws.com
-  - notary-submissions-prod.s3.us-west-2.amazonaws.com
-  - p-events-delivery.akamaized.net
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Apple/AppleDev.list
+# LICENSE: MIT; 未声明许可证
 domain_suffix_set:
   - apple-cloudkit.com
   - apple-mapkit.com

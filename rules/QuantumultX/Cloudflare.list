@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 09:57:39
-# HOST-SUFFIX: 77
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Cloudflare.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Cloudflare.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Cloudflare.list
+# LICENSE: MIT; 未声明许可证
+# HOST-SUFFIX: 76
 # IP-CIDR: 15
 # IP6-CIDR: 7
 
@@ -76,7 +78,6 @@ HOST-SUFFIX,foundationdns.org,Cloudflare
 HOST-SUFFIX,imagedelivery.net,Cloudflare
 HOST-SUFFIX,isbgpsafeyet.com,Cloudflare
 HOST-SUFFIX,one.one.one,Cloudflare
-HOST-SUFFIX,one.one.one.one,Cloudflare
 HOST-SUFFIX,pacloudflare.com,Cloudflare
 HOST-SUFFIX,pages.dev,Cloudflare
 HOST-SUFFIX,r2.dev,Cloudflare

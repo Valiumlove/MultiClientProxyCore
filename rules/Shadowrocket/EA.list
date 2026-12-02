@@ -2,18 +2,14 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 09:59:28
-# DOMAIN: 8
-# DOMAIN-SUFFIX: 165
+# UPDATED: 2026-12-02 12:06:27
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/EA.list
+# LICENSE: MIT; 未声明许可证
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 163
 
-DOMAIN,cloudsync-prod.s3.amazonaws.com
-DOMAIN,ea.tt.omtrdc.net
 DOMAIN,eaasserts-a.akamaihd.net
-DOMAIN,eaassets-a.akamaihd.net
-DOMAIN,origin-a.akamaihd.net
 DOMAIN,originasserts.akamaized.net
-DOMAIN,rtm.tnt-ea.com
-DOMAIN,ssl-lvlt.cdn.ea.com
 DOMAIN-SUFFIX,anthemgame.com
 DOMAIN-SUFFIX,anthemthegame.com
 DOMAIN-SUFFIX,apexlegends.com
@@ -141,7 +137,6 @@ DOMAIN-SUFFIX,popcap.com
 DOMAIN-SUFFIX,projectapex.com
 DOMAIN-SUFFIX,pvzgw2.com
 DOMAIN-SUFFIX,pvzheroes.com
-DOMAIN-SUFFIX,rtm.tnt-ea.com
 DOMAIN-SUFFIX,seaofsolitude.com
 DOMAIN-SUFFIX,simcity-buildit.com
 DOMAIN-SUFFIX,simcity.com
@@ -149,7 +144,6 @@ DOMAIN-SUFFIX,skate2.com
 DOMAIN-SUFFIX,spearhead.kr
 DOMAIN-SUFFIX,speedhunters.com
 DOMAIN-SUFFIX,spore.com
-DOMAIN-SUFFIX,ssl-lvlt.cdn.ea.com
 DOMAIN-SUFFIX,ssx3.com
 DOMAIN-SUFFIX,starwarsbattlefront.com
 DOMAIN-SUFFIX,starwarsbattlefront2.com

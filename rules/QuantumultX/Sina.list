@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:49
-# HOST-SUFFIX: 141
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Sina.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Sina.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# HOST-SUFFIX: 110
 
 HOST-SUFFIX,001wifi.com,Sina
 HOST-SUFFIX,1kapp.com,Sina
@@ -12,25 +14,13 @@ HOST-SUFFIX,4sender.net,Sina
 HOST-SUFFIX,51xiancheng.com,Sina
 HOST-SUFFIX,7g8g.cn,Sina
 HOST-SUFFIX,97973.com,Sina
-HOST-SUFFIX,ad.sina.com.cn,Sina
-HOST-SUFFIX,ad.us.sinaimg.cn,Sina
-HOST-SUFFIX,adbox.sina.com.cn,Sina
-HOST-SUFFIX,adimg.mobile.sina.cn,Sina
-HOST-SUFFIX,adimg.uve.weibo.com,Sina
-HOST-SUFFIX,ads.sina.com,Sina
 HOST-SUFFIX,aduspot.com,Sina
-HOST-SUFFIX,alitui.weibo.com,Sina
 HOST-SUFFIX,appchizi.com,Sina
 HOST-SUFFIX,applinzi.com,Sina
 HOST-SUFFIX,appsina.com,Sina
-HOST-SUFFIX,beacon.sina.com.cn,Sina
-HOST-SUFFIX,biz.weibo.com,Sina
-HOST-SUFFIX,click.uve.mobile.sina.cn,Sina
-HOST-SUFFIX,click.uve.weibo.com,Sina
 HOST-SUFFIX,ctws.com.cn,Sina
 HOST-SUFFIX,cva.com.cn,Sina
 HOST-SUFFIX,dnssina.com,Sina
-HOST-SUFFIX,hk.weibo.com,Sina
 HOST-SUFFIX,huoxing.com,Sina
 HOST-SUFFIX,ikaola.cn,Sina
 HOST-SUFFIX,ilangqu.cn,Sina
@@ -47,30 +37,18 @@ HOST-SUFFIX,kanyouxi.com.cn,Sina
 HOST-SUFFIX,kanyouxi.tv,Sina
 HOST-SUFFIX,krcom.cn,Sina
 HOST-SUFFIX,leju.com,Sina
-HOST-SUFFIX,log.mix.sina.com.cn,Sina
-HOST-SUFFIX,log.sina.cn,Sina
-HOST-SUFFIX,log2.sina.cn,Sina
 HOST-SUFFIX,maileds.com,Sina
 HOST-SUFFIX,miaopai.com,Sina
 HOST-SUFFIX,mingxigu.com,Sina
-HOST-SUFFIX,mixer.sina.cn,Sina
-HOST-SUFFIX,my.weibo.com,Sina
-HOST-SUFFIX,overseas.weibo.com,Sina
-HOST-SUFFIX,p4p.sina.com.cn,Sina
 HOST-SUFFIX,paogame.cn,Sina
 HOST-SUFFIX,picself.cn,Sina
 HOST-SUFFIX,picself.com.cn,Sina
 HOST-SUFFIX,qingmail.cn,Sina
 HOST-SUFFIX,qingmail.com,Sina
-HOST-SUFFIX,rs.sinajs.cn,Sina
-HOST-SUFFIX,sa.sina.cn,Sina
 HOST-SUFFIX,saebbs.com,Sina
-HOST-SUFFIX,sbeacon.sina.com.cn,Sina
 HOST-SUFFIX,sc2yun.com,Sina
-HOST-SUFFIX,sdkclick.mobile.sina.cn,Sina
 HOST-SUFFIX,senderline.com,Sina
 HOST-SUFFIX,senderline.net,Sina
-HOST-SUFFIX,sg.weibo.com,Sina
 HOST-SUFFIX,simadata.cn,Sina
 HOST-SUFFIX,sina,Sina
 HOST-SUFFIX,sina.cn,Sina
@@ -104,19 +82,14 @@ HOST-SUFFIX,sinastorage.com,Sina
 HOST-SUFFIX,sinasws.com,Sina
 HOST-SUFFIX,sinauda.com,Sina
 HOST-SUFFIX,sinaurl.cn,Sina
-HOST-SUFFIX,slog.sina.cn,Sina
-HOST-SUFFIX,slog.sina.com.cn,Sina
 HOST-SUFFIX,smtcdn.com,Sina
 HOST-SUFFIX,t.cn,Sina
 HOST-SUFFIX,talldns.cn,Sina
 HOST-SUFFIX,talldns.com,Sina
 HOST-SUFFIX,talldns.net,Sina
-HOST-SUFFIX,th.weibo.com,Sina
-HOST-SUFFIX,tw.weibo.com,Sina
 HOST-SUFFIX,twgame.cn,Sina
 HOST-SUFFIX,twgame.com.cn,Sina
 HOST-SUFFIX,ufc.cn,Sina
-HOST-SUFFIX,us.weibo.com,Sina
 HOST-SUFFIX,videoself.cn,Sina
 HOST-SUFFIX,vipappsina.com,Sina
 HOST-SUFFIX,vipsinaapp.com,Sina
@@ -125,8 +98,6 @@ HOST-SUFFIX,volleychina.org,Sina
 HOST-SUFFIX,vshoucang.com,Sina
 HOST-SUFFIX,wan68.com,Sina
 HOST-SUFFIX,wapone.net,Sina
-HOST-SUFFIX,wapwbclick.mobile.sina.cn,Sina
-HOST-SUFFIX,wbclick.mobile.sina.cn,Sina
 HOST-SUFFIX,wbimg.cn,Sina
 HOST-SUFFIX,wbimg.com,Sina
 HOST-SUFFIX,wbimg.com.cn,Sina

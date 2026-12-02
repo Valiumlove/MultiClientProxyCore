@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 09:59:34
-# HOST-SUFFIX: 32
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Blued.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Blued.list
+# LICENSE: 未声明许可证
+# HOST-SUFFIX: 31
 
 HOST-SUFFIX,bf99.com,Blued
 HOST-SUFFIX,bldimg.com,Blued
@@ -11,7 +13,6 @@ HOST-SUFFIX,bldlive.com,Blued
 HOST-SUFFIX,blue-city.com,Blued
 HOST-SUFFIX,blued.cn,Blued
 HOST-SUFFIX,blued.com,Blued
-HOST-SUFFIX,blued.irisdt.com,Blued
 HOST-SUFFIX,bluedgames.cn,Blued
 HOST-SUFFIX,bluedgames.com,Blued
 HOST-SUFFIX,bluedimg.cn,Blued

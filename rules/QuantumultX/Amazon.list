@@ -2,35 +2,15 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:07
-# HOST: 21
-# HOST-SUFFIX: 249
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Amazon.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Amazon.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Amazon.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Amazon.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Amazon.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# HOST-SUFFIX: 242
 # HOST-WILDCARD: 5
 # HOST-KEYWORD: 1
 # USER-AGENT: 2
 # IP-CIDR: 17
 
-HOST,atv-ps.amazon.com,Amazon
-HOST,avodmp4s3ww-a.akamaihd.net,Amazon
-HOST,c33hcgiwev3.cloudfront.net,Amazon
-HOST,d1b183sg0nvnuh.cloudfront.net,Amazon
-HOST,d1c37gjwa26taa.cloudfront.net,Amazon
-HOST,d1v5ir2lpwr8os.cloudfront.net,Amazon
-HOST,d1xfray82862hr.cloudfront.net,Amazon
-HOST,d22qjgkvxw22r6.cloudfront.net,Amazon
-HOST,d25xi40x97liuc.cloudfront.net,Amazon
-HOST,d27xxe7juh1us6.cloudfront.net,Amazon
-HOST,d3196yreox78o9.cloudfront.net,Amazon
-HOST,dmqdd6hw24ucf.cloudfront.net,Amazon
-HOST,images-cn-8.ssl-images-amazon.com,Amazon
-HOST,images-cn.ssl-images-amazon.com,Amazon
-HOST,images-eu.ssl-images-amazon.com,Amazon
-HOST,images-fe.ssl-images-amazon.com,Amazon
-HOST,images-na.ssl-images-amazon.com,Amazon
-HOST,ktpx.amazon.com,Amazon
-HOST,msh.amazon.co.uk,Amazon
-HOST,rhr7kgmtrq1v.cloudfront.net,Amazon
-HOST,static.siege-amazon.com,Amazon
 HOST-SUFFIX,a2z.com,Amazon
 HOST-SUFFIX,a2z.org.cn,Amazon
 HOST-SUFFIX,aboutamazon.cn,Amazon
@@ -166,15 +146,12 @@ HOST-SUFFIX,amznl.com,Amazon
 HOST-SUFFIX,asfiovnxocqpcry.com.cn,Amazon
 HOST-SUFFIX,assoc-amazon.cn,Amazon
 HOST-SUFFIX,associates-amazon.com,Amazon
-HOST-SUFFIX,atv-ps.amazon.com,Amazon
 HOST-SUFFIX,audible.com,Amazon
 HOST-SUFFIX,avodmp4s3ww-a.akamaihd.net,Amazon
 HOST-SUFFIX,aws,Amazon
 HOST-SUFFIX,aws-border.cn,Amazon
 HOST-SUFFIX,aws-icp-domain-manager.cn,Amazon
 HOST-SUFFIX,aws-iot-hackathon.com,Amazon
-HOST-SUFFIX,aws.a2z.com,Amazon
-HOST-SUFFIX,aws.amazon.com,Amazon
 HOST-SUFFIX,aws.com,Amazon
 HOST-SUFFIX,aws.dev,Amazon
 HOST-SUFFIX,awsapprunner.com,Amazon
@@ -210,12 +187,9 @@ HOST-SUFFIX,cloudfront.net,Amazon
 HOST-SUFFIX,containersonaws.com,Amazon
 HOST-SUFFIX,createspace.com,Amazon
 HOST-SUFFIX,elasticbeanstalk.com,Amazon
-HOST-SUFFIX,fls-na.amazon.com,Amazon
 HOST-SUFFIX,gameon-masters.com,Amazon
 HOST-SUFFIX,gdansk-amazon.com,Amazon
 HOST-SUFFIX,images-amazon.com,Amazon
-HOST-SUFFIX,images-cn-8.ssl-images-amazon.com,Amazon
-HOST-SUFFIX,images-cn.ssl-images-amazon.com,Amazon
 HOST-SUFFIX,imdb,Amazon
 HOST-SUFFIX,imdb.com,Amazon
 HOST-SUFFIX,imdb.to,Amazon
@@ -255,7 +229,6 @@ HOST-SUFFIX,primevideo.com,Amazon
 HOST-SUFFIX,primevideo.info,Amazon
 HOST-SUFFIX,primevideo.org,Amazon
 HOST-SUFFIX,primevideo.tv,Amazon
-HOST-SUFFIX,prod.service.minerva.devices.a2z.com,Amazon
 HOST-SUFFIX,pv-cdn.net,Amazon
 HOST-SUFFIX,route53.cn,Amazon
 HOST-SUFFIX,sagemaker.com.cn,Amazon

@@ -2,24 +2,17 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:07
-# HOST-SUFFIX: 180
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/MI.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Xiaomi.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# HOST-SUFFIX: 155
 # IP-CIDR: 15
 
 HOST-SUFFIX,408399.com,XiaoMi
 HOST-SUFFIX,408399.net,XiaoMi
 HOST-SUFFIX,816798.net,XiaoMi
-HOST-SUFFIX,a.market.xiaomi.com,XiaoMi
 HOST-SUFFIX,account-cn.huami.com,XiaoMi
-HOST-SUFFIX,account.xiaomi.com,XiaoMi
-HOST-SUFFIX,ad.intl.xiaomi.com,XiaoMi
-HOST-SUFFIX,ad.mi.com,XiaoMi
-HOST-SUFFIX,ad.xiaomi.com,XiaoMi
-HOST-SUFFIX,ad1.xiaomi.com,XiaoMi
 HOST-SUFFIX,addatachain.cn,XiaoMi
-HOST-SUFFIX,admob.xiaomi.com,XiaoMi
-HOST-SUFFIX,adv.sec.intl.miui.com,XiaoMi
-HOST-SUFFIX,adv.sec.miui.com,XiaoMi
 HOST-SUFFIX,airstar.com,XiaoMi
 HOST-SUFFIX,airstarfinance.net,XiaoMi
 HOST-SUFFIX,aleenote.cn,XiaoMi
@@ -31,20 +24,12 @@ HOST-SUFFIX,api-aos-cnbj6.huami.com,XiaoMi
 HOST-SUFFIX,api-mifit-cn.huami.com,XiaoMi
 HOST-SUFFIX,api-mifit.huami.com,XiaoMi
 HOST-SUFFIX,app-analytics-cn.huami.com,XiaoMi
-HOST-SUFFIX,c.mi.com,XiaoMi
-HOST-SUFFIX,cn-ha.mqtt.io.mi.com,XiaoMi
-HOST-SUFFIX,data.mistat.india.xiaomi.com,XiaoMi
-HOST-SUFFIX,data.mistat.intl.xiaomi.com,XiaoMi
-HOST-SUFFIX,data.mistat.rus.xiaomi.com,XiaoMi
-HOST-SUFFIX,data.mistat.xiaomi.com,XiaoMi
 HOST-SUFFIX,duokan.com,XiaoMi
 HOST-SUFFIX,duokanbox.com,XiaoMi
 HOST-SUFFIX,facephoto.com,XiaoMi
 HOST-SUFFIX,fe-cdn.huami.com,XiaoMi
 HOST-SUFFIX,fe-static.huami.com,XiaoMi
-HOST-SUFFIX,global.market.xiaomi.com,XiaoMi
 HOST-SUFFIX,growth.ai.srv,XiaoMi
-HOST-SUFFIX,ha.api.io.mi.com,XiaoMi
 HOST-SUFFIX,heihei.com,XiaoMi
 HOST-SUFFIX,hongmi.cn,XiaoMi
 HOST-SUFFIX,i3ciebwk6ixfb.com,XiaoMi
@@ -55,7 +40,6 @@ HOST-SUFFIX,kssdata-yz2.kuaipandata.com,XiaoMi
 HOST-SUFFIX,kssm.kuaipandata.com,XiaoMi
 HOST-SUFFIX,kssv-w-yz01.kuaipandata.com,XiaoMi
 HOST-SUFFIX,leijun.com,XiaoMi
-HOST-SUFFIX,logupdate.avlyun.sec.miui.com,XiaoMi
 HOST-SUFFIX,m3-cloud.com,XiaoMi
 HOST-SUFFIX,mgslb.cn,XiaoMi
 HOST-SUFFIX,mgslb.com,XiaoMi
@@ -107,7 +91,6 @@ HOST-SUFFIX,mipay.com,XiaoMi
 HOST-SUFFIX,mipush.com,XiaoMi
 HOST-SUFFIX,miredian.com,XiaoMi
 HOST-SUFFIX,miren.cn,XiaoMi
-HOST-SUFFIX,misc.in.duokanbox.com,XiaoMi
 HOST-SUFFIX,misrm.cn,XiaoMi
 HOST-SUFFIX,misrm.com,XiaoMi
 HOST-SUFFIX,misrm.com.cn,XiaoMi
@@ -127,12 +110,9 @@ HOST-SUFFIX,qinghedaxue.com,XiaoMi
 HOST-SUFFIX,qsb.browser.miui.srv,XiaoMi
 HOST-SUFFIX,res.mi.baidu.com,XiaoMi
 HOST-SUFFIX,restapi.amap.com,XiaoMi
-HOST-SUFFIX,sentry.d.mi.com,XiaoMi
-HOST-SUFFIX,sentry.d.xiaomi.net,XiaoMi
 HOST-SUFFIX,shunwei.cn,XiaoMi
 HOST-SUFFIX,singapore01.kuaipandata.com,XiaoMi
 HOST-SUFFIX,sodajs.org,XiaoMi
-HOST-SUFFIX,stats.music.xiaomi.com,XiaoMi
 HOST-SUFFIX,store-cdn.huami.com,XiaoMi
 HOST-SUFFIX,thumb-yz01.kuaipandata.com,XiaoMi
 HOST-SUFFIX,thumb-yz02.kuaipandata.com,XiaoMi
@@ -141,9 +121,6 @@ HOST-SUFFIX,thumb-yz96.kuaipandata.com,XiaoMi
 HOST-SUFFIX,timipc.com,XiaoMi
 HOST-SUFFIX,tj1-miui-bn-stage01.kscn,XiaoMi
 HOST-SUFFIX,tjqonline.cn,XiaoMi
-HOST-SUFFIX,tracker.ai.xiaomi.com,XiaoMi
-HOST-SUFFIX,tracker.xiaomixiaoai.com,XiaoMi
-HOST-SUFFIX,tracking.miui.com,XiaoMi
 HOST-SUFFIX,wali.com,XiaoMi
 HOST-SUFFIX,xiaoaiassist.com,XiaoMi
 HOST-SUFFIX,xiaoaiscan.net,XiaoMi

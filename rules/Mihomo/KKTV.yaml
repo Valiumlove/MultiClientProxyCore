@@ -2,14 +2,15 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-12 19:42:36
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/KKTV.list
+# LICENSE: MIT; CC BY-SA 4.0
 # BEHAVIOR: classical
-# DOMAIN: 2
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 3
 
 payload:
 - 'DOMAIN,kktv-theater.kk.stream'
-- 'DOMAIN,theater-kktv.cdn.hinet.net'
 - 'DOMAIN-SUFFIX,kktv.com.tw'
 - 'DOMAIN-SUFFIX,kktv.me'
 - 'DOMAIN-SUFFIX,theater-kktv.cdn.hinet.net'

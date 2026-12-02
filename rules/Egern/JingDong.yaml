@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 11:21:50
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/JingDong.list
+# LICENSE: MIT; 未声明许可证
 domain_suffix_set:
   - 1huizhan.com
   - 3.cn
@@ -16,13 +18,10 @@ domain_suffix_set:
   - 51epei.com
   - 51yipei.com
   - 7fresh.com
-  - ads-union.jd.com
-  - ads.union.jd.com
   - baitiao.cn
   - baitiao.com
   - blackdragon.com
   - buyjingxi.com
-  - c-nfa.jd.com
   - caiyu.com
   - chicalot.cn
   - chinabank.com.cn
@@ -101,17 +100,14 @@ domain_suffix_set:
   - cloudyuxi.com
   - cloudzhongshan.com
   - cloudzhuhai.com
-  - cps.360buy.com
   - dao123.com
   - dd-advisor.com
   - duiou.com.cn
   - duolabao.com
-  - gia.jd.com
   - goselling.com
   - healthjd.com
   - ibaitiao.com
   - imdada.cn
-  - img-x.jd.com
   - info-insur.com
   - isvjcloud.com
   - isvjd.com
@@ -241,7 +237,6 @@ domain_suffix_set:
   - joyai.com
   - joybuy.com
   - joybuy.es
-  - jzt.jd.com
   - linglonglife.com
   - logiseasy.com
   - mayshijia.com
@@ -256,7 +251,6 @@ domain_suffix_set:
   - qingzhouip.com
   - sgsic.com
   - shlsyb.com
-  - stat.m.jd.com
   - tjjt360.com
   - toplife.com
   - vg.com

@@ -2,12 +2,13 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-07 03:25:07
-# DOMAIN-SUFFIX: 92
+# UPDATED: 2026-12-02 12:06:26
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/HBO.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/HBO.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/HBO.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# DOMAIN-SUFFIX: 90
 # USER-AGENT: 2
 # PROCESS-NAME: 1
 
-DOMAIN-SUFFIX,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
 DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
 DOMAIN-SUFFIX,beforeigners.com
 DOMAIN-SUFFIX,brightline.tv
@@ -69,7 +70,6 @@ DOMAIN-SUFFIX,hbolacontent.net
 DOMAIN-SUFFIX,hbolaunchpad.com
 DOMAIN-SUFFIX,hbolb.onwardsmg.com
 DOMAIN-SUFFIX,hbomailman.com
-DOMAIN-SUFFIX,hbomax-images.warnermediacdn.com
 DOMAIN-SUFFIX,hbomax.com
 DOMAIN-SUFFIX,hbomax.eu
 DOMAIN-SUFFIX,hbomaxcdn.com

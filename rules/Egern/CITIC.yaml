@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:12
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/CITIC.list
+# LICENSE: MIT; 未声明许可证
 domain_suffix_set:
   - cfc108.com
   - chinaamc.com
@@ -30,7 +32,5 @@ domain_suffix_set:
   - csci.hk
   - ecitic.com
   - ecitic.net
-  - group.citic
-  - nic.citic
   - xn--fiq64b
   - 集团.中信

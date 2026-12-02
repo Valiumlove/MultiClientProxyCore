@@ -2,92 +2,53 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:54
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Media/ForeignMedia.list https://ruleset.skk.moe/List/ip/stream.conf
+# LICENSE: CC BY-SA 4.0; MIT; AGPL-3.0
 no_resolve: true
 domain_set:
-  - 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
   - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - aod-dash-uk-live.akamaized.net
   - aod-hls-uk-live.akamaized.net
-  - api.viu.now.com
   - as-dash-uk-live.akamaized.net
   - as-hls-uk-live.akamaized.net
-  - atv-ps.amazon.com
-  - avodmp4s3ww-a.akamaihd.net
   - bahamut.akamaized.net
   - bcbolt446c5271-a.akamaihd.net
-  - bcbolthboa-a.akamaihd.net
-  - cdn.registerdisney.go.com
-  - cf-images.ap-southeast-1.prod.boltdns.net
-  - content.jwplatform.com
   - cwtv-amd-akamai.akamaized.net
-  - d151l6v8er5bdm.cloudfront.net
   - d17lx9ucc6k9fc.cloudfront.net
-  - d1k2us671qcoau.cloudfront.net
-  - d1sgwhnao7452x.cloudfront.net
   - d1v5ir2lpwr8os.cloudfront.net
   - d1xfray82862hr.cloudfront.net
   - d22qjgkvxw22r6.cloudfront.net
   - d25xi40x97liuc.cloudfront.net
   - d27xxe7juh1us6.cloudfront.net
-  - d2anahhhmp1ffz.cloudfront.net
   - d3196yreox78o9.cloudfront.net
   - d349g9zuie06uo.cloudfront.net
-  - d3c7rimkq79yfu.cloudfront.net
-  - dai3fd1oh325y.cloudfront.net
-  - dfp6rglgjqszk.cloudfront.net
   - dmqdd6hw24ucf.cloudfront.net
-  - edge.api.brightcove.com
   - edge.cwtv-vod-ext.top.comcast.net
   - gamer-cds.cdn.hinet.net
   - gamer2-cds.cdn.hinet.net
   - gspe1-ssl.ls.apple.com
   - hamifans.emome.net
-  - hboasia1-i.akamaihd.net
-  - hboasia2-i.akamaihd.net
-  - hboasia3-i.akamaihd.net
-  - hboasia4-i.akamaihd.net
-  - hboasia5-i.akamaihd.net
-  - hboasialive.akamaized.net
-  - hbogoprod-vod.akamaized.net
-  - hbolb.onwardsmg.com
-  - hbounify-prod.evergent.com
   - itvpnpmobile-a.akamaihd.net
-  - kktv-theater.kk.stream
   - ktpx.amazon.com
   - litvfreemobile-hichannel.cdn.hinet.net
-  - music.youtube.com
-  - mytvsuperlimited.hb.omtrdc.net
-  - mytvsuperlimited.sc.omtrdc.net
-  - netflix.com.edgesuite.net
   - np-edge.itunes.apple.com
   - p16-tiktokcdn-com.akamaized.net
   - play-edge.itunes.apple.com
-  - players.brightcove.net
   - rthklive2-lh.akamaihd.net
-  - s3-ap-southeast-1.amazonaws.com
   - sonyliveevents-nonssai.akamaized.net
-  - theater-kktv.cdn.hinet.net
-  - videos-f.jwpsrv.com
   - vod-dash-uk-live.akamaized.net
-  - vod-dash-uk-live.bbcfmt.hs.llnwd.net
   - vod-dash-ww-live.akamaized.net
-  - vod-dash-ww-live.bbcfmt.s.llnwi.net
   - vod-hls-uk-live.akamaized.net
   - vod-sub-uk-live.akamaized.net
   - vod-thumb-uk-live.akamaized.net
-  - vod-thumb-uk-live.bbcfmt.hs.llnwd.net
   - vod-thumb-ww-live.akamaized.net
-  - vod-thumb-ww-live.bbcfmt.s.llnwi.net
   - vs-cmaf-push-uk-live.akamaized.net
-  - youtubei.googleapis.com
-  - yt3.ggpht.com
 domain_suffix_set:
   - 112263.com
   - 20thcenturystudios.com.au
   - 20thcenturystudios.com.br
   - 20thcenturystudios.jp
-  - 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
   - 5itv.tv
   - abc-studios.com
   - abc.com
@@ -145,7 +106,6 @@ domain_suffix_set:
   - bbc.in
   - bbc.net.uk
   - bbcchinese.com
-  - bbcfmt.hs.llnwd.net
   - bbcfmt.s.llnwi.net
   - bbci.co
   - bbci.co.uk
@@ -196,8 +156,6 @@ domain_suffix_set:
   - cbstelevisioncity.com
   - cdn-fox-networks-group-green.akamaized.net
   - cdn.optimizely.com
-  - cdn.registerdisney.go.com
-  - cdn.unid.go.com
   - cf-images.ap-southeast-1.prod.boltdns.net
   - channel4.com
   - channel5.com
@@ -215,15 +173,12 @@ domain_suffix_set:
   - cobuz.fr
   - cobuzz.fr
   - cognito-identity.us-east-1.amazonaws.com
-  - content-ause1-ur-discovery1.uplynk.com
   - content.jwplatform.com
   - control.kochava.com
   - conviva.com
   - coronavirusnow.com
   - cstatic.net
   - curbed.com
-  - cws-hulu.conviva.com
-  - cws.conviva.com
   - cwseed.com
   - cwtv.com
   - d151l6v8er5bdm.cloudfront.net
@@ -304,7 +259,6 @@ domain_suffix_set:
   - disney.io
   - disney.it
   - disney.my
-  - disney.my.sentry.io
   - disney.nl
   - disney.no
   - disney.ph
@@ -767,7 +721,6 @@ domain_suffix_set:
   - moov.hk
   - moviesanywhere.com
   - msnbc.com
-  - mtg.now.com
   - mtvnservices.com
   - mudvod.tv
   - muscdn.com
@@ -888,7 +841,6 @@ domain_suffix_set:
   - olevod.io
   - olevod.tv
   - olevodtv.com
-  - onboarding.indazn.com
   - originalhulu.com
   - orlandohurricane.com
   - oxygen.com
@@ -920,10 +872,8 @@ domain_suffix_set:
   - primevideo.org
   - primevideo.tv
   - prod.hjholdings.tv
-  - profile.line-scdn.net
   - pronstore.com
   - pscdn.co
-  - pubby.indazn.com
   - pv-cdn.net
   - q13.com
   - q13fox.com
@@ -955,7 +905,6 @@ domain_suffix_set:
   - quobuz.fr
   - racked.com
   - radiyoyacuvoa.com
-  - rail.discovery.indazn.com
   - realamericanstories.com
   - realamericanstories.info
   - realamericanstories.net
@@ -1092,7 +1041,6 @@ domain_suffix_set:
   - vimeoondemand.com
   - vimeostatus.com
   - viu.com
-  - viu.now.com
   - viu.tv
   - voa-11.akacast.akamaistream.net
   - voa.gov

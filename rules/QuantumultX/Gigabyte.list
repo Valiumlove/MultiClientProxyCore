@@ -2,13 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:01:03
-# HOST: 3
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Gigabyte.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Gigabyte.list
+# LICENSE: MIT; 未声明许可证
 # HOST-SUFFIX: 7
 
-HOST,gigabyte2.azureedge.net,Gigabyte
-HOST,sa78gs.wpc.edgecastcdn.net,Gigabyte
-HOST,sni1dcb6gl.wpc.edgecastcdn.net,Gigabyte
 HOST-SUFFIX,aorus.com,Gigabyte
 HOST-SUFFIX,aoruszone.cn,Gigabyte
 HOST-SUFFIX,gigabyte.cn,Gigabyte

@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-17 15:32:09
-# DOMAIN-SUFFIX: 37
+# UPDATED: 2026-12-02 12:06:26
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Rakuten.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Rakuten.list
+# LICENSE: MIT; 未声明许可证
+# DOMAIN-SUFFIX: 36
 
 DOMAIN-SUFFIX,bfads.net
 DOMAIN-SUFFIX,buyservices.com
@@ -33,7 +35,6 @@ DOMAIN-SUFFIX,rakutengiftcards.ca
 DOMAIN-SUFFIX,rclon.com
 DOMAIN-SUFFIX,rebates.jp
 DOMAIN-SUFFIX,rrcbsn.com
-DOMAIN-SUFFIX,s-bid.rmp.rakuten.com
 DOMAIN-SUFFIX,showtime.co.jp
 DOMAIN-SUFFIX,vbcdn.com
 DOMAIN-SUFFIX,vbcdn.net

@@ -2,9 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 11:21:44
-# HOST: 73
-# HOST-SUFFIX: 311
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
+# LICENSE: MIT
+# HOST: 71
+# HOST-SUFFIX: 309
 # HOST-KEYWORD: 5
 # IP-CIDR: 4
 # IP6-CIDR: 2
@@ -16,7 +18,6 @@ HOST,aidemos.meta.com,Copilot
 HOST,alkalicore-pa.clients6.google.com,Copilot
 HOST,alkalimakersuite-pa.clients6.google.com,Copilot
 HOST,anthropic-com.ghost.io,Copilot
-HOST,anthropic.auth0.com,Copilot
 HOST,anthropic.com.cdn.cloudflare.net,Copilot
 HOST,antigravity-pa.googleapis.com,Copilot
 HOST,antigravity.googleapis.com,Copilot
@@ -25,7 +26,6 @@ HOST,api.hunyuan.cloud.tencent.com,Copilot
 HOST,api.minimax.io,Copilot
 HOST,api.minimaxi.com,Copilot
 HOST,api.msn.com,Copilot
-HOST,api.statsig.com,Copilot
 HOST,appsgenaiserver-pa.clients.google.com,Copilot
 HOST,appsgenaiserver-pa.clients6.google.com,Copilot
 HOST,appsgenaiserver-pa.googleapis.com,Copilot
@@ -195,7 +195,6 @@ HOST-SUFFIX,eigent.ai,Copilot
 HOST-SUFFIX,elevenlabs.com,Copilot
 HOST-SUFFIX,elevenlabs.io,Copilot
 HOST-SUFFIX,elevenlabsusercontent.com,Copilot
-HOST-SUFFIX,events.statsigapi.net,Copilot
 HOST-SUFFIX,factory.ai,Copilot
 HOST-SUFFIX,featuregates.org,Copilot
 HOST-SUFFIX,firefly.adobe.com,Copilot
@@ -367,7 +366,6 @@ HOST-SUFFIX,together.ai,Copilot
 HOST-SUFFIX,together.xyz,Copilot
 HOST-SUFFIX,tongyi.aliyun.com,Copilot
 HOST-SUFFIX,tongyi.com,Copilot
-HOST-SUFFIX,trae-api-sg.mchost.guru,Copilot
 HOST-SUFFIX,trae.ai,Copilot
 HOST-SUFFIX,trae.cn,Copilot
 HOST-SUFFIX,trae.com.cn,Copilot

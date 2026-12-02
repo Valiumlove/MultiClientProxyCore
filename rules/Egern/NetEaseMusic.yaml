@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:54
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/NetEaseMusic.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/NetEaseMusic.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/NeteaseMusic.list https://raw.githubusercontent.com/Mazetsz/ACL4SSR/master/Clash/NetEaseCloudMusic.list https://ruleset.skk.moe/List/non_ip/neteasemusic.conf
+# LICENSE: CC BY-SA 4.0; 未声明许可证; AGPL-3.0
 no_resolve: true
 domain_set:
   - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
@@ -10,11 +12,7 @@ domain_set:
 domain_suffix_set:
   - 163yun.com
   - api.iplay.163.com
-  - apm.music.163.com
-  - apm3.music.163.com
   - hz.netease.com
-  - interface.music.163.com
-  - interface3.music.163.com
   - mam.netease.com
   - music.126.com
   - music.126.net

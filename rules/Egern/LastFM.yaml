@@ -2,13 +2,13 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-09-07 09:37:04
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/LastFM.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/LastFM.list
+# LICENSE: MIT; 未声明许可证
 domain_set:
   - last.us11.list-manage.com
   - lastfm-img.freetls.fastly.net
   - lastfm-img2.akamaized.net
-  - lastfm.freetls.fastly.net
-  - ws.audioscrobbler.com
 domain_suffix_set:
   - audioscrobbler.com
   - bbfc1.tk

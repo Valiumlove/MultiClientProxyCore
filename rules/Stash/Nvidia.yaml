@@ -2,15 +2,15 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-12 19:44:20
+# UPDATED: 2026-12-02 12:06:29
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Nvidia.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Nvidia.list
+# LICENSE: MIT; 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN: 3
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 65
 
 payload:
-- 'DOMAIN,cn.download.nvidia.com'
 - 'DOMAIN,nvidia.custhelp.com'
-- 'DOMAIN,nvidia.tt.omtrdc.net'
 - 'DOMAIN-SUFFIX,geforce.cn'
 - 'DOMAIN-SUFFIX,geforce.co.kr'
 - 'DOMAIN-SUFFIX,geforce.co.uk'

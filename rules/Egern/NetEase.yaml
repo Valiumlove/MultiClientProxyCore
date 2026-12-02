@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:12
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/NetEase.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Netease.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 no_resolve: true
 domain_set:
   - netease.ugcvideoss.ourdvs.com
@@ -43,21 +45,11 @@ domain_suffix_set:
   - 188cdn.com
   - 21cntx.com
   - 321fenx.com
-  - a.youdao.com
   - adl163.com
-  - admusicpic.music.126.net
-  - ads.music.126.net
-  - analytics.163.com
-  - api.iplay.163.com
-  - apm.music.163.com
-  - apm3.music.163.com
   - chatnos.com
-  - crash.163.com
-  - crashlytics.163.com
   - dingwei.link
   - easebar.com
   - easebar.net
-  - g.163.com
   - gamehaopu.com
   - gameviewer.cn
   - gameviewer.com
@@ -73,11 +65,6 @@ domain_suffix_set:
   - hukesxm.com
   - hukewq.com
   - hukexyy.com
-  - hz.netease.com
-  - iadmat.nosdn.127.net
-  - iadmatapk.nosdn.127.net
-  - iadmusicmat.music.126.net
-  - iadmusicmatvideo.music.126.net
   - icourse163.cn
   - icourse163.com
   - icourse163.org
@@ -85,19 +72,13 @@ domain_suffix_set:
   - icourses163.com
   - icourses163.org
   - infiniteborders3kingdoms.com
-  - interface.music.163.com
-  - interface3.music.163.com
   - kada.com
   - kada163.com
   - laiqukankan.com
   - lf126.net
   - lf127.net
   - lofter.com
-  - mam.netease.com
   - marvelunlimitedresources.com
-  - music.126.net
-  - music.163.com
-  - music.163.com.163jiasu.com
   - nbhuke.com
   - ndiip.com
   - nease.net
@@ -118,7 +99,6 @@ domain_suffix_set:
   - qiyukf.com
   - qiyukf.net
   - qiyukf.net.cn
-  - sentry.music.163.com
   - static163.net
   - tx163.com
   - weiyang.cn

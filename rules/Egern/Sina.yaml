@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:54
+# UPDATED: 2026-12-02 12:06:31
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Sina.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Sina.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 domain_suffix_set:
   - 001wifi.com
   - 1kapp.com
@@ -11,25 +13,13 @@ domain_suffix_set:
   - 51xiancheng.com
   - 7g8g.cn
   - 97973.com
-  - ad.sina.com.cn
-  - ad.us.sinaimg.cn
-  - adbox.sina.com.cn
-  - adimg.mobile.sina.cn
-  - adimg.uve.weibo.com
-  - ads.sina.com
   - aduspot.com
-  - alitui.weibo.com
   - appchizi.com
   - applinzi.com
   - appsina.com
-  - beacon.sina.com.cn
-  - biz.weibo.com
-  - click.uve.mobile.sina.cn
-  - click.uve.weibo.com
   - ctws.com.cn
   - cva.com.cn
   - dnssina.com
-  - hk.weibo.com
   - huoxing.com
   - ikaola.cn
   - ilangqu.cn
@@ -46,30 +36,18 @@ domain_suffix_set:
   - kanyouxi.tv
   - krcom.cn
   - leju.com
-  - log.mix.sina.com.cn
-  - log.sina.cn
-  - log2.sina.cn
   - maileds.com
   - miaopai.com
   - mingxigu.com
-  - mixer.sina.cn
-  - my.weibo.com
-  - overseas.weibo.com
-  - p4p.sina.com.cn
   - paogame.cn
   - picself.cn
   - picself.com.cn
   - qingmail.cn
   - qingmail.com
-  - rs.sinajs.cn
-  - sa.sina.cn
   - saebbs.com
-  - sbeacon.sina.com.cn
   - sc2yun.com
-  - sdkclick.mobile.sina.cn
   - senderline.com
   - senderline.net
-  - sg.weibo.com
   - simadata.cn
   - sina
   - sina.cn
@@ -103,19 +81,14 @@ domain_suffix_set:
   - sinasws.com
   - sinauda.com
   - sinaurl.cn
-  - slog.sina.cn
-  - slog.sina.com.cn
   - smtcdn.com
   - t.cn
   - talldns.cn
   - talldns.com
   - talldns.net
-  - th.weibo.com
-  - tw.weibo.com
   - twgame.cn
   - twgame.com.cn
   - ufc.cn
-  - us.weibo.com
   - videoself.cn
   - vipappsina.com
   - vipsinaapp.com
@@ -124,8 +97,6 @@ domain_suffix_set:
   - vshoucang.com
   - wan68.com
   - wapone.net
-  - wapwbclick.mobile.sina.cn
-  - wbclick.mobile.sina.cn
   - wbimg.cn
   - wbimg.com
   - wbimg.com.cn

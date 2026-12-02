@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:05:23
-# HOST: 1
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Faronics.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Faronics.list
+# LICENSE: MIT; 未声明许可证
 # HOST-SUFFIX: 18
 
-HOST,faronics.kayako.com,Faronics
 HOST-SUFFIX,clickedu.co.uk,Faronics
 HOST-SUFFIX,deepfreeze.co.uk,Faronics
 HOST-SUFFIX,deepfreeze.com,Faronics

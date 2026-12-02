@@ -2,9 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:52
+# UPDATED: 2026-12-02 12:06:29
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
+# LICENSE: MIT; 未声明许可证; AGPL-3.0
 # BEHAVIOR: classical
-# DOMAIN: 3405
+# DOMAIN: 3406
 # DOMAIN-SUFFIX: 130
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 1
@@ -37,6 +39,7 @@ payload:
 - 'DOMAIN,alzenspeedtest.duckdns.org'
 - 'DOMAIN,ams-eq6-tptest1.31173.se'
 - 'DOMAIN,ams-speedtest.isp.htb.systems'
+- 'DOMAIN,ams.speedtest.flavius.cloud'
 - 'DOMAIN,ams.speedtest.rustbanned.net'
 - 'DOMAIN,amsspeed.sharktech.net'
 - 'DOMAIN,amsterdam.getstreamhosting.com'
@@ -465,7 +468,6 @@ payload:
 - 'DOMAIN,ookla-mrs.services.proxad.net'
 - 'DOMAIN,ookla-rm.tech.tiscali.it'
 - 'DOMAIN,ookla-server.vim.web.tr'
-- 'DOMAIN,ookla-speedtest-central.hgconair.hgc.com.hk'
 - 'DOMAIN,ookla-speedtest.e-ports.eu'
 - 'DOMAIN,ookla-speedtest.hgconair.hgc.com.hk'
 - 'DOMAIN,ookla-speedtest.iu13.net'
@@ -617,6 +619,7 @@ payload:
 - 'DOMAIN,purtel70.purtel.com'
 - 'DOMAIN,puteaux3.d2m.c2d.liveservices.fr'
 - 'DOMAIN,qld-speedtest.spirit.com.au'
+- 'DOMAIN,qoeookla-albq-01.sys.comcast.net'
 - 'DOMAIN,qoeookla-mimi-01.sys.comcast.net'
 - 'DOMAIN,qoeookla-ncst-01.sys.comcast.net'
 - 'DOMAIN,qoeookla-rmnd-01.sys.comcast.net'
@@ -871,7 +874,6 @@ payload:
 - 'DOMAIN,speed.ddbroadband.co.in'
 - 'DOMAIN,speed.de-west-02.wiit-cloud.io'
 - 'DOMAIN,speed.dedi.zone'
-- 'DOMAIN,speed.dler.io'
 - 'DOMAIN,speed.econett.com.br'
 - 'DOMAIN,speed.farknet.net'
 - 'DOMAIN,speed.fgtelecom.com.br'
@@ -1906,6 +1908,7 @@ payload:
 - 'DOMAIN,speedtest.lekloud.net'
 - 'DOMAIN,speedtest.lhr1.uk.as61049.net'
 - 'DOMAIN,speedtest.lightsource1.com'
+- 'DOMAIN,speedtest.lilypawdigital.net'
 - 'DOMAIN,speedtest.limericknetworks.com'
 - 'DOMAIN,speedtest.link.bm'
 - 'DOMAIN,speedtest.linkamos.com.br'

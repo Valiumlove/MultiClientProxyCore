@@ -2,13 +2,13 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-12 19:39:04
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 # BEHAVIOR: classical
-# DOMAIN: 1
 # DOMAIN-SUFFIX: 9
 
 payload:
-- 'DOMAIN,www.entrust.cn'
 - 'DOMAIN-SUFFIX,affirmtrust.com'
 - 'DOMAIN-SUFFIX,atos.net'
 - 'DOMAIN-SUFFIX,certificat2.com'

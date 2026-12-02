@@ -2,11 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:08:40
-domain_set:
-  - apilog-web.acfun.cn
-  - log-sdk.gifshow.com
-  - wlog.kuaishou.com
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Kuaishou.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/KuaiShou.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 domain_suffix_set:
   - 00y9334535.com
   - 027g3nkf40.com
@@ -197,8 +195,6 @@ domain_suffix_set:
   - diyiyt.com
   - doutianshequ.com
   - dqf14u8573.com
-  - e.kuaishou.cn
-  - e.kuaishou.com
   - e1evh0lp4n.com
   - e84p8174c7.com
   - e9x51y8t91.com

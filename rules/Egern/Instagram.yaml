@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:11:29
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Instagram.list
+# LICENSE: MIT; CC BY-SA 4.0
 domain_suffix_set:
   - achat-followers-instagram.com
   - acheter-followers-instagram.com
@@ -12,8 +14,6 @@ domain_suffix_set:
   - carstagram.com
   - cdninstagram.com
   - chickstagram.com
-  - graph-fallback.instagram.com
-  - graph.instagram.com
   - ig.me
   - igcdn.com
   - igsonar.com

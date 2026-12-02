@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-07 03:20:24
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ChinaMobile.list
+# LICENSE: MIT; 未声明许可证
 no_resolve: true
 domain_suffix_set:
   - 10086.cn
@@ -56,8 +58,6 @@ domain_suffix_set:
   - mnc007.mcc460.pub.3gppnetwork.org
   - monternet.com
   - online-cmcc.cn
-  - speedtest.hk.chinamobile.com
-  - speedtestbb.hk.chinamobile.com
   - warmchina121.com
   - zdsdp.com
 ip_cidr_set:

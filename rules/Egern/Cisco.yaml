@@ -2,10 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:12
-domain_set:
-  - cisco.evergage.com
-  - ciscolivehls-i.akamaihd.net
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Cisco.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Cisco.list
+# LICENSE: MIT; 未声明许可证
 domain_suffix_set:
   - academynetriders.com
   - app-dynamics.com

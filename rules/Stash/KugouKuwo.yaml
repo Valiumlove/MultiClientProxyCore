@@ -2,16 +2,15 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 11:21:48
+# UPDATED: 2026-12-02 12:06:29
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Kugou%26Kuwo.list
+# LICENSE: MIT; 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 31
+# DOMAIN-SUFFIX: 28
 # IP-CIDR: 91
 
 payload:
 - 'DOMAIN-SUFFIX,2496.cn'
-- 'DOMAIN-SUFFIX,ads.service.kugou.com'
-- 'DOMAIN-SUFFIX,adserviceretry.kglink.cn'
-- 'DOMAIN-SUFFIX,adserviceretry.kugou.com'
 - 'DOMAIN-SUFFIX,fanxingliveshow.com'
 - 'DOMAIN-SUFFIX,gouwo.com'
 - 'DOMAIN-SUFFIX,kgimg.com'

@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:07
-# HOST-SUFFIX: 21
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/IBM.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/IBM.list
+# LICENSE: MIT; 未声明许可证
+# HOST-SUFFIX: 20
 
 HOST-SUFFIX,appdomain.cloud,IBM
 HOST-SUFFIX,bluemix.com,IBM
@@ -15,7 +17,6 @@ HOST-SUFFIX,ibm.com,IBM
 HOST-SUFFIX,ibm.eu,IBM
 HOST-SUFFIX,ibm.net,IBM
 HOST-SUFFIX,ibm.us,IBM
-HOST-SUFFIX,nic.ibm,IBM
 HOST-SUFFIX,nomadproject.io,IBM
 HOST-SUFFIX,packer.io,IBM
 HOST-SUFFIX,s-bluemix.net,IBM

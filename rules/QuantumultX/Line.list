@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 09:58:27
-# HOST-SUFFIX: 21
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Line.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Line.list
+# LICENSE: MIT; CC BY-SA 4.0
+# HOST-SUFFIX: 20
 # IP-CIDR: 20
 
 HOST-SUFFIX,gcld-line.com,Line
@@ -16,7 +18,6 @@ HOST-SUFFIX,line-cdn.net,Line
 HOST-SUFFIX,line-scdn.net,Line
 HOST-SUFFIX,line.biz,Line
 HOST-SUFFIX,line.me,Line
-HOST-SUFFIX,line.naver.jp,Line
 HOST-SUFFIX,linecorp.com,Line
 HOST-SUFFIX,linefriends.com,Line
 HOST-SUFFIX,linefriends.com.tw,Line

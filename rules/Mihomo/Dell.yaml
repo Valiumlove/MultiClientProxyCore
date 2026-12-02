@@ -2,10 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:08:34
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Dell.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Dell.list
+# LICENSE: MIT; 未声明许可证
 # BEHAVIOR: classical
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 313
+# DOMAIN-SUFFIX: 312
 
 payload:
 - 'DOMAIN,dell.my.site.com'
@@ -261,7 +263,6 @@ payload:
 - 'DOMAIN-SUFFIX,latamvmwareforum.com'
 - 'DOMAIN-SUFFIX,nyansa.com'
 - 'DOMAIN-SUFFIX,pivotalinitiative.com'
-- 'DOMAIN-SUFFIX,platform.dell.com'
 - 'DOMAIN-SUFFIX,shopalienware.com'
 - 'DOMAIN-SUFFIX,snapvolumes.com'
 - 'DOMAIN-SUFFIX,solutionstation.com'

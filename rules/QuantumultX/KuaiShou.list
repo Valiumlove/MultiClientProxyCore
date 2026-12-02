@@ -2,13 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:08:41
-# HOST: 3
-# HOST-SUFFIX: 691
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Kuaishou.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/KuaiShou.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# HOST-SUFFIX: 689
 
-HOST,apilog-web.acfun.cn,KuaiShou
-HOST,log-sdk.gifshow.com,KuaiShou
-HOST,wlog.kuaishou.com,KuaiShou
 HOST-SUFFIX,00y9334535.com,KuaiShou
 HOST-SUFFIX,027g3nkf40.com,KuaiShou
 HOST-SUFFIX,02a5ji7vso.com,KuaiShou
@@ -198,8 +196,6 @@ HOST-SUFFIX,dianmiao.cn,KuaiShou
 HOST-SUFFIX,diyiyt.com,KuaiShou
 HOST-SUFFIX,doutianshequ.com,KuaiShou
 HOST-SUFFIX,dqf14u8573.com,KuaiShou
-HOST-SUFFIX,e.kuaishou.cn,KuaiShou
-HOST-SUFFIX,e.kuaishou.com,KuaiShou
 HOST-SUFFIX,e1evh0lp4n.com,KuaiShou
 HOST-SUFFIX,e84p8174c7.com,KuaiShou
 HOST-SUFFIX,e9x51y8t91.com,KuaiShou

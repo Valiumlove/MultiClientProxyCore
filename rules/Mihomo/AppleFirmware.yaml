@@ -2,9 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:06
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Apple/AppleFirmware.list
+# LICENSE: 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 177
+# DOMAIN-SUFFIX: 174
 
 payload:
 - 'DOMAIN-SUFFIX,12diasdepresentesdeitunes.com'
@@ -174,13 +176,10 @@ payload:
 - 'DOMAIN-SUFFIX,itunesu.com'
 - 'DOMAIN-SUFFIX,itunesu.net'
 - 'DOMAIN-SUFFIX,iutunes.com'
-- 'DOMAIN-SUFFIX,mask-h2.icloud.com'
-- 'DOMAIN-SUFFIX,mask.icloud.com'
 - 'DOMAIN-SUFFIX,me.com'
 - 'DOMAIN-SUFFIX,myappleid.com'
 - 'DOMAIN-SUFFIX,myicloud.net'
 - 'DOMAIN-SUFFIX,mylcloud.net'
 - 'DOMAIN-SUFFIX,tvappstore.net'
-- 'DOMAIN-SUFFIX,www-cdn.icloud.com.akadns.net'
 - 'DOMAIN-SUFFIX,wwwicloud.com'
 - 'DOMAIN-SUFFIX,wwwitunes.com'

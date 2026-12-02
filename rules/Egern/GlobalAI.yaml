@@ -2,34 +2,24 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 11:21:50
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
+# LICENSE: MIT; AGPL-3.0
 no_resolve: true
 domain_set:
   - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - ai.developer.meta.com
-  - ai.google.dev
-  - ai.meta.com
-  - aicode.googleapis.com
-  - aida.googleapis.com
-  - aidemos.meta.com
-  - aisandbox-pa.googleapis.com
   - alkalicore-pa.clients6.google.com
   - alkalimakersuite-pa.clients6.google.com
   - anthropic-com.ghost.io
-  - anthropic.auth0.com
   - anthropic.com.cdn.cloudflare.net
   - antigravity-pa.googleapis.com
-  - antigravity-unleash.goog
-  - antigravity.google
   - antigravity.googleapis.com
   - api.cloudflare.com
   - api.github.com
   - api.hunyuan.cloud.tencent.com
-  - api.jetbrains.ai
-  - api.minimax.io
   - api.minimaxi.com
   - api.msn.com
-  - api.statsig.com
   - appsgenaiserver-pa.clients.google.com
   - appsgenaiserver-pa.clients6.google.com
   - appsgenaiserver-pa.googleapis.com
@@ -38,16 +28,12 @@ domain_set:
   - aws-language-servers.us-east-1.amazonaws.com
   - aws-toolkit-language-servers.amazonaws.com
   - bailian.console.aliyun.com
-  - bridge.claudeusercontent.com
   - browser-intake-datadoghq.com
   - browser-intake-us5-datadoghq.com
   - cdn.growthbook.io
   - cdn.usefathom.com
-  - claude.site
   - client-telemetry.us-east-1.amazonaws.com
-  - cloud.zed.dev
   - cloudaicompanion.googleapis.com
-  - cloudcode-pa.googleapis.com
   - codewhisperer.us-east-1.amazonaws.com
   - cognito-identity.us-east-1.amazonaws.com
   - copilot-proxy.githubusercontent.com
@@ -60,7 +46,6 @@ domain_set:
   - dashscope.aliyuncs.com
   - developer.meta.com
   - ernie.baidu.com
-  - gateway.ai.cloudflare.com
   - gateway.bingviz.microsoft.net
   - gateway.bingviz.microsoftapp.net
   - geminiweb-pa.clients.google.com
@@ -70,23 +55,16 @@ domain_set:
   - idetoolkits-hostedfiles.amazonaws.com
   - idetoolkits.amazonwebservices.com
   - in.appcenter.ms
-  - jules.google.com
   - llama.developer.meta.com
   - location.microsoft.com
   - notebooklm-pa.googleapis.com
   - notebooklm.googleapis.com
-  - o1158394.ingest.us.sentry.io
-  - o33249.ingest.sentry.io
-  - o33249.ingest.us.sentry.io
   - odc.officeapps.live.com
   - openai-api.arkoselabs.com
   - openai.qualtrics.com
-  - openaiapi-site.azureedge.net
   - openaiassets.blob.core.windows.net
   - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
-  - openaicom.imgix.net
   - openaicomproductionae4b.blob.core.windows.net
-  - openrouter.ai
   - ppl-ai-file-upload.s3.amazonaws.com
   - pplx-res.cloudinary.com
   - production-copilot-host-westus.webpubsub.azure.com
@@ -94,11 +72,8 @@ domain_set:
   - q-developer-integration.us-east-1.api.aws
   - qianfan.baidubce.com
   - qodercn-jb.oss-cn-hangzhou.aliyuncs.com
-  - robinfrontend-pa.googleapis.com
   - self.events.data.microsoft.com
   - servd-anthropic-website.b-cdn.net
-  - server.codeium.com
-  - server.self-serve.windsurf.com
   - static.cloudflareinsights.com
   - storage.googleapis.com
   - sydney.bing.com
@@ -238,7 +213,6 @@ domain_suffix_set:
   - envato-static.com
   - envato.com
   - envatousercontent.com
-  - events.statsigapi.net
   - factory.ai
   - featuregates.org
   - firefly.adobe.com
@@ -248,7 +222,6 @@ domain_suffix_set:
   - flow.google.com
   - g.ai
   - gamma.app
-  - gateway.ai.cloudflare.com
   - geller-pa.googleapis.com
   - gemini.google
   - gemini.google.com
@@ -269,7 +242,6 @@ domain_suffix_set:
   - groq.com
   - h2o.ai
   - hailuoai.com
-  - hermes-agent.nousresearch.com
   - heygen.com
   - hf.co
   - hf.space
@@ -430,7 +402,6 @@ domain_suffix_set:
   - together.xyz
   - tongyi.aliyun.com
   - tongyi.com
-  - trae-api-sg.mchost.guru
   - trae.ai
   - trae.cn
   - trae.com.cn

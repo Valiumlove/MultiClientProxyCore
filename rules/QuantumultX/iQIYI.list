@@ -2,39 +2,27 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:12:58
-# HOST: 4
-# HOST-SUFFIX: 47
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Iqiyi.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/iQIYI.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Media/Domestic/iQiyi.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# HOST-SUFFIX: 34
 # HOST-KEYWORD: 1
 # USER-AGENT: 6
 # IP-CIDR: 23
 
-HOST,intel-cache.m.iqiyi.com,iQIYI
-HOST,intel-cache.video.iqiyi.com,iQIYI
-HOST,intl-rcd.iqiyi.com,iQIYI
-HOST,intl-subscription.iqiyi.com,iQIYI
 HOST-SUFFIX,71.am,iQIYI
 HOST-SUFFIX,71.am.com,iQIYI
 HOST-SUFFIX,71edge.com,iQIYI
 HOST-SUFFIX,71edge.net,iQIYI
-HOST-SUFFIX,ad.m.iqiyi.com,iQIYI
-HOST-SUFFIX,afp.iqiyi.com,iQIYI
 HOST-SUFFIX,aianno.cn,iQIYI
 HOST-SUFFIX,aianno.com,iQIYI
 HOST-SUFFIX,aiqiyicloud-mgmt.com,iQIYI
 HOST-SUFFIX,aiqiyicloud.com,iQIYI
 HOST-SUFFIX,aiqiyicloud.net,iQIYI
 HOST-SUFFIX,baiying.com,iQIYI
-HOST-SUFFIX,c.uaa.iqiyi.com,iQIYI
-HOST-SUFFIX,cloudpush.iqiyi.com,iQIYI
-HOST-SUFFIX,cupid.iqiyi.com,iQIYI
 HOST-SUFFIX,gitv.cn,iQIYI
 HOST-SUFFIX,gitv.tv,iQIYI
 HOST-SUFFIX,ibkstore.com,iQIYI
-HOST-SUFFIX,ifacelog.iqiyi.com,iQIYI
-HOST-SUFFIX,inter.iqiyi.com,iQIYI
-HOST-SUFFIX,inter.ptqy.gitv.tv,iQIYI
-HOST-SUFFIX,intl.iqiyi.com,iQIYI
 HOST-SUFFIX,iq.com,iQIYI
 HOST-SUFFIX,iqiyi.com,iQIYI
 HOST-SUFFIX,iqiyi.demo.uwp,iQIYI
@@ -42,10 +30,6 @@ HOST-SUFFIX,iqiyiedge.com,iQIYI
 HOST-SUFFIX,iqiyiedge.net,iQIYI
 HOST-SUFFIX,iqiyipic.com,iQIYI
 HOST-SUFFIX,jiangbing.cn,iQIYI
-HOST-SUFFIX,mbdlog.iqiyi.com,iQIYI
-HOST-SUFFIX,msg.video.qiyi.com,iQIYI
-HOST-SUFFIX,msg2.video.qiyi.com,iQIYI
-HOST-SUFFIX,policy.video.iqiyi.com,iQIYI
 HOST-SUFFIX,pps.tv,iQIYI
 HOST-SUFFIX,ppsimg.com,iQIYI
 HOST-SUFFIX,ppstream.cn,iQIYI

@@ -2,13 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-12 19:41:40
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 5
+# DOMAIN-SUFFIX: 2
 
 payload:
-- 'DOMAIN-SUFFIX,ads-api.duolingo.com'
-- 'DOMAIN-SUFFIX,analytics.vpc.duolingo.com'
 - 'DOMAIN-SUFFIX,duolingo.cn'
 - 'DOMAIN-SUFFIX,duolingo.com'
-- 'DOMAIN-SUFFIX,metrics.duolingo.com'

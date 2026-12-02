@@ -2,14 +2,14 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:54
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Apple.list https://ruleset.skk.moe/List/non_ip/apple_cn.conf
+# LICENSE: CC BY-SA 4.0; AGPL-3.0
 no_resolve: true
 domain_set:
   - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - api.smoot.apple.cn
   - apple.comscoreresearch.com
-  - appleintelligencefeedback.care.apple.com
-  - gs-loc-cn.apple.com
 domain_suffix_set:
   - aaplimg.com
   - akadns.net
@@ -22,11 +22,7 @@ domain_suffix_set:
   - apple.news
   - appstore.com
   - cdn-apple.com
-  - cn-ssl.ls.apple.com
-  - cn.apple.com
-  - cn.ls.apple.com
   - crashlytics.com
-  - gspe19-cn-ssl.ls.apple.com
   - icloud-content.com
   - icloud.com
   - icloud.com.cn

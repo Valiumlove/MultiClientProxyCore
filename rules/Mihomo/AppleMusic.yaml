@@ -2,19 +2,13 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-17 15:33:47
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 # BEHAVIOR: classical
-# DOMAIN: 7
 # DOMAIN-SUFFIX: 11
 
 payload:
-- 'DOMAIN,amp-api-edge.music.apple.com'
-- 'DOMAIN,amp-api.music.apple.com'
-- 'DOMAIN,js-cdn.music.apple.com'
-- 'DOMAIN,music.apple.com'
-- 'DOMAIN,musicstatus.music.apple.com'
-- 'DOMAIN,play.music.apple.com'
-- 'DOMAIN,speedysub.music.apple.com'
 - 'DOMAIN-SUFFIX,applemusic.berlin'
 - 'DOMAIN-SUFFIX,applemusic.co'
 - 'DOMAIN-SUFFIX,applemusic.com'

@@ -2,21 +2,15 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:17:03
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 13
+# UPDATED: 2026-12-02 12:06:22
+# SOURCES: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/CHT.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/CHT.list
+# LICENSE: 未声明许可证
+# DOMAIN-SUFFIX: 7
 
-DOMAIN,litvfreemobile-hichannel.cdn.hinet.net
-DOMAIN-SUFFIX,apl-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,cht.com.tw
 DOMAIN-SUFFIX,chtf.org.tw
 DOMAIN-SUFFIX,emome.net
 DOMAIN-SUFFIX,gtlsca.nat.gov.tw
-DOMAIN-SUFFIX,hamivideo.hinet.net
 DOMAIN-SUFFIX,hinet.net
 DOMAIN-SUFFIX,litv.tv
-DOMAIN-SUFFIX,mobilelive-hamivideo.cdn.hinet.net
-DOMAIN-SUFFIX,scc.ott.hinet.net
-DOMAIN-SUFFIX,static-hamivideo.cdn.hinet.net
-DOMAIN-SUFFIX,weblive-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,xuite.net

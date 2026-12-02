@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 11:21:50
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
+# LICENSE: MIT
 no_resolve: true
 domain_set:
   - ai.developer.meta.com
@@ -11,7 +13,6 @@ domain_set:
   - alkalicore-pa.clients6.google.com
   - alkalimakersuite-pa.clients6.google.com
   - anthropic-com.ghost.io
-  - anthropic.auth0.com
   - anthropic.com.cdn.cloudflare.net
   - antigravity-pa.googleapis.com
   - antigravity.googleapis.com
@@ -20,7 +21,6 @@ domain_set:
   - api.minimax.io
   - api.minimaxi.com
   - api.msn.com
-  - api.statsig.com
   - appsgenaiserver-pa.clients.google.com
   - appsgenaiserver-pa.clients6.google.com
   - appsgenaiserver-pa.googleapis.com
@@ -191,7 +191,6 @@ domain_suffix_set:
   - elevenlabs.com
   - elevenlabs.io
   - elevenlabsusercontent.com
-  - events.statsigapi.net
   - factory.ai
   - featuregates.org
   - firefly.adobe.com
@@ -363,7 +362,6 @@ domain_suffix_set:
   - together.xyz
   - tongyi.aliyun.com
   - tongyi.com
-  - trae-api-sg.mchost.guru
   - trae.ai
   - trae.cn
   - trae.com.cn

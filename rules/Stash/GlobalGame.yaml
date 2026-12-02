@@ -2,15 +2,16 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:52
+# UPDATED: 2026-12-02 12:06:29
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 # BEHAVIOR: classical
-# DOMAIN: 97
-# DOMAIN-SUFFIX: 790
+# DOMAIN: 94
+# DOMAIN-SUFFIX: 785
 
 payload:
 - 'DOMAIN,a.ppy.sh'
 - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'
-- 'DOMAIN,alibaba.cdn.steampipe.steamcontent.com'
 - 'DOMAIN,assets.ppy.sh'
 - 'DOMAIN,avatargarenanow-a.akamaihd.net'
 - 'DOMAIN,blizzard.nefficient.co.kr'
@@ -55,10 +56,8 @@ payload:
 - 'DOMAIN,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com'
 - 'DOMAIN,roblox-poc.global.ssl.fastly.net'
 - 'DOMAIN,robloxcorp.s.llnwi.net'
-- 'DOMAIN,rtm.tnt-ea.com'
 - 'DOMAIN,sentry.ppy.sh'
 - 'DOMAIN,spectator.ppy.sh'
-- 'DOMAIN,ssl-lvlt.cdn.ea.com'
 - 'DOMAIN,steambroadcast.akamaized.net'
 - 'DOMAIN,steamcdn-a.akamaihd.net'
 - 'DOMAIN,steamcloudsweden.blob.core.windows.net'
@@ -125,7 +124,6 @@ payload:
 - 'DOMAIN-SUFFIX,anthemgame.com'
 - 'DOMAIN-SUFFIX,anthemthegame.com'
 - 'DOMAIN-SUFFIX,apexlegends.com'
-- 'DOMAIN-SUFFIX,api-priconne-redive.cygames.jp'
 - 'DOMAIN-SUFFIX,arcraiders.com'
 - 'DOMAIN-SUFFIX,arma3.com'
 - 'DOMAIN-SUFFIX,armaplatform.com'
@@ -163,7 +161,6 @@ payload:
 - 'DOMAIN-SUFFIX,blox.com'
 - 'DOMAIN-SUFFIX,bluearchive-cn.com'
 - 'DOMAIN-SUFFIX,bluearchive.jp'
-- 'DOMAIN-SUFFIX,bluearchive.nexon.com'
 - 'DOMAIN-SUFFIX,blz-contentstack.com'
 - 'DOMAIN-SUFFIX,bohemia.net'
 - 'DOMAIN-SUFFIX,boombeach.com'
@@ -363,7 +360,6 @@ payload:
 - 'DOMAIN-SUFFIX,hyprsense.com'
 - 'DOMAIN-SUFFIX,industrialtoys.com'
 - 'DOMAIN-SUFFIX,infinityward.com'
-- 'DOMAIN-SUFFIX,insights-collector.gog.com'
 - 'DOMAIN-SUFFIX,instituteofwar.org'
 - 'DOMAIN-SUFFIX,itch.io'
 - 'DOMAIN-SUFFIX,itch.zone'
@@ -408,7 +404,6 @@ payload:
 - 'DOMAIN-SUFFIX,limbuscompany.global'
 - 'DOMAIN-SUFFIX,limbuscompanyapi.com'
 - 'DOMAIN-SUFFIX,limbuscompanycdn.org'
-- 'DOMAIN-SUFFIX,log-upload-os.hoyoverse.com'
 - 'DOMAIN-SUFFIX,lol-europe.com'
 - 'DOMAIN-SUFFIX,lolclub.org'
 - 'DOMAIN-SUFFIX,lolespor.com'
@@ -541,7 +536,6 @@ payload:
 - 'DOMAIN-SUFFIX,noxygames.com'
 - 'DOMAIN-SUFFIX,offworldindustries.com'
 - 'DOMAIN-SUFFIX,offworldindustries.net'
-- 'DOMAIN-SUFFIX,omotenashi.cygames.jp'
 - 'DOMAIN-SUFFIX,op.gg'
 - 'DOMAIN-SUFFIX,optifine.net'
 - 'DOMAIN-SUFFIX,origin.com'

@@ -2,12 +2,13 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-20 17:56:00
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 domain_set:
   - az764295.vo.msecnd.net
   - bingsettingssearch.trafficmanager.net
   - builds.dotnet.microsoft.com
-  - dc.services.visualstudio.com
   - default.exp-tas.com
   - developer.microsoft.com
   - dotnetcli.trafficmanager.net
@@ -18,7 +19,6 @@ domain_set:
   - psg-int-centralus.cloudapp.net
   - psg-int-eastus.cloudapp.net
   - rink.hockeyapp.net
-  - rt.services.visualstudio.com
   - sundry-star-net-geo.trafficmanager.net
   - vscode-sync-insiders.trafficmanager.net
   - vscode-sync.trafficmanager.net

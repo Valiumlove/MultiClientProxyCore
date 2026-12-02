@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:11:30
-# HOST-SUFFIX: 75
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Instagram.list
+# LICENSE: MIT; CC BY-SA 4.0
+# HOST-SUFFIX: 73
 # HOST-KEYWORD: 1
 
 HOST-SUFFIX,achat-followers-instagram.com,Instagram
@@ -14,8 +16,6 @@ HOST-SUFFIX,bookstagram.com,Instagram
 HOST-SUFFIX,carstagram.com,Instagram
 HOST-SUFFIX,cdninstagram.com,Instagram
 HOST-SUFFIX,chickstagram.com,Instagram
-HOST-SUFFIX,graph-fallback.instagram.com,Instagram
-HOST-SUFFIX,graph.instagram.com,Instagram
 HOST-SUFFIX,ig.me,Instagram
 HOST-SUFFIX,igcdn.com,Instagram
 HOST-SUFFIX,igsonar.com,Instagram

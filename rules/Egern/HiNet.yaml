@@ -2,18 +2,16 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:13:51
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/CCC-Global/HiNet.list
+# LICENSE: MIT; 未声明许可证
 no_resolve: true
 domain_suffix_set:
   - cht.com.tw
   - chtf.org.tw
-  - eca.hinet.net
   - emome.net
   - gtlsca.nat.gov.tw
   - hinet.net
-  - pki.hinet.net
-  - publicca.hinet.net
-  - tls.hinet.net
   - xuite.net
 ip_cidr_set:
   - 1.160.0.0/12

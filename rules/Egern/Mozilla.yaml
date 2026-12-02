@@ -2,13 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-10-10 00:06:15
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Mozilla.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Mozilla.list
+# LICENSE: MIT; 未声明许可证
 domain_set:
-  - ads-img.mozilla.org
-  - ads.mozilla.org
-  - incoming-telemetry.thunderbird.net
-  - incoming.telemetry.mozilla.org
-  - mdn.mozillademos.org
   - mozilla-ohttp.fastly-edge.com
   - mozilla.map.fastly.net
 domain_suffix_set:
@@ -17,8 +14,6 @@ domain_suffix_set:
   - bugzilla.org
   - crates.io
   - detodosparatodos.org
-  - developer.allizom.org
-  - developer.mozilla.org
   - discovershiretoko.org
   - docs.rs
   - ecmascript.org
@@ -36,20 +31,14 @@ domain_suffix_set:
   - getpersonas.com
   - getpocket.com
   - hackasaurus.org
-  - interactive-examples.mdn.mozilla.net
   - interforest.org
   - itisatrap.org
   - learningfreedomandtheweb.org
   - lizardwrangler.com
-  - mdn.allizom.net
   - mdn.dev
-  - mdn.mozilla.net
-  - mdn.mozillademos.org
-  - mdn.mozit.cloud
   - mdnplay.dev
   - mdnyalp.dev
   - mecha-mozilla.org
-  - media.prod.mdn.mozit.cloud
   - mofoprod.net
   - mozaws.net
   - mozgcp.net
@@ -88,7 +77,6 @@ domain_suffix_set:
   - rust-lang.org
   - rustup.rs
   - seamonkey-project.org
-  - sentry.prod.mozaws.net
   - tb.pro
   - thunderbird.net
   - thundermail.com

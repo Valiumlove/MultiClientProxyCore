@@ -2,14 +2,13 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:13:33
-# HOST: 4
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Garena.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Garena.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Garena.list
+# LICENSE: MIT; 未声明许可证
+# HOST: 1
 # HOST-SUFFIX: 15
 
-HOST,avatargarenanow-a.akamaihd.net,Garena
-HOST,cdngarenanow-a.akamaihd.net,Garena
 HOST,dlgarenanow-a.akamaihd.net,Garena
-HOST,dlmobilegarena-a.akamaihd.net,Garena
 HOST-SUFFIX,avatargarenanow-a.akamaihd.net,Garena
 HOST-SUFFIX,cdngarenanow-a.akamaihd.net,Garena
 HOST-SUFFIX,dlmobilegarena-a.akamaihd.net,Garena

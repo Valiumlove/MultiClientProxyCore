@@ -2,19 +2,18 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:52
+# UPDATED: 2026-12-02 12:06:29
+# SOURCES: https://github.com/v2fly/domain-list-community https://ruleset.skk.moe/List/domainset/icloud_private_relay.conf
+# LICENSE: MIT; AGPL-3.0
 # BEHAVIOR: classical
-# DOMAIN: 7
+# DOMAIN: 4
 # DOMAIN-SUFFIX: 3
 
 payload:
 - 'DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
 - 'DOMAIN,canary.mask.apple-dns.net'
-- 'DOMAIN,mask-api.icloud.com'
 - 'DOMAIN,mask-canary.icloud.com'
-- 'DOMAIN,mask-h2.icloud.com'
 - 'DOMAIN,mask.apple-dns.net'
-- 'DOMAIN,mask.icloud.com'
 - 'DOMAIN-SUFFIX,mask-api.icloud.com'
 - 'DOMAIN-SUFFIX,mask-h2.icloud.com'
 - 'DOMAIN-SUFFIX,mask.icloud.com'

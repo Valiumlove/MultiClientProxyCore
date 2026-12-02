@@ -2,16 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:15:37
-# HOST: 6
-# HOST-SUFFIX: 242
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Disney.list
+# LICENSE: MIT; 未声明许可证
+# HOST-SUFFIX: 234
 
-HOST,disney.my.sentry.io,Disney
-HOST,disneyplus.com.ssl.sc.omtrdc.net,Disney
-HOST,espn.api.edge.bamgrid.com,Disney
-HOST,espn.hb.omtrdc.net,Disney
-HOST,espndotcom.tt.omtrdc.net,Disney
-HOST,hulu.playback.edge.bamgrid.com,Disney
 HOST-SUFFIX,112263.com,Disney
 HOST-SUFFIX,20thcenturystudios.com,Disney
 HOST-SUFFIX,20thcenturystudios.com.au,Disney
@@ -21,7 +16,6 @@ HOST-SUFFIX,abc-studios.com,Disney
 HOST-SUFFIX,abc.com,Disney
 HOST-SUFFIX,abcnews.com,Disney
 HOST-SUFFIX,abcnews.edgesuite.net,Disney
-HOST-SUFFIX,abcnews.go.com,Disney
 HOST-SUFFIX,adobedtm.com,Disney
 HOST-SUFFIX,adventuresbydisney.com,Disney
 HOST-SUFFIX,babble.com,Disney
@@ -33,8 +27,6 @@ HOST-SUFFIX,beautyandthebeastmusical.co.uk,Disney
 HOST-SUFFIX,braze.com,Disney
 HOST-SUFFIX,callhulu.com,Disney
 HOST-SUFFIX,cdn.optimizely.com,Disney
-HOST-SUFFIX,cdn.registerdisney.go.com,Disney
-HOST-SUFFIX,cdn.unid.go.com,Disney
 HOST-SUFFIX,conviva.com,Disney
 HOST-SUFFIX,d9.flashtalking.com,Disney
 HOST-SUFFIX,detpress.com,Disney
@@ -143,7 +135,6 @@ HOST-SUFFIX,dssott.com,Disney
 HOST-SUFFIX,dtci.co,Disney
 HOST-SUFFIX,dtci.technology,Disney
 HOST-SUFFIX,edgedatg.com,Disney
-HOST-SUFFIX,espn.api.edge.bamgrid.com,Disney
 HOST-SUFFIX,espn.co.uk,Disney
 HOST-SUFFIX,espn.com,Disney
 HOST-SUFFIX,espn.hb.omtrdc.net,Disney
@@ -234,10 +225,6 @@ HOST-SUFFIX,sorcerersarena.com,Disney
 HOST-SUFFIX,spaindisney.com,Disney
 HOST-SUFFIX,star-brasil.com,Disney
 HOST-SUFFIX,star-latam.com,Disney
-HOST-SUFFIX,star.api.edge.bamgrid.com,Disney
-HOST-SUFFIX,star.connections.edge.bamgrid.com,Disney
-HOST-SUFFIX,star.content.edge.bamgrid.com,Disney
-HOST-SUFFIX,star.playback.edge.bamgrid.com,Disney
 HOST-SUFFIX,starott.com,Disney
 HOST-SUFFIX,starplus.com,Disney
 HOST-SUFFIX,starwars.com,Disney

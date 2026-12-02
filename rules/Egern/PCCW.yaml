@@ -2,12 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:12
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/PCCW.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/PCCW.list
+# LICENSE: MIT; 未声明许可证
 domain_set:
-  - api.viu.now.com
-  - d1k2us671qcoau.cloudfront.net
   - d2anahhhmp1ffz.cloudfront.net
-  - dfp6rglgjqszk.cloudfront.net
 domain_suffix_set:
   - 1010.com.hk
   - d1k2us671qcoau.cloudfront.net
@@ -36,5 +35,4 @@ domain_suffix_set:
   - theclub.com.hk
   - uhub.com
   - viu.com
-  - viu.now.com
   - viu.tv

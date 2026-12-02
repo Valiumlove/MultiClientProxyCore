@@ -2,9 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:19:32
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Youku.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Youku%26Tudou.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # HOST: 1
-# HOST-SUFFIX: 58
+# HOST-SUFFIX: 37
 # USER-AGENT: 2
 # IP-CIDR: 1
 
@@ -14,45 +16,24 @@ HOST-SUFFIX,2isbbess.cn,Youku
 HOST-SUFFIX,33lwhaoinc.cn,Youku
 HOST-SUFFIX,52mtkvideo.cn,Youku
 HOST-SUFFIX,9xsecndns.cn,Youku
-HOST-SUFFIX,ad.api.3g.youku.com,Youku
-HOST-SUFFIX,ad.api.mobile.youku.com,Youku
-HOST-SUFFIX,ad.mobile.youku.com,Youku
-HOST-SUFFIX,adashx.ut.youku.com,Youku
-HOST-SUFFIX,atm.youku.com,Youku
 HOST-SUFFIX,b82yxres.cn,Youku
-HOST-SUFFIX,e.stat.ykimg.com,Youku
 HOST-SUFFIX,e8h2ty.tdum.alibaba.com,Youku
-HOST-SUFFIX,ems.youku.com,Youku
 HOST-SUFFIX,gamenow.club,Youku
-HOST-SUFFIX,guanggaoad.youku.com,Youku
-HOST-SUFFIX,h-adashx.ut.youku.com,Youku
 HOST-SUFFIX,kumiao.com,Youku
 HOST-SUFFIX,kumiao.tv,Youku
 HOST-SUFFIX,kuxiaomiao.cn,Youku
 HOST-SUFFIX,kuxiaomiao.com,Youku
 HOST-SUFFIX,kuxiaomiao.com.cn,Youku
 HOST-SUFFIX,kuxiaomiao.net,Youku
-HOST-SUFFIX,lstat.youku.com,Youku
-HOST-SUFFIX,mobilemsg.youku.com,Youku
-HOST-SUFFIX,msg.youku.com,Youku
 HOST-SUFFIX,ns6mitkxo.cn,Youku
-HOST-SUFFIX,p-log.ykimg.com,Youku
-HOST-SUFFIX,passport-log.youku.com,Youku
-HOST-SUFFIX,pl.youku.com,Youku
-HOST-SUFFIX,s-adashx.ut.youku.com,Youku
 HOST-SUFFIX,sk2cdsnw.cn,Youku
 HOST-SUFFIX,sogoodtech1.cn,Youku
 HOST-SUFFIX,soku.com,Youku
-HOST-SUFFIX,stat.youku.com,Youku
-HOST-SUFFIX,statis.api.3g.youku.com,Youku
 HOST-SUFFIX,tudou.com,Youku
 HOST-SUFFIX,ukoo.com.cn,Youku
-HOST-SUFFIX,v6-adashx.ut.youku.com,Youku
 HOST-SUFFIX,wenyupages.com,Youku
 HOST-SUFFIX,wingsmobiletek.cn,Youku
 HOST-SUFFIX,wwc.alicdn.com,Youku
-HOST-SUFFIX,yk-ssp.ad.youku.com,Youku
-HOST-SUFFIX,ykad-data.youku.com,Youku
 HOST-SUFFIX,ykimg.com,Youku
 HOST-SUFFIX,yodou.com,Youku
 HOST-SUFFIX,yoku.net.cn,Youku

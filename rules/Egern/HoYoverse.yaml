@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:12
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/HoYoverse.list
+# LICENSE: MIT; 未声明许可证
 domain_suffix_set:
   - genshinimpact.com
   - honkaiimpact3.com
@@ -11,7 +13,6 @@ domain_suffix_set:
   - hoyolab.com
   - hoyoverse.com
   - juequling.com
-  - log-upload-os.hoyoverse.com
   - n0vadesktop.com
   - starrails.com
   - themisweeps.com

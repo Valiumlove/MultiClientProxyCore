@@ -3,14 +3,8 @@
   "rules": [
     {
       "domain": [
-        "cloudsync-prod.s3.amazonaws.com",
-        "ea.tt.omtrdc.net",
         "eaasserts-a.akamaihd.net",
-        "eaassets-a.akamaihd.net",
-        "origin-a.akamaihd.net",
-        "originasserts.akamaized.net",
-        "rtm.tnt-ea.com",
-        "ssl-lvlt.cdn.ea.com"
+        "originasserts.akamaized.net"
       ],
       "domain_suffix": [
         "anthemgame.com",
@@ -140,7 +134,6 @@
         "projectapex.com",
         "pvzgw2.com",
         "pvzheroes.com",
-        "rtm.tnt-ea.com",
         "seaofsolitude.com",
         "simcity-buildit.com",
         "simcity.com",
@@ -148,7 +141,6 @@
         "spearhead.kr",
         "speedhunters.com",
         "spore.com",
-        "ssl-lvlt.cdn.ea.com",
         "ssx3.com",
         "starwarsbattlefront.com",
         "starwarsbattlefront2.com",

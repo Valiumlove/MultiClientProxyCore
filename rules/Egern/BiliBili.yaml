@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:13:30
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Bilibili.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Bilibili.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/BiliBili.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 no_resolve: true
 domain_set:
   - 0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
@@ -54,8 +56,6 @@ domain_set:
   - 3geauymtsgrzdrcbzfahue.ourdvsss.com
   - 3geauymtsgrzdrcbzfahuk.ourdvsss.com
   - 4go41hcjtgazdoctqge4o.ourdvsss.com
-  - apiintl.biliapi.net
-  - upos-hz-mirrorakam.akamaized.net
 domain_suffix_set:
   - acg.tv
   - acgvideo.com

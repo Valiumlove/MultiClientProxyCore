@@ -2,16 +2,15 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:10
+# UPDATED: 2026-12-02 12:06:29
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/PCCW.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/PCCW.list
+# LICENSE: MIT; 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN: 4
-# DOMAIN-SUFFIX: 29
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 28
 
 payload:
-- 'DOMAIN,api.viu.now.com'
-- 'DOMAIN,d1k2us671qcoau.cloudfront.net'
 - 'DOMAIN,d2anahhhmp1ffz.cloudfront.net'
-- 'DOMAIN,dfp6rglgjqszk.cloudfront.net'
 - 'DOMAIN-SUFFIX,1010.com.hk'
 - 'DOMAIN-SUFFIX,d1k2us671qcoau.cloudfront.net'
 - 'DOMAIN-SUFFIX,dfp6rglgjqszk.cloudfront.net'
@@ -39,5 +38,4 @@ payload:
 - 'DOMAIN-SUFFIX,theclub.com.hk'
 - 'DOMAIN-SUFFIX,uhub.com'
 - 'DOMAIN-SUFFIX,viu.com'
-- 'DOMAIN-SUFFIX,viu.now.com'
 - 'DOMAIN-SUFFIX,viu.tv'

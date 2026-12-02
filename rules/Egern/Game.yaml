@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 10:39:24
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Games/GamesAll.list
+# LICENSE: MIT
 domain_set:
   - a.ppy.sh
   - a4e8s8k3.map2.ssl.hwcdn.net
-  - alibaba.cdn.steampipe.steamcontent.com
-  - api.steampowered.com
   - assets.ppy.sh
   - avatargarenanow-a.akamaihd.net
   - blizzard.nefficient.co.kr
@@ -55,12 +55,9 @@ domain_set:
   - roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
   - roblox-poc.global.ssl.fastly.net
   - robloxcorp.s.llnwi.net
-  - rtm.tnt-ea.com
   - sentry.ppy.sh
   - spectator.ppy.sh
-  - ssl-lvlt.cdn.ea.com
   - steambroadcast.akamaized.net
-  - steamcdn-a.akamaihd.net
   - steamcloudsweden.blob.core.windows.net
   - steamcommunity-a.akamaihd.net
   - steamcommunity-a.akamaihd.net.edgesuite.net
@@ -73,7 +70,6 @@ domain_set:
   - steamusercontent-a.akamaihd.net
   - steamuserimages-a.akamaihd.net
   - steamvideo-a.akamaihd.net
-  - supercell.helpshift.com
   - supercell.zendesk.com
   - ubisoft-orbit-savegames.s3.amazonaws.com
   - ubisoft-uplay-savegames.s3.amazonaws.com
@@ -182,7 +178,6 @@ domain_suffix_set:
   - anthemthegame.com
   - anticheatexpert.com
   - apexlegends.com
-  - api-priconne-redive.cygames.jp
   - appeeres.com
   - arcaea.cn
   - arcraiders.com
@@ -237,7 +232,6 @@ domain_suffix_set:
   - blox.com
   - bluearchive-cn.com
   - bluearchive.jp
-  - bluearchive.nexon.com
   - blz-contentstack.com
   - bohemia.net
   - boombeach.com
@@ -288,7 +282,6 @@ domain_suffix_set:
   - crsed.net
   - crysis.jp
   - csgo.com.cn
-  - csgo.wmsj.cn
   - cubicmotion.com
   - cubicodyssey.game
   - curseforge.com
@@ -324,7 +317,6 @@ domain_suffix_set:
   - doom.com
   - dota2.com
   - dota2.com.cn
-  - dota2.wmsj.cn
   - dragonage.com
   - dragonagekeep.com
   - dragonagemovie.com
@@ -501,7 +493,6 @@ domain_suffix_set:
   - img4399.com
   - industrialtoys.com
   - infinityward.com
-  - insights-collector.gog.com
   - instituteofwar.org
   - itch.io
   - itch.zone
@@ -563,8 +554,6 @@ domain_suffix_set:
   - limbuscompanyapi.com
   - limbuscompanycdn.org
   - lingxigames.com
-  - log-upload-os.hoyoverse.com
-  - log-upload.mihoyo.com
   - lol-europe.com
   - lolclub.org
   - lolespor.com
@@ -734,7 +723,6 @@ domain_suffix_set:
   - octavedge.com
   - offworldindustries.com
   - offworldindustries.net
-  - omotenashi.cygames.jp
   - op.gg
   - optifine.net
   - origin.com

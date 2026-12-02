@@ -2,23 +2,14 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-10-10 00:08:52
+# UPDATED: 2026-12-02 12:06:31
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 domain_set:
-  - adblogger.vk.com
-  - adblogger.vk.ru
-  - ads.vk.com
-  - ads.vk.ru
-  - adv.vk.ru
-  - advk.vk.ru
-  - analytics.vk.ru
   - e122475.dscg.akamaiedge.net
   - fbcdn-a.akamaihd.net
   - licdn.cn.cdn20.com
   - linkedin.sc.omtrdc.net
-  - st-ok-pts.cdn-vk.ru
-  - st-ok.cdn-vk.ru
-  - stats.vk-portal.net
-  - target.vk.com
 domain_suffix_set:
   - 9ineverse.com
   - aboutfacebook.com
@@ -30,10 +21,7 @@ domain_suffix_set:
   - acheterdesfollowersinstagram.com
   - acheterfollowersinstagram.com
   - ads-twitter.com
-  - adv.vk.com
   - advancediddetection.com
-  - analytics.facebook.com
-  - analytics.vk.com
   - apiok.ru
   - askfacebook.net
   - askfacebook.org
@@ -389,8 +377,6 @@ domain_suffix_set:
   - gacebook.com
   - gameroom.com
   - gfacecbook.com
-  - graph-fallback.instagram.com
-  - graph.instagram.com
   - groups.com
   - gyutte.site
   - hackerfacebook.com
@@ -509,8 +495,6 @@ domain_suffix_set:
   - mobilefacebook.com
   - mof.kemomi.me
   - moneywithfacebook.com
-  - ms.vk.com
-  - ms.vk.ru
   - msk.ilnk.info
   - msk.kitazawa.me
   - mvk.com
@@ -542,7 +526,6 @@ domain_suffix_set:
   - opencreate.org
   - pawoo.net
   - periscope.tv
-  - pixel.facebook.com
   - pscp.tv
   - reachtheworldonfacebook.com
   - redkix.com
@@ -553,7 +536,6 @@ domain_suffix_set:
   - supportfacebook.com
   - sushi.ski
   - t.co
-  - target.vk.ru
   - tellapart.com
   - terragraph.com
   - tfbnw.net

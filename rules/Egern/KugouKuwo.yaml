@@ -2,13 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 11:21:50
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Kugou%26Kuwo.list
+# LICENSE: MIT; 未声明许可证
 no_resolve: true
 domain_suffix_set:
   - 2496.cn
-  - ads.service.kugou.com
-  - adserviceretry.kglink.cn
-  - adserviceretry.kugou.com
   - fanxingliveshow.com
   - gouwo.com
   - kgimg.com

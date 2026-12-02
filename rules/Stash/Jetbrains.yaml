@@ -2,15 +2,15 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:00:56
+# UPDATED: 2026-12-02 12:06:29
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Jetbrains.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Jetbrains.list
+# LICENSE: MIT; 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 26
+# DOMAIN-SUFFIX: 24
 
 payload:
-- 'DOMAIN-SUFFIX,cdn.jetbrains.com'
 - 'DOMAIN-SUFFIX,datalore.io'
 - 'DOMAIN-SUFFIX,grazie.ai'
-- 'DOMAIN-SUFFIX,grazie.aws.intellij.net'
 - 'DOMAIN-SUFFIX,intellij.com'
 - 'DOMAIN-SUFFIX,intellij.net'
 - 'DOMAIN-SUFFIX,intellij.org'

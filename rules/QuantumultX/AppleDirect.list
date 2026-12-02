@@ -2,16 +2,16 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:48
-# HOST: 5
-# HOST-SUFFIX: 22
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Apple.list https://ruleset.skk.moe/List/non_ip/apple_cn.conf
+# LICENSE: CC BY-SA 4.0; AGPL-3.0
+# HOST: 3
+# HOST-SUFFIX: 18
 # IP-CIDR: 10
 
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,AppleDirect
 HOST,api.smoot.apple.cn,AppleDirect
 HOST,apple.comscoreresearch.com,AppleDirect
-HOST,appleintelligencefeedback.care.apple.com,AppleDirect
-HOST,gs-loc-cn.apple.com,AppleDirect
 HOST-SUFFIX,aaplimg.com,AppleDirect
 HOST-SUFFIX,akadns.net,AppleDirect
 HOST-SUFFIX,apple-cloudkit.com,AppleDirect
@@ -23,11 +23,7 @@ HOST-SUFFIX,apple.com.cn,AppleDirect
 HOST-SUFFIX,apple.news,AppleDirect
 HOST-SUFFIX,appstore.com,AppleDirect
 HOST-SUFFIX,cdn-apple.com,AppleDirect
-HOST-SUFFIX,cn-ssl.ls.apple.com,AppleDirect
-HOST-SUFFIX,cn.apple.com,AppleDirect
-HOST-SUFFIX,cn.ls.apple.com,AppleDirect
 HOST-SUFFIX,crashlytics.com,AppleDirect
-HOST-SUFFIX,gspe19-cn-ssl.ls.apple.com,AppleDirect
 HOST-SUFFIX,icloud-content.com,AppleDirect
 HOST-SUFFIX,icloud.com,AppleDirect
 HOST-SUFFIX,icloud.com.cn,AppleDirect

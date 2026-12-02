@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-10-16 22:29:31
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Facebook.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Facebook.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Facebook.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Facebook.list https://raw.githubusercontent.com/tkzc11/QX-Rules/main/Meta.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 no_resolve: true
-domain_set:
-  - fbcdn-a.akamaihd.net
 domain_suffix_set:
   - aboutfacebook.com
   - accessfacebookfromschool.com
@@ -17,7 +17,6 @@ domain_suffix_set:
   - acheterdesfollowersinstagram.com
   - acheterfollowersinstagram.com
   - advancediddetection.com
-  - analytics.facebook.com
   - askfacebook.net
   - askfacebook.org
   - atdmt2.com
@@ -42,7 +41,6 @@ domain_suffix_set:
   - componentkit.org
   - crowdtangle.com
   - dacebook.com
-  - developers.facebook.com
   - dlfacebook.com
   - dotfacebook.com
   - dotfacebook.net
@@ -364,7 +362,6 @@ domain_suffix_set:
   - flow.org
   - flowtype.org
   - fmcebook.com
-  - fna.fbcdn.net
   - fnacebook.com
   - fosebook.com
   - fpacebook.com
@@ -510,7 +507,6 @@ domain_suffix_set:
   - opengraphprotocol.com
   - opengraphprotocol.org
   - parse.com
-  - pixel.facebook.com
   - powersunitedvr.com
   - pyrobot.org
   - reachtheworldonfacebook.com

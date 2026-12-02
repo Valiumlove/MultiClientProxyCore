@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 10:39:24
+# UPDATED: 2026-12-02 12:06:31
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/icloud.txt https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/icloud.txt
+# LICENSE: MIT; GPL-3.0
 domain_suffix_set:
   - apple-icloud.cn
   - appleicloud.cn
@@ -53,9 +55,6 @@ domain_suffix_set:
   - icloudsecure.net
   - icloudsetup.com
   - ios-icloud.com
-  - mask-api.icloud.com
-  - mask-h2.icloud.com
-  - mask.icloud.com
   - me.com
   - myicloud.net
   - mylcloud.net

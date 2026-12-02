@@ -2,11 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-10-09 23:59:59
+# UPDATED: 2026-12-02 12:06:31
+# SOURCES: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/SkyGO.list
+# LICENSE: 未声明许可证
 domain_set:
   - 7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com
   - clientstream.launchdarkly.com
-  - sky.com
   - sky.com.ssl.d1.sc.omtrdc.net
 domain_suffix_set:
   - 2cnt.net

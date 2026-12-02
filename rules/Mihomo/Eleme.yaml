@@ -2,12 +2,13 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-12 19:50:07
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Eleme.list
+# LICENSE: MIT; 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 18
+# DOMAIN-SUFFIX: 15
 
 payload:
-- 'DOMAIN-SUFFIX,adashx.ut.ele.me'
 - 'DOMAIN-SUFFIX,doservice.com'
 - 'DOMAIN-SUFFIX,ele.me'
 - 'DOMAIN-SUFFIX,ele.to'
@@ -20,8 +21,6 @@ payload:
 - 'DOMAIN-SUFFIX,fengniaojipei.net'
 - 'DOMAIN-SUFFIX,fengniaopaotui.cn'
 - 'DOMAIN-SUFFIX,fengniaozhongbao.cn'
-- 'DOMAIN-SUFFIX,h-adashx.ut.ele.me'
-- 'DOMAIN-SUFFIX,v6-adashx.ut.ele.me'
 - 'DOMAIN-SUFFIX,xingxuanwaimai.com'
 - 'DOMAIN-SUFFIX,xyzele.com'
 - 'DOMAIN-SUFFIX,youcaishop.cn'

@@ -2,9 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 09:51:06
+# UPDATED: 2026-12-02 12:06:29
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 215
+# DOMAIN-SUFFIX: 214
 
 payload:
 - 'DOMAIN-SUFFIX,4myminicard.com'
@@ -221,4 +223,3 @@ payload:
 - 'DOMAIN-SUFFIX,southfloridamini.com'
 - 'DOMAIN-SUFFIX,trmini.com'
 - 'DOMAIN-SUFFIX,troisrivieresmini.com'
-- 'DOMAIN-SUFFIX,yours-customised.mini.com'

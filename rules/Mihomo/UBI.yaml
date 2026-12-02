@@ -2,9 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-12 19:43:53
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/UBI.list
+# LICENSE: 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 6
+# DOMAIN-SUFFIX: 5
 
 payload:
 - 'DOMAIN-SUFFIX,ubi.com'
@@ -12,4 +14,3 @@ payload:
 - 'DOMAIN-SUFFIX,ubisoft-uplay-savegames.s3.amazonaws.com'
 - 'DOMAIN-SUFFIX,ubisoft.com'
 - 'DOMAIN-SUFFIX,uplay.com'
-- 'DOMAIN-SUFFIX,uplaypc-s-ubisoft.cdn.ubi.com'

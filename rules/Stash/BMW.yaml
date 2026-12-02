@@ -2,9 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:10
+# UPDATED: 2026-12-02 12:06:28
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/BMW.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/BMW.list
+# LICENSE: MIT; 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 730
+# DOMAIN-SUFFIX: 729
 
 payload:
 - 'DOMAIN-SUFFIX,4myminicard.com'
@@ -736,4 +738,3 @@ payload:
 - 'DOMAIN-SUFFIX,troisrivieresmini.com'
 - 'DOMAIN-SUFFIX,vancouverbmwretailers.ca'
 - 'DOMAIN-SUFFIX,washingtondcbmw.com'
-- 'DOMAIN-SUFFIX,yours-customised.mini.com'

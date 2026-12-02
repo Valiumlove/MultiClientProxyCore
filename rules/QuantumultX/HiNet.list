@@ -2,20 +2,18 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:13:52
-# HOST-SUFFIX: 10
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/CCC-Global/HiNet.list
+# LICENSE: MIT; 未声明许可证
+# HOST-SUFFIX: 6
 # IP-CIDR: 323
 # IP6-CIDR: 264
 
 HOST-SUFFIX,cht.com.tw,HiNet
 HOST-SUFFIX,chtf.org.tw,HiNet
-HOST-SUFFIX,eca.hinet.net,HiNet
 HOST-SUFFIX,emome.net,HiNet
 HOST-SUFFIX,gtlsca.nat.gov.tw,HiNet
 HOST-SUFFIX,hinet.net,HiNet
-HOST-SUFFIX,pki.hinet.net,HiNet
-HOST-SUFFIX,publicca.hinet.net,HiNet
-HOST-SUFFIX,tls.hinet.net,HiNet
 HOST-SUFFIX,xuite.net,HiNet
 IP-CIDR,1.160.0.0/12,HiNet
 IP-CIDR,1.160.0.0/16,HiNet

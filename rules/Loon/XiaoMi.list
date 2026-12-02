@@ -2,25 +2,18 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:08
-# DOMAIN-SUFFIX: 180
+# UPDATED: 2026-12-02 12:06:26
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/MI.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Xiaomi.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# DOMAIN-SUFFIX: 155
 # IP-CIDR: 15
 # PROCESS-NAME: 2
 
 DOMAIN-SUFFIX,408399.com
 DOMAIN-SUFFIX,408399.net
 DOMAIN-SUFFIX,816798.net
-DOMAIN-SUFFIX,a.market.xiaomi.com
 DOMAIN-SUFFIX,account-cn.huami.com
-DOMAIN-SUFFIX,account.xiaomi.com
-DOMAIN-SUFFIX,ad.intl.xiaomi.com
-DOMAIN-SUFFIX,ad.mi.com
-DOMAIN-SUFFIX,ad.xiaomi.com
-DOMAIN-SUFFIX,ad1.xiaomi.com
 DOMAIN-SUFFIX,addatachain.cn
-DOMAIN-SUFFIX,admob.xiaomi.com
-DOMAIN-SUFFIX,adv.sec.intl.miui.com
-DOMAIN-SUFFIX,adv.sec.miui.com
 DOMAIN-SUFFIX,airstar.com
 DOMAIN-SUFFIX,airstarfinance.net
 DOMAIN-SUFFIX,aleenote.cn
@@ -32,20 +25,12 @@ DOMAIN-SUFFIX,api-aos-cnbj6.huami.com
 DOMAIN-SUFFIX,api-mifit-cn.huami.com
 DOMAIN-SUFFIX,api-mifit.huami.com
 DOMAIN-SUFFIX,app-analytics-cn.huami.com
-DOMAIN-SUFFIX,c.mi.com
-DOMAIN-SUFFIX,cn-ha.mqtt.io.mi.com
-DOMAIN-SUFFIX,data.mistat.india.xiaomi.com
-DOMAIN-SUFFIX,data.mistat.intl.xiaomi.com
-DOMAIN-SUFFIX,data.mistat.rus.xiaomi.com
-DOMAIN-SUFFIX,data.mistat.xiaomi.com
 DOMAIN-SUFFIX,duokan.com
 DOMAIN-SUFFIX,duokanbox.com
 DOMAIN-SUFFIX,facephoto.com
 DOMAIN-SUFFIX,fe-cdn.huami.com
 DOMAIN-SUFFIX,fe-static.huami.com
-DOMAIN-SUFFIX,global.market.xiaomi.com
 DOMAIN-SUFFIX,growth.ai.srv
-DOMAIN-SUFFIX,ha.api.io.mi.com
 DOMAIN-SUFFIX,heihei.com
 DOMAIN-SUFFIX,hongmi.cn
 DOMAIN-SUFFIX,i3ciebwk6ixfb.com
@@ -56,7 +41,6 @@ DOMAIN-SUFFIX,kssdata-yz2.kuaipandata.com
 DOMAIN-SUFFIX,kssm.kuaipandata.com
 DOMAIN-SUFFIX,kssv-w-yz01.kuaipandata.com
 DOMAIN-SUFFIX,leijun.com
-DOMAIN-SUFFIX,logupdate.avlyun.sec.miui.com
 DOMAIN-SUFFIX,m3-cloud.com
 DOMAIN-SUFFIX,mgslb.cn
 DOMAIN-SUFFIX,mgslb.com
@@ -108,7 +92,6 @@ DOMAIN-SUFFIX,mipay.com
 DOMAIN-SUFFIX,mipush.com
 DOMAIN-SUFFIX,miredian.com
 DOMAIN-SUFFIX,miren.cn
-DOMAIN-SUFFIX,misc.in.duokanbox.com
 DOMAIN-SUFFIX,misrm.cn
 DOMAIN-SUFFIX,misrm.com
 DOMAIN-SUFFIX,misrm.com.cn
@@ -128,12 +111,9 @@ DOMAIN-SUFFIX,qinghedaxue.com
 DOMAIN-SUFFIX,qsb.browser.miui.srv
 DOMAIN-SUFFIX,res.mi.baidu.com
 DOMAIN-SUFFIX,restapi.amap.com
-DOMAIN-SUFFIX,sentry.d.mi.com
-DOMAIN-SUFFIX,sentry.d.xiaomi.net
 DOMAIN-SUFFIX,shunwei.cn
 DOMAIN-SUFFIX,singapore01.kuaipandata.com
 DOMAIN-SUFFIX,sodajs.org
-DOMAIN-SUFFIX,stats.music.xiaomi.com
 DOMAIN-SUFFIX,store-cdn.huami.com
 DOMAIN-SUFFIX,thumb-yz01.kuaipandata.com
 DOMAIN-SUFFIX,thumb-yz02.kuaipandata.com
@@ -142,9 +122,6 @@ DOMAIN-SUFFIX,thumb-yz96.kuaipandata.com
 DOMAIN-SUFFIX,timipc.com
 DOMAIN-SUFFIX,tj1-miui-bn-stage01.kscn
 DOMAIN-SUFFIX,tjqonline.cn
-DOMAIN-SUFFIX,tracker.ai.xiaomi.com
-DOMAIN-SUFFIX,tracker.xiaomixiaoai.com
-DOMAIN-SUFFIX,tracking.miui.com
 DOMAIN-SUFFIX,wali.com
 DOMAIN-SUFFIX,xiaoaiassist.com
 DOMAIN-SUFFIX,xiaoaiscan.net

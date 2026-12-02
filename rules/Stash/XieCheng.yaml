@@ -2,18 +2,13 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 11:21:48
+# UPDATED: 2026-12-02 12:06:29
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/XieCheng.list
+# LICENSE: MIT; 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 46
+# DOMAIN-SUFFIX: 39
 
 payload:
-- 'DOMAIN-SUFFIX,ak-p.tripcdn.com'
-- 'DOMAIN-SUFFIX,ak-s-cw.tripcdn.com'
-- 'DOMAIN-SUFFIX,ak-s.tripcdn.com'
-- 'DOMAIN-SUFFIX,akatest.tripcdn.com'
-- 'DOMAIN-SUFFIX,aw-d.tripcdn.com'
-- 'DOMAIN-SUFFIX,aw-p.tripcdn.com'
-- 'DOMAIN-SUFFIX,aw-s.tripcdn.com'
 - 'DOMAIN-SUFFIX,c-ctrip.com'
 - 'DOMAIN-SUFFIX,colinker.com'
 - 'DOMAIN-SUFFIX,ctrip.cn'

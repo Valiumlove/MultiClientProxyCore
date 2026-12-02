@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 11:21:49
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/360.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/360.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Qihoo360.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 domain_suffix_set:
   - 0360.cn
   - 1360.cn
@@ -116,7 +118,6 @@ domain_suffix_set:
   - bogg4.cn
   - brmnq.com
   - by0pq.cn
-  - c.sayhi.360.cn
   - c30tu.cn
   - c4vxy.cn
   - c8bjj.cn
@@ -154,7 +155,6 @@ domain_suffix_set:
   - f1bbu.cn
   - f3n0k.cn
   - fc7eh.cn
-  - fenxi.360.cn
   - fenxi.com
   - fie1i.cn
   - fihlx.cn
@@ -182,7 +182,6 @@ domain_suffix_set:
   - kouxin.cn
   - kouxin.com
   - kouxin.net
-  - lianmeng.360.cn
   - ludashi.com
   - luyou360.cn
   - mediav.com
@@ -244,9 +243,6 @@ domain_suffix_set:
   - qiyuns3.cn
   - qiyuns3.com
   - qss-lb.com
-  - s.360.cn
-  - s.so.360.cn
-  - s.union.360.cn
   - safe-lb.com
   - securityinsight.com
   - securityinsight.com.cn

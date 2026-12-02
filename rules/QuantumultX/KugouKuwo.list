@@ -2,14 +2,13 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 11:21:44
-# HOST-SUFFIX: 31
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Kugou%26Kuwo.list
+# LICENSE: MIT; 未声明许可证
+# HOST-SUFFIX: 28
 # IP-CIDR: 91
 
 HOST-SUFFIX,2496.cn,KugouKuwo
-HOST-SUFFIX,ads.service.kugou.com,KugouKuwo
-HOST-SUFFIX,adserviceretry.kglink.cn,KugouKuwo
-HOST-SUFFIX,adserviceretry.kugou.com,KugouKuwo
 HOST-SUFFIX,fanxingliveshow.com,KugouKuwo
 HOST-SUFFIX,gouwo.com,KugouKuwo
 HOST-SUFFIX,kgimg.com,KugouKuwo

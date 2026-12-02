@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 11:21:43
-# HOST-SUFFIX: 289
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/360.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/360.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Qihoo360.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# HOST-SUFFIX: 283
 
 HOST-SUFFIX,0360.cn,360
 HOST-SUFFIX,1360.cn,360
@@ -117,7 +119,6 @@ HOST-SUFFIX,beifangsl.cn,360
 HOST-SUFFIX,bogg4.cn,360
 HOST-SUFFIX,brmnq.com,360
 HOST-SUFFIX,by0pq.cn,360
-HOST-SUFFIX,c.sayhi.360.cn,360
 HOST-SUFFIX,c30tu.cn,360
 HOST-SUFFIX,c4vxy.cn,360
 HOST-SUFFIX,c8bjj.cn,360
@@ -155,7 +156,6 @@ HOST-SUFFIX,ez4q2.cn,360
 HOST-SUFFIX,f1bbu.cn,360
 HOST-SUFFIX,f3n0k.cn,360
 HOST-SUFFIX,fc7eh.cn,360
-HOST-SUFFIX,fenxi.360.cn,360
 HOST-SUFFIX,fenxi.com,360
 HOST-SUFFIX,fie1i.cn,360
 HOST-SUFFIX,fihlx.cn,360
@@ -183,7 +183,6 @@ HOST-SUFFIX,jrurl.cn,360
 HOST-SUFFIX,kouxin.cn,360
 HOST-SUFFIX,kouxin.com,360
 HOST-SUFFIX,kouxin.net,360
-HOST-SUFFIX,lianmeng.360.cn,360
 HOST-SUFFIX,ludashi.com,360
 HOST-SUFFIX,luyou360.cn,360
 HOST-SUFFIX,mediav.com,360
@@ -245,9 +244,6 @@ HOST-SUFFIX,qikucdn.com,360
 HOST-SUFFIX,qiyuns3.cn,360
 HOST-SUFFIX,qiyuns3.com,360
 HOST-SUFFIX,qss-lb.com,360
-HOST-SUFFIX,s.360.cn,360
-HOST-SUFFIX,s.so.360.cn,360
-HOST-SUFFIX,s.union.360.cn,360
 HOST-SUFFIX,safe-lb.com,360
 HOST-SUFFIX,securityinsight.com,360
 HOST-SUFFIX,securityinsight.com.cn,360

@@ -2,14 +2,15 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-17 15:25:35
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 # BEHAVIOR: classical
-# DOMAIN: 2
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 15
 
 payload:
 - 'DOMAIN,amp.akamaized.net'
-- 'DOMAIN,cdn.ampproject.org'
 - 'DOMAIN-SUFFIX,amp.dev'
 - 'DOMAIN-SUFFIX,ampproject.com'
 - 'DOMAIN-SUFFIX,ampproject.net'

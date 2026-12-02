@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:54
+# UPDATED: 2026-12-02 12:06:31
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
+# LICENSE: MIT; 未声明许可证; AGPL-3.0
 domain_set:
   - 1010.hkspeedtest.com
   - 172673828273027382738738.de
@@ -31,6 +33,7 @@ domain_set:
   - alzenspeedtest.duckdns.org
   - ams-eq6-tptest1.31173.se
   - ams-speedtest.isp.htb.systems
+  - ams.speedtest.flavius.cloud
   - ams.speedtest.rustbanned.net
   - amsspeed.sharktech.net
   - amsterdam.getstreamhosting.com
@@ -459,7 +462,6 @@ domain_set:
   - ookla-mrs.services.proxad.net
   - ookla-rm.tech.tiscali.it
   - ookla-server.vim.web.tr
-  - ookla-speedtest-central.hgconair.hgc.com.hk
   - ookla-speedtest.e-ports.eu
   - ookla-speedtest.hgconair.hgc.com.hk
   - ookla-speedtest.iu13.net
@@ -611,6 +613,7 @@ domain_set:
   - purtel70.purtel.com
   - puteaux3.d2m.c2d.liveservices.fr
   - qld-speedtest.spirit.com.au
+  - qoeookla-albq-01.sys.comcast.net
   - qoeookla-mimi-01.sys.comcast.net
   - qoeookla-ncst-01.sys.comcast.net
   - qoeookla-rmnd-01.sys.comcast.net
@@ -865,7 +868,6 @@ domain_set:
   - speed.ddbroadband.co.in
   - speed.de-west-02.wiit-cloud.io
   - speed.dedi.zone
-  - speed.dler.io
   - speed.econett.com.br
   - speed.farknet.net
   - speed.fgtelecom.com.br
@@ -1900,6 +1902,7 @@ domain_set:
   - speedtest.lekloud.net
   - speedtest.lhr1.uk.as61049.net
   - speedtest.lightsource1.com
+  - speedtest.lilypawdigital.net
   - speedtest.limericknetworks.com
   - speedtest.link.bm
   - speedtest.linkamos.com.br

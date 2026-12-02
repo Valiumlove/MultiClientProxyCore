@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:07
-# HOST: 21
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/BBC.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/BBC.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# HOST: 17
 # HOST-SUFFIX: 17
 # HOST-KEYWORD: 2
 # USER-AGENT: 1
@@ -16,15 +18,11 @@ HOST,as-hls-uk-live.akamaized.net,BBC
 HOST,ve-dash-uk-live.akamaized.net,BBC
 HOST,ve-uhd-push-uk-live.akamaized.net,BBC
 HOST,vod-dash-uk-live.akamaized.net,BBC
-HOST,vod-dash-uk-live.bbcfmt.hs.llnwd.net,BBC
 HOST,vod-dash-ww-live.akamaized.net,BBC
-HOST,vod-dash-ww-live.bbcfmt.s.llnwi.net,BBC
 HOST,vod-hls-uk-live.akamaized.net,BBC
 HOST,vod-sub-uk-live.akamaized.net,BBC
 HOST,vod-thumb-uk-live.akamaized.net,BBC
-HOST,vod-thumb-uk-live.bbcfmt.hs.llnwd.net,BBC
 HOST,vod-thumb-ww-live.akamaized.net,BBC
-HOST,vod-thumb-ww-live.bbcfmt.s.llnwi.net,BBC
 HOST,vs-cmaf-push-uk-live.akamaized.net,BBC
 HOST,vs-cmaf-pushb-ww-live.akamaized.net,BBC
 HOST,vs-hls-push-uk-live.akamaized.net,BBC

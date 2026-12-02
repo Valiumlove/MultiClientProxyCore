@@ -2,12 +2,13 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-10-16 22:45:03
+# UPDATED: 2026-12-02 12:06:29
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 16
+# DOMAIN-SUFFIX: 15
 
 payload:
-- 'DOMAIN-SUFFIX,badjs.weixinbridge.com'
 - 'DOMAIN-SUFFIX,cnb.cool'
 - 'DOMAIN-SUFFIX,cnb.space'
 - 'DOMAIN-SUFFIX,coding.me'

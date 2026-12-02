@@ -2,16 +2,16 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-10-29 10:48:33
+# UPDATED: 2026-12-02 12:06:28
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 # BEHAVIOR: classical
-# DOMAIN: 4
-# DOMAIN-SUFFIX: 150
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 149
 
 payload:
 - 'DOMAIN,azure.microsoft.com'
 - 'DOMAIN,azuremarketplace.microsoft.com'
-- 'DOMAIN,dc.applicationinsights.azure.com'
-- 'DOMAIN,live.applicationinsights.azure.com'
 - 'DOMAIN-SUFFIX,21vbc.com'
 - 'DOMAIN-SUFFIX,21vbluecloud.com'
 - 'DOMAIN-SUFFIX,21vbluecloud.net'
@@ -128,7 +128,6 @@ payload:
 - 'DOMAIN-SUFFIX,devopsms.com'
 - 'DOMAIN-SUFFIX,gotcosmos.com'
 - 'DOMAIN-SUFFIX,hdinsightservices.cn'
-- 'DOMAIN-SUFFIX,in.applicationinsights.azure.com'
 - 'DOMAIN-SUFFIX,management-azure-devices-int.net'
 - 'DOMAIN-SUFFIX,management-azure-devices-provisioning.cn'
 - 'DOMAIN-SUFFIX,management-azure-devices.cn'

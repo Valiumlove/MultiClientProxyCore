@@ -2,18 +2,17 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 11:21:50
+# UPDATED: 2026-12-02 12:06:31
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Scholar.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Scholar.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Scholar.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Scholar.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Scholar.yaml
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 domain_set:
   - angle.com.tw
   - beck-online.beck.de
-  - databank.worldbank.org
   - database.asahi.com
   - dl.begellhouse.com
   - elib.maruzen.co.jp
   - firstsearch.oclc.org
-  - imperial.insendi.com
   - medone-education.thieme.com
-  - muse.jhu.edu
   - scholar.google.ae
   - scholar.google.at
   - scholar.google.be
@@ -92,7 +91,6 @@ domain_set:
   - scholar.l.google.com
   - t21.nikkei.co.jp
   - t21ipau.nikkei.co.jp
-  - ulrichsweb.serialssolutions.com
   - wrds-www.wharton.upenn.edu
 domain_suffix_set:
   - 1lib.cloud
@@ -177,20 +175,17 @@ domain_suffix_set:
   - bvdinfo.com
   - cabdirect.org
   - cairn.info
-  - cam.ac.uk
   - cambridge.org
   - cambridgedigital.net
   - cambridgemaths.org
   - cambridgeschoolshakespeare.com
   - capitaliq.com
   - cas.org
-  - ccdc.cam.ac.uk
   - ceicdata.com
   - cell.com
   - chemnetbase.com
   - choicereviews.org
   - cios.org
-  - cityu.edu.hk
   - cityu.hk
   - clarivate.com
   - clinicalkey.com
@@ -200,12 +195,10 @@ domain_suffix_set:
   - computer.org
   - computingreviews.com
   - comsoc.org
-  - cpce-polyu.edu.hk
   - cqvip.com
   - crossref.org
   - csiro.au
   - csrankings.org
-  - cuhk.edu.hk
   - cuhk.hk
   - datasheets360.com
   - de1lib.org
@@ -220,7 +213,6 @@ domain_suffix_set:
   - ebscohost.com
   - edu.hk
   - edu.ir
-  - eduhk.edu.hk
   - eduhk.hk
   - electrochem.org
   - elgaronline.com
@@ -256,16 +248,10 @@ domain_suffix_set:
   - highwirepress.com
   - hindawi.com
   - hk1lib.org
-  - hkbu.edu.hk
   - hkbu.hk
-  - hkcc-polyu.edu.hk
-  - hku.edu.hk
   - hku.hk
-  - hkust.edu.hk
   - hkust.hk
   - hotcrp.com
-  - iau.ac.ir
-  - ic.ac.uk
   - icevirtuallibrary.com
   - icsd.fiz-karlsruhe.de
   - ieee-aess.org
@@ -311,7 +297,6 @@ domain_suffix_set:
   - igi-global.com
   - igpublish.com
   - imf.org
-  - imperial.ac.uk
   - imperial.insendi.com
   - imperialbusiness.school
   - infolinker.com.tw
@@ -345,8 +330,6 @@ domain_suffix_set:
   - libsolutions.net
   - liebertpub.com
   - literatumonline.com
-  - liv.ac.uk
-  - liverpool.ac.uk
   - livinno.org
   - ma1lib.org
   - madsrevolution.net
@@ -392,7 +375,6 @@ domain_suffix_set:
   - oup.com
   - ouplaw.com
   - ovid.com
-  - ox.ac.uk
   - oxfordaasc.com
   - oxfordartonline.com
   - oxfordbibliographies.com
@@ -415,7 +397,6 @@ domain_suffix_set:
   - pkulaw.com
   - plos.org
   - pnas.org
-  - polyu.edu.hk
   - polyu.hk
   - princeton.edu
   - projecteuclid.org
@@ -465,7 +446,6 @@ domain_suffix_set:
   - singlelogin.re
   - singlelogin.site
   - sipriyearbook.org
-  - speed-polyu.edu.hk
   - spiedigitallibrary.org
   - springer.com
   - springerlink.com
@@ -513,7 +493,6 @@ domain_suffix_set:
   - wolterskluwer.com
   - worldbank.org
   - worldscientific.com
-  - xn----fr0b94b15d2ue8q7a1o3e.xn--wcvs22d.xn--j6w193g
   - xn--fiq80y.hk
   - xn--fiq80y.xn--j6w193g
   - xn--fiq80y3xbiwr.hk

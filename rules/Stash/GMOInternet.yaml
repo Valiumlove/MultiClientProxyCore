@@ -2,25 +2,23 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 09:51:39
+# UPDATED: 2026-12-02 12:06:29
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 # BEHAVIOR: classical
-# DOMAIN: 2
-# DOMAIN-SUFFIX: 155
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 143
 
 payload:
 - 'DOMAIN,cdn.globalsigncdn.com.cdn.cloudflare.net'
-- 'DOMAIN,crl.globalsign.net'
 - 'DOMAIN-SUFFIX,1-account.com'
 - 'DOMAIN-SUFFIX,30d.jp'
 - 'DOMAIN-SUFFIX,adam.jp'
-- 'DOMAIN-SUFFIX,ai-robotics.gmo'
-- 'DOMAIN-SUFFIX,ai-web3.gmo'
 - 'DOMAIN-SUFFIX,alive-project.com'
 - 'DOMAIN-SUFFIX,alphassl.com'
 - 'DOMAIN-SUFFIX,animary.jp'
 - 'DOMAIN-SUFFIX,atokara.jp'
 - 'DOMAIN-SUFFIX,banksy.tokyo'
-- 'DOMAIN-SUFFIX,brandsecurity.gmo'
 - 'DOMAIN-SUFFIX,brantect.com'
 - 'DOMAIN-SUFFIX,cashmart.jp'
 - 'DOMAIN-SUFFIX,chintaidx.com'
@@ -46,7 +44,6 @@ payload:
 - 'DOMAIN-SUFFIX,gaikaex.com'
 - 'DOMAIN-SUFFIX,gesoten.com'
 - 'DOMAIN-SUFFIX,get.shop'
-- 'DOMAIN-SUFFIX,global-studio.gmo'
 - 'DOMAIN-SUFFIX,globalsign-media.com'
 - 'DOMAIN-SUFFIX,globalsign.be'
 - 'DOMAIN-SUFFIX,globalsign.ch'
@@ -96,21 +93,16 @@ payload:
 - 'DOMAIN-SUFFIX,gmossp.jp'
 - 'DOMAIN-SUFFIX,good-apps.jp'
 - 'DOMAIN-SUFFIX,goope.jp'
-- 'DOMAIN-SUFFIX,gpucloud.gmo'
-- 'DOMAIN-SUFFIX,group.gmo'
 - 'DOMAIN-SUFFIX,hakaru.ai'
 - 'DOMAIN-SUFFIX,heteml.jp'
 - 'DOMAIN-SUFFIX,hotel-reviewn.com'
-- 'DOMAIN-SUFFIX,i4u.gmo'
 - 'DOMAIN-SUFFIX,infoq.jp'
 - 'DOMAIN-SUFFIX,iprad-ryoma.com'
 - 'DOMAIN-SUFFIX,ird.co.jp'
 - 'DOMAIN-SUFFIX,jword.jp'
 - 'DOMAIN-SUFFIX,kaipoke.jp'
 - 'DOMAIN-SUFFIX,kantan.game'
-- 'DOMAIN-SUFFIX,kantan.gmo'
 - 'DOMAIN-SUFFIX,karabako-gmo.com'
-- 'DOMAIN-SUFFIX,kigyo.gmo'
 - 'DOMAIN-SUFFIX,kireipass.jp'
 - 'DOMAIN-SUFFIX,koukoku.jp'
 - 'DOMAIN-SUFFIX,kumagai.com'
@@ -138,16 +130,13 @@ payload:
 - 'DOMAIN-SUFFIX,pointtown.com'
 - 'DOMAIN-SUFFIX,prcm.jp'
 - 'DOMAIN-SUFFIX,pricesearch.jp'
-- 'DOMAIN-SUFFIX,product.gmo'
 - 'DOMAIN-SUFFIX,renshu.com'
-- 'DOMAIN-SUFFIX,security24.gmo'
 - 'DOMAIN-SUFFIX,seo-dash.net'
 - 'DOMAIN-SUFFIX,seodirector.ai'
 - 'DOMAIN-SUFFIX,seotimes.jp'
 - 'DOMAIN-SUFFIX,shisho.dev'
 - 'DOMAIN-SUFFIX,shop-pro.jp'
 - 'DOMAIN-SUFFIX,shuminavi.net'
-- 'DOMAIN-SUFFIX,slide2web.gmo'
 - 'DOMAIN-SUFFIX,smaad.net'
 - 'DOMAIN-SUFFIX,sokuresu.ai'
 - 'DOMAIN-SUFFIX,suzuri.jp'

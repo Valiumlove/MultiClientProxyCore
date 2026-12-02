@@ -2,12 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-12 19:45:48
-# DOMAIN: 2
+# UPDATED: 2026-12-02 12:06:26
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Dropbox.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Dropbox.list
+# LICENSE: MIT; 未声明许可证
 # DOMAIN-SUFFIX: 25
 
-DOMAIN,dropbox.zendesk.com
-DOMAIN,paper-attachments.s3.amazonaws.com
 DOMAIN-SUFFIX,addtodropbox.com
 DOMAIN-SUFFIX,dash.ai
 DOMAIN-SUFFIX,db.tt

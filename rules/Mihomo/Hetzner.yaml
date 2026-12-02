@@ -2,13 +2,13 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-12 19:39:59
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 # BEHAVIOR: classical
-# DOMAIN: 1
 # DOMAIN-SUFFIX: 14
 
 payload:
-- 'DOMAIN,sentry.hetzner.company'
 - 'DOMAIN-SUFFIX,first-ns.de'
 - 'DOMAIN-SUFFIX,hetzner-cloud.de'
 - 'DOMAIN-SUFFIX,hetzner.cloud'

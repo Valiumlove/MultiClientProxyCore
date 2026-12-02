@@ -2,15 +2,16 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-12 19:33:36
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 # BEHAVIOR: classical
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 7
+# DOMAIN-SUFFIX: 6
 
 payload:
 - 'DOMAIN,epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com'
 - 'DOMAIN,eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com'
-- 'DOMAIN-SUFFIX,cn.eset.com'
 - 'DOMAIN-SUFFIX,e5.sk'
 - 'DOMAIN-SUFFIX,eset.com'
 - 'DOMAIN-SUFFIX,eset.eu'

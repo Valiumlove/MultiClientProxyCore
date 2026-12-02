@@ -2,16 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 09:59:26
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/EA.list
+# LICENSE: MIT; 未声明许可证
 domain_set:
-  - cloudsync-prod.s3.amazonaws.com
-  - ea.tt.omtrdc.net
   - eaasserts-a.akamaihd.net
-  - eaassets-a.akamaihd.net
-  - origin-a.akamaihd.net
   - originasserts.akamaized.net
-  - rtm.tnt-ea.com
-  - ssl-lvlt.cdn.ea.com
 domain_suffix_set:
   - anthemgame.com
   - anthemthegame.com
@@ -140,7 +136,6 @@ domain_suffix_set:
   - projectapex.com
   - pvzgw2.com
   - pvzheroes.com
-  - rtm.tnt-ea.com
   - seaofsolitude.com
   - simcity-buildit.com
   - simcity.com
@@ -148,7 +143,6 @@ domain_suffix_set:
   - spearhead.kr
   - speedhunters.com
   - spore.com
-  - ssl-lvlt.cdn.ea.com
   - ssx3.com
   - starwarsbattlefront.com
   - starwarsbattlefront2.com

@@ -2,17 +2,17 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:54
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyPrivacy.list https://ruleset.skk.moe/List/non_ip/reject-drop.conf https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf
+# LICENSE: CC BY-SA 4.0; AGPL-3.0
 no_resolve: true
 domain_set:
   - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - api.segment.io
-  - data.bilibili.com
   - dataflow.biliapi.com
   - livewebbs2pcdn.msstatic.com
   - nom.telemetrydeck.com
   - qn-cdnfile1pcdn.msstatic.com
-  - stat.youpin.mi.com
   - stats.grafana.org
   - stun.douyucdn.cn
   - stun1.douyucdn.cn
@@ -2885,7 +2885,6 @@ domain_suffix_set:
   - a8.tour-sys.com
   - a8.tour.jtrip.co.jp
   - a8.toyoumo.jp
-  - a8.track.entry.dokoyorimo.com
   - a8.triple-m.jp
   - a8.tscubic.com
   - a8.uchi-iwai.net
@@ -12218,8 +12217,6 @@ domain_suffix_set:
   - etx.indiatimes.com
   - etznkn.ec-store.net
   - eu-1-id5-sync.com
-  - eu-mobile.events.data.microsoft.com
-  - eu-office.events.data.microsoft.com
   - eu.business.samsung.com
   - eu.cignaglobalhealth.com
   - eu.gldn.io
@@ -22255,7 +22252,6 @@ domain_suffix_set:
   - mit.dws.de
   - mit.postbank.de
   - mit.researchlog.db.com
-  - mit.researchlog.dbresearch.com
   - mit.researchlog.dbresearch.de
   - mit3app.3.dk
   - mitour.de
@@ -38413,7 +38409,6 @@ domain_suffix_set:
   - vonvdn.garden.ne.jp
   - voqysr.afr-web.co.jp
   - voroud.wine.com.br
-  - vortex.data.microsoft.com
   - vortex.hulu.com
   - vote.speaqapp.com
   - votedotorg.outvote.io

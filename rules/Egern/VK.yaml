@@ -2,26 +2,13 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:17:30
-domain_set:
-  - adblogger.vk.com
-  - adblogger.vk.ru
-  - ads.vk.com
-  - ads.vk.ru
-  - adv.vk.ru
-  - advk.vk.ru
-  - analytics.vk.ru
-  - stats.vk-portal.net
-  - target.vk.com
+# UPDATED: 2026-12-02 12:06:31
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/VK.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/VK.list
+# LICENSE: MIT; 未声明许可证
 domain_suffix_set:
-  - adv.vk.com
-  - analytics.vk.com
   - cdn-vk.net
   - cdn-vk.ru
-  - ms.vk.com
-  - ms.vk.ru
   - mvk.com
-  - target.vk.ru
   - userapi.com
   - userapi.ru
   - vk-analytics.ru

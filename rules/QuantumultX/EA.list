@@ -2,18 +2,14 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 09:59:27
-# HOST: 8
-# HOST-SUFFIX: 165
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/EA.list
+# LICENSE: MIT; 未声明许可证
+# HOST: 2
+# HOST-SUFFIX: 163
 
-HOST,cloudsync-prod.s3.amazonaws.com,EA
-HOST,ea.tt.omtrdc.net,EA
 HOST,eaasserts-a.akamaihd.net,EA
-HOST,eaassets-a.akamaihd.net,EA
-HOST,origin-a.akamaihd.net,EA
 HOST,originasserts.akamaized.net,EA
-HOST,rtm.tnt-ea.com,EA
-HOST,ssl-lvlt.cdn.ea.com,EA
 HOST-SUFFIX,anthemgame.com,EA
 HOST-SUFFIX,anthemthegame.com,EA
 HOST-SUFFIX,apexlegends.com,EA
@@ -141,7 +137,6 @@ HOST-SUFFIX,popcap.com,EA
 HOST-SUFFIX,projectapex.com,EA
 HOST-SUFFIX,pvzgw2.com,EA
 HOST-SUFFIX,pvzheroes.com,EA
-HOST-SUFFIX,rtm.tnt-ea.com,EA
 HOST-SUFFIX,seaofsolitude.com,EA
 HOST-SUFFIX,simcity-buildit.com,EA
 HOST-SUFFIX,simcity.com,EA
@@ -149,7 +144,6 @@ HOST-SUFFIX,skate2.com,EA
 HOST-SUFFIX,spearhead.kr,EA
 HOST-SUFFIX,speedhunters.com,EA
 HOST-SUFFIX,spore.com,EA
-HOST-SUFFIX,ssl-lvlt.cdn.ea.com,EA
 HOST-SUFFIX,ssx3.com,EA
 HOST-SUFFIX,starwarsbattlefront.com,EA
 HOST-SUFFIX,starwarsbattlefront2.com,EA

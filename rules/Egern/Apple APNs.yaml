@@ -1,8 +1,10 @@
-# NAME: Apple APNs
+# NAME: AppleAPNs
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-18 22:30:36
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://raw.githubusercontent.com/ttyyss2233/Tool/main/shadowrocket/rules/apns.list
+# LICENSE: 未声明许可证
 no_resolve: true
 domain_suffix_set:
   - akadns.net

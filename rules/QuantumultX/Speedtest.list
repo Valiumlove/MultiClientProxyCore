@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:49
-# HOST: 3405
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
+# LICENSE: MIT; 未声明许可证; AGPL-3.0
+# HOST: 3406
 # HOST-SUFFIX: 130
 # HOST-KEYWORD: 1
 # USER-AGENT: 1
@@ -35,6 +37,7 @@ HOST,altoonaspeedtest.crowsnestbb.net,Speedtest
 HOST,alzenspeedtest.duckdns.org,Speedtest
 HOST,ams-eq6-tptest1.31173.se,Speedtest
 HOST,ams-speedtest.isp.htb.systems,Speedtest
+HOST,ams.speedtest.flavius.cloud,Speedtest
 HOST,ams.speedtest.rustbanned.net,Speedtest
 HOST,amsspeed.sharktech.net,Speedtest
 HOST,amsterdam.getstreamhosting.com,Speedtest
@@ -463,7 +466,6 @@ HOST,ookla-mispeed.rackgenius.com,Speedtest
 HOST,ookla-mrs.services.proxad.net,Speedtest
 HOST,ookla-rm.tech.tiscali.it,Speedtest
 HOST,ookla-server.vim.web.tr,Speedtest
-HOST,ookla-speedtest-central.hgconair.hgc.com.hk,Speedtest
 HOST,ookla-speedtest.e-ports.eu,Speedtest
 HOST,ookla-speedtest.hgconair.hgc.com.hk,Speedtest
 HOST,ookla-speedtest.iu13.net,Speedtest
@@ -615,6 +617,7 @@ HOST,purtel39.purtel.com,Speedtest
 HOST,purtel70.purtel.com,Speedtest
 HOST,puteaux3.d2m.c2d.liveservices.fr,Speedtest
 HOST,qld-speedtest.spirit.com.au,Speedtest
+HOST,qoeookla-albq-01.sys.comcast.net,Speedtest
 HOST,qoeookla-mimi-01.sys.comcast.net,Speedtest
 HOST,qoeookla-ncst-01.sys.comcast.net,Speedtest
 HOST,qoeookla-rmnd-01.sys.comcast.net,Speedtest
@@ -869,7 +872,6 @@ HOST,speed.datahouse.net,Speedtest
 HOST,speed.ddbroadband.co.in,Speedtest
 HOST,speed.de-west-02.wiit-cloud.io,Speedtest
 HOST,speed.dedi.zone,Speedtest
-HOST,speed.dler.io,Speedtest
 HOST,speed.econett.com.br,Speedtest
 HOST,speed.farknet.net,Speedtest
 HOST,speed.fgtelecom.com.br,Speedtest
@@ -1904,6 +1906,7 @@ HOST,speedtest.leer.jonasdevries.de,Speedtest
 HOST,speedtest.lekloud.net,Speedtest
 HOST,speedtest.lhr1.uk.as61049.net,Speedtest
 HOST,speedtest.lightsource1.com,Speedtest
+HOST,speedtest.lilypawdigital.net,Speedtest
 HOST,speedtest.limericknetworks.com,Speedtest
 HOST,speedtest.link.bm,Speedtest
 HOST,speedtest.linkamos.com.br,Speedtest
