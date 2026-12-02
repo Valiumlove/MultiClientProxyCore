@@ -116,7 +116,7 @@ rules:
 
 ```
 原始上游（ACL4SSR / v2fly / SukkaW / LM-Firefly / Loyalsoldier 等）
-        │  每日 08:00（北京时间）由 GitHub Actions 触发构建
+        │  每日 08:17（北京时间）由 GitHub Actions 触发构建
         ▼
 直抓与兜底 ── raw 与 jsDelivr 双通道抓取；抓不到的规则沿用上一版，不丢弃
         ▼
@@ -157,22 +157,48 @@ rules:
 | 上游失效时 | 对应订阅直接不可用 | 双通道抓取兜底；构建失败沿用上一版，不静默丢失 |
 | 检索与导入 | 到各项目仓库逐个找文件 | Lanxu Space 一站检索、一键导入；每个客户端目录附全量链接表 |
 
+## 规则类型与客户端支持
+
+下表是**本构建器对各客户端实际输出的规则类型**（不是客户端的全部能力清单）。模型中存在、但某客户端未输出的类型不会静默消失：未输出的条目数逐条记在 `index/<客户端>.json` 每条规则的 `dropped` 字段里。
+
+| 规则类型 | Surge | Loon | Shadowrocket | QuantumultX | Stash | Mihomo | Egern | SingBox |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DOMAIN | ✓ | ✓ | ✓ | ✓（HOST） | ✓ | ✓ | ✓ | ✓ |
+| DOMAIN-SUFFIX | ✓ | ✓ | ✓ | ✓（HOST-SUFFIX） | ✓ | ✓ | ✓ | ✓ |
+| DOMAIN-KEYWORD | ✓ | ✓ | ✓ | ✓（HOST-KEYWORD） | ✓ | ✓ | ✓ | ✓ |
+| DOMAIN-WILDCARD | ✓ | ✓ | ✓ | ✓（HOST-WILDCARD） | ✓ | ✓ | ✓ | — |
+| DOMAIN-REGEX | — | — | — | — | — | ✓ | — | ✓ |
+| USER-AGENT | ✓ | ✓ | ✓ | ✓ | ✓ | — | ✓ | — |
+| URL-REGEX | ✓ | ✓ | ✓ | — | — | — | ✓ | — |
+| IP-CIDR | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| IP-CIDR6 | ✓ | ✓ | ✓ | ✓（IP6-CIDR） | ✓ | ✓ | ✓ | ✓（并入 ip_cidr） |
+| IP-ASN | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — |
+| PROCESS-NAME | ✓ | ✓ | ✓ | — | — | — | — | ✓ |
+
+注：Loon 的 DOMAIN-WILDCARD 需要 Loon 3.5.3 及以上版本，旧版本无法识别这类行；Mihomo 的 DOMAIN-REGEX 仅在其 classical 行为下输出。
+
+## 更名与下线公告
+
+以下规则集将在**下一构建周期**更名，订阅地址随之变化：`Apple APNs` → `AppleAPNs`；`Assassin'sCreed-Odyssey` → `AssassinsCreed-Odyssey`；`Assassin'sCreed-Origins` → `AssassinsCreed-Origins`。更名后，旧地址文件会再保留一个版本周期才下线，请在过渡期内改用新地址订阅。
+
+同批调整：`HBOHK`、`HuluUSA` 因没有可靠的分区来源（候选来源 blackmatrix7/ios_rule_script 已归档停更，未予采用），已下线；`HBOUSA`、`HuluJP` 改为只用各自的分区来源（orsonleu 与 ACL4SSR），不再混入通用列表。
+
 ## FAQ
 
 **为什么不直接用 SukkaW / ACL4SSR？**
 只用一个客户端的话，直接订阅上游是很好的选择——本项目的数据本来就来自它们，本项目只是把「同一份数据、多端可用」这件事做成了自动管线。当你同时用两三个客户端、或者要把配置分享给用不同客户端的人时，逐个维护多份上游订阅的成本，就是这个项目想省掉的东西。
 
 **规则内容是你维护的吗？**
-不是。内容来自上游开源项目，本项目负责抓取、语义归一化与多端构建，不逐条人工审核 1,186 条规则。发现内容问题，建议优先反馈对应上游；也可以在本仓库提 Issue，我会协助定位是内容问题还是构建问题。
+不是。内容来自上游开源项目，本项目负责抓取、语义归一化与多端构建，不逐条人工审核 1,184 条规则。发现内容问题，建议优先反馈对应上游；也可以在本仓库提 Issue，我会协助定位是内容问题还是构建问题。
 
 **格式转换之后，规则语义和上游完全一致吗？**
-不做这种宣称。转换会逐项处理各上游的语义约定（例如 v2fly 分类的展开方式、Loyalsoldier 的 `+.` 后缀语义、AdGuard 的 `||域名^` 语法），但仍有已知差异：其一，Advertising 的精确域名（`DOMAIN`）条数与早期聚合站产物存在出入——当前为 1,332 条，后缀域名（`DOMAIN-SUFFIX`）226,325 条，后缀覆盖基本一致；其二，现有 22 条规则因上游未公开来源、或分类名无法映射，暂时沿用上一版内容而非重新构建。逐条清单与差异数据见 [docs/compatibility-exceptions.md](docs/compatibility-exceptions.md)。构建脚本与 state.json 都是公开的，欢迎核对。
+不做这种宣称。转换会逐项处理各上游的语义约定（例如 v2fly 分类的展开方式、Loyalsoldier 的 `+.` 后缀语义、AdGuard 的 `||域名^` 语法），但仍有已知差异：其一，Advertising 的精确域名（`DOMAIN`）条数与早期聚合站产物存在出入——当前为 1,332 条，后缀域名（`DOMAIN-SUFFIX`）226,325 条，后缀覆盖基本一致；其二，现有 22 条规则因上游未公开来源、或分类名无法映射，长期沿用冻结的旧版内容而非重新构建，索引中逐条标有 `stale` 与 `frozen_since`。逐条清单与差异数据见 [docs/compatibility-exceptions.md](docs/compatibility-exceptions.md)。构建脚本与 state.json 都是公开的，欢迎核对。
 
 **上游挂了，我的订阅会断吗？**
-不会因为单次构建失败就断。抓取走 raw 与 jsDelivr 双通道；某条规则当次构建不出来时，会自动沿用上一版内容并保留在索引中。你订阅的文件始终可访问，极少数规则可能短暂停留在旧版本。
+不会因为单次构建失败就断。抓取走 raw 与 jsDelivr 双通道；某条规则当次构建不出来时，会自动沿用上一版内容并保留在索引中，索引里会逐条标注 `stale` 与冻结起始日期 `frozen_since`。需要如实说明的是：现有 22 条规则不是短期沿用——其中 13 条因原始聚合来源未公开、内容冻结于 2026-08-27，9 条因 v2fly 分类名无法映射、冻结于 2026-11 月下旬；它们保留在目录里只是为了不让既有订阅失效，不代表内容新鲜，逐条清单见 [docs/compatibility-exceptions.md](docs/compatibility-exceptions.md)。其余规则的偶发沿用通常在下一日构建时恢复。
 
 **多久更新一次？**
-每天 08:00（北京时间）自动构建，也可手动触发。正文没有变化的规则文件不会被重写，所以偶尔的提交只包含 `index/` 与 `state.json` 元数据。
+每天 08:17（北京时间）自动构建，也可手动触发。正文没有变化的规则文件不会被重写，所以偶尔的提交只包含 `index/` 与 `state.json` 元数据。
 
 **可以给这个项目提需求或报问题吗？**
 欢迎 Issue 与 PR，详见下一节。
