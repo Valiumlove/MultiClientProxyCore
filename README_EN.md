@@ -116,7 +116,7 @@ rules:
 
 ```
 Original upstreams (ACL4SSR / v2fly / SukkaW / LM-Firefly / Loyalsoldier, …)
-        │  Build triggered daily at 08:00 (Beijing time) by GitHub Actions
+        │  Build triggered daily at 08:17 (Beijing time) by GitHub Actions
         ▼
 Direct fetch with fallback ── raw + jsDelivr dual channel; a rule that
                              cannot be fetched is carried over, never dropped
@@ -161,22 +161,48 @@ The upstream projects are excellent in their own right, and this project builds 
 | When an upstream breaks | That subscription simply stops working | Dual-channel fetch fallback; failed builds carry the previous version over instead of dropping it |
 | Finding & importing rules | Hunt through each project's repository file by file | One-stop search and one-click import on Lanxu Space; full link tables in every client directory |
 
+## Rule types by client
+
+The table below shows **which rule types this builder actually emits for each client** (not each client's full capability list). Types present in the unified model but not emitted for a client never disappear silently: the per-rule `dropped` field in `index/<client>.json` records exactly how many entries were not emitted.
+
+| Rule type | Surge | Loon | Shadowrocket | QuantumultX | Stash | Mihomo | Egern | SingBox |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DOMAIN | ✓ | ✓ | ✓ | ✓ (HOST) | ✓ | ✓ | ✓ | ✓ |
+| DOMAIN-SUFFIX | ✓ | ✓ | ✓ | ✓ (HOST-SUFFIX) | ✓ | ✓ | ✓ | ✓ |
+| DOMAIN-KEYWORD | ✓ | ✓ | ✓ | ✓ (HOST-KEYWORD) | ✓ | ✓ | ✓ | ✓ |
+| DOMAIN-WILDCARD | ✓ | ✓ | ✓ | ✓ (HOST-WILDCARD) | ✓ | ✓ | ✓ | — |
+| DOMAIN-REGEX | — | — | — | — | — | ✓ | — | ✓ |
+| USER-AGENT | ✓ | ✓ | ✓ | ✓ | ✓ | — | ✓ | — |
+| URL-REGEX | ✓ | ✓ | ✓ | — | — | — | ✓ | — |
+| IP-CIDR | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| IP-CIDR6 | ✓ | ✓ | ✓ | ✓ (IP6-CIDR) | ✓ | ✓ | ✓ | ✓ (merged into ip_cidr) |
+| IP-ASN | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — |
+| PROCESS-NAME | ✓ | ✓ | ✓ | — | — | — | — | ✓ |
+
+Notes: DOMAIN-WILDCARD in Loon requires Loon 3.5.3 or later; older versions cannot parse those lines. DOMAIN-REGEX for Mihomo is emitted for its classical behavior only.
+
+## Rename & removal notice
+
+The following rule sets will be renamed in the **next build cycle**, and their subscription URLs will change accordingly: `Apple APNs` → `AppleAPNs`; `Assassin'sCreed-Odyssey` → `AssassinsCreed-Odyssey`; `Assassin'sCreed-Origins` → `AssassinsCreed-Origins`. After the rename, files at the old URLs will be kept for one additional release cycle before removal — please switch your subscriptions to the new URLs during that window.
+
+In the same batch: `HBOHK` and `HuluUSA` were removed — no maintained regional source exists for them (the candidate source, blackmatrix7/ios_rule_script, has been archived and is no longer updated, so it was not adopted). `HBOUSA` and `HuluJP` now use only their regional sources (orsonleu and ACL4SSR respectively) instead of being diluted with generic lists.
+
 ## FAQ
 
 **Why not just use SukkaW / ACL4SSR directly?**
 If you only use one client, subscribing to the upstream directly is a great choice — the data here comes from those projects in the first place. This project simply turns "the same data, usable in every client" into an automatic pipeline. The cost it removes is maintaining several separate upstream subscriptions when you run two or three clients, or share configs with people who do.
 
 **Do you maintain the rule content yourself?**
-No. The content comes from upstream open-source projects; this project fetches it, normalizes its semantics and builds it for eight clients. The 1,186 rule sets are not hand-reviewed one by one. If you spot a content problem, please report it to the corresponding upstream as well — and feel free to open an issue here so we can pin down whether it is a content issue or a build issue.
+No. The content comes from upstream open-source projects; this project fetches it, normalizes its semantics and builds it for eight clients. The 1,184 rule sets are not hand-reviewed one by one. If you spot a content problem, please report it to the corresponding upstream as well — and feel free to open an issue here so we can pin down whether it is a content issue or a build issue.
 
 **After format conversion, are the rule semantics identical to upstream?**
-We make no such claim. The conversion handles each upstream's semantic conventions case by case (for example how v2fly categories expand, Loyalsoldier's `+.` suffix semantics, AdGuard's `||domain^` syntax), but known differences remain: the Advertising rule's exact-domain (`DOMAIN`) count is currently 1,332 against 226,325 suffix (`DOMAIN-SUFFIX`) entries — suffix coverage is nearly identical to what early aggregator sites produced, the exact-domain count is not — and 22 rule sets, whose upstream sources were never disclosed or whose category names cannot be mapped, are currently carried over from their previous version instead of being rebuilt. The item-by-item list and the difference data are in [docs/compatibility-exceptions.md](docs/compatibility-exceptions.md). The build script and state.json are public; you are welcome to verify.
+We make no such claim. The conversion handles each upstream's semantic conventions case by case (for example how v2fly categories expand, Loyalsoldier's `+.` suffix semantics, AdGuard's `||domain^` syntax), but known differences remain: the Advertising rule's exact-domain (`DOMAIN`) count is currently 1,332 against 226,325 suffix (`DOMAIN-SUFFIX`) entries — suffix coverage is nearly identical to what early aggregator sites produced, the exact-domain count is not — and 22 rule sets, whose upstream sources were never disclosed or whose category names cannot be mapped, are carried over long-term from a frozen previous version instead of being rebuilt; each is marked `stale` with a `frozen_since` date in the index. The item-by-item list and the difference data are in [docs/compatibility-exceptions.md](docs/compatibility-exceptions.md). The build script and state.json are public; you are welcome to verify.
 
 **If an upstream goes down, will my subscription break?**
-Not because of a single failed build. Fetching uses both raw and jsDelivr channels, and a rule that cannot be built in a run is carried over from its previous version and kept in the index. The file you subscribe to stays available; a handful of rules may briefly stay on an older version.
+Not because of a single failed build. Fetching uses both raw and jsDelivr channels, and a rule that cannot be built in a run is carried over from its previous version and kept in the index, marked `stale` with a `frozen_since` date. To state it plainly: the 22 known rule sets are not a short-term carry-over — 13 of them, whose original aggregation sources were never disclosed, have been frozen since 2026-08-27, and 9, whose v2fly category names cannot be mapped, since late November 2026. They stay in the index only so existing subscriptions keep working, not because their content is fresh; see [docs/compatibility-exceptions.md](docs/compatibility-exceptions.md) for the item-by-item list. Occasional carry-overs of any other rule normally recover in the next daily build.
 
 **How often is it updated?**
-Automatically every day at 08:00 (Beijing time), and manually triggerable. Rule files whose content did not change are not rewritten, so some commits contain only `index/` and `state.json` metadata.
+Automatically every day at 08:17 (Beijing time), and manually triggerable. Rule files whose content did not change are not rewritten, so some commits contain only `index/` and `state.json` metadata.
 
 **Can I request a feature or report a problem?**
 Yes — issues and PRs are welcome; see the next section.
