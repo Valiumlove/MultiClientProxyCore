@@ -46,6 +46,18 @@ jobs:
           FORCE_REWRITE: ${{ inputs.force_rewrite && '1' || '' }}
         run: node scripts/build.mjs ${{ inputs.force && '--force' || '' }}
 
+
+      - name: 编译二进制规则集
+        continue-on-error: true # 附加产物：编译失败不阻断规则同步，binary/ 保留上一版
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/bin-tools
+          curl -sL https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-amd64.tar.gz | tar -xz -C /tmp/bin-tools --strip-components=1 --no-same-owner
+          curl -sL https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1.19.34.gz | gzip -d > /tmp/bin-tools/mihomo
+          chmod +x /tmp/bin-tools/sing-box /tmp/bin-tools/mihomo
+          SING_BOX=/tmp/bin-tools/sing-box MIHOMO=/tmp/bin-tools/mihomo node scripts/compile-binary.mjs
+
       - name: 提交并推送
         shell: bash
         run: |
@@ -69,3 +81,10 @@ jobs:
           done
           echo "推送失败" >&2
           exit 1
+
+      - name: 双发 release 分支
+        shell: bash
+        run: |
+          git config user.name "rule-sync[bot]"
+          git config user.email "rule-sync[bot]@users.noreply.github.com"
+          bash scripts/publish-release.sh
