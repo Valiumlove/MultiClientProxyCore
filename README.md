@@ -35,14 +35,17 @@
 - 📥 **订阅链接模板**：
 
 ```
-https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/<客户端>/<规则名>.<扩展名>
+https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/<客户端>/<规则名>.<扩展名>
 ```
 
 `raw.githubusercontent.com` 访问不稳定时，用 jsDelivr 镜像：
 
 ```
-https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@main/rules/<客户端>/<规则名>.<扩展名>
+https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@release/rules/<客户端>/<规则名>.<扩展名>
 ```
+
+> 🗜️ **大列表推荐二进制格式**：`Advertising`、`ChinaIPs` 这类大规则集另有编译好的二进制版（SingBox 的 `.srs`、Mihomo 的 `.mrs`），客户端加载更快、内存占用更小，地址为 `https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/binary/SingBox/<规则名>.srs` 与 `.../binary/Mihomo/<规则名>.mrs`，每日随文本版同步编译。注意：含关键词/正则条目的规则没有 `.mrs` 域名集（无法无损表示），这类规则请用文本版；明细见 `binary/README.md`。
+> 订阅链接现已指向 `release` 产物分支（与 `main` 为同一批构建产物、每日同步）；此前发布的 `main` 分支链接仍可正常使用，不必急着更换。
 
 各客户端的完整规则链接表：
 
@@ -63,8 +66,8 @@ Surge：
 
 ```ini
 [Rule]
-RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Surge/Advertising.list,REJECT
-RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Surge/Direct.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/Surge/Advertising.list,REJECT
+RULE-SET,https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/Surge/Direct.list,DIRECT
 ```
 
 Mihomo / Stash：
@@ -74,7 +77,7 @@ rule-providers:
   advertising:
     type: http
     behavior: classical
-    url: "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Mihomo/Advertising.yaml"
+    url: "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/Mihomo/Advertising.yaml"
     path: ./ruleset/advertising.yaml
     interval: 86400
 
@@ -86,7 +89,7 @@ Quantumult X：
 
 ```ini
 [filter_remote]
-https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/QuantumultX/Advertising.list, tag=Advertising, force-policy=reject, update-interval=86400
+https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/QuantumultX/Advertising.list, tag=Advertising, force-policy=reject, update-interval=86400
 ```
 
 Sing-box：
@@ -96,7 +99,7 @@ Sing-box：
   "type": "remote",
   "tag": "advertising",
   "format": "source",
-  "url": "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/SingBox/Advertising.json",
+  "url": "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/SingBox/Advertising.json",
   "download_detour": "direct"
 }
 ```
@@ -105,7 +108,7 @@ Egern：
 
 ```yaml
 rules:
-  - rule_set: "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/rules/Egern/Advertising.yaml"
+  - rule_set: "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/Egern/Advertising.yaml"
     policy: Reject
     update_interval: 86400
 ```
