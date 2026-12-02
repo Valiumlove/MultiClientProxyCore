@@ -6,6 +6,7 @@
 import { mkdir, writeFile, readFile, access, appendFile, readdir, rm } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { createHash } from "node:crypto";
+import { pathToFileURL } from "node:url";
 
 const ROOT = process.cwd();
 const args = process.argv.slice(2);
@@ -271,23 +272,45 @@ function sortedModel(entries) {
   for (const [t, set] of model) model.set(t, [...set].sort());
   return model;
 }
+// 覆盖去重：DOMAIN 被同规则的 DOMAIN-SUFFIX 覆盖（相等或为其子域）、DOMAIN-SUFFIX 被更宽的
+// DOMAIN-SUFFIX 覆盖时，该条目在后缀匹配语义下不可达，删除不改变任何客户端的匹配结果。
+function pruneCovered(model) {
+  const suffixes = model.get("DOMAIN-SUFFIX");
+  if (!suffixes?.length) return 0;
+  const sufSet = new Set(suffixes);
+  const coveredByParent = (d) => { let i = d.indexOf("."); while (i !== -1) { if (sufSet.has(d.slice(i + 1))) return true; i = d.indexOf(".", i + 1); } return false; };
+  let pruned = 0;
+  const doms = model.get("DOMAIN");
+  if (doms) {
+    const kept = doms.filter((d) => !sufSet.has(d) && !coveredByParent(d));
+    pruned += doms.length - kept.length;
+    if (kept.length) model.set("DOMAIN", kept); else model.delete("DOMAIN");
+  }
+  const keptSuf = suffixes.filter((x) => !coveredByParent(x));
+  pruned += suffixes.length - keptSuf.length;
+  if (keptSuf.length) model.set("DOMAIN-SUFFIX", keptSuf); else model.delete("DOMAIN-SUFFIX");
+  return pruned;
+}
 function ts() {
   const d = new Date();
   const p = (n) => String(n).padStart(2, "0");
   return `${d.getUTCFullYear()}-${p(d.getUTCMonth() + 1)}-${p(d.getUTCDate())} ${p(d.getUTCHours())}:${p(d.getUTCMinutes())}:${p(d.getUTCSeconds())}`;
 }
-function header(name, counts, extra = []) {
-  const lines = [`# NAME: ${name}`, `# AUTHOR: ${AUTHOR}`, `# REPO: ${REPO_URL}`, `# SITE: ${SITE_URL}`, `# UPDATED: ${ts()}`, ...extra];
+function header(name, counts, extra = [], meta = null) {
+  const lines = [`# NAME: ${name}`, `# AUTHOR: ${AUTHOR}`, `# REPO: ${REPO_URL}`, `# SITE: ${SITE_URL}`, `# UPDATED: ${ts()}`];
+  // 来源与许可证逐条标注（数据来自 LICENSES/THIRD-PARTY-NOTICES.md 的审计结果）；SingBox 为 JSON 无注释，不在此列
+  if (meta) lines.push(`# SOURCES: ${meta.sources.join(" ")}`, `# LICENSE: ${meta.licenses.join("; ")}`);
+  lines.push(...extra);
   for (const [t, n] of counts) lines.push(`# ${t}: ${n}`);
   return lines;
 }
 const pick = (model, types) => types.filter((t) => model.has(t)).map((t) => [t, model.get(t)]);
 
-function emitSurgeLike(name, model) {
+function emitSurgeLike(name, model, meta = null) {
   const order = ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD", "USER-AGENT", "URL-REGEX", "IP-CIDR", "IP-CIDR6", "IP-ASN", "PROCESS-NAME"];
   const groups = pick(model, order);
   const counts = groups.map(([t, v]) => [t, v.length]);
-  const head = header(name, counts);
+  const head = header(name, counts, [], meta);
   if (model.has("URL-REGEX")) head.push("# DESC: 包含URL-REGEX规则，建议搭配MITM模块使用");
   const body = [];
   for (const [t, vals] of groups) for (const v of vals) body.push(IP_TYPES.has(t) ? `${t},${v},no-resolve` : `${t},${v}`);
@@ -295,22 +318,22 @@ function emitSurgeLike(name, model) {
 }
 
 const QX_ORDER = [["DOMAIN", "HOST"], ["DOMAIN-SUFFIX", "HOST-SUFFIX"], ["DOMAIN-WILDCARD", "HOST-WILDCARD"], ["DOMAIN-KEYWORD", "HOST-KEYWORD"], ["USER-AGENT", "USER-AGENT"], ["IP-CIDR", "IP-CIDR"], ["IP-CIDR6", "IP6-CIDR"], ["IP-ASN", "IP-ASN"]];
-function emitQX(name, model) {
+function emitQX(name, model, meta = null) {
   const groups = QX_ORDER.filter(([m]) => model.has(m)).map(([m, q]) => [q, model.get(m)]);
   const counts = groups.map(([t, v]) => [t, v.length]);
   const body = [];
   for (const [t, vals] of groups) for (const v of vals) body.push(`${t},${v},${name}`);
-  return { text: [...header(name, counts), "", ...body, ""].join("\n"), counts: Object.fromEntries(counts), lines: body.length };
+  return { text: [...header(name, counts, [], meta), "", ...body, ""].join("\n"), counts: Object.fromEntries(counts), lines: body.length };
 }
 
-function emitClash(name, model, keepUA, keepRegex = false) {
+function emitClash(name, model, keepUA, keepRegex = false, meta = null) {
   const order = ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD", ...(keepRegex ? ["DOMAIN-REGEX"] : []), "IP-CIDR", "IP-CIDR6", "IP-ASN", ...(keepUA ? ["USER-AGENT"] : [])];
   const groups = pick(model, order);
   const counts = groups.map(([t, v]) => [t, v.length]);
   const body = [];
   for (const [t, vals] of groups) for (const v of vals) body.push(IP_TYPES.has(t) ? `${t},${v},no-resolve` : `${t},${v}`);
   const payload = body.map((l) => `- '${l.replace(/'/g, "''")}'`);
-  return { text: [...header(name, counts, ["# BEHAVIOR: classical"]), "", "payload:", ...payload, ""].join("\n"), counts: Object.fromEntries(counts), lines: body.length };
+  return { text: [...header(name, counts, ["# BEHAVIOR: classical"], meta), "", "payload:", ...payload, ""].join("\n"), counts: Object.fromEntries(counts), lines: body.length };
 }
 
 const EGERN_SETS = [["DOMAIN", "domain_set"], ["DOMAIN-SUFFIX", "domain_suffix_set"], ["DOMAIN-KEYWORD", "domain_keyword_set"], ["DOMAIN-WILDCARD", "domain_wildcard_set"], ["IP-CIDR", "ip_cidr_set"], ["IP-CIDR6", "ip_cidr6_set"], ["IP-ASN", "asn_set"], ["URL-REGEX", "url_regex_set"], ["USER-AGENT", "user_agent_set"]];
@@ -318,9 +341,10 @@ function yamlQuote(v, setName) {
   const need = setName === "ip_cidr6_set" || setName === "url_regex_set" || v.includes("*");
   return need ? `"${v.replace(/\\/g, "\\\\").replace(/"/g, '\\"')}"` : v;
 }
-function emitEgern(name, model) {
+function emitEgern(name, model, meta = null) {
   const groups = EGERN_SETS.filter(([m]) => model.has(m)).map(([m, s]) => [s, model.get(m)]);
   const lines = [`# NAME: ${name}`, `# AUTHOR: ${AUTHOR}`, `# REPO: ${REPO_URL}`, `# SITE: ${SITE_URL}`, `# UPDATED: ${ts()}`];
+  if (meta) lines.push(`# SOURCES: ${meta.sources.join(" ")}`, `# LICENSE: ${meta.licenses.join("; ")}`);
   if (model.has("IP-CIDR") || model.has("IP-CIDR6")) lines.push("no_resolve: true");
   let total = 0;
   const counts = {};
@@ -351,8 +375,8 @@ function emitSingBox(name, model) {
 const EMITTERS = {
   Surge: emitSurgeLike, Loon: emitSurgeLike, Shadowrocket: emitSurgeLike,
   QuantumultX: emitQX,
-  Stash: (n, m) => emitClash(n, m, true),
-  Mihomo: (n, m) => emitClash(n, m, false, true), // Mihomo classical 支持 DOMAIN-REGEX
+  Stash: (n, m, meta) => emitClash(n, m, true, false, meta),
+  Mihomo: (n, m, meta) => emitClash(n, m, false, true, meta), // Mihomo classical 支持 DOMAIN-REGEX
   Egern: emitEgern, SingBox: emitSingBox,
 };
 
@@ -363,7 +387,58 @@ const EMITTED_KEY_TO_MODEL = {
   SingBox: { domain: "DOMAIN", domain_suffix: "DOMAIN-SUFFIX", domain_keyword: "DOMAIN-KEYWORD", domain_regex: "DOMAIN-REGEX", process_name: "PROCESS-NAME" },
 };
 
+// 各上游仓库的许可证标注（与 LICENSES/THIRD-PARTY-NOTICES.md 审计结果一致；该文件变更时同步更新此处）
+const SOURCE_LICENSE = {
+  "https://github.com/ACL4SSR/ACL4SSR": "CC BY-SA 4.0",
+  "https://github.com/v2fly/domain-list-community": "MIT",
+  "https://github.com/Loyalsoldier/surge-rules": "GPL-3.0",
+  "https://github.com/Loyalsoldier/clash-rules": "GPL-3.0",
+  "https://github.com/LM-Firefly/Rules": "未声明许可证",
+  "https://github.com/sve1r/Rules-For-Quantumult-X": "MIT",
+  "https://github.com/dler-io/Rules": "未声明许可证",
+  "https://github.com/GeQ1an/Rules": "未声明许可证",
+  "https://github.com/Hackl0us/SS-Rule-Snippet": "AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）",
+  "https://github.com/VPSDance/ai-proxy-rules": "MIT",
+  "https://github.com/AdguardTeam/AdGuardSDNSFilter": "GPL-3.0",
+  "https://github.com/an0na/R": "未声明许可证",
+  "https://github.com/NobyDa/Script": "GPL-3.0",
+  "https://github.com/jinxinkai/clash-ai-rules": "未声明许可证",
+  "https://github.com/Elysian-Realme/FuGfConfig": "MIT",
+  "https://github.com/FQrabbit/SSTap-Rule": "Apache-2.0",
+  "https://github.com/limbopro/Adblock4limbo": "MIT",
+  "https://github.com/scomper/surge-list": "未声明许可证",
+  "https://github.com/NobyDa/ND-AD": "MIT",
+  "https://github.com/ttyyss2233/Tool": "未声明许可证",
+  "https://github.com/LuzMasonj/Quantumult": "未声明许可证",
+  "https://github.com/VirgilClyne/GetSomeFries": "GPL-3.0",
+  "https://github.com/Hackl0us/GeoIP2-CN": "GPL-3.0",
+  "https://github.com/misakaio/chnroutes2": "CC BY-SA 4.0",
+  "https://github.com/tkzc11/QX-Rules": "未声明许可证",
+  "https://github.com/QiuSimons/Netflix_IP": "未声明许可证",
+  "https://github.com/tugepaopao/Image-Storage": "未声明许可证",
+  "https://github.com/Semporia/Quantumult-X": "未声明许可证",
+  "https://github.com/Mazetsz/ACL4SSR": "CC BY-SA 4.0",
+  "https://github.com/JeffGu88/qx": "未声明许可证",
+  "https://github.com/orsonleu/surge": "未声明许可证",
+  "https://github.com/SukkaW/Surge": "AGPL-3.0",
+  "https://core.telegram.org/resources/cidr.txt": "非代码数据（未附许可证声明）",
+};
+function repoKeyOf(url) {
+  if (url === "https://github.com/v2fly/domain-list-community") return url;
+  const m = url.match(/^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\//);
+  if (m) return `https://github.com/${m[1]}/${m[2]}`;
+  if (url.includes("ruleset.skk.moe")) return "https://github.com/SukkaW/Surge";
+  if (url.includes("adguardteam.github.io")) return "https://github.com/AdguardTeam/AdGuardSDNSFilter";
+  if (url.includes("core.telegram.org")) return "https://core.telegram.org/resources/cidr.txt";
+  return url;
+}
+// 2026-12-02 公告的更名（新名 → 旧名）：旧名文件保留一个构建周期作别名，下个版本删除本表
+const RENAMED_FROM = { AppleAPNs: "Apple APNs", "AssassinsCreed-Odyssey": "Assassin'sCreed-Odyssey", "AssassinsCreed-Origins": "Assassin'sCreed-Origins" };
+
+export { parseSurgeList, parseClashYaml, parseQX, parseSukkaDomainset, parseAdGuard, parseDLC, dlcEntries, emitSurgeLike, emitQX, emitClash, emitEgern, emitSingBox, sortedModel, pruneCovered };
+
 // ---------- 主流程 ----------
+async function main() {
 const seed = JSON.parse(await readFile(join(ROOT, "config", "providers.json"), "utf-8"));
 // 仓库根 config.json 是历史遗留的运行参数，此前脚本并未读取；现接回其中两项：
 // concurrency（并发数）与 maxShrinkRatio（单条规则允许的最大缩水比例）。其余字段不引用。
@@ -376,6 +451,8 @@ const clients = CLIENTS.filter((c) => !ONLY_CLIENT || c === ONLY_CLIENT);
 console.log(`规则 ${ruleNames.length} 条，客户端 ${clients.join("/")}`);
 
 const models = new Map();
+const rawTotals = new Map();
+let prunedTotal = 0;
 const failedRules = [];
 await mapPool(ruleNames, POOL_SIZE, async (name) => {
   const providers = seed[name].providers || [];
@@ -388,7 +465,11 @@ await mapPool(ruleNames, POOL_SIZE, async (name) => {
   // 完整性保护：任一上游抓取失败即视为整条规则本次构建失败（走下方的沿用旧版逻辑），
   // 不用不完整的数据覆盖上一版完整内容——多来源规则尤其如此。
   if (!providers.length || okProviders === 0 || entries.length === 0 || failedProviders > 0) { failedRules.push(name); return; }
-  models.set(name, sortedModel(entries));
+  const model = sortedModel(entries);
+  rawTotals.set(name, [...model.values()].reduce((a, v) => a + v.length, 0));
+  const pruned = pruneCovered(model);
+  if (pruned) { prunedTotal += pruned; console.log(`  覆盖去重 ${name}: 剪除 ${pruned} 条被后缀覆盖的条目`); }
+  models.set(name, model);
 });
 console.log(`模型建成 ${models.size} 条，失败 ${failedRules.length} 条`);
 if (failedRules.length) console.log("失败规则:", failedRules.join(", "));
@@ -400,6 +481,8 @@ for (const c of clients) {
 }
 const prevCover = new Map();
 for (const c of clients) for (const r of prevIndexes[c]?.rules || []) if (!prevCover.has(r.name)) prevCover.set(r.name, r);
+// 更名规则在旧索引里只有旧名条目：给新名建别名映射，沿用/闸门/冻结起始日都按旧名条目走
+for (const [nn, on] of Object.entries(RENAMED_FROM)) if (prevCover.has(on) && !prevCover.has(nn)) prevCover.set(nn, prevCover.get(on));
 // 缩水保护：重建“成功”但条目数较上次暴跌（上游半截文件、列表被掏空等）同样视为失败并沿用旧版，
 // 避免没报错的缩水静默上线。确属上游永久精简时用 --force 跑一次即可接受新版。被拦规则逐条记入日志。
 // 缩水豁免：AdGuardSDNSFilterDirect 于 2026-12-02 按定义改为“只收 @@ 例外”，
@@ -411,11 +494,11 @@ if (!args.includes("--force")) {
     if (SHRINK_EXEMPT.has(name)) continue;
     const prev = prevCover.get(name);
     if (!prev || !(prev.total_line_count > 100)) continue;
-    const n = [...model.values()].reduce((a, v) => a + v.length, 0);
+    const n = rawTotals.get(name) ?? 0; // 与缩水保护比较的是去重前的原始条目数，去重是本地确定性变换、不算缩水
     if (n < prev.total_line_count * (1 - SHRINK_RATIO)) shrunkRules.push(name);
   }
   for (const name of shrunkRules) {
-    const n = [...models.get(name).values()].reduce((a, v) => a + v.length, 0);
+    const n = rawTotals.get(name) ?? 0;
     console.error(`缩水保护 ${name}: ${prevCover.get(name).total_line_count} -> ${n}（沿用旧版）`);
     models.delete(name);
     failedRules.push(name);
@@ -435,6 +518,16 @@ if (!ONLY_RULES && !ONLY_CLIENT && !args.includes("--force")) {
   if (newFail.length / ruleNames.length > maxRatio) { console.error(`新增失败率超限: ${newFail.length}/${ruleNames.length} > ${maxRatio}（新增失败: ${newFail.join(", ")}），中止（不写任何文件）`); process.exit(1); }
 }
 
+const metaCache = new Map();
+function metaFor(name) {
+  if (!metaCache.has(name)) {
+    const providers = seed[name].providers || [];
+    const licenses = [];
+    for (const u of providers) { const lic = SOURCE_LICENSE[repoKeyOf(u)] || "未声明许可证"; if (!licenses.includes(lic)) licenses.push(lic); }
+    metaCache.set(name, { sources: providers, licenses });
+  }
+  return metaCache.get(name);
+}
 const sha = (s) => createHash("sha256").update(s).digest("hex");
 const nowIso = new Date().toISOString();
 const today = nowIso.slice(0, 10);
@@ -442,7 +535,7 @@ const semanticOf = (text) => sha(text.split("\n").filter((l) => !l.startsWith("#
 let prevState = null;
 try { prevState = JSON.parse(await readFile(join(OUT, "state.json"), "utf-8")); } catch {}
 const state = { version: 1, clients: {} };
-const summary = { upstream: REPO_URL, clients: [] };
+const summary = { repository: REPO_URL, clients: [] };
 
 const RAW_BASE = "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main";
 const POPULAR = [["Advertising", "REJECT"], ["AdvertisingLite", "REJECT"], ["Privacy", "REJECT"], ["Direct", "DIRECT"], ["China", "DIRECT"], ["Global", "DIRECT"], ["Lan", "DIRECT"], ["YouTube", "PROXY"], ["Netflix", "PROXY"], ["Telegram", "PROXY"], ["OpenAI", "PROXY"], ["Spotify", "PROXY"], ["Steam", "PROXY"]];
@@ -497,14 +590,17 @@ for (const client of clients) {
   for (const name of ruleNames) {
     const model = models.get(name);
     if (!model) {
-      const prevEntry = (prevIndexes[client]?.rules || []).find((r) => r.name === name);
+      let prevEntry = (prevIndexes[client]?.rules || []).find((r) => r.name === name);
+      let carriedFromOldName = false;
+      if (!prevEntry && RENAMED_FROM[name]) { prevEntry = (prevIndexes[client]?.rules || []).find((r) => r.name === RENAMED_FROM[name]); carriedFromOldName = !!prevEntry; }
       if (prevEntry) {
         // 沿用旧索引条目，文件保持不动；同时如实标记 stale 与冻结起始日，索引消费者可见
-        const carriedEntry = { ...prevEntry, stale: true };
+        const carriedEntry = carriedFromOldName ? { ...prevEntry, name, file: `rules/${client}/${name}.${ext}`, stale: true } : { ...prevEntry, stale: true };
+        if (carriedFromOldName) { try { const oldP = join(OUT, prevEntry.file); const newP = join(OUT, "rules", client, `${name}.${ext}`); if (oldP !== newP) await writeFile(newP, await readFile(oldP, "utf-8")); } catch {} }
         const fsince = prevEntry.frozen_since || frozenSince.get(name);
         if (fsince) carriedEntry.frozen_since = fsince;
         indexRules.push(carriedEntry);
-        const prevSt = prevState?.clients?.[client]?.rules?.[name];
+        const prevSt = prevState?.clients?.[client]?.rules?.[name] || (carriedFromOldName ? prevState?.clients?.[client]?.rules?.[RENAMED_FROM[name]] : undefined);
         stateRules[name] = prevSt || { file: prevEntry.file, rule_updated_at: prevEntry.rule_updated_at ?? null, bytes: 0, sha256: "", semantic_sha256: "" };
         if (FORCE_REWRITE) {
           try {
@@ -525,7 +621,7 @@ for (const client of clients) {
       } else failed++;
       continue;
     }
-    const { text, counts, lines } = EMITTERS[client](name, model);
+    const { text, counts, lines } = EMITTERS[client](name, model, metaFor(name));
     // 输出丢弃可见化：模型中有、但该客户端输出器未输出的条目（多因其语法不支持该类型），记入索引 dropped
     const keyMap = EMITTED_KEY_TO_MODEL[client] || {};
     const emittedByModel = {};
@@ -559,6 +655,8 @@ for (const client of clients) {
     } else {
       await writeFile(p, text);
     }
+    // 更名别名：旧名文件同步一份相同内容，保留一个构建周期（见 RENAMED_FROM）
+    if (RENAMED_FROM[name]) { try { await writeFile(join(OUT, "rules", client, `${RENAMED_FROM[name]}.${ext}`), finalText); } catch {} }
     const types = Object.keys(counts).sort();
     const typeCounts = {}; for (const t of types) typeCounts[t] = counts[t];
     const entry = { name, chinese_name: seed[name].chinese_name || "", types, type_counts: typeCounts, total_line_count: lines, rule_updated_at: updatedAt, file: rel };
@@ -570,7 +668,7 @@ for (const client of clients) {
   indexRules.sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
   const index = { client, rule_file_extension: ext, rule_count: indexRules.length, total_line_count: totalLines, rules: indexRules };
   await mkdir(join(OUT, "index"), { recursive: true });
-  await writeFile(join(OUT, "index", `${client}.json`), JSON.stringify(index, null, 2) + "\n");
+  await writeFile(join(OUT, "index", `${client}.json`), JSON.stringify(index) + "\n");
   await writeFile(join(OUT, "rules", client, "README.md"), readmeFor(client, ext, indexRules, totalLines));
   state.clients[client] = { rule_count: indexRules.length, rules: stateRules };
   summary.clients.push({ client, rule_count: indexRules.length, total_line_count: totalLines, bytes: totalBytes, failed });
@@ -582,11 +680,19 @@ if (!ONLY_RULES && !ONLY_CLIENT) {
   for (const client of clients) {
     const dir = join(OUT, "rules", client);
     const keep = new Set(ruleNames.map((n) => `${n}.${EXT[client]}`)); keep.add("README.md");
+    for (const old of Object.values(RENAMED_FROM)) keep.add(`${old}.${EXT[client]}`);
     for (const f of await readdir(dir)) if (!keep.has(f)) { await rm(join(dir, f)); console.log(`清理孤儿文件: rules/${client}/${f}`); }
   }
 }
-await writeFile(join(OUT, "index", "summary.json"), JSON.stringify(summary, null, 2) + "\n");
-await writeFile(join(OUT, "state.json"), JSON.stringify(state, null, 2) + "\n");
+await writeFile(join(OUT, "index", "summary.json"), JSON.stringify(summary) + "\n");
+await writeFile(join(OUT, "state.json"), JSON.stringify(state) + "\n");
+// 根 README FAQ 的规则总数与本次构建同步（只替换数字，避免硬编码过期）；仅全量构建执行
+if (!ONLY_RULES && !ONLY_CLIENT) {
+  const total = ruleNames.length.toLocaleString("en-US");
+  for (const [file, re, fmt] of [["README.md", /不逐条人工审核 [\d,]+ 条规则/, (n) => `不逐条人工审核 ${n} 条规则`], ["README_EN.md", /The [\d,]+ rule sets are not hand-reviewed/, (n) => `The ${n} rule sets are not hand-reviewed`]]) {
+    try { const rp = join(OUT, file); const rt = await readFile(rp, "utf-8"); const ru = rt.replace(re, fmt(total)); if (ru !== rt) { await writeFile(rp, ru); console.log(`已同步 ${file} 规则总数为 ${total}`); } } catch {}
+  }
+}
 console.log("完成:", nowIso);
 // GitHub Actions 构建摘要：失败/沿用情况写入 Step Summary，免得翻日志（本地运行无此环境变量，跳过）
 if (process.env.GITHUB_STEP_SUMMARY) {
@@ -600,7 +706,11 @@ if (process.env.GITHUB_STEP_SUMMARY) {
     return Number.isFinite(t) ? ((Date.now() - t) / 86400000).toFixed(1) : "?";
   };
   const md = ["## 本次构建摘要", "", `- 成功构建: ${models.size} 条`, `- 失败沿用: ${carried.length} 条`, `- 真正丢失: ${lostRules.length} 条`];
+  if (prunedTotal) md.push(`- 覆盖去重: 共剪除 ${prunedTotal} 条被后缀覆盖的条目`);
   if (carried.length) { const lines = []; for (const n of carried) lines.push(`- ${n} · ${await ageDays(n)} 天`); md.push("", "沿用明细（规则 · 沿用天数）:", ...lines); }
   if (lostRules.length) md.push("", `真正丢失: ${lostRules.join(", ")}`);
   await appendFile(process.env.GITHUB_STEP_SUMMARY, md.join("\n") + "\n");
 }
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();
