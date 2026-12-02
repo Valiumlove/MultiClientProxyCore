@@ -74,7 +74,6 @@ const MODEL_TYPES = new Set(TYPE_ORDER);
 function normDomain(v) { return v.trim().toLowerCase().replace(/\.$/, ""); }
 function pushEntry(out, type, value) {
   if (!MODEL_TYPES.has(type) || !value) return;
-  if (String(value).includes("5ukk4w.skk.moe")) return; // Sukka 防抓取金丝雀域名，上游成品里没有
   if (type.startsWith("DOMAIN") && type !== "DOMAIN-REGEX" && type !== "DOMAIN-KEYWORD") value = normDomain(value);
   if (type === "DOMAIN" || type === "DOMAIN-SUFFIX" || type === "DOMAIN-WILDCARD") value = normDomain(value);
   out.push({ type, value: String(value).trim() });
@@ -537,7 +536,7 @@ try { prevState = JSON.parse(await readFile(join(OUT, "state.json"), "utf-8")); 
 const state = { version: 1, clients: {} };
 const summary = { repository: REPO_URL, clients: [] };
 
-const RAW_BASE = "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main";
+const RAW_BASE = "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release"; // 订阅链接指向 release 产物分支（第 12 项迁移）；main 上的同名文件保留兼容
 const POPULAR = [["Advertising", "REJECT"], ["AdvertisingLite", "REJECT"], ["Privacy", "REJECT"], ["Direct", "DIRECT"], ["China", "DIRECT"], ["Global", "DIRECT"], ["Lan", "DIRECT"], ["YouTube", "PROXY"], ["Netflix", "PROXY"], ["Telegram", "PROXY"], ["OpenAI", "PROXY"], ["Spotify", "PROXY"], ["Steam", "PROXY"]];
 function snippetFor(client, ext) {
   const url = (n) => `${RAW_BASE}/rules/${client}/${n}.${ext}`;
@@ -559,7 +558,7 @@ function readmeFor(client, ext, indexRules, totalLines) {
     `# ${client} 规则目录`, "",
     `> 上游：各原始规则源（v2fly / LM-Firefly / ACL4SSR / Sukka 等，见 [config/providers.json](../../config/providers.json)） · 本目录每天自动更新 · 本页由 [scripts/build.mjs](../../scripts/build.mjs) 生成，请勿手动编辑。`, "",
     `- 原始地址前缀：\`${RAW_BASE}/rules/${client}/\``,
-    `- 国内镜像（jsDelivr）：\`https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@main/rules/${client}/\``,
+    `- 国内镜像（jsDelivr）：\`https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@release/rules/${client}/\``,
     `- 规则数：**${indexRules.length}** · 总行数：**${totalLines}**`, "",
     "## 常用规则（可直接复制）", "",
     "> 下面的示例可直接粘贴到客户端配置里；策略名（`REJECT`/`Reject`、`DIRECT`/`Direct`、`PROXY`/`Proxy`）按客户端写法替换成你自己的策略组。", "",
