@@ -3,7 +3,7 @@
 // 直接抓取各规则的原始上游（v2fly / LM-Firefly / ACL4SSR / Sukka 等 34 个来源），
 // 解析 6 种语法为统一规则模型，再按 8 个客户端各自的语法输出。
 // 用法：node scripts/build.mjs [--only Surge] [--rules 115,Apple] [--out <dir>]
-import { mkdir, writeFile, readFile, access } from "node:fs/promises";
+import { mkdir, writeFile, readFile, access, appendFile } from "node:fs/promises";
 import { join, dirname } from "node:path";
 import { createHash } from "node:crypto";
 
@@ -42,7 +42,12 @@ async function fetchText(url, tries = 3) {
       try {
         const res = await fetch(u, {
           signal: AbortSignal.timeout(45000),
-          headers: { "User-Agent": "MultiClientProxyCore-build/1.0" },
+          headers: {
+            "User-Agent": "MultiClientProxyCore-build/1.0",
+            // GitHub API（如 DLC 目录树）带 token 提高限额；无 token 时行为与之前一致
+            ...(u.startsWith("https://api.github.com/") && process.env.GITHUB_TOKEN
+              ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {}),
+          },
           redirect: "follow",
         });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -56,9 +61,11 @@ async function fetchText(url, tries = 3) {
   throw last;
 }
 async function mapPool(items, size, fn) {
-  const out = [];
-  for (let i = 0; i < items.length; i += size) out.push(...await Promise.all(items.slice(i, i + size).map(fn)));
-  return out;
+  // 真正的工作队列：慢任务不再拖住整批（原实现按批 Promise.all 等待）
+  let i = 0;
+  await Promise.all(Array.from({ length: size }, async () => {
+    while (i < items.length) await fn(items[i++]);
+  }));
 }
 
 // ---------- 解析器：各家语法 → [{type, value}] ----------
@@ -85,6 +92,7 @@ function parseSurgeList(text, out = []) {
       const v = line.replace(/,$/, "");
       if (/^\d+\.\d+\.\d+\.\d+\/\d+$/.test(v)) pushEntry(out, "IP-CIDR", v);
       else if (/^[0-9a-fA-F:]+\/\d+$/.test(v) && v.includes(":")) pushEntry(out, "IP-CIDR6", v);
+      else if (v.includes("*")) pushEntry(out, "DOMAIN-WILDCARD", v);
       else if (/^[a-zA-Z0-9.*-]+(\.[a-zA-Z0-9-]+)+$/.test(v)) pushEntry(out, "DOMAIN-SUFFIX", v);
     }
   }
@@ -134,12 +142,16 @@ function parseSukkaDomainset(text, out = []) {
   return out;
 }
 
-// AdGuard DNS 语法：||domain^ 为拦截（→后缀），@@ 为例外（跳过），/.../ 正则跳过
-function parseAdGuard(text, out = []) {
+// AdGuard DNS 语法：||domain^ 为拦截（→后缀），@@ 为例外，/.../ 正则跳过
+// mode="block"（默认）只收拦截条目；mode="allow"（*Direct 变体）只收 @@ 例外条目——
+// 例外是上游明确不拦截的域名，作为直连/放行列表输出，避免 Direct 变体与拦截版内容完全重复。
+function parseAdGuard(text, out = [], mode = "block") {
   for (const raw of text.split(/\r?\n/)) {
     const line = raw.trim();
-    if (!line || line.startsWith("!") || line.startsWith("@@")) continue;
-    const m = line.match(/^\|\|([a-zA-Z0-9.*-]+)\^/);
+    if (!line || line.startsWith("!")) continue;
+    const isAllow = line.startsWith("@@");
+    if (isAllow !== (mode === "allow")) continue;
+    const m = line.replace(/^@@/, "").match(/^\|\|([a-zA-Z0-9.*-]+)\^/);
     if (m) {
       if (/^\d+\.\d+\.\d+\.\d+$/.test(m[1])) pushEntry(out, "IP-CIDR", `${m[1]}/32`);
       else if (m[1].includes("*")) pushEntry(out, "DOMAIN-WILDCARD", m[1]);
@@ -214,10 +226,14 @@ function kebab(name) {
   return name.replace(/([a-z0-9])([A-Z])/g, "$1-$2").replace(/([A-Z]+)([A-Z][a-z])/g, "$1-$2").toLowerCase();
 }
 const DLC_OVERRIDES = { China: "geolocation-cn", Game: "category-games", Developer: "category-dev", BiliBiliGame: "bilibili-game", ByteDanceAI: "bytedance-ai-!cn", CSPAN: "c-span", CityUHK: "cityu-hk", DoH: "category-doh", ECommerce: "category-ecommerce", Gemini: "google-gemini", GoogleDeepMind: "google-deepmind", JetBrainsAI: "jetbrains-ai", NICru: "nic-ru", NPM: "npmjs", Showtime: "showtimeanytime", SingTaoNews: "singtaonewscorp", VoIP: "category-voip", WholeFoods: "wholefoodsmarket", ChinaGame: "category-games-cn", GlobalGame: "category-games-!cn", GlobalCDN: "category-cdn-!cn", AndroidDownload: "category-android-app-download", PasswordManager: "category-password-management", Grok: "xai", SocialMediaGlobal: "category-social-media-!cn", URLShortener: "shorturl" };
+let dlcTreePromise = null;
 async function resolveDlcCategory(ruleName) {
   if (!dlcFileSet) {
-    const tree = JSON.parse(await fetchText("https://api.github.com/repos/v2fly/domain-list-community/git/trees/master?recursive=1"));
-    dlcFileSet = new Set(tree.tree.filter((t) => t.path.startsWith("data/") && t.type === "blob").map((t) => t.path.slice(5)));
+    // 记忆化进行中的请求：并发的首批调用共享同一次拉取，失败则清掉以便后续重试
+    dlcTreePromise ??= fetchText("https://api.github.com/repos/v2fly/domain-list-community/git/trees/master?recursive=1")
+      .then((t) => { dlcFileSet = new Set(JSON.parse(t).tree.filter((x) => x.path.startsWith("data/") && x.type === "blob").map((x) => x.path.slice(5))); })
+      .catch((e) => { dlcTreePromise = null; throw e; });
+    await dlcTreePromise;
   }
   if (DLC_OVERRIDES[ruleName] && dlcFileSet.has(DLC_OVERRIDES[ruleName])) return DLC_OVERRIDES[ruleName];
   const k = kebab(ruleName);
@@ -236,7 +252,7 @@ async function fetchProvider(url, ruleName) {
   }
   const text = await fetchText(url);
   if (url.includes("ruleset.skk.moe") && url.includes("/domainset/")) return parseSukkaDomainset(text);
-  if (url.includes("adguardteam.github.io")) return parseAdGuard(text);
+  if (url.includes("adguardteam.github.io")) return parseAdGuard(text, [], ruleName.endsWith("Direct") ? "allow" : "block");
   if (/^\s*payload:/m.test(text)) return parseClashYaml(text);
   const lines = text.split(/\r?\n/).filter((l) => l.trim() && !l.startsWith("#"));
   const qxHits = lines.filter((l) => /^(host|host-suffix|host-keyword|host-wildcard|ip6-cidr),/i.test(l)).length;
@@ -341,13 +357,19 @@ const EMITTERS = {
 
 // ---------- 主流程 ----------
 const seed = JSON.parse(await readFile(join(ROOT, "config", "providers.json"), "utf-8"));
+// 仓库根 config.json 是历史遗留的运行参数，此前脚本并未读取；现接回其中两项：
+// concurrency（并发数）与 maxShrinkRatio（单条规则允许的最大缩水比例）。其余字段不引用。
+let runCfg = {};
+try { runCfg = JSON.parse(await readFile(join(ROOT, "config.json"), "utf-8")); } catch {}
+const POOL_SIZE = runCfg.concurrency ?? 6;
+const SHRINK_RATIO = runCfg.maxShrinkRatio ?? 0.5;
 const ruleNames = Object.keys(seed).filter((n) => !ONLY_RULES || ONLY_RULES.includes(n));
 const clients = CLIENTS.filter((c) => !ONLY_CLIENT || c === ONLY_CLIENT);
 console.log(`规则 ${ruleNames.length} 条，客户端 ${clients.join("/")}`);
 
 const models = new Map();
 const failedRules = [];
-await mapPool(ruleNames, 6, async (name) => {
+await mapPool(ruleNames, POOL_SIZE, async (name) => {
   const providers = seed[name].providers || [];
   const entries = [];
   let okProviders = 0, failedProviders = 0;
@@ -370,9 +392,40 @@ for (const c of clients) {
 }
 const prevCover = new Map();
 for (const c of clients) for (const r of prevIndexes[c]?.rules || []) if (!prevCover.has(r.name)) prevCover.set(r.name, r);
+// 缩水保护：重建“成功”但条目数较上次暴跌（上游半截文件、列表被掏空等）同样视为失败并沿用旧版，
+// 避免没报错的缩水静默上线。确属上游永久精简时用 --force 跑一次即可接受新版。被拦规则逐条记入日志。
+// 缩水豁免：AdGuardSDNSFilterDirect 于 2026-12-02 按定义改为“只收 @@ 例外”，
+// 条目数从约 19.4 万降到约 200，这是预期的一次性缩水，不走缩水保护。
+const SHRINK_EXEMPT = new Set(["AdGuardSDNSFilterDirect"]);
+if (!args.includes("--force")) {
+  const shrunkRules = [];
+  for (const [name, model] of models) {
+    if (SHRINK_EXEMPT.has(name)) continue;
+    const prev = prevCover.get(name);
+    if (!prev || !(prev.total_line_count > 100)) continue;
+    const n = [...model.values()].reduce((a, v) => a + v.length, 0);
+    if (n < prev.total_line_count * (1 - SHRINK_RATIO)) shrunkRules.push(name);
+  }
+  for (const name of shrunkRules) {
+    const n = [...models.get(name).values()].reduce((a, v) => a + v.length, 0);
+    console.error(`缩水保护 ${name}: ${prevCover.get(name).total_line_count} -> ${n}（沿用旧版）`);
+    models.delete(name);
+    failedRules.push(name);
+  }
+  if (shrunkRules.length) console.log(`缩水保护拦截 ${shrunkRules.length} 条: ${shrunkRules.join(", ")}`);
+}
 const lostRules = failedRules.filter((n) => !prevCover.has(n));
 console.log(`其中可沿用旧版本 ${failedRules.length - lostRules.length} 条，真正丢失 ${lostRules.length} 条`);
 if (lostRules.length / ruleNames.length > 0.05 && !args.includes("--force")) { console.error("丢失率超过 5%，中止（不写任何文件）"); process.exit(1); }
+// 新增失败率闸门（config.json 的 maxFailureRatio，默认 2%）：本次失败（含缩水拦截）扣除已知冻结的
+// 22 条（见 docs/compatibility-exceptions.md）后占比超限，说明上游整体异常——整批中止、不写任何
+// 文件，GitHub 会按 job 失败发邮件；--force 可越过。仅全量构建生效（--only/--rules 子集不适用）。
+const FROZEN = new Set(["AdvertisingMiTV", "AppStore", "AsianMedia", "BuBeiDanCi", "ChinaIPTV", "GlobalIPTV", "GlobalScholar", "GoogleVoice", "MicrosoftEdge", "QuickConnect", "Siri", "TestFlight", "Weibo", "1Password", "BestTV", "Brave", "DingDong", "GlobalNetDisk", "HKOpenTV", "LuckinCoffee", "NowTV", "YundaExpress"]);
+if (!ONLY_RULES && !ONLY_CLIENT && !args.includes("--force")) {
+  const newFail = failedRules.filter((n) => !FROZEN.has(n));
+  const maxRatio = runCfg.maxFailureRatio ?? 0.02;
+  if (newFail.length / ruleNames.length > maxRatio) { console.error(`新增失败率超限: ${newFail.length}/${ruleNames.length} > ${maxRatio}（新增失败: ${newFail.join(", ")}），中止（不写任何文件）`); process.exit(1); }
+}
 
 const sha = (s) => createHash("sha256").update(s).digest("hex");
 const nowIso = new Date().toISOString();
@@ -492,3 +545,19 @@ for (const client of clients) {
 await writeFile(join(OUT, "index", "summary.json"), JSON.stringify(summary, null, 2) + "\n");
 await writeFile(join(OUT, "state.json"), JSON.stringify(state, null, 2) + "\n");
 console.log("完成:", nowIso);
+// GitHub Actions 构建摘要：失败/沿用情况写入 Step Summary，免得翻日志（本地运行无此环境变量，跳过）
+if (process.env.GITHUB_STEP_SUMMARY) {
+  const carried = failedRules.filter((n) => prevCover.has(n));
+  const ageDays = async (n) => {
+    let t = Date.parse(prevCover.get(n)?.rule_updated_at || "");
+    if (!Number.isFinite(t)) {
+      // 长期沿用的规则在索引里 rule_updated_at 为 null，改读其 Surge 文件头的 UPDATED 时间
+      try { const head = await readFile(join(OUT, "rules", "Surge", `${n}.list`), "utf-8"); const m = head.match(/# UPDATED: ([0-9-]+ [0-9:]+)/); if (m) t = Date.parse(m[1]); } catch {}
+    }
+    return Number.isFinite(t) ? ((Date.now() - t) / 86400000).toFixed(1) : "?";
+  };
+  const md = ["## 本次构建摘要", "", `- 成功构建: ${models.size} 条`, `- 失败沿用: ${carried.length} 条`, `- 真正丢失: ${lostRules.length} 条`];
+  if (carried.length) { const lines = []; for (const n of carried) lines.push(`- ${n} · ${await ageDays(n)} 天`); md.push("", "沿用明细（规则 · 沿用天数）:", ...lines); }
+  if (lostRules.length) md.push("", `真正丢失: ${lostRules.join(", ")}`);
+  await appendFile(process.env.GITHUB_STEP_SUMMARY, md.join("\n") + "\n");
+}
