@@ -262,11 +262,69 @@ async function fetchProvider(url, ruleName) {
 }
 
 // ---------- 输出器：统一模型 → 各客户端语法 ----------
+// 域名值合法性：含空格、逗号、斜杠、冒号的值在任何客户端都永远匹配不上
+// （如 ChinaMedia 上游混入的 "domestic media.cc"），进模型前直接丢弃。
+// 注意只按“不可能出现在主机名里”的字符过滤——中文/日文 IDN 域名是合法条目，不能误杀。
+const VALUE_BAD_CHARS = /[\s,\/:]/;
+// CIDR 归一化：主机位非零的写法（如 118.144.88.215/28）掩码到网络地址；
+// 解析不了的值原样返回（null），不丢数据。
+function normCidr(value) {
+  const m = /^(.+)\/(\d{1,3})$/.exec(value);
+  if (!m) return null;
+  const addr = m[1];
+  const pfx = Number(m[2]);
+  if (addr.includes(":")) {
+    let hex = addr;
+    if (hex.includes("::")) {
+      const halves = hex.split("::");
+      if (halves.length !== 2) return null;
+      const lp = halves[0] ? halves[0].split(":") : [];
+      const rp = halves[1] ? halves[1].split(":") : [];
+      if (lp.length + rp.length > 7) return null;
+      hex = [...lp, ...Array(8 - lp.length - rp.length).fill("0"), ...rp].join(":");
+    }
+    const parts = hex.split(":");
+    if (parts.length !== 8 || parts.some((p) => !/^[0-9a-fA-F]{1,4}$/.test(p)) || pfx > 128) return null;
+    let n = 0n;
+    for (const p of parts) n = (n << 16n) | BigInt(parseInt(p, 16));
+    const hostBits = 128n - BigInt(pfx);
+    const masked = hostBits === 128n ? 0n : (n >> hostBits) << hostBits;
+    if (masked === n) return value;
+    const groups = [];
+    for (let i = 0; i < 8; i++) groups.unshift(Number((masked >> BigInt(i * 16)) & 0xffffn));
+    let bestStart = -1, bestLen = 0, curStart = -1, curLen = 0;
+    groups.forEach((g, i) => {
+      if (g === 0) { if (curStart < 0) curStart = i; curLen++; if (curLen > bestLen) { bestLen = curLen; bestStart = curStart; } }
+      else { curStart = -1; curLen = 0; }
+    });
+    const hp = groups.map((g) => g.toString(16));
+    const rendered = bestLen >= 2 ? hp.slice(0, bestStart).join(":") + "::" + hp.slice(bestStart + bestLen).join(":") : hp.join(":");
+    return rendered + "/" + pfx;
+  }
+  const parts = addr.split(".");
+  if (parts.length !== 4 || parts.some((p) => !/^\d{1,3}$/.test(p) || Number(p) > 255) || pfx > 32) return null;
+  let n = 0n;
+  for (const p of parts) n = (n << 8n) | BigInt(Number(p));
+  const hostBits = 32n - BigInt(pfx);
+  const masked = hostBits === 32n ? 0n : (n >> hostBits) << hostBits;
+  if (masked === n) return value;
+  const octs = [];
+  for (let i = 0; i < 4; i++) octs.unshift(Number((masked >> BigInt(i * 8)) & 0xffn));
+  return octs.join(".") + "/" + pfx;
+}
+// 返回清理后的值；返回 null 表示该条目不合法、应丢弃。
+function sanitizeEntry(type, value) {
+  if (type === "DOMAIN" || type === "DOMAIN-SUFFIX" || type === "DOMAIN-WILDCARD" || type === "DOMAIN-KEYWORD") return VALUE_BAD_CHARS.test(value) ? null : value;
+  if (type === "IP-CIDR" || type === "IP-CIDR6") return normCidr(value) ?? value;
+  return value;
+}
 function sortedModel(entries) {
   const model = new Map();
   for (const { type, value } of entries) {
+    const v = sanitizeEntry(type, value);
+    if (v === null) continue;
     if (!model.has(type)) model.set(type, new Set());
-    model.get(type).add(value);
+    model.get(type).add(v);
   }
   for (const [t, set] of model) model.set(t, [...set].sort());
   return model;
