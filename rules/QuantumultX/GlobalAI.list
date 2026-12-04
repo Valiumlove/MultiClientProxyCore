@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:25
+# UPDATED: 2026-12-04 01:10:17
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
-# HOST: 72
+# HOST: 78
 # HOST-SUFFIX: 351
 # HOST-KEYWORD: 6
 # IP-CIDR: 4
@@ -14,6 +14,8 @@
 
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,GlobalAI
 HOST,ai.developer.meta.com,GlobalAI
+HOST,ai.youdao.com,GlobalAI
+HOST,aicloud-fe.ydstatic.com,GlobalAI
 HOST,alkalicore-pa.clients6.google.com,GlobalAI
 HOST,alkalimakersuite-pa.clients6.google.com,GlobalAI
 HOST,anthropic-com.ghost.io,GlobalAI
@@ -70,11 +72,14 @@ HOST,openai.qualtrics.com,GlobalAI
 HOST,openaiassets.blob.core.windows.net,GlobalAI
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,GlobalAI
 HOST,openaicomproductionae4b.blob.core.windows.net,GlobalAI
+HOST,openapi.youdao.com,GlobalAI
 HOST,ppl-ai-file-upload.s3.amazonaws.com,GlobalAI
 HOST,pplx-res.cloudinary.com,GlobalAI
 HOST,production-copilot-host-westus.webpubsub.azure.com,GlobalAI
 HOST,production-openaicom-storage.azureedge.net,GlobalAI
 HOST,q-developer-integration.us-east-1.api.aws,GlobalAI
+HOST,qanything.ai,GlobalAI
+HOST,qanything.youdao.com,GlobalAI
 HOST,qianfan.baidubce.com,GlobalAI
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,GlobalAI
 HOST,self.events.data.microsoft.com,GlobalAI
@@ -82,6 +87,7 @@ HOST,servd-anthropic-website.b-cdn.net,GlobalAI
 HOST,static.cloudflareinsights.com,GlobalAI
 HOST,storage.googleapis.com,GlobalAI
 HOST,sydney.bing.com,GlobalAI
+HOST,tokenplan.youdao.com,GlobalAI
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,GlobalAI
 HOST,yiyan.baidu.com,GlobalAI
 HOST-SUFFIX,abtestvm-sg.bytedance.com,GlobalAI

@@ -2,19 +2,19 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:25
+# UPDATED: 2026-12-04 01:10:17
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
-# HOST: 71
-# HOST-SUFFIX: 309
+# HOST: 75
+# HOST-SUFFIX: 312
 # HOST-KEYWORD: 5
 # IP-CIDR: 4
 # IP6-CIDR: 2
 # IP-ASN: 3
 
 HOST,ai.developer.meta.com,Copilot
-HOST,ai.meta.com,Copilot
-HOST,aidemos.meta.com,Copilot
+HOST,ai.youdao.com,Copilot
+HOST,aicloud-fe.ydstatic.com,Copilot
 HOST,alkalicore-pa.clients6.google.com,Copilot
 HOST,alkalimakersuite-pa.clients6.google.com,Copilot
 HOST,anthropic-com.ghost.io,Copilot
@@ -69,11 +69,14 @@ HOST,openai-api.arkoselabs.com,Copilot
 HOST,openaiassets.blob.core.windows.net,Copilot
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,Copilot
 HOST,openaicomproductionae4b.blob.core.windows.net,Copilot
+HOST,openapi.youdao.com,Copilot
 HOST,ppl-ai-file-upload.s3.amazonaws.com,Copilot
 HOST,pplx-res.cloudinary.com,Copilot
 HOST,production-copilot-host-westus.webpubsub.azure.com,Copilot
 HOST,production-openaicom-storage.azureedge.net,Copilot
 HOST,q-developer-integration.us-east-1.api.aws,Copilot
+HOST,qanything.ai,Copilot
+HOST,qanything.youdao.com,Copilot
 HOST,qianfan.baidubce.com,Copilot
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,Copilot
 HOST,self.events.data.microsoft.com,Copilot
@@ -81,15 +84,18 @@ HOST,servd-anthropic-website.b-cdn.net,Copilot
 HOST,static.cloudflareinsights.com,Copilot
 HOST,storage.googleapis.com,Copilot
 HOST,sydney.bing.com,Copilot
+HOST,tokenplan.youdao.com,Copilot
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Copilot
 HOST,yiyan.baidu.com,Copilot
 HOST-SUFFIX,abtestvm-sg.bytedance.com,Copilot
 HOST-SUFFIX,ai.cloudflare.com,Copilot
 HOST-SUFFIX,ai.com,Copilot
 HOST-SUFFIX,ai.google.dev,Copilot
+HOST-SUFFIX,ai.meta.com,Copilot
 HOST-SUFFIX,ai.studio,Copilot
 HOST-SUFFIX,aicode.googleapis.com,Copilot
 HOST-SUFFIX,aida.googleapis.com,Copilot
+HOST-SUFFIX,aidemos.meta.com,Copilot
 HOST-SUFFIX,aisandbox-pa.googleapis.com,Copilot
 HOST-SUFFIX,aistudio.google.com,Copilot
 HOST-SUFFIX,algolia.net,Copilot
@@ -375,6 +381,7 @@ HOST-SUFFIX,turn.livekit.cloud,Copilot
 HOST-SUFFIX,udio.com,Copilot
 HOST-SUFFIX,v0.app,Copilot
 HOST-SUFFIX,v0.dev,Copilot
+HOST-SUFFIX,vibes.ai,Copilot
 HOST-SUFFIX,windsurf.build,Copilot
 HOST-SUFFIX,windsurf.com,Copilot
 HOST-SUFFIX,x.ai,Copilot

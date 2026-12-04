@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:30
+# UPDATED: 2026-12-04 01:10:21
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 no_resolve: true
@@ -415,6 +415,7 @@ domain_suffix_set:
   - 95598pay.com
   - 95ykf.com
   - 962.net
+  - 96225.com
   - 9718.com
   - 97973.com
   - 97ting.com
@@ -1730,6 +1731,7 @@ domain_suffix_set:
   - cy.com
   - cyagen.com
   - cybtc.com
+  - cyctapp.com
   - cydiabc.top
   - cyol.com
   - cyol.net
@@ -2269,6 +2271,7 @@ domain_suffix_set:
   - flyme.com
   - flymeauto.com
   - fm365.com
+  - fmetro.net
   - fn-mart.com
   - fnjiasu.com
   - fnnas.com
@@ -2404,6 +2407,7 @@ domain_suffix_set:
   - fymallqa9.com
   - fzaqjy.com
   - fzfinancing.com
+  - fzmtr.com
   - fzwqq.com
   - g-cores.com
   - gaapqcloud.com
@@ -2592,6 +2596,7 @@ domain_suffix_set:
   - gzmtrticket.com
   - gztv.com
   - gzwanju.com
+  - gzyct.com
   - gzyowin.com
   - h2os.com
   - h3c.com
@@ -2733,6 +2738,7 @@ domain_suffix_set:
   - hktheone.com
   - hlgdata.com
   - hlzqgs.com
+  - hmhpay.com
   - hn-cbec.com
   - hnacargo.com
   - hnair.com
@@ -2889,6 +2895,9 @@ domain_suffix_set:
   - hzchengdun.net
   - hzdtv.tv
   - hzman.net
+  - hzmetro.com
+  - hzmetro.net
+  - i-amtr.com
   - i360mall.com
   - i3839.com
   - i8tq.com
@@ -4774,6 +4783,7 @@ domain_suffix_set:
   - shangc.net
   - shanghairc.com
   - shanghongbei.com
+  - shangri-la.com
   - shangshi360.com
   - shangyexinzhi.com
   - shangzhibo.tv
@@ -5034,6 +5044,7 @@ domain_suffix_set:
   - szhdy.com
   - szhk.com
   - szlcsc.com
+  - szlhtram.com
   - szmc.net
   - sznews.com
   - szpgm.com
@@ -6050,7 +6061,6 @@ domain_suffix_set:
   - xiguaapp.com
   - xiguashipin.net
   - xiguavideo.net
-  - xihuan
   - xilu.com
   - ximalaya.com
   - xin.xin
@@ -6091,10 +6101,13 @@ domain_suffix_set:
   - xkw.com
   - xmcdn.com
   - xmcimg.com
+  - xmecard.com
+  - xmgdjt.net
   - xmhouse.com
   - xmoj.tech
   - xn--8y0a063a
   - xn--9krt00a
+  - xn--ces58mzziik1c.com
   - xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s
   - xn--fiq64b
   - xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s
@@ -8680,6 +8693,7 @@ ip_cidr_set:
   - 163.61.202.0/23
   - 163.61.214.0/23
   - 165.101.70.0/24
+  - 165.99.4.0/24
   - 166.111.0.0/16
   - 167.139.0.0/16
   - 167.220.244.0/22

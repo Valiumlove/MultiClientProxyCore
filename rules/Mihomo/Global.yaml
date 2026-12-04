@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:24
+# UPDATED: 2026-12-04 01:10:16
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 # BEHAVIOR: classical
 # DOMAIN: 1823
-# DOMAIN-SUFFIX: 22470
+# DOMAIN-SUFFIX: 22471
 # DOMAIN-KEYWORD: 44
 # DOMAIN-WILDCARD: 61
 # IP-CIDR: 1
@@ -17161,6 +17161,7 @@ payload:
 - 'DOMAIN-SUFFIX,paysitesreviews.net'
 - 'DOMAIN-SUFFIX,paywb.com'
 - 'DOMAIN-SUFFIX,payypal.com'
+- 'DOMAIN-SUFFIX,payzonaecom.com'
 - 'DOMAIN-SUFFIX,pbabes.com'
 - 'DOMAIN-SUFFIX,pbjar1205.pro'
 - 'DOMAIN-SUFFIX,pbs.org'

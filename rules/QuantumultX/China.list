@@ -2,15 +2,15 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:25
+# UPDATED: 2026-12-04 01:10:17
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 # HOST: 21
-# HOST-SUFFIX: 6551
+# HOST-SUFFIX: 6564
 # HOST-WILDCARD: 2
 # HOST-KEYWORD: 10
 # USER-AGENT: 31
-# IP-CIDR: 3888
+# IP-CIDR: 3889
 # IP6-CIDR: 4
 
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,China
@@ -420,6 +420,7 @@ HOST-SUFFIX,95588.com,China
 HOST-SUFFIX,95598pay.com,China
 HOST-SUFFIX,95ykf.com,China
 HOST-SUFFIX,962.net,China
+HOST-SUFFIX,96225.com,China
 HOST-SUFFIX,9718.com,China
 HOST-SUFFIX,97973.com,China
 HOST-SUFFIX,97ting.com,China
@@ -1735,6 +1736,7 @@ HOST-SUFFIX,cxmt.com,China
 HOST-SUFFIX,cy.com,China
 HOST-SUFFIX,cyagen.com,China
 HOST-SUFFIX,cybtc.com,China
+HOST-SUFFIX,cyctapp.com,China
 HOST-SUFFIX,cydiabc.top,China
 HOST-SUFFIX,cyol.com,China
 HOST-SUFFIX,cyol.net,China
@@ -2274,6 +2276,7 @@ HOST-SUFFIX,flycua.com,China
 HOST-SUFFIX,flyme.com,China
 HOST-SUFFIX,flymeauto.com,China
 HOST-SUFFIX,fm365.com,China
+HOST-SUFFIX,fmetro.net,China
 HOST-SUFFIX,fn-mart.com,China
 HOST-SUFFIX,fnjiasu.com,China
 HOST-SUFFIX,fnnas.com,China
@@ -2409,6 +2412,7 @@ HOST-SUFFIX,fymallqa7.com,China
 HOST-SUFFIX,fymallqa9.com,China
 HOST-SUFFIX,fzaqjy.com,China
 HOST-SUFFIX,fzfinancing.com,China
+HOST-SUFFIX,fzmtr.com,China
 HOST-SUFFIX,fzwqq.com,China
 HOST-SUFFIX,g-cores.com,China
 HOST-SUFFIX,gaapqcloud.com,China
@@ -2597,6 +2601,7 @@ HOST-SUFFIX,gzmtr.com,China
 HOST-SUFFIX,gzmtrticket.com,China
 HOST-SUFFIX,gztv.com,China
 HOST-SUFFIX,gzwanju.com,China
+HOST-SUFFIX,gzyct.com,China
 HOST-SUFFIX,gzyowin.com,China
 HOST-SUFFIX,h2os.com,China
 HOST-SUFFIX,h3c.com,China
@@ -2738,6 +2743,7 @@ HOST-SUFFIX,hkserversolution.com,China
 HOST-SUFFIX,hktheone.com,China
 HOST-SUFFIX,hlgdata.com,China
 HOST-SUFFIX,hlzqgs.com,China
+HOST-SUFFIX,hmhpay.com,China
 HOST-SUFFIX,hn-cbec.com,China
 HOST-SUFFIX,hnacargo.com,China
 HOST-SUFFIX,hnair.com,China
@@ -2894,6 +2900,9 @@ HOST-SUFFIX,hzchengdun.com,China
 HOST-SUFFIX,hzchengdun.net,China
 HOST-SUFFIX,hzdtv.tv,China
 HOST-SUFFIX,hzman.net,China
+HOST-SUFFIX,hzmetro.com,China
+HOST-SUFFIX,hzmetro.net,China
+HOST-SUFFIX,i-amtr.com,China
 HOST-SUFFIX,i360mall.com,China
 HOST-SUFFIX,i3839.com,China
 HOST-SUFFIX,i8tq.com,China
@@ -4779,6 +4788,7 @@ HOST-SUFFIX,shang360.com,China
 HOST-SUFFIX,shangc.net,China
 HOST-SUFFIX,shanghairc.com,China
 HOST-SUFFIX,shanghongbei.com,China
+HOST-SUFFIX,shangri-la.com,China
 HOST-SUFFIX,shangshi360.com,China
 HOST-SUFFIX,shangyexinzhi.com,China
 HOST-SUFFIX,shangzhibo.tv,China
@@ -5039,6 +5049,7 @@ HOST-SUFFIX,szfw.org,China
 HOST-SUFFIX,szhdy.com,China
 HOST-SUFFIX,szhk.com,China
 HOST-SUFFIX,szlcsc.com,China
+HOST-SUFFIX,szlhtram.com,China
 HOST-SUFFIX,szmc.net,China
 HOST-SUFFIX,sznews.com,China
 HOST-SUFFIX,szpgm.com,China
@@ -6055,7 +6066,6 @@ HOST-SUFFIX,xiezuocat.com,China
 HOST-SUFFIX,xiguaapp.com,China
 HOST-SUFFIX,xiguashipin.net,China
 HOST-SUFFIX,xiguavideo.net,China
-HOST-SUFFIX,xihuan,China
 HOST-SUFFIX,xilu.com,China
 HOST-SUFFIX,ximalaya.com,China
 HOST-SUFFIX,xin.xin,China
@@ -6096,10 +6106,13 @@ HOST-SUFFIX,xjoycity.com,China
 HOST-SUFFIX,xkw.com,China
 HOST-SUFFIX,xmcdn.com,China
 HOST-SUFFIX,xmcimg.com,China
+HOST-SUFFIX,xmecard.com,China
+HOST-SUFFIX,xmgdjt.net,China
 HOST-SUFFIX,xmhouse.com,China
 HOST-SUFFIX,xmoj.tech,China
 HOST-SUFFIX,xn--8y0a063a,China
 HOST-SUFFIX,xn--9krt00a,China
+HOST-SUFFIX,xn--ces58mzziik1c.com,China
 HOST-SUFFIX,xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s,China
 HOST-SUFFIX,xn--fiq64b,China
 HOST-SUFFIX,xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s,China
@@ -8713,6 +8726,7 @@ IP-CIDR,163.61.178.0/23,China
 IP-CIDR,163.61.202.0/23,China
 IP-CIDR,163.61.214.0/23,China
 IP-CIDR,165.101.70.0/24,China
+IP-CIDR,165.99.4.0/24,China
 IP-CIDR,166.111.0.0/16,China
 IP-CIDR,167.139.0.0/16,China
 IP-CIDR,167.220.244.0/22,China

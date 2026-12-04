@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:23
+# UPDATED: 2026-12-04 01:10:16
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/360.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/360.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Qihoo360.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 283
+# DOMAIN-SUFFIX: 282
 
 payload:
 - 'DOMAIN-SUFFIX,0360.cn'
@@ -280,7 +280,6 @@ payload:
 - 'DOMAIN-SUFFIX,xianousiqi.com'
 - 'DOMAIN-SUFFIX,xiaoluyouxuan.com'
 - 'DOMAIN-SUFFIX,xiaoluzhidian.com'
-- 'DOMAIN-SUFFIX,xihuan'
 - 'DOMAIN-SUFFIX,xihuan.me'
 - 'DOMAIN-SUFFIX,xjietiao.com'
 - 'DOMAIN-SUFFIX,yiwanzhushou.com'

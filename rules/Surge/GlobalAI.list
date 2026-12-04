@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:22
+# UPDATED: 2026-12-04 01:10:15
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
-# DOMAIN: 72
+# DOMAIN: 78
 # DOMAIN-SUFFIX: 351
 # DOMAIN-KEYWORD: 6
 # URL-REGEX: 1
@@ -17,6 +17,8 @@
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,ai.developer.meta.com
+DOMAIN,ai.youdao.com
+DOMAIN,aicloud-fe.ydstatic.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
@@ -73,11 +75,14 @@ DOMAIN,openai.qualtrics.com
 DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
+DOMAIN,openapi.youdao.com
 DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,q-developer-integration.us-east-1.api.aws
+DOMAIN,qanything.ai
+DOMAIN,qanything.youdao.com
 DOMAIN,qianfan.baidubce.com
 DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
 DOMAIN,self.events.data.microsoft.com
@@ -85,6 +90,7 @@ DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,static.cloudflareinsights.com
 DOMAIN,storage.googleapis.com
 DOMAIN,sydney.bing.com
+DOMAIN,tokenplan.youdao.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,yiyan.baidu.com
 DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
