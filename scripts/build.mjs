@@ -337,7 +337,22 @@ function emitClash(name, model, keepUA, keepRegex = false, meta = null) {
 
 const EGERN_SETS = [["DOMAIN", "domain_set"], ["DOMAIN-SUFFIX", "domain_suffix_set"], ["DOMAIN-KEYWORD", "domain_keyword_set"], ["DOMAIN-WILDCARD", "domain_wildcard_set"], ["IP-CIDR", "ip_cidr_set"], ["IP-CIDR6", "ip_cidr6_set"], ["IP-ASN", "asn_set"], ["URL-REGEX", "url_regex_set"], ["USER-AGENT", "user_agent_set"]];
 function yamlQuote(v, setName) {
-  const need = setName === "ip_cidr6_set" || setName === "url_regex_set" || v.includes("*");
+  // Quote whenever a plain (unquoted) YAML scalar would not round-trip as the
+  // same string: values starting with a YAML indicator character (notably "%",
+  // which made percent-encoded USER-AGENT values break whole Egern files),
+  // values containing ": " or " #", pure numbers and YAML literals.
+  const need =
+    setName === "ip_cidr6_set" ||
+    setName === "url_regex_set" ||
+    v.includes("*") ||
+    v === "" ||
+    /^[-?:,\[\]{}#&*!|>'"%@`]/.test(v) ||
+    /^\s|\s$/.test(v) ||
+    /:\s/.test(v) ||
+    /:$/.test(v) ||
+    /\s#/.test(v) ||
+    /^(?:y|yes|n|no|true|false|on|off|null|~)$/i.test(v) ||
+    /^[-+]?\d+(?:\.\d+)?$/.test(v);
   return need ? `"${v.replace(/\\/g, "\\\\").replace(/"/g, '\\"')}"` : v;
 }
 function emitEgern(name, model, meta = null) {
