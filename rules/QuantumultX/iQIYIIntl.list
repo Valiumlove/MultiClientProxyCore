@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:13:14
+# UPDATED: 2026-12-04 04:20:01
+# SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/IqiyiHMT.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/iQIYI-Intl.list
+# LICENSE: CC BY-SA 4.0; 未声明许可证
 # HOST: 1
 # HOST-SUFFIX: 5
 # IP-CIDR: 14
@@ -18,7 +20,7 @@ IP-CIDR,110.238.107.47/32,iQIYIIntl
 IP-CIDR,118.26.32.162/32,iQIYIIntl
 IP-CIDR,159.138.102.146/32,iQIYIIntl
 IP-CIDR,184.51.102.0/24,iQIYIIntl
-IP-CIDR,203.74.95.130/28,iQIYIIntl
+IP-CIDR,203.74.95.128/28,iQIYIIntl
 IP-CIDR,203.80.97.203/32,iQIYIIntl
 IP-CIDR,210.71.227.202/32,iQIYIIntl
 IP-CIDR,23.200.145.146/32,iQIYIIntl

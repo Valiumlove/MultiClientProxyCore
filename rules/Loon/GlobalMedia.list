@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:26
+# UPDATED: 2026-12-04 04:20:01
 # SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Media/ForeignMedia.list https://ruleset.skk.moe/List/ip/stream.conf
 # LICENSE: CC BY-SA 4.0; MIT; AGPL-3.0
 # DOMAIN: 37
@@ -1247,7 +1247,7 @@ IP-CIDR,198.45.56.0/24,no-resolve
 IP-CIDR,203.116.0.0/16,no-resolve
 IP-CIDR,203.198.0.0/20,no-resolve
 IP-CIDR,203.198.80.0/21,no-resolve
-IP-CIDR,203.74.95.130/28,no-resolve
+IP-CIDR,203.74.95.128/28,no-resolve
 IP-CIDR,203.75.84.0/24,no-resolve
 IP-CIDR,203.80.97.203/32,no-resolve
 IP-CIDR,203.83.220.0/22,no-resolve
@@ -1410,7 +1410,7 @@ IP-CIDR,52.48.0.0/14,no-resolve
 IP-CIDR,52.5.0.0/16,no-resolve
 IP-CIDR,52.54.0.0/16,no-resolve
 IP-CIDR,52.7.0.0/16,no-resolve
-IP-CIDR,52.71.40.0/16,no-resolve
+IP-CIDR,52.71.0.0/16,no-resolve
 IP-CIDR,52.72.0.0/16,no-resolve
 IP-CIDR,52.88.0.0/15,no-resolve
 IP-CIDR,54.0.0.0/16,no-resolve

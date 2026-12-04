@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-04 01:10:18
+# UPDATED: 2026-12-04 04:20:01
 # SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyList.list https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyListChina.list https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/ad-domains.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/video-ad.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt https://raw.githubusercontent.com/an0na/R/master/Filter/AdBlock.list https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo.list https://raw.githubusercontent.com/scomper/surge-list/master/adblock.list https://raw.githubusercontent.com/scomper/surge-list/master/reject.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/AdReject.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/Hijacking.list https://ruleset.skk.moe/List/domainset/reject.conf https://ruleset.skk.moe/List/ip/reject.conf https://ruleset.skk.moe/List/non_ip/reject-drop.conf https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf https://ruleset.skk.moe/List/non_ip/reject.conf
 # LICENSE: CC BY-SA 4.0; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; 未声明许可证; MIT; AGPL-3.0
 # DOMAIN: 743
@@ -225770,7 +225770,7 @@ IP-CIDR,117.46.16.70/31,no-resolve
 IP-CIDR,117.46.7.204/32,no-resolve
 IP-CIDR,117.46.7.206/31,no-resolve
 IP-CIDR,118.144.88.126/32,no-resolve
-IP-CIDR,118.144.88.215/28,no-resolve
+IP-CIDR,118.144.88.208/28,no-resolve
 IP-CIDR,118.144.88.215/32,no-resolve
 IP-CIDR,118.144.88.216/32,no-resolve
 IP-CIDR,118.75.87.102/32,no-resolve
@@ -225828,7 +225828,7 @@ IP-CIDR,123.125.81.12/32,no-resolve
 IP-CIDR,123.129.254.11/32,no-resolve
 IP-CIDR,123.129.254.12/30,no-resolve
 IP-CIDR,123.129.254.16/30,no-resolve
-IP-CIDR,123.139.154.201/24,no-resolve
+IP-CIDR,123.139.154.0/24,no-resolve
 IP-CIDR,123.151.54.50/32,no-resolve
 IP-CIDR,123.56.152.96/32,no-resolve
 IP-CIDR,123.57.162.39/32,no-resolve
@@ -226029,9 +226029,9 @@ IP-CIDR,183.207.232.253/32,no-resolve
 IP-CIDR,183.221.242.172/32,no-resolve
 IP-CIDR,183.221.250.11/32,no-resolve
 IP-CIDR,183.224.40.24/32,no-resolve
-IP-CIDR,183.59.53.187/29,no-resolve
+IP-CIDR,183.59.53.184/29,no-resolve
 IP-CIDR,183.59.53.237/32,no-resolve
-IP-CIDR,183.6.188.226/29,no-resolve
+IP-CIDR,183.6.188.224/29,no-resolve
 IP-CIDR,183.92.123.145/32,no-resolve
 IP-CIDR,184.106.248.76/32,no-resolve
 IP-CIDR,185.100.157.222/32,no-resolve
@@ -226221,7 +226221,7 @@ IP-CIDR,211.161.101.106/32,no-resolve
 IP-CIDR,211.161.101.110/32,no-resolve
 IP-CIDR,211.167.105.131/32,no-resolve
 IP-CIDR,211.98.70.226/31,no-resolve
-IP-CIDR,211.98.71.195/29,no-resolve
+IP-CIDR,211.98.71.192/29,no-resolve
 IP-CIDR,211.98.71.195/32,no-resolve
 IP-CIDR,212.117.186.252/32,no-resolve
 IP-CIDR,212.117.190.201/32,no-resolve
@@ -226276,7 +226276,7 @@ IP-CIDR,221.179.140.0/24,no-resolve
 IP-CIDR,221.179.140.145/32,no-resolve
 IP-CIDR,221.179.183.0/24,no-resolve
 IP-CIDR,221.179.191.0/24,no-resolve
-IP-CIDR,221.179.46.190/25,no-resolve
+IP-CIDR,221.179.46.128/25,no-resolve
 IP-CIDR,221.179.46.190/32,no-resolve
 IP-CIDR,221.179.46.194/32,no-resolve
 IP-CIDR,221.192.153.41/32,no-resolve
@@ -226545,7 +226545,7 @@ IP-CIDR,59.47.187.147/32,no-resolve
 IP-CIDR,59.82.99.47/32,no-resolve
 IP-CIDR,60.13.60.19/32,no-resolve
 IP-CIDR,60.16.255.36/32,no-resolve
-IP-CIDR,60.19.29.21/28,no-resolve
+IP-CIDR,60.19.29.16/28,no-resolve
 IP-CIDR,60.19.29.21/32,no-resolve
 IP-CIDR,60.19.29.22/31,no-resolve
 IP-CIDR,60.19.29.24/30,no-resolve
@@ -226553,14 +226553,14 @@ IP-CIDR,60.190.139.164/32,no-resolve
 IP-CIDR,60.191.124.196/32,no-resolve
 IP-CIDR,60.191.124.236/32,no-resolve
 IP-CIDR,60.191.124.252/32,no-resolve
-IP-CIDR,60.210.17.12/24,no-resolve
+IP-CIDR,60.210.17.0/24,no-resolve
 IP-CIDR,60.7.133.200/32,no-resolve
 IP-CIDR,61.129.70.132/32,no-resolve
 IP-CIDR,61.131.208.210/31,no-resolve
 IP-CIDR,61.132.216.232/32,no-resolve
 IP-CIDR,61.132.221.146/32,no-resolve
+IP-CIDR,61.132.255.128/25,no-resolve
 IP-CIDR,61.132.255.212/32,no-resolve
-IP-CIDR,61.132.255.222/25,no-resolve
 IP-CIDR,61.139.8.101/32,no-resolve
 IP-CIDR,61.139.8.102/31,no-resolve
 IP-CIDR,61.139.8.104/32,no-resolve
@@ -226569,7 +226569,7 @@ IP-CIDR,61.152.223.15/32,no-resolve
 IP-CIDR,61.160.200.223/32,no-resolve
 IP-CIDR,61.160.200.242/32,no-resolve
 IP-CIDR,61.160.200.252/32,no-resolve
-IP-CIDR,61.174.50.167/25,no-resolve
+IP-CIDR,61.174.50.128/25,no-resolve
 IP-CIDR,61.174.50.214/32,no-resolve
 IP-CIDR,61.183.1.186/32,no-resolve
 IP-CIDR,61.191.12.74/32,no-resolve

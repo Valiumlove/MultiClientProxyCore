@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:06:46
+# UPDATED: 2026-12-04 04:20:05
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TeamViewer.list
+# LICENSE: MIT; CC BY-SA 4.0
 no_resolve: true
 domain_set:
   - client-teamviewer-com.trafficmanager.net
@@ -14,7 +16,7 @@ domain_suffix_set:
 ip_cidr_set:
   - 139.220.243.27/32
   - 172.16.102.56/32
-  - 185.188.32.1/28
+  - 185.188.32.0/28
   - 221.226.128.146/32
 ip_cidr6_set:
   - "2a0b:b580::/48"

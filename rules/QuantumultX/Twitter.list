@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:03:41
+# UPDATED: 2026-12-04 04:20:00
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Twitter.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Twitter.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Twitter.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Twitter.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # HOST-SUFFIX: 27
 # HOST-KEYWORD: 1
 # IP-CIDR: 8
@@ -35,7 +37,7 @@ HOST-SUFFIX,twvid.com,Twitter
 HOST-SUFFIX,vine.co,Twitter
 HOST-SUFFIX,x.com,Twitter
 HOST-KEYWORD,twitter,Twitter
-IP-CIDR,104.244.42.0/21,Twitter
+IP-CIDR,104.244.40.0/21,Twitter
 IP-CIDR,192.133.76.0/22,Twitter
 IP-CIDR,199.16.156.0/22,Twitter
 IP-CIDR,199.59.148.0/22,Twitter
