@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-04 01:10:21
+# UPDATED: 2026-12-04 03:08:26
 # SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyList.list https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyListChina.list https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/ad-domains.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/video-ad.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt https://raw.githubusercontent.com/an0na/R/master/Filter/AdBlock.list https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo.list https://raw.githubusercontent.com/scomper/surge-list/master/adblock.list https://raw.githubusercontent.com/scomper/surge-list/master/reject.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/AdReject.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/Hijacking.list https://ruleset.skk.moe/List/domainset/reject.conf https://ruleset.skk.moe/List/ip/reject.conf https://ruleset.skk.moe/List/non_ip/reject-drop.conf https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf https://ruleset.skk.moe/List/non_ip/reject.conf
 # LICENSE: CC BY-SA 4.0; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; 未声明许可证; MIT; AGPL-3.0
 no_resolve: true
@@ -125213,7 +125213,7 @@ domain_suffix_set:
   - nuldbyrastega.site
   - nuliq.calecimprofessional.com
   - nulkloxdolyss.online
-  - null
+  - "null"
   - null-point.com
   - nullevaporate.com
   - nullingacyls.com
@@ -225356,41 +225356,41 @@ domain_suffix_set:
   - zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
   - zzzzz4.52896368.com
 domain_keyword_set:
-  - -ad.a.yximgs.com
-  - -ad.ixigua.com
-  - -ad.sm.cn
-  - -ad.video.yximgs.com
-  - -ad.wtzw.com
-  - -adnow.com
-  - -adrevenue.appsflyersdk.com
-  - -ads.realmemobile.com
-  - -analytics-events.apple.com
-  - -attr.appsflyersdk.com
-  - -be-pack-sign.pglstatp-toutiao.com
-  - -be-pack.pglstatp-toutiao.com
-  - -business.vodafone.com
-  - -fin.meituan.com
-  - -go.experian.com
-  - -launches.appsflyersdk.com
-  - -logging.nextmedia.com
-  - -logsdk.kwai-pro.com
-  - -mktg.vodafone.com
-  - -normal.zijieapi.com
-  - -p2p-v2.pull.yximgs.com
-  - -p2p.pull.yximgs.com
-  - -pia.appsflyersdk.com
-  - -rtb.gravite.net
-  - -s2s.sensic.net
-  - -skadsdkless.appsflyersdk.com
-  - -spiky.clevertap-prod.com
-  - -ss.checkoutera.com
-  - -tracker.biliapi.net
-  - -txtagstore
-  - -ulog.ksapisrv.com
-  - -ulog.kwai-pro.com
-  - -ulog.region.kwai-pro.com
-  - -ulogl2.kwai-pro.com
-  - -ulogl2.kwaipros.com
+  - "-ad.a.yximgs.com"
+  - "-ad.ixigua.com"
+  - "-ad.sm.cn"
+  - "-ad.video.yximgs.com"
+  - "-ad.wtzw.com"
+  - "-adnow.com"
+  - "-adrevenue.appsflyersdk.com"
+  - "-ads.realmemobile.com"
+  - "-analytics-events.apple.com"
+  - "-attr.appsflyersdk.com"
+  - "-be-pack-sign.pglstatp-toutiao.com"
+  - "-be-pack.pglstatp-toutiao.com"
+  - "-business.vodafone.com"
+  - "-fin.meituan.com"
+  - "-go.experian.com"
+  - "-launches.appsflyersdk.com"
+  - "-logging.nextmedia.com"
+  - "-logsdk.kwai-pro.com"
+  - "-mktg.vodafone.com"
+  - "-normal.zijieapi.com"
+  - "-p2p-v2.pull.yximgs.com"
+  - "-p2p.pull.yximgs.com"
+  - "-pia.appsflyersdk.com"
+  - "-rtb.gravite.net"
+  - "-s2s.sensic.net"
+  - "-skadsdkless.appsflyersdk.com"
+  - "-spiky.clevertap-prod.com"
+  - "-ss.checkoutera.com"
+  - "-tracker.biliapi.net"
+  - "-txtagstore"
+  - "-ulog.ksapisrv.com"
+  - "-ulog.kwai-pro.com"
+  - "-ulog.region.kwai-pro.com"
+  - "-ulogl2.kwai-pro.com"
+  - "-ulogl2.kwaipros.com"
   - .bitiba.
   - .estream.
   - .footlocker.
@@ -226668,21 +226668,21 @@ ip_cidr6_set:
   - "2402:db40:5100:1011::5/128"
   - "240e:928:1400:10::25/128"
 asn_set:
-  - 1012
-  - 14651
-  - 18044
-  - 401111
-  - 5111
-  - 54625
-  - 60539
-  - 60842
-  - 61302
-  - 62489
-  - 62853
-  - 7257
-  - 7480
-  - 7719
-  - 945
+  - "1012"
+  - "14651"
+  - "18044"
+  - "401111"
+  - "5111"
+  - "54625"
+  - "60539"
+  - "60842"
+  - "61302"
+  - "62489"
+  - "62853"
+  - "7257"
+  - "7480"
+  - "7719"
+  - "945"
 url_regex_set:
   - "/\\d+/resolve"
   - "/\\d+/sign_d"

@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:30
+# UPDATED: 2026-12-04 03:08:26
 # SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Media/ForeignMedia.list https://ruleset.skk.moe/List/ip/stream.conf
 # LICENSE: CC BY-SA 4.0; MIT; AGPL-3.0
 no_resolve: true
@@ -1121,9 +1121,9 @@ domain_suffix_set:
   - zeeuk.com
   - zeriamerikes.com
 domain_keyword_set:
-  - -spotify-
-  - -spotify-com
-  - -tiktokcdn-com
+  - "-spotify-"
+  - "-spotify-com"
+  - "-tiktokcdn-com"
   - abematv.akamaized.net
   - apiproxy-device-prod-nlb-
   - avoddashs

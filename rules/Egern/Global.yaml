@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-04 01:10:21
+# UPDATED: 2026-12-04 03:08:26
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 no_resolve: true
@@ -16253,7 +16253,7 @@ domain_suffix_set:
   - nlt-media.com
   - nmbmw.com
   - nmsl.website
-  - no
+  - "no"
   - nodecdn.net
   - nodeget.com
   - nodeimage.com
@@ -24303,14 +24303,14 @@ domain_suffix_set:
   - zzgays.com
   - zzycdz.com
 domain_keyword_set:
-  - -assets.dmm.co.jp
-  - -assets.worldsex.com
-  - -cdn.eporner.com
-  - -files.gitbook.io
-  - -images.disco-api.com
-  - -res.cloudinary.com
-  - -thumbs.pornhost.com
-  - -thumbs.worldsex.com
+  - "-assets.dmm.co.jp"
+  - "-assets.worldsex.com"
+  - "-cdn.eporner.com"
+  - "-files.gitbook.io"
+  - "-images.disco-api.com"
+  - "-res.cloudinary.com"
+  - "-thumbs.pornhost.com"
+  - "-thumbs.worldsex.com"
   - 1drv
   - 99avcdn
   - amazon

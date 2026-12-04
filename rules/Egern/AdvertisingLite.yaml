@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-04 01:10:21
+# UPDATED: 2026-12-04 03:08:26
 # SOURCES: https://ruleset.skk.moe/List/domainset/reject.conf https://ruleset.skk.moe/List/non_ip/reject.conf
 # LICENSE: AGPL-3.0
 no_resolve: true
@@ -149092,39 +149092,39 @@ domain_suffix_set:
   - zzzoraclecloudsupportp07e10-app-hs.eloquademos.com
   - zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
 domain_keyword_set:
-  - -ad.a.yximgs.com
-  - -ad.ixigua.com
-  - -ad.sm.cn
-  - -ad.video.yximgs.com
-  - -ad.wtzw.com
-  - -adnow.com
-  - -adrevenue.appsflyersdk.com
-  - -ads.realmemobile.com
-  - -analytics-events.apple.com
-  - -attr.appsflyersdk.com
-  - -be-pack-sign.pglstatp-toutiao.com
-  - -be-pack.pglstatp-toutiao.com
-  - -business.vodafone.com
-  - -fin.meituan.com
-  - -go.experian.com
-  - -launches.appsflyersdk.com
-  - -logging.nextmedia.com
-  - -logsdk.kwai-pro.com
-  - -mktg.vodafone.com
-  - -normal.zijieapi.com
-  - -pia.appsflyersdk.com
-  - -rtb.gravite.net
-  - -s2s.sensic.net
-  - -skadsdkless.appsflyersdk.com
-  - -spiky.clevertap-prod.com
-  - -ss.checkoutera.com
-  - -tracker.biliapi.net
-  - -txtagstore
-  - -ulog.ksapisrv.com
-  - -ulog.kwai-pro.com
-  - -ulog.region.kwai-pro.com
-  - -ulogl2.kwai-pro.com
-  - -ulogl2.kwaipros.com
+  - "-ad.a.yximgs.com"
+  - "-ad.ixigua.com"
+  - "-ad.sm.cn"
+  - "-ad.video.yximgs.com"
+  - "-ad.wtzw.com"
+  - "-adnow.com"
+  - "-adrevenue.appsflyersdk.com"
+  - "-ads.realmemobile.com"
+  - "-analytics-events.apple.com"
+  - "-attr.appsflyersdk.com"
+  - "-be-pack-sign.pglstatp-toutiao.com"
+  - "-be-pack.pglstatp-toutiao.com"
+  - "-business.vodafone.com"
+  - "-fin.meituan.com"
+  - "-go.experian.com"
+  - "-launches.appsflyersdk.com"
+  - "-logging.nextmedia.com"
+  - "-logsdk.kwai-pro.com"
+  - "-mktg.vodafone.com"
+  - "-normal.zijieapi.com"
+  - "-pia.appsflyersdk.com"
+  - "-rtb.gravite.net"
+  - "-s2s.sensic.net"
+  - "-skadsdkless.appsflyersdk.com"
+  - "-spiky.clevertap-prod.com"
+  - "-ss.checkoutera.com"
+  - "-tracker.biliapi.net"
+  - "-txtagstore"
+  - "-ulog.ksapisrv.com"
+  - "-ulog.kwai-pro.com"
+  - "-ulog.region.kwai-pro.com"
+  - "-ulogl2.kwai-pro.com"
+  - "-ulogl2.kwaipros.com"
   - .bitiba.
   - .estream.
   - .footlocker.

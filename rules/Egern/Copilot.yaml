@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-04 01:10:21
+# UPDATED: 2026-12-04 03:08:26
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
 no_resolve: true
@@ -410,6 +410,6 @@ ip_cidr6_set:
   - "2604:f20::/32"
   - "2607:6bc0::/32"
 asn_set:
-  - 14061
-  - 399358
-  - 401518
+  - "14061"
+  - "399358"
+  - "401518"

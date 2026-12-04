@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:30
+# UPDATED: 2026-12-04 03:08:26
 # SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyPrivacy.list https://ruleset.skk.moe/List/non_ip/reject-drop.conf https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf
 # LICENSE: CC BY-SA 4.0; AGPL-3.0
 no_resolve: true
@@ -23021,7 +23021,7 @@ domain_suffix_set:
   - nu.esri.nl
   - nucgsx.indestructibleshoes.com
   - nukktn.dorko.hu
-  - null
+  - "null"
   - numbers.monthlyphotos.com
   - nums.upscale.app
   - nuquds.citizenwatch.com
@@ -40404,8 +40404,8 @@ domain_suffix_set:
   - zzqyxd.smartpozyczka.pl
   - zzsqqx.shopjapan.co.jp
 domain_keyword_set:
-  - -p2p-v2.pull.yximgs.com
-  - -p2p.pull.yximgs.com
+  - "-p2p-v2.pull.yximgs.com"
+  - "-p2p.pull.yximgs.com"
 domain_wildcard_set:
   - "dyp2p-*.douyucdn.cn"
   - "f-log*.grammarly.io"
