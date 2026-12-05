@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-04 01:10:17
+# UPDATED: 2026-12-05 07:58:23
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
 # HOST: 75
-# HOST-SUFFIX: 312
+# HOST-SUFFIX: 314
 # HOST-KEYWORD: 5
 # IP-CIDR: 4
 # IP6-CIDR: 2
@@ -310,6 +310,7 @@ HOST-SUFFIX,openai.com.cdn.cloudflare.net,Copilot
 HOST-SUFFIX,openai.org,Copilot
 HOST-SUFFIX,openaiapi-site.azureedge.net,Copilot
 HOST-SUFFIX,openaicom.imgix.net,Copilot
+HOST-SUFFIX,openaimerge.com,Copilot
 HOST-SUFFIX,openart.ai,Copilot
 HOST-SUFFIX,openclaw.ai,Copilot
 HOST-SUFFIX,opencode.ai,Copilot
@@ -346,6 +347,7 @@ HOST-SUFFIX,replit.dev,Copilot
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,Copilot
 HOST-SUFFIX,runway.com,Copilot
 HOST-SUFFIX,runwayml.com,Copilot
+HOST-SUFFIX,searchgpt.com,Copilot
 HOST-SUFFIX,segment.io,Copilot
 HOST-SUFFIX,sentry.io,Copilot
 HOST-SUFFIX,sf16-short-sg.bytedapm.com,Copilot

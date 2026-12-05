@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-04 03:08:26
+# UPDATED: 2026-12-05 07:58:27
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 no_resolve: true
@@ -16700,6 +16700,7 @@ domain_suffix_set:
   - open.firstory.me
   - openai.com
   - openai.org
+  - openaimerge.com
   - openamt.com
   - openapiplatform.com
   - openapiservice.com
@@ -18178,6 +18179,7 @@ domain_suffix_set:
   - qcomgeo2.com
   - qctconnect.com
   - qdiehzz7.me
+  - qgcmz.com
   - qi-gong.me
   - qiandao.today
   - qianglie.com
@@ -19068,6 +19070,7 @@ domain_suffix_set:
   - seaofsolitude.com
   - seaporn.org
   - search.com
+  - searchgpt.com
   - searchlightpictures.com
   - searx.me
   - seasidestory.tokyo
@@ -22500,6 +22503,7 @@ domain_suffix_set:
   - waccas.com
   - waffle1999.com
   - waifu2x.net
+  - waifulabs.com
   - wainao.me
   - waisongcha.com
   - wakatime.com
@@ -23371,6 +23375,7 @@ domain_suffix_set:
   - xn--ruq8a011kt6y.xn--hxt814e
   - xn--sgt856gbjl.cc
   - xn--sjqr38j.com
+  - xn--tiq30f9x7a5ym3tz.com
   - xn--tkry91n.com
   - xn--u2u927b.com
   - xn--ubt498knmf.com

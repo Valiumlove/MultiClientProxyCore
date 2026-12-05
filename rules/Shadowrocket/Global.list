@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-04 01:10:19
+# UPDATED: 2026-12-05 07:58:25
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 # DOMAIN: 1823
-# DOMAIN-SUFFIX: 22471
+# DOMAIN-SUFFIX: 22476
 # DOMAIN-KEYWORD: 44
 # DOMAIN-WILDCARD: 61
 # USER-AGENT: 2
@@ -16705,6 +16705,7 @@ DOMAIN-SUFFIX,op7979.com
 DOMAIN-SUFFIX,open.firstory.me
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openamt.com
 DOMAIN-SUFFIX,openapiplatform.com
 DOMAIN-SUFFIX,openapiservice.com
@@ -18183,6 +18184,7 @@ DOMAIN-SUFFIX,qcmod.xyz
 DOMAIN-SUFFIX,qcomgeo2.com
 DOMAIN-SUFFIX,qctconnect.com
 DOMAIN-SUFFIX,qdiehzz7.me
+DOMAIN-SUFFIX,qgcmz.com
 DOMAIN-SUFFIX,qi-gong.me
 DOMAIN-SUFFIX,qiandao.today
 DOMAIN-SUFFIX,qianglie.com
@@ -19073,6 +19075,7 @@ DOMAIN-SUFFIX,seancody.com
 DOMAIN-SUFFIX,seaofsolitude.com
 DOMAIN-SUFFIX,seaporn.org
 DOMAIN-SUFFIX,search.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,searchlightpictures.com
 DOMAIN-SUFFIX,searx.me
 DOMAIN-SUFFIX,seasidestory.tokyo
@@ -22505,6 +22508,7 @@ DOMAIN-SUFFIX,wa.me
 DOMAIN-SUFFIX,waccas.com
 DOMAIN-SUFFIX,waffle1999.com
 DOMAIN-SUFFIX,waifu2x.net
+DOMAIN-SUFFIX,waifulabs.com
 DOMAIN-SUFFIX,wainao.me
 DOMAIN-SUFFIX,waisongcha.com
 DOMAIN-SUFFIX,wakatime.com
@@ -23376,6 +23380,7 @@ DOMAIN-SUFFIX,xn--r8jwklh769hk43amcfoyl3z3a.com
 DOMAIN-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e
 DOMAIN-SUFFIX,xn--sgt856gbjl.cc
 DOMAIN-SUFFIX,xn--sjqr38j.com
+DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com
 DOMAIN-SUFFIX,xn--tkry91n.com
 DOMAIN-SUFFIX,xn--u2u927b.com
 DOMAIN-SUFFIX,xn--ubt498knmf.com

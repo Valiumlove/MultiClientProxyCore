@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-04 03:08:26
+# UPDATED: 2026-12-05 07:58:27
 # SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyPrivacy.list https://ruleset.skk.moe/List/non_ip/reject-drop.conf https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf
 # LICENSE: CC BY-SA 4.0; AGPL-3.0
 no_resolve: true
@@ -20406,6 +20406,7 @@ domain_suffix_set:
   - mcdmetrics.aaa.com
   - mcdmetrics2.aaa.com
   - mcdn.bilivideo.cn
+  - mcdn.bilivideo.com
   - mcfeely.net.mydays.de
   - mchtna.fashionplus.co.kr
   - mckbpe.united-arrows.co.jp
@@ -23776,11 +23777,13 @@ domain_suffix_set:
   - p2cdn.com
   - p2p.huya.com
   - p2p.qq.com
+  - p2p.tracker.tv.sohu.com
   - p2perrorlog.douyucdn.cn
   - p2plog.douyucdn.cn
   - p2ptun.qq.com
   - p2pupdate.gamedl.qq.com
   - p2pupgrade.gamedl.qq.com
+  - p2pvod-ws.douyucdn.cn
   - p3tq.pandasuite.io
   - p5mcwdbu.ginzo-buy.jp
   - p7cloud.net
@@ -32934,6 +32937,7 @@ domain_suffix_set:
   - studio.joinsalut.com
   - study.jcu.edu.au
   - study.vu.edu.au
+  - stun.qqlive.qq.com
   - sturton-lation.com
   - styles.hautelook.com
   - su1.les-suites.ca
@@ -34697,6 +34701,7 @@ domain_suffix_set:
   - tp.yomonda.de
   - tp.your-look-for-less.nl
   - tp.your-look-for-less.se
+  - tp2p.kg.qq.com
   - tpe.theparticipanteffect.com
   - tpfrro.justlease.nl
   - tpmexb.vans.co.nz
@@ -40057,6 +40062,7 @@ domain_suffix_set:
   - yiiwaq.mms.com
   - yikrmn.ciceksepeti.com
   - yiohzu.tsigs.com
+  - yirujs.com
   - yixvbp.merkal.com
   - yiyemail.branch.rocks
   - yizlda.crocs.co.uk

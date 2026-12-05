@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 13:29:37
+# UPDATED: 2026-12-05 07:58:21
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
-# DOMAIN: 3408
+# DOMAIN: 3415
 # DOMAIN-SUFFIX: 130
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 1
@@ -154,6 +154,7 @@ DOMAIN,dthn-speedtest-02.brightspeed.com
 DOMAIN,dtmd-tc.wsqm.telekom-dienste.de
 DOMAIN,duliajan-speedtest.arrowebonline.com
 DOMAIN,duncan1.cabospeed.com
+DOMAIN,dus-rtr1.guwin.us
 DOMAIN,dus.wsqm.telekom-dienste.de
 DOMAIN,east-speedtest.frontiernetworks.ca
 DOMAIN,edgemark-chi.cust.edgemark.io
@@ -232,6 +233,7 @@ DOMAIN,hs13.aratwifi.com.tr
 DOMAIN,hs14.aratwifi.com.tr
 DOMAIN,hv1.juce.ca
 DOMAIN,iad-eqx10-ookla-1.99.network
+DOMAIN,iad-rtr1.guwin.us
 DOMAIN,ihgtelecom.brsserver.com.br
 DOMAIN,imrteixeira.brsserver.com.br
 DOMAIN,ind-nperf.verizon.net
@@ -247,6 +249,7 @@ DOMAIN,iskendurum.veganet.com.tr
 DOMAIN,istanbul.sth.tr
 DOMAIN,itanetwork.brsserver.com.br
 DOMAIN,ivry.testdebit.info
+DOMAIN,ixr01.ams.guwin.us
 DOMAIN,izm1speedtest.turktelekom.com.tr
 DOMAIN,izmit-speed.tbtnet.com.tr
 DOMAIN,jldrooklaspeed1.jioconnect.com
@@ -335,6 +338,7 @@ DOMAIN,lnk11-speedtest01.as15108.com
 DOMAIN,lnx01.smtns.net
 DOMAIN,lon-hex-speedtest.cloudconnx.net
 DOMAIN,lon-ix1-tptest1.31173.se
+DOMAIN,lon-rtr1.guwin.us
 DOMAIN,lon.as214402.net
 DOMAIN,los-angeles-speedtest.reliablesite.net
 DOMAIN,lsanca-speedtest-ookla-02.st.charter.com
@@ -1580,6 +1584,7 @@ DOMAIN,speedtest.dacomfibra.com
 DOMAIN,speedtest.dakshbroadband.com
 DOMAIN,speedtest.dal.hivelocity.net
 DOMAIN,speedtest.dal1.nitelusa.net
+DOMAIN,speedtest.dallas.xiber.net
 DOMAIN,speedtest.dashcloudly.com
 DOMAIN,speedtest.datafex.com.tr
 DOMAIN,speedtest.dataspindle.com
@@ -2076,6 +2081,7 @@ DOMAIN,speedtest.nocix.net
 DOMAIN,speedtest.northernaccess.de
 DOMAIN,speedtest.norwoodlight.com
 DOMAIN,speedtest.novateldigital.com
+DOMAIN,speedtest.novatelekom.com.tr
 DOMAIN,speedtest.nrbn.ca
 DOMAIN,speedtest.nrflvaaa.metronetinc.com
 DOMAIN,speedtest.nsxt.eu
@@ -3395,6 +3401,7 @@ DOMAIN,w2speed.jprdigital.in
 DOMAIN,wa01svp-speed11.svc.tds.net
 DOMAIN,warp.cronon.net
 DOMAIN,warsaw.netia.pl
+DOMAIN,waw-rtr1.guwin.us
 DOMAIN,wd-speedtest.homeplus.net.tw
 DOMAIN,web01.onthepixel.net
 DOMAIN,wellington-speedtest.connectwithusa.com

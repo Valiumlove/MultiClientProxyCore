@@ -2,15 +2,15 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-04 01:10:17
+# UPDATED: 2026-12-05 07:58:23
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 # HOST: 21
-# HOST-SUFFIX: 6564
+# HOST-SUFFIX: 6561
 # HOST-WILDCARD: 2
 # HOST-KEYWORD: 10
 # USER-AGENT: 31
-# IP-CIDR: 3889
+# IP-CIDR: 3888
 # IP6-CIDR: 4
 
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,China
@@ -653,7 +653,6 @@ HOST-SUFFIX,amzndns-cn.biz,China
 HOST-SUFFIX,amzndns-cn.com,China
 HOST-SUFFIX,amzndns-cn.net,China
 HOST-SUFFIX,analog.com,China
-HOST-SUFFIX,analytics.tiktok.com,China
 HOST-SUFFIX,anav.com,China
 HOST-SUFFIX,andfx.net,China
 HOST-SUFFIX,anfensi.com,China
@@ -1999,7 +1998,6 @@ HOST-SUFFIX,drivergenius.com,China
 HOST-SUFFIX,drp321.com,China
 HOST-SUFFIX,druid.vip,China
 HOST-SUFFIX,drvceo.com,China
-HOST-SUFFIX,dt.dbankcloud.ru,China
 HOST-SUFFIX,dtstatic.com,China
 HOST-SUFFIX,du8.ltd,China
 HOST-SUFFIX,duanqu.com,China
@@ -2789,7 +2787,6 @@ HOST-SUFFIX,htcases.com,China
 HOST-SUFFIX,hteacher.net,China
 HOST-SUFFIX,htjsq.com,China
 HOST-SUFFIX,htjsq.mobi,China
-HOST-SUFFIX,htrace.wetvinfo.com,China
 HOST-SUFFIX,htsec.com,China
 HOST-SUFFIX,httpdns.pro,China
 HOST-SUFFIX,huaban.com,China
@@ -8726,7 +8723,6 @@ IP-CIDR,163.61.178.0/23,China
 IP-CIDR,163.61.202.0/23,China
 IP-CIDR,163.61.214.0/23,China
 IP-CIDR,165.101.70.0/24,China
-IP-CIDR,165.99.4.0/24,China
 IP-CIDR,166.111.0.0/16,China
 IP-CIDR,167.139.0.0/16,China
 IP-CIDR,167.220.244.0/22,China

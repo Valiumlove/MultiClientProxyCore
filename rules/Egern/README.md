@@ -4,7 +4,7 @@
 
 - 原始地址前缀：`https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/Egern/`
 - 国内镜像（jsDelivr）：`https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@release/rules/Egern/`
-- 规则数：**1184** · 总行数：**748735**
+- 规则数：**1184** · 总行数：**749748**
 
 ## 常用规则（可直接复制）
 

@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-17 15:36:59
+# UPDATED: 2026-12-05 07:58:27
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 domain_set:
   - bybit-exchange.github.io
   - bybit.ada.support
@@ -88,6 +90,9 @@ domain_suffix_set:
   - bybit.biz
   - bybit.cloud
   - bybit.com
+  - bybit.eu
+  - bybit.kz
+  - bybit.org
   - bybitglobal.com
   - bycbe.com
   - bycsi.com
@@ -129,6 +134,8 @@ domain_suffix_set:
   - etherscan.io
   - fantom.foundation
   - fantom.network
+  - ffbbbdc6d3c353211fe2ba39c9f744cd.com
+  - ffe390afd658c19dcbf707e0597b846d.de
   - fiat24.com
   - flare.network
   - fundingrates.xyz
@@ -236,6 +243,7 @@ domain_suffix_set:
   - wiseid.com
   - wisekey.com
   - wisekey.com.hk
+  - wsot2022.com
   - wynd.network
   - wyndlabs.ai
   - xhpjc6-cdn-settings.appsflyersdk.com

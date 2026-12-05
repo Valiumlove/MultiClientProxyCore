@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-04 01:10:17
+# UPDATED: 2026-12-05 07:58:23
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 # HOST: 1823
-# HOST-SUFFIX: 22471
+# HOST-SUFFIX: 22476
 # HOST-WILDCARD: 61
 # HOST-KEYWORD: 44
 # USER-AGENT: 2
@@ -16704,6 +16704,7 @@ HOST-SUFFIX,op7979.com,Global
 HOST-SUFFIX,open.firstory.me,Global
 HOST-SUFFIX,openai.com,Global
 HOST-SUFFIX,openai.org,Global
+HOST-SUFFIX,openaimerge.com,Global
 HOST-SUFFIX,openamt.com,Global
 HOST-SUFFIX,openapiplatform.com,Global
 HOST-SUFFIX,openapiservice.com,Global
@@ -18182,6 +18183,7 @@ HOST-SUFFIX,qcmod.xyz,Global
 HOST-SUFFIX,qcomgeo2.com,Global
 HOST-SUFFIX,qctconnect.com,Global
 HOST-SUFFIX,qdiehzz7.me,Global
+HOST-SUFFIX,qgcmz.com,Global
 HOST-SUFFIX,qi-gong.me,Global
 HOST-SUFFIX,qiandao.today,Global
 HOST-SUFFIX,qianglie.com,Global
@@ -19072,6 +19074,7 @@ HOST-SUFFIX,seancody.com,Global
 HOST-SUFFIX,seaofsolitude.com,Global
 HOST-SUFFIX,seaporn.org,Global
 HOST-SUFFIX,search.com,Global
+HOST-SUFFIX,searchgpt.com,Global
 HOST-SUFFIX,searchlightpictures.com,Global
 HOST-SUFFIX,searx.me,Global
 HOST-SUFFIX,seasidestory.tokyo,Global
@@ -22504,6 +22507,7 @@ HOST-SUFFIX,wa.me,Global
 HOST-SUFFIX,waccas.com,Global
 HOST-SUFFIX,waffle1999.com,Global
 HOST-SUFFIX,waifu2x.net,Global
+HOST-SUFFIX,waifulabs.com,Global
 HOST-SUFFIX,wainao.me,Global
 HOST-SUFFIX,waisongcha.com,Global
 HOST-SUFFIX,wakatime.com,Global
@@ -23375,6 +23379,7 @@ HOST-SUFFIX,xn--r8jwklh769hk43amcfoyl3z3a.com,Global
 HOST-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e,Global
 HOST-SUFFIX,xn--sgt856gbjl.cc,Global
 HOST-SUFFIX,xn--sjqr38j.com,Global
+HOST-SUFFIX,xn--tiq30f9x7a5ym3tz.com,Global
 HOST-SUFFIX,xn--tkry91n.com,Global
 HOST-SUFFIX,xn--u2u927b.com,Global
 HOST-SUFFIX,xn--ubt498knmf.com,Global

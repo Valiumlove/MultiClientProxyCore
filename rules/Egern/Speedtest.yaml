@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 13:29:41
+# UPDATED: 2026-12-05 07:58:27
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
 domain_set:
@@ -150,6 +150,7 @@ domain_set:
   - dtmd-tc.wsqm.telekom-dienste.de
   - duliajan-speedtest.arrowebonline.com
   - duncan1.cabospeed.com
+  - dus-rtr1.guwin.us
   - dus.wsqm.telekom-dienste.de
   - east-speedtest.frontiernetworks.ca
   - edgemark-chi.cust.edgemark.io
@@ -228,6 +229,7 @@ domain_set:
   - hs14.aratwifi.com.tr
   - hv1.juce.ca
   - iad-eqx10-ookla-1.99.network
+  - iad-rtr1.guwin.us
   - ihgtelecom.brsserver.com.br
   - imrteixeira.brsserver.com.br
   - ind-nperf.verizon.net
@@ -243,6 +245,7 @@ domain_set:
   - istanbul.sth.tr
   - itanetwork.brsserver.com.br
   - ivry.testdebit.info
+  - ixr01.ams.guwin.us
   - izm1speedtest.turktelekom.com.tr
   - izmit-speed.tbtnet.com.tr
   - jldrooklaspeed1.jioconnect.com
@@ -331,6 +334,7 @@ domain_set:
   - lnx01.smtns.net
   - lon-hex-speedtest.cloudconnx.net
   - lon-ix1-tptest1.31173.se
+  - lon-rtr1.guwin.us
   - lon.as214402.net
   - los-angeles-speedtest.reliablesite.net
   - lsanca-speedtest-ookla-02.st.charter.com
@@ -1576,6 +1580,7 @@ domain_set:
   - speedtest.dakshbroadband.com
   - speedtest.dal.hivelocity.net
   - speedtest.dal1.nitelusa.net
+  - speedtest.dallas.xiber.net
   - speedtest.dashcloudly.com
   - speedtest.datafex.com.tr
   - speedtest.dataspindle.com
@@ -2072,6 +2077,7 @@ domain_set:
   - speedtest.northernaccess.de
   - speedtest.norwoodlight.com
   - speedtest.novateldigital.com
+  - speedtest.novatelekom.com.tr
   - speedtest.nrbn.ca
   - speedtest.nrflvaaa.metronetinc.com
   - speedtest.nsxt.eu
@@ -3391,6 +3397,7 @@ domain_set:
   - wa01svp-speed11.svc.tds.net
   - warp.cronon.net
   - warsaw.netia.pl
+  - waw-rtr1.guwin.us
   - wd-speedtest.homeplus.net.tw
   - web01.onthepixel.net
   - wellington-speedtest.connectwithusa.com

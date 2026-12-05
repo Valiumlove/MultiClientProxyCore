@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-04 03:08:26
+# UPDATED: 2026-12-05 07:58:27
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
 no_resolve: true
@@ -337,6 +337,7 @@ domain_suffix_set:
   - openai.org
   - openaiapi-site.azureedge.net
   - openaicom.imgix.net
+  - openaimerge.com
   - openart.ai
   - openclaw.ai
   - opencode.ai
@@ -376,6 +377,7 @@ domain_suffix_set:
   - robinfrontend-pa.googleapis.com
   - runway.com
   - runwayml.com
+  - searchgpt.com
   - segment.io
   - sentry.io
   - sf16-short-sg.bytedapm.com
