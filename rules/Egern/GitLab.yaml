@@ -1,0 +1,15 @@
+# NAME: GitLab
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Gitlab.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Gitlab.list
+# LICENSE: MIT; 未声明许可证
+domain_suffix_set:
+  - gitlab-assets.oss-cn-hongkong.aliyuncs.com
+  - gitlab-static.net
+  - gitlab.com
+  - gitlab.io
+  - gitlab.net
+  - gitter-static.net
+  - gitter.im

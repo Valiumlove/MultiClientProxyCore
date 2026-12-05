@@ -1,0 +1,12 @@
+# NAME: Imgur
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-08-27 10:12:55
+# BEHAVIOR: classical
+# DOMAIN-SUFFIX: 3
+
+payload:
+- 'DOMAIN-SUFFIX,imgur.com'
+- 'DOMAIN-SUFFIX,imgur.io'
+- 'DOMAIN-SUFFIX,imgurinc.com'

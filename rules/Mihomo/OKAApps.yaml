@@ -1,0 +1,12 @@
+# NAME: OKAApps
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 11:21:43
+# BEHAVIOR: classical
+# DOMAIN-SUFFIX: 1
+# DOMAIN-REGEX: 1
+
+payload:
+- 'DOMAIN-SUFFIX,okaapps.com'
+- 'DOMAIN-REGEX,^(.+\.)*zh\.okaapps\.com$'

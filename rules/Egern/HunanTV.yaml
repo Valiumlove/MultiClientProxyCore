@@ -1,0 +1,18 @@
+# NAME: HunanTV
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/HunanTV.list
+# LICENSE: MIT; 未声明许可证
+domain_suffix_set:
+  - hifuntv.com
+  - hitv.com
+  - hnbntv.com
+  - hunaniptv.com
+  - hunantv.com
+  - imgo.tv
+  - mgtv.com
+  - tazai.com
+user_agent_set:
+  - "MGTV*"

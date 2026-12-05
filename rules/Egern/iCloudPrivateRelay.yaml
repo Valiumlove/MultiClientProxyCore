@@ -1,0 +1,16 @@
+# NAME: iCloudPrivateRelay
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:31
+# SOURCES: https://github.com/v2fly/domain-list-community https://ruleset.skk.moe/List/domainset/icloud_private_relay.conf
+# LICENSE: MIT; AGPL-3.0
+domain_set:
+  - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+  - canary.mask.apple-dns.net
+  - mask-canary.icloud.com
+  - mask.apple-dns.net
+domain_suffix_set:
+  - mask-api.icloud.com
+  - mask-h2.icloud.com
+  - mask.icloud.com

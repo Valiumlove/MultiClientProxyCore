@@ -1,0 +1,19 @@
+# NAME: AcFun
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/AcFun.list
+# LICENSE: MIT; 未声明许可证
+domain_suffix_set:
+  - ac.fun
+  - acfun.cn
+  - acfun.com
+  - acfun.net
+  - acfun.tv
+  - acfunchina.cn
+  - acfunchina.com
+  - acfunchina.net
+  - aixifan.com
+user_agent_set:
+  - "AcFun*"

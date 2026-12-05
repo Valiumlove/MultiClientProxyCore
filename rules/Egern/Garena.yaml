@@ -1,0 +1,25 @@
+# NAME: Garena
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Garena.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Garena.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Garena.list
+# LICENSE: MIT; 未声明许可证
+domain_set:
+  - dlgarenanow-a.akamaihd.net
+domain_suffix_set:
+  - avatargarenanow-a.akamaihd.net
+  - cdngarenanow-a.akamaihd.net
+  - dlmobilegarena-a.akamaihd.net
+  - garena.co.id
+  - garena.co.th
+  - garena.com
+  - garena.live
+  - garena.my
+  - garena.ph
+  - garena.sg
+  - garena.tv
+  - garena.tw
+  - garena.vn
+  - garenanow.com
+  - seagroup.com

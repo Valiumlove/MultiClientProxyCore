@@ -1,0 +1,12 @@
+# NAME: LastPass
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-11-28 16:51:06
+# BEHAVIOR: classical
+# DOMAIN-SUFFIX: 3
+
+payload:
+- 'DOMAIN-SUFFIX,lastpass.com'
+- 'DOMAIN-SUFFIX,lastpass.eu'
+- 'DOMAIN-SUFFIX,lputil.com'
