@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-05 07:58:27
+# UPDATED: 2026-12-06 07:44:54
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
 domain_set:
@@ -80,6 +80,7 @@ domain_set:
   - bytp-speedtest-1.123.net
   - ca00svp-speed11.svc.tds.net
   - cbpuspeed.aspensmart.net
+  - cellular-st.pttnz.com
   - cesu-hz.zjtelecom.com.cn
   - cesu-nb.zjtelecom.com.cn
   - ch1.chtm.hinet.net
@@ -190,6 +191,7 @@ domain_set:
   - gay1speedtest.turktelekom.com.tr
   - gd-speedtest.homeplus.net.tw
   - gh-speedtest.homeplus.net.tw
+  - gigagpon.giganet.com.tr
   - gigenet.tstt.net.tt
   - gisho.work
   - glconnect.brsserver.com.br
@@ -427,6 +429,7 @@ domain_set:
   - ny1.ocean.host
   - ny2-speedtest.tier.net
   - ny3-speedtest.tier.net
+  - nyc.speedtest.flavius.cloud
   - nyc01.screenshot.download
   - nyc1-speedtest.webnx.com
   - nycmetro-speedtest.reliablesite.net

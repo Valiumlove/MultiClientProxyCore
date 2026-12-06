@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-05 07:58:27
+# UPDATED: 2026-12-06 07:44:54
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 no_resolve: true
@@ -1351,6 +1351,7 @@ domain_set:
   - res2.weblium.site
   - resizing.flixster.com
   - resource-accel.fs.com
+  - resource.flomoapp.com
   - resource.fs.com
   - resource.tnlmediagene.com
   - resources.allstate.com
@@ -5777,6 +5778,8 @@ domain_suffix_set:
   - bybit.biz
   - bybit.cloud
   - bybit.com
+  - bybit.kz
+  - bybit.org
   - bybitglobal.com
   - bycbe.com
   - bycsi.com
@@ -9263,6 +9266,7 @@ domain_suffix_set:
   - fetlife.com
   - ff.im
   - ffacebook.com
+  - ffbbbdc6d3c353211fe2ba39c9f744cd.com
   - ffddff.com
   - fffdm.com
   - fffucked.com
@@ -23023,6 +23027,7 @@ domain_suffix_set:
   - wsjplus.com
   - wsjshop.com
   - wsjwine.com
+  - wsot2022.com
   - wtfpass.com
   - wtfpeople.com
   - wtmobile.com

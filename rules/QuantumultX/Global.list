@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-05 07:58:23
+# UPDATED: 2026-12-06 07:44:49
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
-# HOST: 1823
-# HOST-SUFFIX: 22476
+# HOST: 1824
+# HOST-SUFFIX: 22480
 # HOST-WILDCARD: 61
 # HOST-KEYWORD: 44
 # USER-AGENT: 2
@@ -1356,6 +1356,7 @@ HOST,res.sooplive.com,Global
 HOST,res2.weblium.site,Global
 HOST,resizing.flixster.com,Global
 HOST,resource-accel.fs.com,Global
+HOST,resource.flomoapp.com,Global
 HOST,resource.fs.com,Global
 HOST,resource.tnlmediagene.com,Global
 HOST,resources.allstate.com,Global
@@ -5781,6 +5782,8 @@ HOST-SUFFIX,bybit-global.com,Global
 HOST-SUFFIX,bybit.biz,Global
 HOST-SUFFIX,bybit.cloud,Global
 HOST-SUFFIX,bybit.com,Global
+HOST-SUFFIX,bybit.kz,Global
+HOST-SUFFIX,bybit.org,Global
 HOST-SUFFIX,bybitglobal.com,Global
 HOST-SUFFIX,bycbe.com,Global
 HOST-SUFFIX,bycsi.com,Global
@@ -9267,6 +9270,7 @@ HOST-SUFFIX,fetishshrine.com,Global
 HOST-SUFFIX,fetlife.com,Global
 HOST-SUFFIX,ff.im,Global
 HOST-SUFFIX,ffacebook.com,Global
+HOST-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,Global
 HOST-SUFFIX,ffddff.com,Global
 HOST-SUFFIX,fffdm.com,Global
 HOST-SUFFIX,fffucked.com,Global
@@ -23027,6 +23031,7 @@ HOST-SUFFIX,wsjmediakit.com,Global
 HOST-SUFFIX,wsjplus.com,Global
 HOST-SUFFIX,wsjshop.com,Global
 HOST-SUFFIX,wsjwine.com,Global
+HOST-SUFFIX,wsot2022.com,Global
 HOST-SUFFIX,wtfpass.com,Global
 HOST-SUFFIX,wtfpeople.com,Global
 HOST-SUFFIX,wtmobile.com,Global

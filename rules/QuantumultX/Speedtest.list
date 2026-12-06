@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-05 07:58:23
+# UPDATED: 2026-12-06 07:44:49
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
-# HOST: 3415
+# HOST: 3418
 # HOST-SUFFIX: 130
 # HOST-KEYWORD: 1
 # USER-AGENT: 1
@@ -84,6 +84,7 @@ HOST,bursaspeedtest.pendns.net,Speedtest
 HOST,bytp-speedtest-1.123.net,Speedtest
 HOST,ca00svp-speed11.svc.tds.net,Speedtest
 HOST,cbpuspeed.aspensmart.net,Speedtest
+HOST,cellular-st.pttnz.com,Speedtest
 HOST,cesu-hz.zjtelecom.com.cn,Speedtest
 HOST,cesu-nb.zjtelecom.com.cn,Speedtest
 HOST,ch1.chtm.hinet.net,Speedtest
@@ -194,6 +195,7 @@ HOST,ga-speedtest.liveoakfiber.com,Speedtest
 HOST,gay1speedtest.turktelekom.com.tr,Speedtest
 HOST,gd-speedtest.homeplus.net.tw,Speedtest
 HOST,gh-speedtest.homeplus.net.tw,Speedtest
+HOST,gigagpon.giganet.com.tr,Speedtest
 HOST,gigenet.tstt.net.tt,Speedtest
 HOST,gisho.work,Speedtest
 HOST,glconnect.brsserver.com.br,Speedtest
@@ -431,6 +433,7 @@ HOST,ny00svp-speed11.svc.tds.net,Speedtest
 HOST,ny1.ocean.host,Speedtest
 HOST,ny2-speedtest.tier.net,Speedtest
 HOST,ny3-speedtest.tier.net,Speedtest
+HOST,nyc.speedtest.flavius.cloud,Speedtest
 HOST,nyc01.screenshot.download,Speedtest
 HOST,nyc1-speedtest.webnx.com,Speedtest
 HOST,nycmetro-speedtest.reliablesite.net,Speedtest
