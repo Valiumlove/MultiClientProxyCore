@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-04 01:10:16
+# UPDATED: 2026-12-07 08:27:46
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/GeoIP2-CN/release/CN-ip-cidr.txt https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/cncidr.txt https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic%20IPs.yaml https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/ChinaIP.list
 # LICENSE: GPL-3.0; 未声明许可证; CC BY-SA 4.0; MIT
 # BEHAVIOR: classical
-# IP-CIDR: 12294
+# IP-CIDR: 12291
 # IP-CIDR6: 4944
 
 payload:
@@ -4108,6 +4108,7 @@ payload:
 - 'IP-CIDR,113.31.144.0/20,no-resolve'
 - 'IP-CIDR,113.31.160.0/19,no-resolve'
 - 'IP-CIDR,113.31.192.0/18,no-resolve'
+- 'IP-CIDR,113.31.192.0/20,no-resolve'
 - 'IP-CIDR,113.31.96.0/19,no-resolve'
 - 'IP-CIDR,113.44.0.0/14,no-resolve'
 - 'IP-CIDR,113.44.0.0/16,no-resolve'
@@ -9318,10 +9319,6 @@ payload:
 - 'IP-CIDR,206.109.70.0/23,no-resolve'
 - 'IP-CIDR,206.232.68.0/22,no-resolve'
 - 'IP-CIDR,206.232.72.0/22,no-resolve'
-- 'IP-CIDR,207.57.167.0/24,no-resolve'
-- 'IP-CIDR,207.57.168.0/24,no-resolve'
-- 'IP-CIDR,207.57.174.0/24,no-resolve'
-- 'IP-CIDR,207.57.182.0/24,no-resolve'
 - 'IP-CIDR,207.68.174.8/29,no-resolve'
 - 'IP-CIDR,207.89.21.0/24,no-resolve'
 - 'IP-CIDR,208.56.30.0/27,no-resolve'

@@ -4,7 +4,7 @@
 
 - 原始地址前缀：`https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/release/rules/Mihomo/`
 - 国内镜像（jsDelivr）：`https://cdn.jsdelivr.net/gh/Valiumlove/MultiClientProxyCore@release/rules/Mihomo/`
-- 规则数：**1184** · 总行数：**750518**
+- 规则数：**1184** · 总行数：**751331**
 
 ## 常用规则（可直接复制）
 
