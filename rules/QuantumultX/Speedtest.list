@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-06 07:44:49
+# UPDATED: 2026-12-08 11:00:07
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
-# HOST: 3418
+# HOST: 3421
 # HOST-SUFFIX: 130
 # HOST-KEYWORD: 1
 # USER-AGENT: 1
@@ -354,6 +354,7 @@ HOST,m1speedtest1.m1net.com.sg,Speedtest
 HOST,madvpdspeedtesta.voiped.com,Speedtest
 HOST,mars-speedtest.guzel.net.tr,Speedtest
 HOST,marseille3.d2m.c2d.liveservices.fr,Speedtest
+HOST,mci-rtr1.guwin.us,Speedtest
 HOST,mct-speed.twmbroadband.com,Speedtest
 HOST,medidor.nortelecom.com.br,Speedtest
 HOST,melndm1speed1.wireline.com.au,Speedtest
@@ -557,6 +558,7 @@ HOST,ookla.pvu.as6453.net,Speedtest
 HOST,ookla.pye.as6453.net,Speedtest
 HOST,ookla.radishnetworks.net,Speedtest
 HOST,ookla.rbn.gr,Speedtest
+HOST,ookla.services.proxad.net,Speedtest
 HOST,ookla.sh.com.tr,Speedtest
 HOST,ookla.siditelecom-isp.com.br,Speedtest
 HOST,ookla.slewes.ch,Speedtest
@@ -3010,6 +3012,7 @@ HOST,st01.mynet.it,Speedtest
 HOST,st02.fynncloud.net,Speedtest
 HOST,st02.mtnsat.net,Speedtest
 HOST,st02.mynet.it,Speedtest
+HOST,st02.speedtest.techminds.ca,Speedtest
 HOST,st04.mtnsat.net,Speedtest
 HOST,st04.mynet.it,Speedtest
 HOST,st06.mynet.it,Speedtest

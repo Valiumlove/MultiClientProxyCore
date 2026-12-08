@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-06 07:44:51
+# UPDATED: 2026-12-08 11:00:08
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
-# DOMAIN: 3418
+# DOMAIN: 3421
 # DOMAIN-SUFFIX: 130
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 1
@@ -354,6 +354,7 @@ DOMAIN,m1speedtest1.m1net.com.sg
 DOMAIN,madvpdspeedtesta.voiped.com
 DOMAIN,mars-speedtest.guzel.net.tr
 DOMAIN,marseille3.d2m.c2d.liveservices.fr
+DOMAIN,mci-rtr1.guwin.us
 DOMAIN,mct-speed.twmbroadband.com
 DOMAIN,medidor.nortelecom.com.br
 DOMAIN,melndm1speed1.wireline.com.au
@@ -557,6 +558,7 @@ DOMAIN,ookla.pvu.as6453.net
 DOMAIN,ookla.pye.as6453.net
 DOMAIN,ookla.radishnetworks.net
 DOMAIN,ookla.rbn.gr
+DOMAIN,ookla.services.proxad.net
 DOMAIN,ookla.sh.com.tr
 DOMAIN,ookla.siditelecom-isp.com.br
 DOMAIN,ookla.slewes.ch
@@ -3010,6 +3012,7 @@ DOMAIN,st01.mynet.it
 DOMAIN,st02.fynncloud.net
 DOMAIN,st02.mtnsat.net
 DOMAIN,st02.mynet.it
+DOMAIN,st02.speedtest.techminds.ca
 DOMAIN,st04.mtnsat.net
 DOMAIN,st04.mynet.it
 DOMAIN,st06.mynet.it

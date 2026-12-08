@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-07 08:27:52
+# UPDATED: 2026-12-08 11:00:10
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/GeoIP2-CN/release/CN-ip-cidr.txt https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/cncidr.txt https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic%20IPs.yaml https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/ChinaIP.list
 # LICENSE: GPL-3.0; 未声明许可证; CC BY-SA 4.0; MIT
 no_resolve: true
@@ -9770,6 +9770,7 @@ ip_cidr_set:
   - 218.240.168.0/22
   - 218.240.168.0/24
   - 218.240.176.0/20
+  - 218.241.112.0/22
   - 218.241.113.0/24
   - 218.241.114.0/23
   - 218.241.116.0/23
@@ -11056,6 +11057,8 @@ ip_cidr_set:
   - 43.231.80.0/20
   - 43.231.96.0/20
   - 43.231.96.0/22
+  - 43.231.96.0/24
+  - 43.231.99.0/24
   - 43.236.0.0/15
   - 43.236.0.0/16
   - 43.237.0.0/17

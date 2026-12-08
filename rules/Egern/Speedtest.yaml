@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-06 07:44:54
+# UPDATED: 2026-12-08 11:00:10
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
 domain_set:
@@ -350,6 +350,7 @@ domain_set:
   - madvpdspeedtesta.voiped.com
   - mars-speedtest.guzel.net.tr
   - marseille3.d2m.c2d.liveservices.fr
+  - mci-rtr1.guwin.us
   - mct-speed.twmbroadband.com
   - medidor.nortelecom.com.br
   - melndm1speed1.wireline.com.au
@@ -553,6 +554,7 @@ domain_set:
   - ookla.pye.as6453.net
   - ookla.radishnetworks.net
   - ookla.rbn.gr
+  - ookla.services.proxad.net
   - ookla.sh.com.tr
   - ookla.siditelecom-isp.com.br
   - ookla.slewes.ch
@@ -3006,6 +3008,7 @@ domain_set:
   - st02.fynncloud.net
   - st02.mtnsat.net
   - st02.mynet.it
+  - st02.speedtest.techminds.ca
   - st04.mtnsat.net
   - st04.mynet.it
   - st06.mynet.it

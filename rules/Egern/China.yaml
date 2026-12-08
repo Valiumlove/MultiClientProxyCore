@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-05 07:58:27
+# UPDATED: 2026-12-08 11:00:10
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 no_resolve: true
@@ -7541,6 +7541,7 @@ ip_cidr_set:
   - 113.248.0.0/14
   - 113.31.144.0/20
   - 113.31.160.0/19
+  - 113.31.192.0/20
   - 113.31.96.0/19
   - 113.44.0.0/16
   - 113.45.0.0/18
@@ -9270,10 +9271,6 @@ ip_cidr_set:
   - 203.99.30.0/23
   - 204.77.130.0/24
   - 205.198.19.0/24
-  - 207.57.167.0/24
-  - 207.57.168.0/24
-  - 207.57.174.0/24
-  - 207.57.182.0/24
   - 210.12.0.0/16
   - 210.13.0.0/17
   - 210.13.192.0/19
@@ -10055,7 +10052,8 @@ ip_cidr_set:
   - 43.231.170.0/24
   - 43.231.41.0/24
   - 43.231.46.0/23
-  - 43.231.96.0/22
+  - 43.231.96.0/24
+  - 43.231.99.0/24
   - 43.239.120.0/22
   - 43.239.172.0/23
   - 43.240.0.0/22
