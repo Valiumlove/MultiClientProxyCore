@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 10:39:24
+# UPDATED: 2026-12-09 11:37:25
+# SOURCES: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
+# LICENSE: GPL-3.0
 domain_suffix_set:
   - 5471782.fls.doubleclick.net
   - 79423.analytics.edgekey.net
@@ -172,6 +174,7 @@ domain_suffix_set:
   - tlh.gedidigital.it
   - tms.capitalone.com
   - torimochi.line-apps.com
+  - tourism.visitorlando.com
   - tr.rdrtr.com
   - track.rutarget.ru
   - track.webgains.com

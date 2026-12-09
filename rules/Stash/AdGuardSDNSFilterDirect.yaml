@@ -2,9 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 10:39:22
+# UPDATED: 2026-12-09 11:37:23
+# SOURCES: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
+# LICENSE: GPL-3.0
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 183
+# DOMAIN-SUFFIX: 184
 # DOMAIN-WILDCARD: 10
 
 payload:
@@ -176,6 +178,7 @@ payload:
 - 'DOMAIN-SUFFIX,tlh.gedidigital.it'
 - 'DOMAIN-SUFFIX,tms.capitalone.com'
 - 'DOMAIN-SUFFIX,torimochi.line-apps.com'
+- 'DOMAIN-SUFFIX,tourism.visitorlando.com'
 - 'DOMAIN-SUFFIX,tr.rdrtr.com'
 - 'DOMAIN-SUFFIX,track.rutarget.ru'
 - 'DOMAIN-SUFFIX,track.webgains.com'

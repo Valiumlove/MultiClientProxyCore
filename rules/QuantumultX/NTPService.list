@@ -2,19 +2,16 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:25
+# UPDATED: 2026-12-09 11:37:21
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Special/NTP-Service.list
 # LICENSE: MIT; 未声明许可证
-# HOST: 58
-# HOST-SUFFIX: 111
+# HOST: 57
+# HOST-SUFFIX: 109
 
 HOST,izattime.qcomgeo2.com,NTPService
-HOST,ntp-b.nist.gov,NTPService
-HOST,ntp-c.colorado.edu,NTPService
-HOST,ntp-d.nist.gov,NTPService
-HOST,ntp-wwv.nist.gov,NTPService
 HOST,ntp.time.nl,NTPService
 HOST,ntp.ubuntu.com,NTPService
+HOST,ntp.ufe.cz,NTPService
 HOST,ntp0.ntp-servers.net,NTPService
 HOST,ntp1.ntp-servers.net,NTPService
 HOST,ntp1.tencent.com,NTPService
@@ -32,6 +29,7 @@ HOST,ntp6.ntp-servers.net,NTPService
 HOST,ntp7.ntp-servers.net,NTPService
 HOST,ntppool1.time.nl,NTPService
 HOST,ntppool2.time.nl,NTPService
+HOST,stdtime.gov.hk,NTPService
 HOST,time-a-b.nist.gov,NTPService
 HOST,time-a-g.nist.gov,NTPService
 HOST,time-a-wwv.nist.gov,NTPService
@@ -49,22 +47,23 @@ HOST,time-e-g.nist.gov,NTPService
 HOST,time-e-wwv.nist.gov,NTPService
 HOST,time.amazonaws.cn,NTPService
 HOST,time.aws.com,NTPService
+HOST,time.chu.nrc.ca,NTPService
 HOST,time.cloudflare.com,NTPService
 HOST,time.euro.apple.com,NTPService
 HOST,time.facebook.com,NTPService
 HOST,time.google.com,NTPService
+HOST,time.hko.hk,NTPService
 HOST,time.izatcloud.net,NTPService
+HOST,time.nrc.ca,NTPService
+HOST,time.smg.gov.mo,NTPService
+HOST,time.ufe.cz,NTPService
 HOST,time.xtracloud.net,NTPService
 HOST,time1.facebook.com,NTPService
 HOST,time2.facebook.com,NTPService
 HOST,time3.facebook.com,NTPService
 HOST,time4.facebook.com,NTPService
 HOST,time5.facebook.com,NTPService
-HOST,ut1-time.colorado.edu,NTPService
 HOST,ut1-wwv.nist.gov,NTPService
-HOST,utcnist.colorado.edu,NTPService
-HOST,utcnist2.colorado.edu,NTPService
-HOST,utcnist3.colorado.edu,NTPService
 HOST,xtratime.qcomgeo2.com,NTPService
 HOST-SUFFIX,ats1.e-timing.ne.jp,NTPService
 HOST-SUFFIX,clock.isc.org,NTPService
@@ -91,7 +90,6 @@ HOST-SUFFIX,ntp.t.ring.gr.jp,NTPService
 HOST-SUFFIX,ntp.tencent.com,NTPService
 HOST-SUFFIX,ntp.tohoku.ac.jp,NTPService
 HOST-SUFFIX,ntp.tut.ac.jp,NTPService
-HOST-SUFFIX,ntp.ufe.cz,NTPService
 HOST-SUFFIX,ntp0.ring.gr.jp,NTPService
 HOST-SUFFIX,ntp1.aliyun.com,NTPService
 HOST-SUFFIX,ntp1.cloud.aliyuncs.com,NTPService
@@ -146,7 +144,6 @@ HOST-SUFFIX,s2m.time.edu.cn,NTPService
 HOST-SUFFIX,time.apple.com,NTPService
 HOST-SUFFIX,time.asia.apple.com,NTPService
 HOST-SUFFIX,time.nist.gov,NTPService
-HOST-SUFFIX,time.nrc.ca,NTPService
 HOST-SUFFIX,time.pool.aliyun.com,NTPService
 HOST-SUFFIX,time.windows.com,NTPService
 HOST-SUFFIX,time1.aliyun.com,NTPService

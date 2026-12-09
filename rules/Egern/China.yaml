@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-08 11:00:10
+# UPDATED: 2026-12-09 11:37:25
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 no_resolve: true
@@ -4629,8 +4629,6 @@ domain_suffix_set:
   - qweather.com
   - qweather.net
   - qweatherapi.com
-  - qwen.ai
-  - qwenlm.ai
   - qy.net
   - qyer.com
   - qyerstatic.com
@@ -8076,7 +8074,6 @@ ip_cidr_set:
   - 119.57.0.0/21
   - 119.57.100.0/23
   - 119.57.102.0/24
-  - 119.57.112.0/20
   - 119.57.12.0/24
   - 119.57.132.0/22
   - 119.57.136.0/21
@@ -8651,7 +8648,6 @@ ip_cidr_set:
   - 160.19.208.0/23
   - 160.19.210.0/24
   - 160.19.76.0/23
-  - 160.191.0.0/24
   - 160.191.195.0/24
   - 160.20.18.0/23
   - 160.202.152.0/22
@@ -8682,7 +8678,6 @@ ip_cidr_set:
   - 163.228.0.0/16
   - 163.244.246.0/24
   - 163.47.4.0/22
-  - 163.52.28.0/23
   - 163.53.168.0/22
   - 163.53.44.0/23
   - 163.53.60.0/22
@@ -9415,7 +9410,7 @@ ip_cidr_set:
   - 211.154.64.0/19
   - 211.155.128.0/19
   - 211.155.16.0/20
-  - 211.155.160.0/20
+  - 211.155.168.0/21
   - 211.155.176.0/22
   - 211.155.184.0/21
   - 211.155.224.0/21
@@ -9554,8 +9549,7 @@ ip_cidr_set:
   - 218.240.160.0/21
   - 218.240.168.0/24
   - 218.240.176.0/20
-  - 218.241.113.0/24
-  - 218.241.114.0/23
+  - 218.241.112.0/22
   - 218.241.116.0/23
   - 218.241.118.0/24
   - 218.241.121.0/24
@@ -9683,6 +9677,7 @@ ip_cidr_set:
   - 220.154.16.0/22
   - 220.154.64.0/20
   - 220.154.80.0/22
+  - 220.154.84.0/23
   - 220.160.0.0/12
   - 220.176.0.0/14
   - 220.180.0.0/16

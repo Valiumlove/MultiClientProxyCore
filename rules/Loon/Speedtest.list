@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-08 11:00:07
+# UPDATED: 2026-12-09 11:37:22
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
-# DOMAIN: 3421
+# DOMAIN: 3439
 # DOMAIN-SUFFIX: 130
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 1
@@ -859,6 +859,7 @@ DOMAIN,speed.airwavesinternet.com
 DOMAIN,speed.alliedcorporation.co.in
 DOMAIN,speed.alsalamnet.net
 DOMAIN,speed.amazonett.com.br
+DOMAIN,speed.ambalanet.com
 DOMAIN,speed.as151799.net.au
 DOMAIN,speed.as198997.net
 DOMAIN,speed.beachnet.com.br
@@ -1450,6 +1451,7 @@ DOMAIN,speedtest.as215296.net
 DOMAIN,speedtest.as38915.net
 DOMAIN,speedtest.as53597.net
 DOMAIN,speedtest.asbn.va.wtsky.net
+DOMAIN,speedtest.ash.rolltide.network
 DOMAIN,speedtest.asimonetworks.com
 DOMAIN,speedtest.asmfibra.es
 DOMAIN,speedtest.asvt.ru
@@ -3013,9 +3015,13 @@ DOMAIN,st02.fynncloud.net
 DOMAIN,st02.mtnsat.net
 DOMAIN,st02.mynet.it
 DOMAIN,st02.speedtest.techminds.ca
+DOMAIN,st03.speedtest.techminds.ca
 DOMAIN,st04.mtnsat.net
 DOMAIN,st04.mynet.it
+DOMAIN,st05.speedtest.techminds.ca
 DOMAIN,st06.mynet.it
+DOMAIN,st07.speedtest.techminds.ca
+DOMAIN,st09.speedtest.techminds.ca
 DOMAIN,st1-lax.panaops.com
 DOMAIN,st1.anonet.in
 DOMAIN,st1.digitalglobe.it
@@ -3028,6 +3034,11 @@ DOMAIN,st1.stratusnet.com
 DOMAIN,st1.tbaytel.net
 DOMAIN,st1.tzulo.com
 DOMAIN,st1.worldfibernet.com
+DOMAIN,st12.speedtest.techminds.ca
+DOMAIN,st13.speedtest.techminds.ca
+DOMAIN,st14.speedtest.techminds.ca
+DOMAIN,st15.speedtest.techminds.ca
+DOMAIN,st17.speedtest.techminds.ca
 DOMAIN,st1alguazas.borecom.com
 DOMAIN,st2-lax.panaops.com
 DOMAIN,st2-msn.5nines.com
@@ -3036,11 +3047,18 @@ DOMAIN,st2.mtplbroadband.in
 DOMAIN,st2.octopustelecom.co.uk
 DOMAIN,st2.wificanarias.com
 DOMAIN,st20.netspeed.tr
+DOMAIN,st22.speedtest.techminds.ca
+DOMAIN,st24.speedtest.techminds.ca
 DOMAIN,st2a.les.net
 DOMAIN,st3.rocketway.it
 DOMAIN,st3.surajnetwork.com
 DOMAIN,st3.wificanarias.com
+DOMAIN,st32.speedtest.techminds.ca
+DOMAIN,st33.speedtest.techminds.ca
 DOMAIN,st34ata.netspeed.tr
+DOMAIN,st35.speedtest.techminds.ca
+DOMAIN,st36.speedtest.techminds.ca
+DOMAIN,st37.speedtest.techminds.ca
 DOMAIN,staffdigital.com.br
 DOMAIN,stajax.netcrawler.ca
 DOMAIN,stajax.rogers.com
