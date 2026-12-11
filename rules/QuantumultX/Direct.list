@@ -2,9 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-01 00:37:48
+# UPDATED: 2026-12-11 15:19:26
+# SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/PublicDirectCDN.list https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/UnBan.list https://ruleset.skk.moe/List/non_ip/apple_cdn.conf https://ruleset.skk.moe/List/non_ip/direct.conf https://ruleset.skk.moe/List/non_ip/microsoft_cdn.conf
+# LICENSE: CC BY-SA 4.0; AGPL-3.0
 # HOST: 36
-# HOST-SUFFIX: 224
+# HOST-SUFFIX: 221
 # HOST-KEYWORD: 9
 # USER-AGENT: 1
 
@@ -101,7 +103,6 @@ HOST-SUFFIX,cinematik.net,Direct
 HOST-SUFFIX,cinemaz.to,Direct
 HOST-SUFFIX,classix-unlimited.co.uk,Direct
 HOST-SUFFIX,collaborate.download.prss.microsoft.com,Direct
-HOST-SUFFIX,collaborateppe.download.prss.microsoft.com,Direct
 HOST-SUFFIX,collegeboard.org,Direct
 HOST-SUFFIX,comicat.org,Direct
 HOST-SUFFIX,concertos.live,Direct
@@ -189,7 +190,6 @@ HOST-SUFFIX,moecat.best,Direct
 HOST-SUFFIX,mpnbenefits.download.prss.microsoft.com,Direct
 HOST-SUFFIX,mpnbenefitsrtl.download.prss.microsoft.com,Direct
 HOST-SUFFIX,mpnbenefitsrtluat.download.prss.microsoft.com,Direct
-HOST-SUFFIX,msdn.download.prss.microsoft.com,Direct
 HOST-SUFFIX,msdprod-ad.download.prss.microsoft.com,Direct
 HOST-SUFFIX,msg.vg,Direct
 HOST-SUFFIX,msproduct.download.prss.microsoft.com,Direct
@@ -243,7 +243,6 @@ HOST-SUFFIX,springsunday.net,Direct
 HOST-SUFFIX,staticfile.org,Direct
 HOST-SUFFIX,storecorefulfillment.download.prss.microsoft.com,Direct
 HOST-SUFFIX,storeedge.microsoft.com,Direct
-HOST-SUFFIX,surface.download.prss.microsoft.com,Direct
 HOST-SUFFIX,surface.downloads.prss.microsoft.com,Direct
 HOST-SUFFIX,synology.me,Direct
 HOST-SUFFIX,tjupt.org,Direct

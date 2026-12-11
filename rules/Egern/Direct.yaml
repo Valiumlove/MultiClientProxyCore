@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-04 03:08:26
+# UPDATED: 2026-12-11 15:19:29
 # SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/PublicDirectCDN.list https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/UnBan.list https://ruleset.skk.moe/List/non_ip/apple_cdn.conf https://ruleset.skk.moe/List/non_ip/direct.conf https://ruleset.skk.moe/List/non_ip/microsoft_cdn.conf
 # LICENSE: CC BY-SA 4.0; AGPL-3.0
 domain_set:
@@ -100,7 +100,6 @@ domain_suffix_set:
   - cinemaz.to
   - classix-unlimited.co.uk
   - collaborate.download.prss.microsoft.com
-  - collaborateppe.download.prss.microsoft.com
   - collegeboard.org
   - comicat.org
   - concertos.live
@@ -188,7 +187,6 @@ domain_suffix_set:
   - mpnbenefits.download.prss.microsoft.com
   - mpnbenefitsrtl.download.prss.microsoft.com
   - mpnbenefitsrtluat.download.prss.microsoft.com
-  - msdn.download.prss.microsoft.com
   - msdprod-ad.download.prss.microsoft.com
   - msg.vg
   - msproduct.download.prss.microsoft.com
@@ -242,7 +240,6 @@ domain_suffix_set:
   - staticfile.org
   - storecorefulfillment.download.prss.microsoft.com
   - storeedge.microsoft.com
-  - surface.download.prss.microsoft.com
   - surface.downloads.prss.microsoft.com
   - synology.me
   - tjupt.org
