@@ -1,0 +1,28 @@
+# NAME: IBM
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/IBM.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/IBM.list
+# LICENSE: MIT; 未声明许可证
+domain_suffix_set:
+  - appdomain.cloud
+  - bluemix.com
+  - bluemix.net
+  - consul.io
+  - hashicorp.com
+  - ibm
+  - ibm.com
+  - ibm.eu
+  - ibm.net
+  - ibm.us
+  - nomadproject.io
+  - packer.io
+  - s-bluemix.net
+  - s81c.com
+  - terraform.io
+  - vagrantcloud.com
+  - vagrantup.com
+  - vaultproject.io
+  - weather
+  - weatherchannel

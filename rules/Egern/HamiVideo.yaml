@@ -1,0 +1,28 @@
+# NAME: HamiVideo
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/HamiVideo.list
+# LICENSE: MIT; 未声明许可证
+domain_set:
+  - chatscc-hamivideo2.cdn.hinet.net
+  - efe8f8a4-abd5-44c9-bf5c-cd217442c52f.t.ssp.hinet.net
+  - favoritescc-hamivideo2.cdn.hinet.net
+  - hls-hamivideo.cdn.hinet.net
+  - lgcscc-hamivideo2.cdn.hinet.net
+  - pvr-hamivideo.cdn.hinet.net
+  - scc-hamivideo.cdn.hinet.net
+  - t.ssp.hinet.net
+  - thumbnail-hamivideo.cdn.hinet.net
+  - tlmr-hamivideo2.cdn.hinet.net
+  - tvcastlive-hamivideo.cdn.hinet.net
+  - weblivea-hamivideo.cdn.hinet.net
+  - webvodad-hamivideo.cdn.hinet.net
+domain_suffix_set:
+  - apl-hamivideo.cdn.hinet.net
+  - hamivideo.hinet.net
+  - mobilelive-hamivideo.cdn.hinet.net
+  - scc.ott.hinet.net
+  - static-hamivideo.cdn.hinet.net
+  - weblive-hamivideo.cdn.hinet.net

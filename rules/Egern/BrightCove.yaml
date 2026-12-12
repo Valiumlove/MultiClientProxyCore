@@ -1,0 +1,22 @@
+# NAME: BrightCove
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/BrightCove.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/BrightCove.list
+# LICENSE: MIT; 未声明许可证
+domain_suffix_set:
+  - bcove.video
+  - bcovlive-a.akamaihd.net
+  - bcovlive.io
+  - bcsecure01-a.akamaihd.net
+  - bcvp0rtal.com
+  - boltdns.net
+  - brightcove.com
+  - brightcove.imgix.net
+  - brightcove.net
+  - brightcove.services
+  - brightcovecdn.com
+  - videojs.com
+  - zencdn.net
+  - zencoder.com

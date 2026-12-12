@@ -1,0 +1,14 @@
+# NAME: FontShop
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-11-12 19:34:31
+# BEHAVIOR: classical
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 3
+
+payload:
+- 'DOMAIN,fontshop-prod-responsive-images.s3.amazonaws.com'
+- 'DOMAIN-SUFFIX,fontbook.com'
+- 'DOMAIN-SUFFIX,fontshop.com'
+- 'DOMAIN-SUFFIX,fstopimages.com'
