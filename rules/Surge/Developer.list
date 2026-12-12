@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:22
+# UPDATED: 2026-12-12 14:54:53
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Developer.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Developer.list
 # LICENSE: MIT; CC BY-SA 4.0
 # DOMAIN: 75
-# DOMAIN-SUFFIX: 607
+# DOMAIN-SUFFIX: 611
 
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
@@ -249,6 +249,7 @@ DOMAIN-SUFFIX,framerusercontent.com
 DOMAIN-SUFFIX,freebsd.org
 DOMAIN-SUFFIX,freebuff.com
 DOMAIN-SUFFIX,frescolib.org
+DOMAIN-SUFFIX,fsdn.com
 DOMAIN-SUFFIX,fury.blog
 DOMAIN-SUFFIX,fury.co
 DOMAIN-SUFFIX,fury.dev
@@ -555,12 +556,15 @@ DOMAIN-SUFFIX,sentry.dev
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,serverfault.com
 DOMAIN-SUFFIX,servicetalk.io
+DOMAIN-SUFFIX,sf.net
 DOMAIN-SUFFIX,shellcheck.net
 DOMAIN-SUFFIX,shields.io
 DOMAIN-SUFFIX,snap-telemetry.io
 DOMAIN-SUFFIX,snapcraft.io
 DOMAIN-SUFFIX,snapstore.io
 DOMAIN-SUFFIX,sonatype.org
+DOMAIN-SUFFIX,sourceforge.com
+DOMAIN-SUFFIX,sourceforge.net
 DOMAIN-SUFFIX,sourcegraph.com
 DOMAIN-SUFFIX,sourcehut.org
 DOMAIN-SUFFIX,spring.io

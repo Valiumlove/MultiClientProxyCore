@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-05 07:58:27
+# UPDATED: 2026-12-12 14:54:59
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
 no_resolve: true
@@ -11,12 +11,17 @@ domain_set:
   - ai.developer.meta.com
   - ai.youdao.com
   - aicloud-fe.ydstatic.com
+  - aicode.clients.google.com
+  - aicode.clients6.google.com
+  - alkalicore-pa.clients.google.com
   - alkalicore-pa.clients6.google.com
+  - alkalimakersuite-pa.clients.google.com
   - alkalimakersuite-pa.clients6.google.com
   - anthropic-com.ghost.io
   - anthropic.com.cdn.cloudflare.net
   - antigravity-pa.googleapis.com
   - antigravity.googleapis.com
+  - antigravity.static.usercontent.goog
   - api.cloudflare.com
   - api.github.com
   - api.hunyuan.cloud.tencent.com
@@ -83,6 +88,7 @@ domain_set:
   - storage.googleapis.com
   - sydney.bing.com
   - tokenplan.youdao.com
+  - webchannel-alkalimakersuite-pa.clients.google.com
   - webchannel-alkalimakersuite-pa.clients6.google.com
   - yiyan.baidu.com
 domain_suffix_set:
@@ -365,6 +371,7 @@ domain_suffix_set:
   - qoder.com
   - qoder.com.cn
   - qwen.ai
+  - qwen.com
   - qwenlm.ai
   - recraft.ai
   - repl.co

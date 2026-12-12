@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-11 15:19:26
+# UPDATED: 2026-12-12 14:54:55
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/GeoIP2-CN/release/CN-ip-cidr.txt https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/cncidr.txt https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic%20IPs.yaml https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/ChinaIP.list
 # LICENSE: GPL-3.0; 未声明许可证; CC BY-SA 4.0; MIT
-# IP-CIDR: 12306
-# IP6-CIDR: 4962
+# IP-CIDR: 12311
+# IP6-CIDR: 4967
 
 IP-CIDR,1.0.1.0/24,ChinaIPs
 IP-CIDR,1.0.2.0/23,ChinaIPs
@@ -1656,6 +1656,7 @@ IP-CIDR,103.220.128.0/19,ChinaIPs
 IP-CIDR,103.220.128.0/20,ChinaIPs
 IP-CIDR,103.220.144.0/21,ChinaIPs
 IP-CIDR,103.220.152.0/22,ChinaIPs
+IP-CIDR,103.220.156.0/23,ChinaIPs
 IP-CIDR,103.220.160.0/19,ChinaIPs
 IP-CIDR,103.220.160.0/21,ChinaIPs
 IP-CIDR,103.220.192.0/21,ChinaIPs
@@ -2919,6 +2920,7 @@ IP-CIDR,103.79.192.0/20,ChinaIPs
 IP-CIDR,103.79.200.0/22,ChinaIPs
 IP-CIDR,103.79.208.0/21,ChinaIPs
 IP-CIDR,103.79.228.0/23,ChinaIPs
+IP-CIDR,103.79.229.0/24,ChinaIPs
 IP-CIDR,103.79.24.0/21,ChinaIPs
 IP-CIDR,103.79.24.0/22,ChinaIPs
 IP-CIDR,103.79.240.0/22,ChinaIPs
@@ -4065,6 +4067,7 @@ IP-CIDR,112.48.0.0/12,ChinaIPs
 IP-CIDR,112.64.0.0/14,ChinaIPs
 IP-CIDR,112.73.0.0/16,ChinaIPs
 IP-CIDR,112.73.0.0/19,ChinaIPs
+IP-CIDR,112.73.118.0/24,ChinaIPs
 IP-CIDR,112.73.128.0/17,ChinaIPs
 IP-CIDR,112.73.64.0/18,ChinaIPs
 IP-CIDR,112.74.0.0/15,ChinaIPs
@@ -4126,10 +4129,12 @@ IP-CIDR,113.44.0.0/16,ChinaIPs
 IP-CIDR,113.45.0.0/18,ChinaIPs
 IP-CIDR,113.45.102.0/23,ChinaIPs
 IP-CIDR,113.45.104.0/21,ChinaIPs
+IP-CIDR,113.45.112.0/21,ChinaIPs
 IP-CIDR,113.45.112.0/22,ChinaIPs
 IP-CIDR,113.45.120.0/22,ChinaIPs
 IP-CIDR,113.45.128.0/17,ChinaIPs
 IP-CIDR,113.45.64.0/19,ChinaIPs
+IP-CIDR,113.45.96.0/20,ChinaIPs
 IP-CIDR,113.45.96.0/22,ChinaIPs
 IP-CIDR,113.46.0.0/16,ChinaIPs
 IP-CIDR,113.47.0.0/18,ChinaIPs
@@ -4515,6 +4520,7 @@ IP-CIDR,116.216.0.0/14,ChinaIPs
 IP-CIDR,116.218.0.0/18,ChinaIPs
 IP-CIDR,116.218.128.0/20,ChinaIPs
 IP-CIDR,116.218.144.0/21,ChinaIPs
+IP-CIDR,116.218.152.0/22,ChinaIPs
 IP-CIDR,116.218.64.0/19,ChinaIPs
 IP-CIDR,116.224.0.0/12,ChinaIPs
 IP-CIDR,116.242.0.0/15,ChinaIPs
@@ -8175,7 +8181,6 @@ IP-CIDR,203.107.56.0/21,ChinaIPs
 IP-CIDR,203.107.6.0/24,ChinaIPs
 IP-CIDR,203.107.64.0/18,ChinaIPs
 IP-CIDR,203.107.70.0/23,ChinaIPs
-IP-CIDR,203.107.70.0/24,ChinaIPs
 IP-CIDR,203.107.72.0/21,ChinaIPs
 IP-CIDR,203.107.80.0/21,ChinaIPs
 IP-CIDR,203.107.96.0/23,ChinaIPs
@@ -15761,7 +15766,12 @@ IP6-CIDR,240a:a00e:100::/40,ChinaIPs
 IP6-CIDR,240a:a00e::/48,ChinaIPs
 IP6-CIDR,240a:a00f::/32,ChinaIPs
 IP6-CIDR,240a:a010::/28,ChinaIPs
-IP6-CIDR,240a:a020::/29,ChinaIPs
+IP6-CIDR,240a:a020::/30,ChinaIPs
+IP6-CIDR,240a:a024::/31,ChinaIPs
+IP6-CIDR,240a:a026::/32,ChinaIPs
+IP6-CIDR,240a:a027:190::/48,ChinaIPs
+IP6-CIDR,240a:a027:1::/48,ChinaIPs
+IP6-CIDR,240a:a027:2::/47,ChinaIPs
 IP6-CIDR,240a:a031::/32,ChinaIPs
 IP6-CIDR,240a:a032::/31,ChinaIPs
 IP6-CIDR,240a:a034::/30,ChinaIPs

@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:30
+# UPDATED: 2026-12-12 14:54:59
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Developer.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Developer.list
 # LICENSE: MIT; CC BY-SA 4.0
 domain_set:
@@ -248,6 +248,7 @@ domain_suffix_set:
   - freebsd.org
   - freebuff.com
   - frescolib.org
+  - fsdn.com
   - fury.blog
   - fury.co
   - fury.dev
@@ -554,12 +555,15 @@ domain_suffix_set:
   - sentry.io
   - serverfault.com
   - servicetalk.io
+  - sf.net
   - shellcheck.net
   - shields.io
   - snap-telemetry.io
   - snapcraft.io
   - snapstore.io
   - sonatype.org
+  - sourceforge.com
+  - sourceforge.net
   - sourcegraph.com
   - sourcehut.org
   - spring.io

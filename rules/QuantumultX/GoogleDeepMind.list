@@ -2,15 +2,22 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-26 14:20:08
-# HOST: 16
-# HOST-SUFFIX: 34
+# UPDATED: 2026-12-12 14:54:55
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# HOST: 22
+# HOST-SUFFIX: 35
 
 HOST,ai.google.dev,GoogleDeepMind
+HOST,aicode.clients.google.com,GoogleDeepMind
+HOST,aicode.clients6.google.com,GoogleDeepMind
+HOST,alkalicore-pa.clients.google.com,GoogleDeepMind
 HOST,alkalicore-pa.clients6.google.com,GoogleDeepMind
+HOST,alkalimakersuite-pa.clients.google.com,GoogleDeepMind
 HOST,alkalimakersuite-pa.clients6.google.com,GoogleDeepMind
 HOST,antigravity-pa.googleapis.com,GoogleDeepMind
 HOST,antigravity.googleapis.com,GoogleDeepMind
+HOST,antigravity.static.usercontent.goog,GoogleDeepMind
 HOST,appsgenaiserver-pa.clients.google.com,GoogleDeepMind
 HOST,appsgenaiserver-pa.clients6.google.com,GoogleDeepMind
 HOST,appsgenaiserver-pa.googleapis.com,GoogleDeepMind
@@ -21,6 +28,7 @@ HOST,geminiweb-pa.clients.google.com,GoogleDeepMind
 HOST,geminiweb-pa.clients6.google.com,GoogleDeepMind
 HOST,notebooklm-pa.googleapis.com,GoogleDeepMind
 HOST,notebooklm.googleapis.com,GoogleDeepMind
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,GoogleDeepMind
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,GoogleDeepMind
 HOST-SUFFIX,ai.studio,GoogleDeepMind
 HOST-SUFFIX,aicode.googleapis.com,GoogleDeepMind
@@ -29,6 +37,7 @@ HOST-SUFFIX,aisandbox-pa.googleapis.com,GoogleDeepMind
 HOST-SUFFIX,aistudio.google.com,GoogleDeepMind
 HOST-SUFFIX,antigravity-unleash.goog,GoogleDeepMind
 HOST-SUFFIX,antigravity.google,GoogleDeepMind
+HOST-SUFFIX,antigravity.google.com,GoogleDeepMind
 HOST-SUFFIX,bard.google.com,GoogleDeepMind
 HOST-SUFFIX,deepmind.com,GoogleDeepMind
 HOST-SUFFIX,deepmind.google,GoogleDeepMind

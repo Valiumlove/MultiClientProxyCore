@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-11 15:19:29
+# UPDATED: 2026-12-12 14:54:59
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
 domain_set:
@@ -1530,6 +1530,7 @@ domain_set:
   - speedtest.chi.gigenet.com
   - speedtest.chi.sharktech.net
   - speedtest.chi1.nitelusa.net
+  - speedtest.chicago.xiber.net
   - speedtest.chickasawphone.net
   - speedtest.chie.fdcservers.net
   - speedtest.chisholmbb.com
