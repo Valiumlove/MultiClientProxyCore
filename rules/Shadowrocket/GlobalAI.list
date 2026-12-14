@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-12 14:54:57
+# UPDATED: 2026-12-14 14:23:11
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
-# DOMAIN: 84
+# DOMAIN: 97
 # DOMAIN-SUFFIX: 354
 # DOMAIN-KEYWORD: 6
 # URL-REGEX: 1
@@ -16,6 +16,7 @@
 # DESC: 包含URL-REGEX规则，建议搭配MITM模块使用
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+DOMAIN,agent.xfyun.cn
 DOMAIN,ai.developer.meta.com
 DOMAIN,ai.youdao.com
 DOMAIN,aicloud-fe.ydstatic.com
@@ -51,6 +52,7 @@ DOMAIN,client-telemetry.us-east-1.amazonaws.com
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,codewhisperer.us-east-1.amazonaws.com
 DOMAIN,cognito-identity.us-east-1.amazonaws.com
+DOMAIN,console.xfyun.cn
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
@@ -72,6 +74,11 @@ DOMAIN,idetoolkits.amazonwebservices.com
 DOMAIN,in.appcenter.ms
 DOMAIN,llama.developer.meta.com
 DOMAIN,location.microsoft.com
+DOMAIN,maas-api.cn-huabei-1.xf-yun.com
+DOMAIN,maas-coding-api.cn-huabei-1.xf-yun.com
+DOMAIN,maas-token-api-lac.xf-yun.com
+DOMAIN,maas-token-api.cn-huabei-1.xf-yun.com
+DOMAIN,maas.xfyun.cn
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,odc.officeapps.live.com
@@ -92,12 +99,18 @@ DOMAIN,qianfan.baidubce.com
 DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
 DOMAIN,self.events.data.microsoft.com
 DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN,spark-api-open.xf-yun.com
+DOMAIN,spark-api.xf-yun.com
+DOMAIN,spark-openapi-n.cn-huabei-1.xf-yun.com
+DOMAIN,sso.xfyun.cn
 DOMAIN,static.cloudflareinsights.com
 DOMAIN,storage.googleapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,tokenplan.youdao.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
+DOMAIN,xingchen-api.xf-yun.com
+DOMAIN,xinghuo.xfyun.cn
 DOMAIN,yiyan.baidu.com
 DOMAIN-SUFFIX,abtestvm-sg.bytedance.com
 DOMAIN-SUFFIX,agentclientprotocol.com

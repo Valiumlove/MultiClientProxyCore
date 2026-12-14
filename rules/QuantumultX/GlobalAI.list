@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-12 14:54:55
+# UPDATED: 2026-12-14 14:23:09
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
-# HOST: 84
+# HOST: 97
 # HOST-SUFFIX: 354
 # HOST-KEYWORD: 6
 # IP-CIDR: 4
@@ -13,6 +13,7 @@
 # IP-ASN: 3
 
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,GlobalAI
+HOST,agent.xfyun.cn,GlobalAI
 HOST,ai.developer.meta.com,GlobalAI
 HOST,ai.youdao.com,GlobalAI
 HOST,aicloud-fe.ydstatic.com,GlobalAI
@@ -48,6 +49,7 @@ HOST,client-telemetry.us-east-1.amazonaws.com,GlobalAI
 HOST,cloudaicompanion.googleapis.com,GlobalAI
 HOST,codewhisperer.us-east-1.amazonaws.com,GlobalAI
 HOST,cognito-identity.us-east-1.amazonaws.com,GlobalAI
+HOST,console.xfyun.cn,GlobalAI
 HOST,copilot-proxy.githubusercontent.com,GlobalAI
 HOST,copilot-telemetry-service.githubusercontent.com,GlobalAI
 HOST,copilot-telemetry.githubusercontent.com,GlobalAI
@@ -69,6 +71,11 @@ HOST,idetoolkits.amazonwebservices.com,GlobalAI
 HOST,in.appcenter.ms,GlobalAI
 HOST,llama.developer.meta.com,GlobalAI
 HOST,location.microsoft.com,GlobalAI
+HOST,maas-api.cn-huabei-1.xf-yun.com,GlobalAI
+HOST,maas-coding-api.cn-huabei-1.xf-yun.com,GlobalAI
+HOST,maas-token-api-lac.xf-yun.com,GlobalAI
+HOST,maas-token-api.cn-huabei-1.xf-yun.com,GlobalAI
+HOST,maas.xfyun.cn,GlobalAI
 HOST,notebooklm-pa.googleapis.com,GlobalAI
 HOST,notebooklm.googleapis.com,GlobalAI
 HOST,odc.officeapps.live.com,GlobalAI
@@ -89,12 +96,18 @@ HOST,qianfan.baidubce.com,GlobalAI
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,GlobalAI
 HOST,self.events.data.microsoft.com,GlobalAI
 HOST,servd-anthropic-website.b-cdn.net,GlobalAI
+HOST,spark-api-open.xf-yun.com,GlobalAI
+HOST,spark-api.xf-yun.com,GlobalAI
+HOST,spark-openapi-n.cn-huabei-1.xf-yun.com,GlobalAI
+HOST,sso.xfyun.cn,GlobalAI
 HOST,static.cloudflareinsights.com,GlobalAI
 HOST,storage.googleapis.com,GlobalAI
 HOST,sydney.bing.com,GlobalAI
 HOST,tokenplan.youdao.com,GlobalAI
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,GlobalAI
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,GlobalAI
+HOST,xingchen-api.xf-yun.com,GlobalAI
+HOST,xinghuo.xfyun.cn,GlobalAI
 HOST,yiyan.baidu.com,GlobalAI
 HOST-SUFFIX,abtestvm-sg.bytedance.com,GlobalAI
 HOST-SUFFIX,agentclientprotocol.com,GlobalAI

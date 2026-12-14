@@ -2,16 +2,17 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-13 13:34:19
+# UPDATED: 2026-12-14 14:23:09
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
-# HOST: 81
+# HOST: 94
 # HOST-SUFFIX: 314
 # HOST-KEYWORD: 5
 # IP-CIDR: 4
 # IP6-CIDR: 2
 # IP-ASN: 3
 
+HOST,agent.xfyun.cn,Copilot
 HOST,ai.developer.meta.com,Copilot
 HOST,ai.youdao.com,Copilot
 HOST,aicloud-fe.ydstatic.com,Copilot
@@ -48,6 +49,7 @@ HOST,cloudaicompanion.googleapis.com,Copilot
 HOST,cloudcode-pa.googleapis.com,Copilot
 HOST,codewhisperer.us-east-1.amazonaws.com,Copilot
 HOST,cognito-identity.us-east-1.amazonaws.com,Copilot
+HOST,console.xfyun.cn,Copilot
 HOST,copilot-proxy.githubusercontent.com,Copilot
 HOST,copilot-telemetry-service.githubusercontent.com,Copilot
 HOST,copilot-telemetry.githubusercontent.com,Copilot
@@ -67,6 +69,11 @@ HOST,idetoolkits.amazonwebservices.com,Copilot
 HOST,in.appcenter.ms,Copilot
 HOST,llama.developer.meta.com,Copilot
 HOST,location.microsoft.com,Copilot
+HOST,maas-api.cn-huabei-1.xf-yun.com,Copilot
+HOST,maas-coding-api.cn-huabei-1.xf-yun.com,Copilot
+HOST,maas-token-api-lac.xf-yun.com,Copilot
+HOST,maas-token-api.cn-huabei-1.xf-yun.com,Copilot
+HOST,maas.xfyun.cn,Copilot
 HOST,notebooklm-pa.googleapis.com,Copilot
 HOST,notebooklm.googleapis.com,Copilot
 HOST,odc.officeapps.live.com,Copilot
@@ -86,12 +93,18 @@ HOST,qianfan.baidubce.com,Copilot
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,Copilot
 HOST,self.events.data.microsoft.com,Copilot
 HOST,servd-anthropic-website.b-cdn.net,Copilot
+HOST,spark-api-open.xf-yun.com,Copilot
+HOST,spark-api.xf-yun.com,Copilot
+HOST,spark-openapi-n.cn-huabei-1.xf-yun.com,Copilot
+HOST,sso.xfyun.cn,Copilot
 HOST,static.cloudflareinsights.com,Copilot
 HOST,storage.googleapis.com,Copilot
 HOST,sydney.bing.com,Copilot
 HOST,tokenplan.youdao.com,Copilot
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,Copilot
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Copilot
+HOST,xingchen-api.xf-yun.com,Copilot
+HOST,xinghuo.xfyun.cn,Copilot
 HOST,yiyan.baidu.com,Copilot
 HOST-SUFFIX,abtestvm-sg.bytedance.com,Copilot
 HOST-SUFFIX,ai.cloudflare.com,Copilot
