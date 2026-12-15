@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-14 14:23:14
+# UPDATED: 2026-12-15 19:38:39
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
 no_resolve: true
@@ -223,6 +223,7 @@ domain_suffix_set:
   - fireworks.ai
   - flow.google
   - flow.google.com
+  - g.ai
   - gamma.app
   - geller-pa.googleapis.com
   - gemini.google

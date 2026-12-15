@@ -12,6 +12,9 @@
         "viu.now.com",
         "viu.tv"
       ],
+      "domain_regex": [
+        "^ewcdn[0-9]+\\.nowe\\.com$"
+      ],
       "process_name": [
         "com.viu.pad",
         "com.viu.phone",

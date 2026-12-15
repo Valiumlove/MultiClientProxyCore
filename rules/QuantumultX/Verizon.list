@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:56:39
-# HOST-SUFFIX: 183
+# UPDATED: 2026-12-15 19:38:35
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Verizon.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Verizon.list
+# LICENSE: MIT; 未声明许可证
+# HOST-SUFFIX: 199
 
 HOST-SUFFIX,advertising.com,Verizon
 HOST-SUFFIX,aol.co.uk,Verizon
@@ -14,16 +16,20 @@ HOST-SUFFIX,aolcdn.com,Verizon
 HOST-SUFFIX,autoblog.com,Verizon
 HOST-SUFFIX,engadget.com,Verizon
 HOST-SUFFIX,engagedaily.org,Verizon
+HOST-SUFFIX,flic.kr,Verizon
+HOST-SUFFIX,flickr,Verizon
 HOST-SUFFIX,flickr.com,Verizon
 HOST-SUFFIX,flickr.net,Verizon
 HOST-SUFFIX,flurry.com,Verizon
 HOST-SUFFIX,huffingtonpost.com,Verizon
 HOST-SUFFIX,huffpost.com,Verizon
 HOST-SUFFIX,intheknow.com,Verizon
+HOST-SUFFIX,maktoob.com,Verizon
 HOST-SUFFIX,myguide.hk,Verizon
 HOST-SUFFIX,oath.cloud,Verizon
 HOST-SUFFIX,oath.com,Verizon
 HOST-SUFFIX,ouroath.com,Verizon
+HOST-SUFFIX,ouryahoo.com,Verizon
 HOST-SUFFIX,static-verizon.com,Verizon
 HOST-SUFFIX,staticflickr.com,Verizon
 HOST-SUFFIX,techcrunch.com,Verizon
@@ -40,6 +46,7 @@ HOST-SUFFIX,verizonwireless.com,Verizon
 HOST-SUFFIX,vidible.tv,Verizon
 HOST-SUFFIX,vzw.com,Verizon
 HOST-SUFFIX,xo.com,Verizon
+HOST-SUFFIX,yahoo,Verizon
 HOST-SUFFIX,yahoo-news.com.hk,Verizon
 HOST-SUFFIX,yahoo.ae,Verizon
 HOST-SUFFIX,yahoo.am,Verizon
@@ -88,10 +95,12 @@ HOST-SUFFIX,yahoo.com.bd,Verizon
 HOST-SUFFIX,yahoo.com.bo,Verizon
 HOST-SUFFIX,yahoo.com.br,Verizon
 HOST-SUFFIX,yahoo.com.bz,Verizon
+HOST-SUFFIX,yahoo.com.cn,Verizon
 HOST-SUFFIX,yahoo.com.co,Verizon
 HOST-SUFFIX,yahoo.com.do,Verizon
 HOST-SUFFIX,yahoo.com.ec,Verizon
 HOST-SUFFIX,yahoo.com.eg,Verizon
+HOST-SUFFIX,yahoo.com.es,Verizon
 HOST-SUFFIX,yahoo.com.fj,Verizon
 HOST-SUFFIX,yahoo.com.gi,Verizon
 HOST-SUFFIX,yahoo.com.gt,Verizon
@@ -143,6 +152,7 @@ HOST-SUFFIX,yahoo.hr,Verizon
 HOST-SUFFIX,yahoo.hu,Verizon
 HOST-SUFFIX,yahoo.ie,Verizon
 HOST-SUFFIX,yahoo.im,Verizon
+HOST-SUFFIX,yahoo.in,Verizon
 HOST-SUFFIX,yahoo.is,Verizon
 HOST-SUFFIX,yahoo.it,Verizon
 HOST-SUFFIX,yahoo.je,Verizon
@@ -184,7 +194,15 @@ HOST-SUFFIX,yahoo.vg,Verizon
 HOST-SUFFIX,yahoo.ws,Verizon
 HOST-SUFFIX,yahooapis.com,Verizon
 HOST-SUFFIX,yahoodns.net,Verizon
+HOST-SUFFIX,yahoofinance.com,Verizon
+HOST-SUFFIX,yahoohealth.com,Verizon
+HOST-SUFFIX,yahooinc.com,Verizon
+HOST-SUFFIX,yahoomusic.com,Verizon
 HOST-SUFFIX,yahoosandbox.com,Verizon
+HOST-SUFFIX,yahoosportsbook.com,Verizon
+HOST-SUFFIX,yho.com,Verizon
 HOST-SUFFIX,yimg.com,Verizon
 HOST-SUFFIX,yimg.jp,Verizon
+HOST-SUFFIX,ymail.com,Verizon
 HOST-SUFFIX,yourdigitalrebatecenter.com,Verizon
+HOST-SUFFIX,yusercontent.com,Verizon

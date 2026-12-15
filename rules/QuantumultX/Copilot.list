@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-14 14:23:09
+# UPDATED: 2026-12-15 19:38:35
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
 # HOST: 94
-# HOST-SUFFIX: 314
+# HOST-SUFFIX: 315
 # HOST-KEYWORD: 5
 # IP-CIDR: 4
 # IP6-CIDR: 2
@@ -227,6 +227,7 @@ HOST-SUFFIX,firefly.adobe.io,Copilot
 HOST-SUFFIX,fireworks.ai,Copilot
 HOST-SUFFIX,flow.google,Copilot
 HOST-SUFFIX,flow.google.com,Copilot
+HOST-SUFFIX,g.ai,Copilot
 HOST-SUFFIX,gamma.app,Copilot
 HOST-SUFFIX,geller-pa.googleapis.com,Copilot
 HOST-SUFFIX,gemini.google,Copilot

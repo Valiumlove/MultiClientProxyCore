@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:14:39
-# HOST-SUFFIX: 22
+# UPDATED: 2026-12-15 19:38:34
+# SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/AbemaTV.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AbemaTV.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/AbemaTV.list
+# LICENSE: CC BY-SA 4.0; 未声明许可证
+# HOST-SUFFIX: 23
 # HOST-KEYWORD: 1
 # USER-AGENT: 1
 
@@ -11,6 +13,7 @@ HOST-SUFFIX,abema-tv.com,AbemaTV
 HOST-SUFFIX,abema.io,AbemaTV
 HOST-SUFFIX,abema.tv,AbemaTV
 HOST-SUFFIX,abematv.akamaized.net,AbemaTV
+HOST-SUFFIX,abematv.co.jp,AbemaTV
 HOST-SUFFIX,adx.promo,AbemaTV
 HOST-SUFFIX,ameba.jp,AbemaTV
 HOST-SUFFIX,amebame.com,AbemaTV

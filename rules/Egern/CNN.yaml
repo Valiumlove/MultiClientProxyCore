@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:15:00
+# UPDATED: 2026-12-15 19:38:39
+# SOURCES: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/CNN.list
+# LICENSE: 未声明许可证
 domain_suffix_set:
   - cnn.com
   - cnn.io
@@ -10,3 +12,6 @@ domain_suffix_set:
   - cnnarabic.com
   - cnnlabs.com
   - cnnmoney.ch
+  - cnnmoney.com
+  - cnnmoneystream.com
+  - cnnpolitics.com

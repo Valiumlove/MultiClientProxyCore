@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-14 14:23:09
+# UPDATED: 2026-12-15 19:38:35
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
 # HOST: 97
-# HOST-SUFFIX: 354
+# HOST-SUFFIX: 355
 # HOST-KEYWORD: 6
 # IP-CIDR: 4
 # IP6-CIDR: 2
@@ -443,6 +443,7 @@ HOST-SUFFIX,tron-sg.bytelemon.com,GlobalAI
 HOST-SUFFIX,turn.livekit.cloud,GlobalAI
 HOST-SUFFIX,typesafe.ai,GlobalAI
 HOST-SUFFIX,udio.com,GlobalAI
+HOST-SUFFIX,undetectable.ai,GlobalAI
 HOST-SUFFIX,v0.app,GlobalAI
 HOST-SUFFIX,v0.dev,GlobalAI
 HOST-SUFFIX,vibes.ai,GlobalAI

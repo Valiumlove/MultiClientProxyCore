@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-14 14:23:08
+# UPDATED: 2026-12-15 19:38:34
 # SOURCES: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
 # BEHAVIOR: classical
 # DOMAIN: 19
-# DOMAIN-SUFFIX: 840
+# DOMAIN-SUFFIX: 842
 # DOMAIN-REGEX: 2
 
 payload:
@@ -209,6 +209,7 @@ payload:
 - 'DOMAIN-SUFFIX,doubleclick-cn.net'
 - 'DOMAIN-SUFFIX,doubleclick.cn'
 - 'DOMAIN-SUFFIX,doubleclick.com'
+- 'DOMAIN-SUFFIX,doubleclick.ne.jp'
 - 'DOMAIN-SUFFIX,doubleclick.net'
 - 'DOMAIN-SUFFIX,episodic.com'
 - 'DOMAIN-SUFFIX,fastlane.ci'
@@ -704,6 +705,7 @@ payload:
 - 'DOMAIN-SUFFIX,xplr.co'
 - 'DOMAIN-SUFFIX,youtu.be'
 - 'DOMAIN-SUFFIX,youtube'
+- 'DOMAIN-SUFFIX,youtube-3rd-party.com'
 - 'DOMAIN-SUFFIX,youtube-nocookie.com'
 - 'DOMAIN-SUFFIX,youtube.ae'
 - 'DOMAIN-SUFFIX,youtube.al'

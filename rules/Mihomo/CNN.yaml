@@ -2,9 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-17 15:34:15
+# UPDATED: 2026-12-15 19:38:34
+# SOURCES: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/CNN.list
+# LICENSE: 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 6
+# DOMAIN-SUFFIX: 9
 
 payload:
 - 'DOMAIN-SUFFIX,cnn.com'
@@ -13,3 +15,6 @@ payload:
 - 'DOMAIN-SUFFIX,cnnarabic.com'
 - 'DOMAIN-SUFFIX,cnnlabs.com'
 - 'DOMAIN-SUFFIX,cnnmoney.ch'
+- 'DOMAIN-SUFFIX,cnnmoney.com'
+- 'DOMAIN-SUFFIX,cnnmoneystream.com'
+- 'DOMAIN-SUFFIX,cnnpolitics.com'
