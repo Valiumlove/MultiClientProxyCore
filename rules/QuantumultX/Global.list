@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-15 19:38:35
+# UPDATED: 2026-12-16 11:47:46
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 # HOST: 1825
-# HOST-SUFFIX: 22483
+# HOST-SUFFIX: 22486
 # HOST-WILDCARD: 61
 # HOST-KEYWORD: 44
 # USER-AGENT: 2
@@ -21031,6 +21031,7 @@ HOST-SUFFIX,timesofindia.indiatimes.com,Global
 HOST-SUFFIX,timestalks.com,Global
 HOST-SUFFIX,timeweb.cloud,Global
 HOST-SUFFIX,timeweb.com,Global
+HOST-SUFFIX,timeweb.org,Global
 HOST-SUFFIX,timeweb.tech,Global
 HOST-SUFFIX,timewebcloud.kz,Global
 HOST-SUFFIX,timi1.me,Global
@@ -21456,6 +21457,7 @@ HOST-SUFFIX,twapperkeeper.com,Global
 HOST-SUFFIX,twaud.io,Global
 HOST-SUFFIX,twavking.com,Global
 HOST-SUFFIX,twblogger.com,Global
+HOST-SUFFIX,twc1.net,Global
 HOST-SUFFIX,twcomix.com,Global
 HOST-SUFFIX,tweakadmin.com,Global
 HOST-SUFFIX,tweakfilms.com,Global
@@ -23973,6 +23975,7 @@ HOST-SUFFIX,youtooz.com,Global
 HOST-SUFFIX,youtrack.cloud,Global
 HOST-SUFFIX,youtrannytube.com,Global
 HOST-SUFFIX,youtube,Global
+HOST-SUFFIX,youtube-3rd-party.com,Global
 HOST-SUFFIX,youtube-nocookie.com,Global
 HOST-SUFFIX,youtube.ae,Global
 HOST-SUFFIX,youtube.al,Global

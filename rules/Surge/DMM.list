@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-15 19:38:33
+# UPDATED: 2026-12-16 11:47:43
 # SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Dmm.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/DMM.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/DMM.list
 # LICENSE: CC BY-SA 4.0; 未声明许可证
-# DOMAIN-SUFFIX: 18
+# DOMAIN-SUFFIX: 24
 
 DOMAIN-SUFFIX,akabeesoft2.com
 DOMAIN-SUFFIX,akabeesoft3.com
@@ -21,7 +21,13 @@ DOMAIN-SUFFIX,dmm.hk
 DOMAIN-SUFFIX,dmmapis.com
 DOMAIN-SUFFIX,dmmrex.com
 DOMAIN-SUFFIX,fanza.jp
+DOMAIN-SUFFIX,fout.jp
+DOMAIN-SUFFIX,gmossp-sp.jp
 DOMAIN-SUFFIX,hibiki-site.com
+DOMAIN-SUFFIX,i-mobile.co.jp
+DOMAIN-SUFFIX,impact-ad.jp
+DOMAIN-SUFFIX,ladsp.com
+DOMAIN-SUFFIX,microad.jp
 DOMAIN-SUFFIX,minori.ph
 DOMAIN-SUFFIX,tenco.cc
 DOMAIN-SUFFIX,wheel-soft.com

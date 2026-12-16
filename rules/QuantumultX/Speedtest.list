@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-15 19:38:35
+# UPDATED: 2026-12-16 11:47:46
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
-# HOST: 3455
+# HOST: 3456
 # HOST-SUFFIX: 130
 # HOST-KEYWORD: 1
 # USER-AGENT: 1
@@ -2003,6 +2003,7 @@ HOST,speedtest.mismenet.net,Speedtest
 HOST,speedtest.mixam.com.br,Speedtest
 HOST,speedtest.mnetplus.in,Speedtest
 HOST,speedtest.mobtelecom.com.br,Speedtest
+HOST,speedtest.moklav.co.jp,Speedtest
 HOST,speedtest.mornington.ca,Speedtest
 HOST,speedtest.moscow.gldn.net,Speedtest
 HOST,speedtest.mosline.ru,Speedtest
