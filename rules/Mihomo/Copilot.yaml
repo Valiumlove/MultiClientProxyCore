@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-15 19:38:34
+# UPDATED: 2026-12-17 06:02:00
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
 # BEHAVIOR: classical
 # DOMAIN: 94
-# DOMAIN-SUFFIX: 315
+# DOMAIN-SUFFIX: 316
 # DOMAIN-KEYWORD: 5
 # IP-CIDR: 4
 # IP-CIDR6: 2
@@ -332,6 +332,7 @@ payload:
 - 'DOMAIN-SUFFIX,openai.org'
 - 'DOMAIN-SUFFIX,openaiapi-site.azureedge.net'
 - 'DOMAIN-SUFFIX,openaicom.imgix.net'
+- 'DOMAIN-SUFFIX,openaifoundation.org'
 - 'DOMAIN-SUFFIX,openaimerge.com'
 - 'DOMAIN-SUFFIX,openart.ai'
 - 'DOMAIN-SUFFIX,openclaw.ai'

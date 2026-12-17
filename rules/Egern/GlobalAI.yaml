@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-15 19:38:39
+# UPDATED: 2026-12-17 06:02:05
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
 no_resolve: true
@@ -356,6 +356,7 @@ domain_suffix_set:
   - openai.org
   - openaiapi-site.azureedge.net
   - openaicom.imgix.net
+  - openaifoundation.org
   - openaimerge.com
   - openart.ai
   - openclaw.ai
@@ -421,6 +422,7 @@ domain_suffix_set:
   - suno.com
   - synthesia.io
   - syntx.ai
+  - tabbit.ai
   - tabnine.com
   - talkai.info
   - tapnow.ai
