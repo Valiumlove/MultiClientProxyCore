@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-16 11:47:50
+# UPDATED: 2026-12-18 05:32:22
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 no_resolve: true
@@ -227,6 +227,7 @@ domain_set:
   - blob.sololearn.com
   - brand-sdk.kmsmep.com
   - brandwidgets.outtra.com
+  - browser-intake-datadoghq.com
   - bucket.noy.asia
   - bucket1.notaku.so
   - bundle.5gtb.com
@@ -966,7 +967,6 @@ domain_set:
   - images.mathworks.com
   - images.mattel.net
   - images.microcms-assets.io
-  - images.mobilism.org
   - images.moegoat.com
   - images.moovitapp.com
   - images.motion.dev
@@ -1261,6 +1261,7 @@ domain_set:
   - ood.opsource.net
   - ooo.0o0.ooo
   - open-vsx.org
+  - openai.qualtrics.com
   - openreplay-new.deel.tools
   - openseauserdata.com
   - opensignal.cdnbye.com
@@ -2608,8 +2609,12 @@ domain_suffix_set:
   - adorevids.com
   - adporn.cc
   - adpornu.xyz
+  - ads-pixiv.net
   - ads-twitter.com
+  - adsadvisor.io
   - adsense.com
+  - adsensecustomsearchads.com
+  - adsenseformobileapps.com
   - adskcloud.com
   - adskcloud.net
   - adskeng.net
@@ -2680,6 +2685,10 @@ domain_suffix_set:
   - adventuresbydisney.com
   - advertfan.com
   - advertisercommunity.com
+  - advertiserscommunity.com
+  - adwords-community.com
+  - adwords.com
+  - adwordsexpress.com
   - adx.promo
   - aebn.com
   - aecexcellence.com
@@ -3088,6 +3097,7 @@ domain_suffix_set:
   - amatura.com
   - amazingcuckold.com
   - amazon
+  - amazon-adsystem.com
   - amazon-fashions.com
   - amazon-jp-recruiting.com
   - amazon-lantern.com
@@ -3352,6 +3362,8 @@ domain_suffix_set:
   - apornotube.net
   - aporntv.com
   - apornvideo.com
+  - app-ads-services.com
+  - app-analytics-services-att.com
   - app-analytics-services.com
   - app-dynamics.com
   - app-measurement-cn.com
@@ -4916,6 +4928,7 @@ domain_suffix_set:
   - bing.com
   - bing.net
   - bing123.com
+  - bingads.com
   - bingagencyawards.com
   - bingapis.com
   - bingapistatistics.com
@@ -5140,6 +5153,7 @@ domain_suffix_set:
   - bluefootcms.com
   - bluehatil.com
   - bluehatnights.com
+  - bluekai.com
   - bluemix.com
   - bluemix.net
   - bluestacks.com
@@ -5626,6 +5640,7 @@ domain_suffix_set:
   - bronto.com
   - brotli.org
   - brourou.com
+  - browser.events.data.msn.cn
   - browser.run
   - browserleaks.com
   - brutalbdsmtube.com
@@ -6518,7 +6533,6 @@ domain_suffix_set:
   - click-sec.com
   - click-url.com
   - clickserve.cc-dt.com
-  - clickserver.googleads.com
   - climate-server.com
   - cline.bot
   - clinical-videos.com
@@ -7817,6 +7831,8 @@ domain_suffix_set:
   - doubibackup.com
   - doubiyunbackup.com
   - doubleclick-cn.net
+  - doubleclick.cn
+  - doubleclick.com
   - doubleclick.net
   - doublethinklab.org
   - douchi.space
@@ -8839,6 +8855,7 @@ domain_suffix_set:
   - facebook30.net
   - facebook30.org
   - facebook4business.com
+  - facebookads.com
   - facebookadvertisingsecrets.com
   - facebookappcenter.info
   - facebookappcenter.net
@@ -10738,8 +10755,12 @@ domain_suffix_set:
   - google.vg
   - google.vu
   - googleacquisitionmigration.com
+  - googleadapis.com
+  - googleads-cn.com
+  - googleads.com
   - googleadservices-cn.com
   - googleadservices.com
+  - googleadsserving.cn
   - googleanalytics.com
   - googleapis-cn.com
   - googleapis.cn
@@ -12281,6 +12302,7 @@ domain_suffix_set:
   - iloveinterracial.com
   - ilovelongtoes.com
   - ilovexs.com
+  - im-apps.net
   - imac-apple.com
   - imac-applecomputer.com
   - imac.co
@@ -13715,6 +13737,7 @@ domain_suffix_set:
   - laby.net
   - lacomics.org
   - ladies.com
+  - ladsp.com
   - ladybaba.net
   - ladyboygold.com
   - ladyboypornonly.com
@@ -14760,6 +14783,7 @@ domain_suffix_set:
   - microsoft365.com
   - microsoftaccountguard.com
   - microsoftadc.com
+  - microsoftads.com
   - microsoftadvertising.com
   - microsoftadvertisingregionalawards.com
   - microsoftaffiliates.com
@@ -15137,6 +15161,7 @@ domain_suffix_set:
   - mobilepornmovies.com
   - mobileview.page
   - mobilevrxxx.com
+  - mobilism.org
   - mobilius.top
   - mobmyanmar.com
   - mochajs.org
@@ -15403,6 +15428,7 @@ domain_suffix_set:
   - ms365surfaceoffer.com
   - ms4dre.com
   - msa-it.org
+  - msads.net
   - msappproxy.net
   - msauth.net
   - msauthimages.net
@@ -15524,6 +15550,7 @@ domain_suffix_set:
   - my45.com
   - my9nj.com
   - myaccountglobalcash.com
+  - myadx.net
   - myamateurgirls.net
   - myamateurtv.com
   - myanimelist.net
@@ -16707,6 +16734,7 @@ domain_suffix_set:
   - open.firstory.me
   - openai.com
   - openai.org
+  - openaifoundation.org
   - openaimerge.com
   - openamt.com
   - openapiplatform.com
@@ -18273,6 +18301,7 @@ domain_suffix_set:
   - quran.com
   - qutebrowser.org
   - qwant.com
+  - qwapi.com
   - qwen.com
   - qysg.cc
   - qysg7.buzz
@@ -18918,6 +18947,8 @@ domain_suffix_set:
   - sambaporno.com
   - samsung
   - samsung.com
+  - samsungadhub.com
+  - samsungads.com
   - samsungapps.com
   - samsungcloud.com
   - samsungconsent.com
@@ -19171,6 +19202,7 @@ domain_suffix_set:
   - services-exchange.com
   - serviceshp.com
   - servicetalk.io
+  - serving-sys.com
   - serviporno.com
   - sesawe.net
   - seselah.com
@@ -19739,6 +19771,7 @@ domain_suffix_set:
   - snap-dev.net
   - snap-telemetry.io
   - snap.com
+  - snapads.com
   - snapchat.com
   - snapcraft.io
   - snapdragon.cn
@@ -19765,6 +19798,7 @@ domain_suffix_set:
   - socailcam.com
   - socalbmw.com
   - soccermatchpass.com
+  - socdm.com
   - social
   - social.com
   - social.datalabour.com
@@ -21371,6 +21405,7 @@ domain_suffix_set:
   - tubeislam.com
   - tubelombia.net
   - tubemature.tv
+  - tubemogul.com
   - tubemovies4k.com
   - tubeorigin.com
   - tubepatrol.org
@@ -22677,6 +22712,8 @@ domain_suffix_set:
   - webtoons.com
   - webtoonscorp.com
   - webtype.com
+  - webvisor.com
+  - webvisor.org
   - webwarper.net
   - wechatlawsuit.com
   - weebly.com
@@ -23671,6 +23708,7 @@ domain_suffix_set:
   - ya.cc
   - yaddal.tv
   - yadori.club
+  - yads.tech
   - yaeby.info
   - yaeby.pro
   - yahoo
@@ -23808,7 +23846,9 @@ domain_suffix_set:
   - yandexcom.net
   - yandexdataschool.com
   - yandexgo.com
+  - yandexmetrica.com
   - yandexwebcache.net
+  - yango-ads.com
   - yango-b2b.com
   - yango-team.com
   - yango-tech.com

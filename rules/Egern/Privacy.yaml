@@ -2,12 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-05 07:58:27
+# UPDATED: 2026-12-18 05:32:22
 # SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyPrivacy.list https://ruleset.skk.moe/List/non_ip/reject-drop.conf https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf
 # LICENSE: CC BY-SA 4.0; AGPL-3.0
 no_resolve: true
 domain_set:
-  - 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - api.segment.io
   - dataflow.biliapi.com
   - livewebbs2pcdn.msstatic.com

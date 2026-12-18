@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-16 11:47:46
+# UPDATED: 2026-12-18 05:32:17
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
-# HOST: 3456
+# HOST: 3459
 # HOST-SUFFIX: 130
 # HOST-KEYWORD: 1
 # USER-AGENT: 1
@@ -560,6 +560,7 @@ HOST,ookla.pvu.as6453.net,Speedtest
 HOST,ookla.pye.as6453.net,Speedtest
 HOST,ookla.radishnetworks.net,Speedtest
 HOST,ookla.rbn.gr,Speedtest
+HOST,ookla.scaleblade.com,Speedtest
 HOST,ookla.services.proxad.net,Speedtest
 HOST,ookla.sh.com.tr,Speedtest
 HOST,ookla.siditelecom-isp.com.br,Speedtest
@@ -1040,6 +1041,7 @@ HOST,speedminas.wifiguay.es,Speedtest
 HOST,speedmum.n-tel.in,Speedtest
 HOST,speednet-atn.brsserver.com.br,Speedtest
 HOST,speednet.brsserver.com.br,Speedtest
+HOST,speednetbc.brsserver.com.br,Speedtest
 HOST,speednld.phoenixnap.com,Speedtest
 HOST,speedperf.axione.fr,Speedtest
 HOST,speedpilas.liberatel.es,Speedtest
@@ -2239,6 +2241,7 @@ HOST,speedtest.sea1.hivelocity.net,Speedtest
 HOST,speedtest.sea1.nitelusa.net,Speedtest
 HOST,speedtest.seaside.ns.ca,Speedtest
 HOST,speedtest.securenetfiber.com,Speedtest
+HOST,speedtest.securing365.com,Speedtest
 HOST,speedtest.sentco.net,Speedtest
 HOST,speedtest.sercomm.com,Speedtest
 HOST,speedtest.server.battern.eu,Speedtest

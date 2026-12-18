@@ -2,17 +2,16 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:28
+# UPDATED: 2026-12-18 05:32:20
 # SOURCES: https://raw.githubusercontent.com/Elysian-Realme/FuGfConfig/refs/heads/main/ConfigFile/Loon/Apple/no-cn-cdn-domain.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/Apple-proxy.list https://ruleset.skk.moe/List/non_ip/apple_services.conf
 # LICENSE: MIT; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 # BEHAVIOR: classical
-# DOMAIN: 4
+# DOMAIN: 3
 # DOMAIN-SUFFIX: 18
 # IP-CIDR: 1
 # USER-AGENT: 5
 
 payload:
-- 'DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
 - 'DOMAIN,apple-relay.fastly-edge.com'
 - 'DOMAIN,apple.comscoreresearch.com'
 - 'DOMAIN,tv.applemusic.com'

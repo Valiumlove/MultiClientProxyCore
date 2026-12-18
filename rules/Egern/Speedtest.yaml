@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-16 11:47:51
+# UPDATED: 2026-12-18 05:32:22
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
 domain_set:
@@ -556,6 +556,7 @@ domain_set:
   - ookla.pye.as6453.net
   - ookla.radishnetworks.net
   - ookla.rbn.gr
+  - ookla.scaleblade.com
   - ookla.services.proxad.net
   - ookla.sh.com.tr
   - ookla.siditelecom-isp.com.br
@@ -1036,6 +1037,7 @@ domain_set:
   - speedmum.n-tel.in
   - speednet-atn.brsserver.com.br
   - speednet.brsserver.com.br
+  - speednetbc.brsserver.com.br
   - speednld.phoenixnap.com
   - speedperf.axione.fr
   - speedpilas.liberatel.es
@@ -2235,6 +2237,7 @@ domain_set:
   - speedtest.sea1.nitelusa.net
   - speedtest.seaside.ns.ca
   - speedtest.securenetfiber.com
+  - speedtest.securing365.com
   - speedtest.sentco.net
   - speedtest.sercomm.com
   - speedtest.server.battern.eu

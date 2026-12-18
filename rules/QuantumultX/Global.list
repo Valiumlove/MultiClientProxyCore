@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-16 11:47:46
+# UPDATED: 2026-12-18 05:32:16
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
-# HOST: 1825
-# HOST-SUFFIX: 22486
+# HOST: 1826
+# HOST-SUFFIX: 22525
 # HOST-WILDCARD: 61
 # HOST-KEYWORD: 44
 # USER-AGENT: 2
@@ -232,6 +232,7 @@ HOST,blob.jortage.com,Global
 HOST,blob.sololearn.com,Global
 HOST,brand-sdk.kmsmep.com,Global
 HOST,brandwidgets.outtra.com,Global
+HOST,browser-intake-datadoghq.com,Global
 HOST,bucket.noy.asia,Global
 HOST,bucket1.notaku.so,Global
 HOST,bundle.5gtb.com,Global
@@ -971,7 +972,6 @@ HOST,images.loox.io,Global
 HOST,images.mathworks.com,Global
 HOST,images.mattel.net,Global
 HOST,images.microcms-assets.io,Global
-HOST,images.mobilism.org,Global
 HOST,images.moegoat.com,Global
 HOST,images.moovitapp.com,Global
 HOST,images.motion.dev,Global
@@ -1266,6 +1266,7 @@ HOST,objects.hit.moe,Global
 HOST,ood.opsource.net,Global
 HOST,ooo.0o0.ooo,Global
 HOST,open-vsx.org,Global
+HOST,openai.qualtrics.com,Global
 HOST,openreplay-new.deel.tools,Global
 HOST,openseauserdata.com,Global
 HOST,opensignal.cdnbye.com,Global
@@ -2612,8 +2613,12 @@ HOST-SUFFIX,adobexdplatform.com,Global
 HOST-SUFFIX,adorevids.com,Global
 HOST-SUFFIX,adporn.cc,Global
 HOST-SUFFIX,adpornu.xyz,Global
+HOST-SUFFIX,ads-pixiv.net,Global
 HOST-SUFFIX,ads-twitter.com,Global
+HOST-SUFFIX,adsadvisor.io,Global
 HOST-SUFFIX,adsense.com,Global
+HOST-SUFFIX,adsensecustomsearchads.com,Global
+HOST-SUFFIX,adsenseformobileapps.com,Global
 HOST-SUFFIX,adskcloud.com,Global
 HOST-SUFFIX,adskcloud.net,Global
 HOST-SUFFIX,adskeng.net,Global
@@ -2684,6 +2689,10 @@ HOST-SUFFIX,adventofcode.com,Global
 HOST-SUFFIX,adventuresbydisney.com,Global
 HOST-SUFFIX,advertfan.com,Global
 HOST-SUFFIX,advertisercommunity.com,Global
+HOST-SUFFIX,advertiserscommunity.com,Global
+HOST-SUFFIX,adwords-community.com,Global
+HOST-SUFFIX,adwords.com,Global
+HOST-SUFFIX,adwordsexpress.com,Global
 HOST-SUFFIX,adx.promo,Global
 HOST-SUFFIX,aebn.com,Global
 HOST-SUFFIX,aecexcellence.com,Global
@@ -3092,6 +3101,7 @@ HOST-SUFFIX,amatporn.com,Global
 HOST-SUFFIX,amatura.com,Global
 HOST-SUFFIX,amazingcuckold.com,Global
 HOST-SUFFIX,amazon,Global
+HOST-SUFFIX,amazon-adsystem.com,Global
 HOST-SUFFIX,amazon-fashions.com,Global
 HOST-SUFFIX,amazon-jp-recruiting.com,Global
 HOST-SUFFIX,amazon-lantern.com,Global
@@ -3356,6 +3366,8 @@ HOST-SUFFIX,apole.com,Global
 HOST-SUFFIX,apornotube.net,Global
 HOST-SUFFIX,aporntv.com,Global
 HOST-SUFFIX,apornvideo.com,Global
+HOST-SUFFIX,app-ads-services.com,Global
+HOST-SUFFIX,app-analytics-services-att.com,Global
 HOST-SUFFIX,app-analytics-services.com,Global
 HOST-SUFFIX,app-dynamics.com,Global
 HOST-SUFFIX,app-measurement-cn.com,Global
@@ -4920,6 +4932,7 @@ HOST-SUFFIX,bing,Global
 HOST-SUFFIX,bing.com,Global
 HOST-SUFFIX,bing.net,Global
 HOST-SUFFIX,bing123.com,Global
+HOST-SUFFIX,bingads.com,Global
 HOST-SUFFIX,bingagencyawards.com,Global
 HOST-SUFFIX,bingapis.com,Global
 HOST-SUFFIX,bingapistatistics.com,Global
@@ -5144,6 +5157,7 @@ HOST-SUFFIX,blue-plus.net,Global
 HOST-SUFFIX,bluefootcms.com,Global
 HOST-SUFFIX,bluehatil.com,Global
 HOST-SUFFIX,bluehatnights.com,Global
+HOST-SUFFIX,bluekai.com,Global
 HOST-SUFFIX,bluemix.com,Global
 HOST-SUFFIX,bluemix.net,Global
 HOST-SUFFIX,bluestacks.com,Global
@@ -5630,6 +5644,7 @@ HOST-SUFFIX,bromo.com,Global
 HOST-SUFFIX,bronto.com,Global
 HOST-SUFFIX,brotli.org,Global
 HOST-SUFFIX,brourou.com,Global
+HOST-SUFFIX,browser.events.data.msn.cn,Global
 HOST-SUFFIX,browser.run,Global
 HOST-SUFFIX,browserleaks.com,Global
 HOST-SUFFIX,brutalbdsmtube.com,Global
@@ -6522,7 +6537,6 @@ HOST-SUFFIX,clementine-player.org,Global
 HOST-SUFFIX,click-sec.com,Global
 HOST-SUFFIX,click-url.com,Global
 HOST-SUFFIX,clickserve.cc-dt.com,Global
-HOST-SUFFIX,clickserver.googleads.com,Global
 HOST-SUFFIX,climate-server.com,Global
 HOST-SUFFIX,cline.bot,Global
 HOST-SUFFIX,clinical-videos.com,Global
@@ -7821,6 +7835,8 @@ HOST-SUFFIX,doub.io,Global
 HOST-SUFFIX,doubibackup.com,Global
 HOST-SUFFIX,doubiyunbackup.com,Global
 HOST-SUFFIX,doubleclick-cn.net,Global
+HOST-SUFFIX,doubleclick.cn,Global
+HOST-SUFFIX,doubleclick.com,Global
 HOST-SUFFIX,doubleclick.net,Global
 HOST-SUFFIX,doublethinklab.org,Global
 HOST-SUFFIX,douchi.space,Global
@@ -8843,6 +8859,7 @@ HOST-SUFFIX,facebook30.com,Global
 HOST-SUFFIX,facebook30.net,Global
 HOST-SUFFIX,facebook30.org,Global
 HOST-SUFFIX,facebook4business.com,Global
+HOST-SUFFIX,facebookads.com,Global
 HOST-SUFFIX,facebookadvertisingsecrets.com,Global
 HOST-SUFFIX,facebookappcenter.info,Global
 HOST-SUFFIX,facebookappcenter.net,Global
@@ -10742,8 +10759,12 @@ HOST-SUFFIX,google.ventures,Global
 HOST-SUFFIX,google.vg,Global
 HOST-SUFFIX,google.vu,Global
 HOST-SUFFIX,googleacquisitionmigration.com,Global
+HOST-SUFFIX,googleadapis.com,Global
+HOST-SUFFIX,googleads-cn.com,Global
+HOST-SUFFIX,googleads.com,Global
 HOST-SUFFIX,googleadservices-cn.com,Global
 HOST-SUFFIX,googleadservices.com,Global
+HOST-SUFFIX,googleadsserving.cn,Global
 HOST-SUFFIX,googleanalytics.com,Global
 HOST-SUFFIX,googleapis-cn.com,Global
 HOST-SUFFIX,googleapis.cn,Global
@@ -12285,6 +12306,7 @@ HOST-SUFFIX,iloveimg.com,Global
 HOST-SUFFIX,iloveinterracial.com,Global
 HOST-SUFFIX,ilovelongtoes.com,Global
 HOST-SUFFIX,ilovexs.com,Global
+HOST-SUFFIX,im-apps.net,Global
 HOST-SUFFIX,imac-apple.com,Global
 HOST-SUFFIX,imac-applecomputer.com,Global
 HOST-SUFFIX,imac.co,Global
@@ -13719,6 +13741,7 @@ HOST-SUFFIX,labo.wovs.tk,Global
 HOST-SUFFIX,laby.net,Global
 HOST-SUFFIX,lacomics.org,Global
 HOST-SUFFIX,ladies.com,Global
+HOST-SUFFIX,ladsp.com,Global
 HOST-SUFFIX,ladybaba.net,Global
 HOST-SUFFIX,ladyboygold.com,Global
 HOST-SUFFIX,ladyboypornonly.com,Global
@@ -14764,6 +14787,7 @@ HOST-SUFFIX,microsoft.uz,Global
 HOST-SUFFIX,microsoft365.com,Global
 HOST-SUFFIX,microsoftaccountguard.com,Global
 HOST-SUFFIX,microsoftadc.com,Global
+HOST-SUFFIX,microsoftads.com,Global
 HOST-SUFFIX,microsoftadvertising.com,Global
 HOST-SUFFIX,microsoftadvertisingregionalawards.com,Global
 HOST-SUFFIX,microsoftaffiliates.com,Global
@@ -15141,6 +15165,7 @@ HOST-SUFFIX,mobileporngames.com,Global
 HOST-SUFFIX,mobilepornmovies.com,Global
 HOST-SUFFIX,mobileview.page,Global
 HOST-SUFFIX,mobilevrxxx.com,Global
+HOST-SUFFIX,mobilism.org,Global
 HOST-SUFFIX,mobilius.top,Global
 HOST-SUFFIX,mobmyanmar.com,Global
 HOST-SUFFIX,mochajs.org,Global
@@ -15407,6 +15432,7 @@ HOST-SUFFIX,ms-studiosmedia.com,Global
 HOST-SUFFIX,ms365surfaceoffer.com,Global
 HOST-SUFFIX,ms4dre.com,Global
 HOST-SUFFIX,msa-it.org,Global
+HOST-SUFFIX,msads.net,Global
 HOST-SUFFIX,msappproxy.net,Global
 HOST-SUFFIX,msauth.net,Global
 HOST-SUFFIX,msauthimages.net,Global
@@ -15528,6 +15554,7 @@ HOST-SUFFIX,my3dhentai.com,Global
 HOST-SUFFIX,my45.com,Global
 HOST-SUFFIX,my9nj.com,Global
 HOST-SUFFIX,myaccountglobalcash.com,Global
+HOST-SUFFIX,myadx.net,Global
 HOST-SUFFIX,myamateurgirls.net,Global
 HOST-SUFFIX,myamateurtv.com,Global
 HOST-SUFFIX,myanimelist.net,Global
@@ -16711,6 +16738,7 @@ HOST-SUFFIX,op7979.com,Global
 HOST-SUFFIX,open.firstory.me,Global
 HOST-SUFFIX,openai.com,Global
 HOST-SUFFIX,openai.org,Global
+HOST-SUFFIX,openaifoundation.org,Global
 HOST-SUFFIX,openaimerge.com,Global
 HOST-SUFFIX,openamt.com,Global
 HOST-SUFFIX,openapiplatform.com,Global
@@ -18277,6 +18305,7 @@ HOST-SUFFIX,quovadisglobal.com,Global
 HOST-SUFFIX,quran.com,Global
 HOST-SUFFIX,qutebrowser.org,Global
 HOST-SUFFIX,qwant.com,Global
+HOST-SUFFIX,qwapi.com,Global
 HOST-SUFFIX,qwen.com,Global
 HOST-SUFFIX,qysg.cc,Global
 HOST-SUFFIX,qysg7.buzz,Global
@@ -18922,6 +18951,8 @@ HOST-SUFFIX,salesforcemarketingcloud.com,Global
 HOST-SUFFIX,sambaporno.com,Global
 HOST-SUFFIX,samsung,Global
 HOST-SUFFIX,samsung.com,Global
+HOST-SUFFIX,samsungadhub.com,Global
+HOST-SUFFIX,samsungads.com,Global
 HOST-SUFFIX,samsungapps.com,Global
 HOST-SUFFIX,samsungcloud.com,Global
 HOST-SUFFIX,samsungconsent.com,Global
@@ -19175,6 +19206,7 @@ HOST-SUFFIX,services-apple.net,Global
 HOST-SUFFIX,services-exchange.com,Global
 HOST-SUFFIX,serviceshp.com,Global
 HOST-SUFFIX,servicetalk.io,Global
+HOST-SUFFIX,serving-sys.com,Global
 HOST-SUFFIX,serviporno.com,Global
 HOST-SUFFIX,sesawe.net,Global
 HOST-SUFFIX,seselah.com,Global
@@ -19743,6 +19775,7 @@ HOST-SUFFIX,sn-esp.site,Global
 HOST-SUFFIX,snap-dev.net,Global
 HOST-SUFFIX,snap-telemetry.io,Global
 HOST-SUFFIX,snap.com,Global
+HOST-SUFFIX,snapads.com,Global
 HOST-SUFFIX,snapchat.com,Global
 HOST-SUFFIX,snapcraft.io,Global
 HOST-SUFFIX,snapdragon.cn,Global
@@ -19769,6 +19802,7 @@ HOST-SUFFIX,sobees.com,Global
 HOST-SUFFIX,socailcam.com,Global
 HOST-SUFFIX,socalbmw.com,Global
 HOST-SUFFIX,soccermatchpass.com,Global
+HOST-SUFFIX,socdm.com,Global
 HOST-SUFFIX,social,Global
 HOST-SUFFIX,social.com,Global
 HOST-SUFFIX,social.datalabour.com,Global
@@ -21375,6 +21409,7 @@ HOST-SUFFIX,tubegalore.com,Global
 HOST-SUFFIX,tubeislam.com,Global
 HOST-SUFFIX,tubelombia.net,Global
 HOST-SUFFIX,tubemature.tv,Global
+HOST-SUFFIX,tubemogul.com,Global
 HOST-SUFFIX,tubemovies4k.com,Global
 HOST-SUFFIX,tubeorigin.com,Global
 HOST-SUFFIX,tubepatrol.org,Global
@@ -22681,6 +22716,8 @@ HOST-SUFFIX,websnapr.com,Global
 HOST-SUFFIX,webtoons.com,Global
 HOST-SUFFIX,webtoonscorp.com,Global
 HOST-SUFFIX,webtype.com,Global
+HOST-SUFFIX,webvisor.com,Global
+HOST-SUFFIX,webvisor.org,Global
 HOST-SUFFIX,webwarper.net,Global
 HOST-SUFFIX,wechatlawsuit.com,Global
 HOST-SUFFIX,weebly.com,Global
@@ -23675,6 +23712,7 @@ HOST-SUFFIX,y2mate.com,Global
 HOST-SUFFIX,ya.cc,Global
 HOST-SUFFIX,yaddal.tv,Global
 HOST-SUFFIX,yadori.club,Global
+HOST-SUFFIX,yads.tech,Global
 HOST-SUFFIX,yaeby.info,Global
 HOST-SUFFIX,yaeby.pro,Global
 HOST-SUFFIX,yahoo,Global
@@ -23812,7 +23850,9 @@ HOST-SUFFIX,yandexcloud.net,Global
 HOST-SUFFIX,yandexcom.net,Global
 HOST-SUFFIX,yandexdataschool.com,Global
 HOST-SUFFIX,yandexgo.com,Global
+HOST-SUFFIX,yandexmetrica.com,Global
 HOST-SUFFIX,yandexwebcache.net,Global
+HOST-SUFFIX,yango-ads.com,Global
 HOST-SUFFIX,yango-b2b.com,Global
 HOST-SUFFIX,yango-team.com,Global
 HOST-SUFFIX,yango-tech.com,Global

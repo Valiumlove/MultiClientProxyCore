@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-16 11:47:49
+# UPDATED: 2026-12-18 05:32:21
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
 # BEHAVIOR: classical
-# DOMAIN: 3456
+# DOMAIN: 3459
 # DOMAIN-SUFFIX: 130
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 1
@@ -562,6 +562,7 @@ payload:
 - 'DOMAIN,ookla.pye.as6453.net'
 - 'DOMAIN,ookla.radishnetworks.net'
 - 'DOMAIN,ookla.rbn.gr'
+- 'DOMAIN,ookla.scaleblade.com'
 - 'DOMAIN,ookla.services.proxad.net'
 - 'DOMAIN,ookla.sh.com.tr'
 - 'DOMAIN,ookla.siditelecom-isp.com.br'
@@ -1042,6 +1043,7 @@ payload:
 - 'DOMAIN,speedmum.n-tel.in'
 - 'DOMAIN,speednet-atn.brsserver.com.br'
 - 'DOMAIN,speednet.brsserver.com.br'
+- 'DOMAIN,speednetbc.brsserver.com.br'
 - 'DOMAIN,speednld.phoenixnap.com'
 - 'DOMAIN,speedperf.axione.fr'
 - 'DOMAIN,speedpilas.liberatel.es'
@@ -2241,6 +2243,7 @@ payload:
 - 'DOMAIN,speedtest.sea1.nitelusa.net'
 - 'DOMAIN,speedtest.seaside.ns.ca'
 - 'DOMAIN,speedtest.securenetfiber.com'
+- 'DOMAIN,speedtest.securing365.com'
 - 'DOMAIN,speedtest.sentco.net'
 - 'DOMAIN,speedtest.sercomm.com'
 - 'DOMAIN,speedtest.server.battern.eu'

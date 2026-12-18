@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-04 04:20:00
+# UPDATED: 2026-12-18 05:32:16
 # SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Media/ForeignMedia.list https://ruleset.skk.moe/List/ip/stream.conf
 # LICENSE: CC BY-SA 4.0; MIT; AGPL-3.0
-# HOST: 37
+# HOST: 36
 # HOST-SUFFIX: 1075
 # HOST-WILDCARD: 7
 # HOST-KEYWORD: 25
@@ -13,7 +13,6 @@
 # IP-CIDR: 266
 # IP6-CIDR: 200
 
-HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,GlobalMedia
 HOST,aod-dash-uk-live.akamaized.net,GlobalMedia
 HOST,aod-hls-uk-live.akamaized.net,GlobalMedia
 HOST,as-dash-uk-live.akamaized.net,GlobalMedia

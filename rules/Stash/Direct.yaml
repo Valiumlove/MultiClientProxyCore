@@ -2,18 +2,17 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-11 15:19:28
+# UPDATED: 2026-12-18 05:32:20
 # SOURCES: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/PublicDirectCDN.list https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/UnBan.list https://ruleset.skk.moe/List/non_ip/apple_cdn.conf https://ruleset.skk.moe/List/non_ip/direct.conf https://ruleset.skk.moe/List/non_ip/microsoft_cdn.conf
 # LICENSE: CC BY-SA 4.0; AGPL-3.0
 # BEHAVIOR: classical
-# DOMAIN: 36
+# DOMAIN: 35
 # DOMAIN-SUFFIX: 221
 # DOMAIN-KEYWORD: 9
 # USER-AGENT: 1
 
 payload:
 - 'DOMAIN,127.skk.moe'
-- 'DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
 - 'DOMAIN,app.adjust.com'
 - 'DOMAIN,aterm.me'
 - 'DOMAIN,bdtj.tagtic.cn'
