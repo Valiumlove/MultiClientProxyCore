@@ -1,0 +1,22 @@
+# NAME: Niconico
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Niconico.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Niconico.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# HOST-SUFFIX: 11
+# USER-AGENT: 1
+
+HOST-SUFFIX,nico,Niconico
+HOST-SUFFIX,nico.ms,Niconico
+HOST-SUFFIX,nicochannel.jp,Niconico
+HOST-SUFFIX,nicodic.jp,Niconico
+HOST-SUFFIX,nicomanga.jp,Niconico
+HOST-SUFFIX,niconico.com,Niconico
+HOST-SUFFIX,nicoseiga.jp,Niconico
+HOST-SUFFIX,nicovideo.jp,Niconico
+HOST-SUFFIX,nimg.jp,Niconico
+HOST-SUFFIX,simg.jp,Niconico
+HOST-SUFFIX,socdm.com,Niconico
+USER-AGENT,Niconico*,Niconico

@@ -1,0 +1,14 @@
+# NAME: Migu
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-04 03:08:26
+# SOURCES: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Migu.list
+# LICENSE: 未声明许可证
+domain_suffix_set:
+  - cmvideo.cn
+  - migu.cn
+  - miguvideo.com
+user_agent_set:
+  - "%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91"
+  - "MiguVideo*"

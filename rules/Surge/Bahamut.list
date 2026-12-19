@@ -1,0 +1,17 @@
+# NAME: Bahamut
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:22
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Bahamut.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Bahamut.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Bahamut.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
+# USER-AGENT: 1
+
+DOMAIN,gamer-cds.cdn.hinet.net
+DOMAIN,gamer2-cds.cdn.hinet.net
+DOMAIN-SUFFIX,bahamut.akamaized.net
+DOMAIN-SUFFIX,bahamut.com.tw
+DOMAIN-SUFFIX,gamer.com.tw
+USER-AGENT,Anime*
