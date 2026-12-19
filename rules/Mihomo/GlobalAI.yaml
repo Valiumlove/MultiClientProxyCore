@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-18 05:32:15
+# UPDATED: 2026-12-19 05:23:59
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
 # BEHAVIOR: classical
 # DOMAIN: 96
-# DOMAIN-SUFFIX: 357
+# DOMAIN-SUFFIX: 359
 # DOMAIN-KEYWORD: 6
 # DOMAIN-REGEX: 1
 # IP-CIDR: 4
@@ -308,7 +308,9 @@ payload:
 - 'DOMAIN-SUFFIX,llamameta.net'
 - 'DOMAIN-SUFFIX,lmarena.ai'
 - 'DOMAIN-SUFFIX,lmstudio.ai'
+- 'DOMAIN-SUFFIX,lovable.app'
 - 'DOMAIN-SUFFIX,lovable.dev'
+- 'DOMAIN-SUFFIX,lovableproject.com'
 - 'DOMAIN-SUFFIX,lovart.ai'
 - 'DOMAIN-SUFFIX,lpsnmedia.net'
 - 'DOMAIN-SUFFIX,lumalabs.ai'

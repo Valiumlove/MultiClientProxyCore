@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:02:38
-# DOMAIN-SUFFIX: 30
+# UPDATED: 2026-12-19 05:24:01
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Vercel.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Vercel.list
+# LICENSE: MIT; 未声明许可证
+# DOMAIN-SUFFIX: 34
 
 DOMAIN-SUFFIX,ai-sdk.dev
 DOMAIN-SUFFIX,err.sh
@@ -13,11 +15,15 @@ DOMAIN-SUFFIX,now.sh
 DOMAIN-SUFFIX,skills.sh
 DOMAIN-SUFFIX,static.fun
 DOMAIN-SUFFIX,title.sh
+DOMAIN-SUFFIX,turborepo.dev
 DOMAIN-SUFFIX,turborepo.org
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.com
 DOMAIN-SUFFIX,vercel-analytics.com
 DOMAIN-SUFFIX,vercel-dns.com
 DOMAIN-SUFFIX,vercel-insights.com
 DOMAIN-SUFFIX,vercel-status.com
+DOMAIN-SUFFIX,vercel-storage.com
 DOMAIN-SUFFIX,vercel.app
 DOMAIN-SUFFIX,vercel.blog
 DOMAIN-SUFFIX,vercel.com

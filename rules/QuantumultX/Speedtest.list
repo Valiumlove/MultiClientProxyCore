@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-18 05:32:17
+# UPDATED: 2026-12-19 05:24:00
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
-# HOST: 3459
+# HOST: 3462
 # HOST-SUFFIX: 130
 # HOST-KEYWORD: 1
 # USER-AGENT: 1
@@ -1340,6 +1340,7 @@ HOST,speedtest-tr-bursa.servosphere.net,Speedtest
 HOST,speedtest-tr.atakanozban.com,Speedtest
 HOST,speedtest-tr.atakanozban.com.tr,Speedtest
 HOST,speedtest-tr.the.hosting,Speedtest
+HOST,speedtest-tucson.ideatek.com,Speedtest
 HOST,speedtest-tus-az.ngxnetworks.net,Speedtest
 HOST,speedtest-txg.infinirc.net,Speedtest
 HOST,speedtest-uk.the.hosting,Speedtest
@@ -2050,6 +2051,7 @@ HOST,speedtest.ncn.net,Speedtest
 HOST,speedtest.nehost.site,Speedtest
 HOST,speedtest.neitel.net,Speedtest
 HOST,speedtest.nemr.net,Speedtest
+HOST,speedtest.nerdpol.online,Speedtest
 HOST,speedtest.nesildc.com,Speedtest
 HOST,speedtest.nessus.at,Speedtest
 HOST,speedtest.net.usf.edu,Speedtest
@@ -2487,6 +2489,7 @@ HOST,speedtest.wifi-communication.com,Speedtest
 HOST,speedtest.wifi.net.tr,Speedtest
 HOST,speedtest.wifi4all.it,Speedtest
 HOST,speedtest.wifiguay.es,Speedtest
+HOST,speedtest.wifiman.at,Speedtest
 HOST,speedtest.wifinavas.es,Speedtest
 HOST,speedtest.wifitelekom.com,Speedtest
 HOST,speedtest.wilcasji.com,Speedtest

@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-18 05:32:22
+# UPDATED: 2026-12-19 05:24:05
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 no_resolve: true
@@ -2261,6 +2261,8 @@ domain_suffix_set:
   - fir.im
   - fixdown.com
   - fjsen.com
+  - flashcat.cloud
+  - flashduty.com
   - fliggy.com
   - flxdns.com
   - fly-airchina.com
@@ -6891,6 +6893,7 @@ ip_cidr_set:
   - 103.196.88.0/21
   - 103.197.228.0/22
   - 103.198.124.0/22
+  - 103.198.60.0/23
   - 103.2.108.0/22
   - 103.2.208.0/22
   - 103.20.112.0/22
@@ -10048,7 +10051,8 @@ ip_cidr_set:
   - 43.240.60.0/22
   - 43.240.72.0/22
   - 43.241.16.0/22
-  - 43.241.180.0/22
+  - 43.241.168.0/21
+  - 43.241.176.0/21
   - 43.241.208.0/20
   - 43.241.224.0/20
   - 43.241.240.0/22

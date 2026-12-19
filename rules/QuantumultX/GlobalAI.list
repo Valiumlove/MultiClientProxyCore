@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-18 05:32:16
+# UPDATED: 2026-12-19 05:24:00
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
 # HOST: 96
-# HOST-SUFFIX: 357
+# HOST-SUFFIX: 359
 # HOST-KEYWORD: 6
 # IP-CIDR: 4
 # IP6-CIDR: 2
@@ -305,7 +305,9 @@ HOST-SUFFIX,llama.com,GlobalAI
 HOST-SUFFIX,llamameta.net,GlobalAI
 HOST-SUFFIX,lmarena.ai,GlobalAI
 HOST-SUFFIX,lmstudio.ai,GlobalAI
+HOST-SUFFIX,lovable.app,GlobalAI
 HOST-SUFFIX,lovable.dev,GlobalAI
+HOST-SUFFIX,lovableproject.com,GlobalAI
 HOST-SUFFIX,lovart.ai,GlobalAI
 HOST-SUFFIX,lpsnmedia.net,GlobalAI
 HOST-SUFFIX,lumalabs.ai,GlobalAI

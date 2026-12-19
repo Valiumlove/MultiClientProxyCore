@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-18 05:32:22
+# UPDATED: 2026-12-19 05:24:05
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
 no_resolve: true
@@ -301,7 +301,9 @@ domain_suffix_set:
   - llamameta.net
   - lmarena.ai
   - lmstudio.ai
+  - lovable.app
   - lovable.dev
+  - lovableproject.com
   - lovart.ai
   - lpsnmedia.net
   - lumalabs.ai
