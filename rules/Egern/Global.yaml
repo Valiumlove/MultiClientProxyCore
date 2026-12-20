@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-19 05:24:05
+# UPDATED: 2026-12-20 05:13:44
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 no_resolve: true
@@ -10827,6 +10827,7 @@ domain_suffix_set:
   - gopivotal.com
   - gopivotal.net
   - goporngate.com
+  - goqsystem.com
   - goragay.com
   - gordonmoore.com
   - goreforum.com
@@ -14126,6 +14127,9 @@ domain_suffix_set:
   - lostbetsgames.com
   - lotcrap.com
   - louisvuitton.com
+  - lovable.app
+  - lovable.dev
+  - lovableproject.com
   - love4porn.com
   - love6.tv
   - love7.xyz
@@ -19397,6 +19401,7 @@ domain_suffix_set:
   - sh-xuxingda.com
   - sh83.xyz
   - shadbase.com
+  - shadcn.com
   - shadeyouvpn.com
   - shadowcomplex.com
   - shadowlaunch.com
@@ -21453,6 +21458,7 @@ domain_suffix_set:
   - turbohide.com
   - turboimg.net
   - turbopages.org
+  - turborepo.dev
   - turborepo.org
   - turbotax.com
   - turkeyblocks.org
@@ -21862,6 +21868,9 @@ domain_suffix_set:
   - v-av.com
   - v-cdn.net
   - v.recipes
+  - v0.app
+  - v0.com
+  - v0.dev
   - v2.help
   - v2ex.co
   - v2ex.com
@@ -21977,7 +21986,9 @@ domain_suffix_set:
   - vepornhd.club
   - veporno.net
   - vercel-dns.com
+  - vercel-insights.com
   - vercel-status.com
+  - vercel-storage.com
   - vercel.app
   - vercel.blog
   - vercel.com

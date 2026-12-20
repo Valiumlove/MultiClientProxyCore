@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-19 05:24:01
+# UPDATED: 2026-12-20 05:13:41
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
-# DOMAIN: 3462
+# DOMAIN: 3464
 # DOMAIN-SUFFIX: 130
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 1
@@ -1819,6 +1819,7 @@ DOMAIN,speedtest.igennetworks.in
 DOMAIN,speedtest.ihrtelecom.com
 DOMAIN,speedtest.il.mycci.net
 DOMAIN,speedtest.ilitha.com
+DOMAIN,speedtest.ilpt.com
 DOMAIN,speedtest.image1tech.net
 DOMAIN,speedtest.imais.com.br
 DOMAIN,speedtest.imcloud.tw
@@ -2100,6 +2101,7 @@ DOMAIN,speedtest.northernaccess.de
 DOMAIN,speedtest.norwoodlight.com
 DOMAIN,speedtest.novateldigital.com
 DOMAIN,speedtest.novatelekom.com.tr
+DOMAIN,speedtest.novatio.es
 DOMAIN,speedtest.nrbn.ca
 DOMAIN,speedtest.nrflvaaa.metronetinc.com
 DOMAIN,speedtest.nsxt.eu
