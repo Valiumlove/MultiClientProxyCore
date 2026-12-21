@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:30
+# UPDATED: 2026-12-21 05:50:33
 # SOURCES: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/CHT.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/CHT.list
 # LICENSE: 未声明许可证
 domain_suffix_set:
@@ -12,4 +12,5 @@ domain_suffix_set:
   - gtlsca.nat.gov.tw
   - hinet.net
   - litv.tv
+  - ofiii.com
   - xuite.net

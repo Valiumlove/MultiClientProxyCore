@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-15 19:38:35
+# UPDATED: 2026-12-21 05:50:29
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Verizon.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Verizon.list
 # LICENSE: MIT; 未声明许可证
-# HOST-SUFFIX: 199
+# HOST-SUFFIX: 215
 
 HOST-SUFFIX,advertising.com,Verizon
 HOST-SUFFIX,aol.co.uk,Verizon
@@ -21,8 +21,24 @@ HOST-SUFFIX,flickr,Verizon
 HOST-SUFFIX,flickr.com,Verizon
 HOST-SUFFIX,flickr.net,Verizon
 HOST-SUFFIX,flurry.com,Verizon
+HOST-SUFFIX,huffingtonpost.ca,Verizon
+HOST-SUFFIX,huffingtonpost.co.uk,Verizon
+HOST-SUFFIX,huffingtonpost.co.za,Verizon
 HOST-SUFFIX,huffingtonpost.com,Verizon
+HOST-SUFFIX,huffingtonpost.com.au,Verizon
+HOST-SUFFIX,huffingtonpost.com.mx,Verizon
+HOST-SUFFIX,huffingtonpost.de,Verizon
+HOST-SUFFIX,huffingtonpost.es,Verizon
+HOST-SUFFIX,huffingtonpost.fr,Verizon
+HOST-SUFFIX,huffingtonpost.gr,Verizon
+HOST-SUFFIX,huffingtonpost.in,Verizon
+HOST-SUFFIX,huffingtonpost.it,Verizon
+HOST-SUFFIX,huffingtonpost.jp,Verizon
+HOST-SUFFIX,huffingtonpost.kr,Verizon
 HOST-SUFFIX,huffpost.com,Verizon
+HOST-SUFFIX,huffpostarabi.com,Verizon
+HOST-SUFFIX,huffpostbrasil.com,Verizon
+HOST-SUFFIX,huffpostmaghreb.com,Verizon
 HOST-SUFFIX,intheknow.com,Verizon
 HOST-SUFFIX,maktoob.com,Verizon
 HOST-SUFFIX,myguide.hk,Verizon

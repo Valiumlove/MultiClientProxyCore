@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-20 05:13:41
+# UPDATED: 2026-12-21 05:50:29
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 # HOST: 1826
-# HOST-SUFFIX: 22537
+# HOST-SUFFIX: 22565
 # HOST-WILDCARD: 61
 # HOST-KEYWORD: 44
 # USER-AGENT: 2
@@ -3629,6 +3629,7 @@ HOST-SUFFIX,arabysexy.com,Global
 HOST-SUFFIX,arabysexy.mobi,Global
 HOST-SUFFIX,arc.net,Global
 HOST-SUFFIX,arcadewank.com,Global
+HOST-SUFFIX,arcane.com,Global
 HOST-SUFFIX,arcgis.com,Global
 HOST-SUFFIX,arcgisonline.com,Global
 HOST-SUFFIX,architectural-cadcam.com,Global
@@ -4266,6 +4267,7 @@ HOST-SUFFIX,bandag.cc,Global
 HOST-SUFFIX,bandag.com,Global
 HOST-SUFFIX,bandcamp.com,Global
 HOST-SUFFIX,bandisoft.com,Global
+HOST-SUFFIX,bandletale.com,Global
 HOST-SUFFIX,bandpage.com,Global
 HOST-SUFFIX,bandwagonhost.com,Global
 HOST-SUFFIX,bang-dream.com,Global
@@ -4394,7 +4396,9 @@ HOST-SUFFIX,be,Global
 HOST-SUFFIX,beacondb.net,Global
 HOST-SUFFIX,bearteach.com,Global
 HOST-SUFFIX,beascoremodel.com,Global
+HOST-SUFFIX,beastgames.com,Global
 HOST-SUFFIX,beastiegals.com,Global
+HOST-SUFFIX,beastphilanthropy.org,Global
 HOST-SUFFIX,beastysexlinks.com,Global
 HOST-SUFFIX,beastythumbs.com,Global
 HOST-SUFFIX,beatbd.com,Global
@@ -6782,6 +6786,7 @@ HOST-SUFFIX,compaq.org,Global
 HOST-SUFFIX,comparitech.com,Global
 HOST-SUFFIX,compass-system.com,Global
 HOST-SUFFIX,compass-systems.com,Global
+HOST-SUFFIX,competetft.com,Global
 HOST-SUFFIX,compileheart.com,Global
 HOST-SUFFIX,componentkit.org,Global
 HOST-SUFFIX,compose-spec.io,Global
@@ -8412,6 +8417,7 @@ HOST-SUFFIX,emblstatic.net,Global
 HOST-SUFFIX,embs.org,Global
 HOST-SUFFIX,emc.com,Global
 HOST-SUFFIX,emcs.org,Global
+HOST-SUFFIX,emea-competitiveops.com,Global
 HOST-SUFFIX,emerald.com,Global
 HOST-SUFFIX,emergingsolutions.com,Global
 HOST-SUFFIX,emojipedia.org,Global
@@ -9235,6 +9241,7 @@ HOST-SUFFIX,feacbook.com,Global
 HOST-SUFFIX,feacbooke.com,Global
 HOST-SUFFIX,feacebook.com,Global
 HOST-SUFFIX,feanonlinear.com,Global
+HOST-SUFFIX,feastables.com,Global
 HOST-SUFFIX,featureassets.org,Global
 HOST-SUFFIX,featurecam.com,Global
 HOST-SUFFIX,fecbbok.com,Global
@@ -11387,6 +11394,7 @@ HOST-SUFFIX,hewlettpackard.enterprises,Global
 HOST-SUFFIX,hexatronik.com,Global
 HOST-SUFFIX,hexieshe.com,Global
 HOST-SUFFIX,hexieshe.xyz,Global
+HOST-SUFFIX,hextechmayhem.com,Global
 HOST-SUFFIX,hexxeh.net,Global
 HOST-SUFFIX,hey.boo,Global
 HOST-SUFFIX,heydoga.com,Global
@@ -14200,6 +14208,7 @@ HOST-SUFFIX,luckydesigner.space,Global
 HOST-SUFFIX,ludepress.com,Global
 HOST-SUFFIX,lulucdn.com,Global
 HOST-SUFFIX,lumendatabase.org,Global
+HOST-SUFFIX,lunchly.com,Global
 HOST-SUFFIX,lunchwithpype.com,Global
 HOST-SUFFIX,luoli.info,Global
 HOST-SUFFIX,luotihg-tv.buzz,Global
@@ -15421,6 +15430,9 @@ HOST-SUFFIX,mql5.com,Global
 HOST-SUFFIX,mradx.net,Global
 HOST-SUFFIX,mray.club,Global
 HOST-SUFFIX,mrbdsm.com,Global
+HOST-SUFFIX,mrbeast.store,Global
+HOST-SUFFIX,mrbeastburger.com,Global
+HOST-SUFFIX,mrbeastjobs.com,Global
 HOST-SUFFIX,mrchewsasianbeaver.com,Global
 HOST-SUFFIX,mrcong.com,Global
 HOST-SUFFIX,mrdeepfakes.com,Global
@@ -17477,6 +17489,8 @@ HOST-SUFFIX,playpcesor.com,Global
 HOST-SUFFIX,playporngame.com,Global
 HOST-SUFFIX,playporngames.com,Global
 HOST-SUFFIX,playpornogames.com,Global
+HOST-SUFFIX,playriftbound.com,Global
+HOST-SUFFIX,playruneterra.com,Global
 HOST-SUFFIX,playsexygame.com,Global
 HOST-SUFFIX,playshow.io,Global
 HOST-SUFFIX,playshowtv.com,Global
@@ -18439,6 +18453,7 @@ HOST-SUFFIX,rbxtrk.com,Global
 HOST-SUFFIX,rcl07.xyz,Global
 HOST-SUFFIX,rclon.com,Global
 HOST-SUFFIX,rd.com,Global
+HOST-SUFFIX,rdatasrv.net,Global
 HOST-SUFFIX,rds-yes.buzz,Global
 HOST-SUFFIX,rdtcdn.com,Global
 HOST-SUFFIX,re,Global
@@ -18661,6 +18676,7 @@ HOST-SUFFIX,rexxx.org,Global
 HOST-SUFFIX,rfa.org,Global
 HOST-SUFFIX,rfc-editor.org,Global
 HOST-SUFFIX,rferl.org,Global
+HOST-SUFFIX,rgmerch.io,Global
 HOST-SUFFIX,rgpub.io,Global
 HOST-SUFFIX,rhodeislandbmw.com,Global
 HOST-SUFFIX,rhyw.me,Global
@@ -18676,14 +18692,19 @@ HOST-SUFFIX,riot-games.com,Global
 HOST-SUFFIX,riot.com,Global
 HOST-SUFFIX,riot.im,Global
 HOST-SUFFIX,riot.net,Global
+HOST-SUFFIX,riotcdn.com,Global
 HOST-SUFFIX,riotcdn.net,Global
+HOST-SUFFIX,riotesports.com,Global
+HOST-SUFFIX,riotesportsdata.com,Global
 HOST-SUFFIX,riotforgegames.com,Global
 HOST-SUFFIX,riotgames.com,Global
 HOST-SUFFIX,riotgames.info,Global
+HOST-SUFFIX,riotgames.io,Global
 HOST-SUFFIX,riotgames.net,Global
 HOST-SUFFIX,riotgames.tv,Global
 HOST-SUFFIX,riotpin.com,Global
 HOST-SUFFIX,riotpoints.com,Global
+HOST-SUFFIX,riotsports.com,Global
 HOST-SUFFIX,rip,Global
 HOST-SUFFIX,ripe.net,Global
 HOST-SUFFIX,ripple.com,Global
@@ -19866,6 +19887,7 @@ HOST-SUFFIX,someonewhocares.org,Global
 HOST-SUFFIX,sonematic.net,Global
 HOST-SUFFIX,sonemic.com,Global
 HOST-SUFFIX,songjianjun.com,Global
+HOST-SUFFIX,songofnunu.com,Global
 HOST-SUFFIX,sonorousporn.com,Global
 HOST-SUFFIX,sony,Global
 HOST-SUFFIX,sony-africa.com,Global
@@ -20643,6 +20665,7 @@ HOST-SUFFIX,tdev.by,Global
 HOST-SUFFIX,teacherfucksteens.com,Global
 HOST-SUFFIX,teachmyass.com,Global
 HOST-SUFFIX,teachparentstech.org,Global
+HOST-SUFFIX,teamfighttactics.com,Global
 HOST-SUFFIX,teamneedforspeed.com,Global
 HOST-SUFFIX,teamskeet.com,Global
 HOST-SUFFIX,teamspeak-services.com,Global
@@ -20718,6 +20741,7 @@ HOST-SUFFIX,telex.cc,Global
 HOST-SUFFIX,tellapart.com,Global
 HOST-SUFFIX,tellme.pw,Global
 HOST-SUFFIX,tellmewhygame.com,Global
+HOST-SUFFIX,tellstones.com,Global
 HOST-SUFFIX,temetube.xyz,Global
 HOST-SUFFIX,temp-mail.org,Global
 HOST-SUFFIX,templatemonster.com,Global
@@ -20860,10 +20884,12 @@ HOST-SUFFIX,thelancet.com,Global
 HOST-SUFFIX,theleakbay.com,Global
 HOST-SUFFIX,thelegendarystarfy.com,Global
 HOST-SUFFIX,thelittleslush.com,Global
+HOST-SUFFIX,themageseeker.com,Global
 HOST-SUFFIX,themarvelexperiencetour.com,Global
 HOST-SUFFIX,themathsfactor.com,Global
 HOST-SUFFIX,themeforest.net,Global
 HOST-SUFFIX,themilfmovies.com,Global
+HOST-SUFFIX,themostdangerousgames.com,Global
 HOST-SUFFIX,themoviedb.org,Global
 HOST-SUFFIX,thenationalpulse.com,Global
 HOST-SUFFIX,thenewgirlspooping.com,Global
@@ -21897,6 +21923,7 @@ HOST-SUFFIX,vagrantup.com,Global
 HOST-SUFFIX,valeursactuelles.com,Global
 HOST-SUFFIX,valnetcdn.com,Global
 HOST-SUFFIX,valor.com.br,Global
+HOST-SUFFIX,valorantesports.com,Global
 HOST-SUFFIX,valoreconomico.com.br,Global
 HOST-SUFFIX,valorinveste.com,Global
 HOST-SUFFIX,valorinveste.com.br,Global
@@ -22904,6 +22931,7 @@ HOST-SUFFIX,wildberries.uz,Global
 HOST-SUFFIX,wildcamporn.com,Global
 HOST-SUFFIX,wildfanny.com,Global
 HOST-SUFFIX,wildfreevideos.com,Global
+HOST-SUFFIX,wildriftesports.com,Global
 HOST-SUFFIX,wildxxxhardcore.com,Global
 HOST-SUFFIX,wiley.com,Global
 HOST-SUFFIX,willw.net,Global

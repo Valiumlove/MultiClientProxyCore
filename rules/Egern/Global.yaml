@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-20 05:13:44
+# UPDATED: 2026-12-21 05:50:33
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 no_resolve: true
@@ -3625,6 +3625,7 @@ domain_suffix_set:
   - arabysexy.mobi
   - arc.net
   - arcadewank.com
+  - arcane.com
   - arcgis.com
   - arcgisonline.com
   - architectural-cadcam.com
@@ -4262,6 +4263,7 @@ domain_suffix_set:
   - bandag.com
   - bandcamp.com
   - bandisoft.com
+  - bandletale.com
   - bandpage.com
   - bandwagonhost.com
   - bang-dream.com
@@ -4390,7 +4392,9 @@ domain_suffix_set:
   - beacondb.net
   - bearteach.com
   - beascoremodel.com
+  - beastgames.com
   - beastiegals.com
+  - beastphilanthropy.org
   - beastysexlinks.com
   - beastythumbs.com
   - beatbd.com
@@ -6778,6 +6782,7 @@ domain_suffix_set:
   - comparitech.com
   - compass-system.com
   - compass-systems.com
+  - competetft.com
   - compileheart.com
   - componentkit.org
   - compose-spec.io
@@ -8408,6 +8413,7 @@ domain_suffix_set:
   - embs.org
   - emc.com
   - emcs.org
+  - emea-competitiveops.com
   - emerald.com
   - emergingsolutions.com
   - emojipedia.org
@@ -9231,6 +9237,7 @@ domain_suffix_set:
   - feacbooke.com
   - feacebook.com
   - feanonlinear.com
+  - feastables.com
   - featureassets.org
   - featurecam.com
   - fecbbok.com
@@ -11383,6 +11390,7 @@ domain_suffix_set:
   - hexatronik.com
   - hexieshe.com
   - hexieshe.xyz
+  - hextechmayhem.com
   - hexxeh.net
   - hey.boo
   - heydoga.com
@@ -14196,6 +14204,7 @@ domain_suffix_set:
   - ludepress.com
   - lulucdn.com
   - lumendatabase.org
+  - lunchly.com
   - lunchwithpype.com
   - luoli.info
   - luotihg-tv.buzz
@@ -15417,6 +15426,9 @@ domain_suffix_set:
   - mradx.net
   - mray.club
   - mrbdsm.com
+  - mrbeast.store
+  - mrbeastburger.com
+  - mrbeastjobs.com
   - mrchewsasianbeaver.com
   - mrcong.com
   - mrdeepfakes.com
@@ -17473,6 +17485,8 @@ domain_suffix_set:
   - playporngame.com
   - playporngames.com
   - playpornogames.com
+  - playriftbound.com
+  - playruneterra.com
   - playsexygame.com
   - playshow.io
   - playshowtv.com
@@ -18435,6 +18449,7 @@ domain_suffix_set:
   - rcl07.xyz
   - rclon.com
   - rd.com
+  - rdatasrv.net
   - rds-yes.buzz
   - rdtcdn.com
   - re
@@ -18657,6 +18672,7 @@ domain_suffix_set:
   - rfa.org
   - rfc-editor.org
   - rferl.org
+  - rgmerch.io
   - rgpub.io
   - rhodeislandbmw.com
   - rhyw.me
@@ -18672,14 +18688,19 @@ domain_suffix_set:
   - riot.com
   - riot.im
   - riot.net
+  - riotcdn.com
   - riotcdn.net
+  - riotesports.com
+  - riotesportsdata.com
   - riotforgegames.com
   - riotgames.com
   - riotgames.info
+  - riotgames.io
   - riotgames.net
   - riotgames.tv
   - riotpin.com
   - riotpoints.com
+  - riotsports.com
   - rip
   - ripe.net
   - ripple.com
@@ -19862,6 +19883,7 @@ domain_suffix_set:
   - sonematic.net
   - sonemic.com
   - songjianjun.com
+  - songofnunu.com
   - sonorousporn.com
   - sony
   - sony-africa.com
@@ -20639,6 +20661,7 @@ domain_suffix_set:
   - teacherfucksteens.com
   - teachmyass.com
   - teachparentstech.org
+  - teamfighttactics.com
   - teamneedforspeed.com
   - teamskeet.com
   - teamspeak-services.com
@@ -20714,6 +20737,7 @@ domain_suffix_set:
   - tellapart.com
   - tellme.pw
   - tellmewhygame.com
+  - tellstones.com
   - temetube.xyz
   - temp-mail.org
   - templatemonster.com
@@ -20856,10 +20880,12 @@ domain_suffix_set:
   - theleakbay.com
   - thelegendarystarfy.com
   - thelittleslush.com
+  - themageseeker.com
   - themarvelexperiencetour.com
   - themathsfactor.com
   - themeforest.net
   - themilfmovies.com
+  - themostdangerousgames.com
   - themoviedb.org
   - thenationalpulse.com
   - thenewgirlspooping.com
@@ -21893,6 +21919,7 @@ domain_suffix_set:
   - valeursactuelles.com
   - valnetcdn.com
   - valor.com.br
+  - valorantesports.com
   - valoreconomico.com.br
   - valorinveste.com
   - valorinveste.com.br
@@ -22900,6 +22927,7 @@ domain_suffix_set:
   - wildcamporn.com
   - wildfanny.com
   - wildfreevideos.com
+  - wildriftesports.com
   - wildxxxhardcore.com
   - wiley.com
   - willw.net

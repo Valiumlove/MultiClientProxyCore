@@ -2,12 +2,19 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:31
+# UPDATED: 2026-12-21 05:50:33
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Riot.list
 # LICENSE: MIT; 未声明许可证
+domain_set:
+  - riotgamespatcher-a.akamaihd.net
 domain_suffix_set:
+  - arcane.com
+  - bandletale.com
   - championshipseriesleague.com
+  - competetft.com
   - convrgencegame.com
+  - emea-competitiveops.com
+  - hextechmayhem.com
   - historyofdota.com
   - historyofdota.net
   - historyofdota.org
@@ -38,25 +45,41 @@ domain_suffix_set:
   - lolusercontent.com
   - lpl.com.cn
   - molesports.com
+  - playriftbound.com
+  - playruneterra.com
   - playvalorant.com
   - pvp.net
   - pvp.tv
+  - rdatasrv.net
+  - rgmerch.io
   - rgpub.io
   - riot-games.com
+  - riot-store.co.kr
   - riot.com
   - riot.net
+  - riotcdn.com
   - riotcdn.net
+  - riotesports.com
+  - riotesportsdata.com
   - riotforgegames.com
   - riotgames.co.kr
   - riotgames.com
   - riotgames.info
+  - riotgames.io
   - riotgames.jp
   - riotgames.net
   - riotgames.tv
   - riotpin.com
   - riotpoints.com
+  - riotsports.com
   - rstatic.net
   - ruinedking.com
+  - songofnunu.com
   - supremacy.com
   - supremacy.net
+  - teamfighttactics.com
+  - tellstones.com
+  - themageseeker.com
   - ulol.com
+  - valorantesports.com
+  - wildriftesports.com
