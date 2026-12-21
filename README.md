@@ -2,8 +2,6 @@
 
 **简体中文** | [English](README_EN.md)
 
-> [Lanxu Space](https://lanxu-space.pages.dev) 一键导入 · 有用点个 Star 方便找回
-
 [![Stars](https://img.shields.io/github/stars/Valiumlove/MultiClientProxyCore?style=flat)](https://github.com/Valiumlove/MultiClientProxyCore/stargazers)
 [![Forks](https://img.shields.io/github/forks/Valiumlove/MultiClientProxyCore?style=flat)](https://github.com/Valiumlove/MultiClientProxyCore/network/members)
 [![Sync](https://github.com/Valiumlove/MultiClientProxyCore/actions/workflows/sync.yml/badge.svg)](https://github.com/Valiumlove/MultiClientProxyCore/actions/workflows/sync.yml)
@@ -12,14 +10,10 @@
 
 **MultiClientProxyCore 是一个多客户端代理规则构建系统：每天从原始上游直接抓取同一份规则数据，按各客户端的原生语法，自动生成 8 份可直接订阅的规则集——全程不经过任何第三方聚合站。**
 
-**🌐 配套网站：[Lanxu Space](https://lanxu-space.pages.dev) —— 规则、模块、图标集在线浏览，一键复制，点开就能用。**
-
-> 觉得有用？点个 ⭐ **Star** 支持一下，也方便更多人搜到这个仓库。
+> 🌐 [Lanxu Space](https://lanxu-space.pages.dev) 一键导入规则/模块/图标 · 有用点个 ⭐ Star 方便找回
 
 ## 支持的客户端
 
-| 客户端 | 格式 | 目录 | 上游产物 |
-| --- | --- | --- | --- |
 | Surge | `.list` | `rules/Surge/` | `rules` |
 | Mihomo (Clash Meta) | `.yaml` | `rules/Mihomo/` | `classical` |
 | Quantumult X | `.list` | `rules/QuantumultX/` | `rules` |
