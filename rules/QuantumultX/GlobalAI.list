@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-22 06:49:31
+# UPDATED: 2026-12-23 06:11:13
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
-# HOST: 281
-# HOST-SUFFIX: 530
+# HOST: 295
+# HOST-SUFFIX: 537
 # HOST-KEYWORD: 6
 # IP-CIDR: 4
 # IP6-CIDR: 2
@@ -73,6 +73,9 @@ HOST,cdn.wanx.aliyuncs.com,GlobalAI
 HOST,cdn.wanxai.com,GlobalAI
 HOST,cdn.workos.com,GlobalAI
 HOST,challenges.cloudflare.com,GlobalAI
+HOST,chatterfly.gtimg.com,GlobalAI
+HOST,chatterfly.tencent.com,GlobalAI
+HOST,clawhub.com,GlobalAI
 HOST,client-api.arkoselabs.com,GlobalAI
 HOST,client-telemetry.us-east-1.amazonaws.com,GlobalAI
 HOST,cloudaicompanion.googleapis.com,GlobalAI
@@ -112,6 +115,7 @@ HOST,dashscope.aliyuncs.com,GlobalAI
 HOST,default.exp-tas.com,GlobalAI
 HOST,developer.meta.com,GlobalAI
 HOST,dnznrvs05pmza.cloudfront.net,GlobalAI
+HOST,dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com,GlobalAI
 HOST,edgeservices.bing.com,GlobalAI
 HOST,edit-api-sg.capcut.com,GlobalAI
 HOST,ernie.baidu.com,GlobalAI
@@ -147,6 +151,8 @@ HOST,maas-coding-api.cn-huabei-1.xf-yun.com,GlobalAI
 HOST,maas-token-api-lac.xf-yun.com,GlobalAI
 HOST,maas-token-api.cn-huabei-1.xf-yun.com,GlobalAI
 HOST,maas.xfyun.cn,GlobalAI
+HOST,mcpworld.bdstatic.com,GlobalAI
+HOST,mirror-cn.clawhub.com,GlobalAI
 HOST,nie.res.netease.com,GlobalAI
 HOST,nls-gateway-cn-beijing.aliyuncs.com,GlobalAI
 HOST,nls-gateway-cn-shanghai.aliyuncs.com,GlobalAI
@@ -200,15 +206,22 @@ HOST,production-openaicom-storage.azureedge.net,GlobalAI
 HOST,q-developer-integration.us-east-1.api.aws,GlobalAI
 HOST,qanything.ai,GlobalAI
 HOST,qanything.youdao.com,GlobalAI
+HOST,qcdn.zhaomi.cn,GlobalAI
 HOST,qianfan.baidubce.com,GlobalAI
+HOST,qncdn-file.zhaomi.cn,GlobalAI
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,GlobalAI
 HOST,rum.browser-intake-datadoghq.com,GlobalAI
 HOST,runway-static-assets.s3.amazonaws.com,GlobalAI
 HOST,seko-resource.sensetime.com,GlobalAI
+HOST,senseavatar.sensetime.com,GlobalAI
 HOST,servd-anthropic-website.b-cdn.net,GlobalAI
 HOST,setup.workos.com,GlobalAI
 HOST,sf16-web-login-neutral.capcutstatic.com,GlobalAI
 HOST,sf16-web-tos-buz.capcutstatic.com,GlobalAI
+HOST,shunjingai.oss-cn-chengdu.aliyuncs.com,GlobalAI
+HOST,skillhub-1388575217.cos.accelerate.myqcloud.com,GlobalAI
+HOST,skillhub-1388575217.cos.ap-guangzhou.myqcloud.com,GlobalAI
+HOST,skillhub.tencent.com,GlobalAI
 HOST,spark-api-open.xf-yun.com,GlobalAI
 HOST,spark-api.xf-yun.com,GlobalAI
 HOST,spark-openapi-n.cn-huabei-1.xf-yun.com,GlobalAI
@@ -290,6 +303,7 @@ HOST,webchannel-alkalimakersuite-pa.clients.google.com,GlobalAI
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,GlobalAI
 HOST,wenxin.baidu.com,GlobalAI
 HOST,workos.imgix.net,GlobalAI
+HOST,www.clawhub.com,GlobalAI
 HOST,xingchen-api.xf-yun.com,GlobalAI
 HOST,xinghuo.xfyun.cn,GlobalAI
 HOST,yiyan.baidu.com,GlobalAI
@@ -511,7 +525,10 @@ HOST-SUFFIX,hailuoai.video,GlobalAI
 HOST-SUFFIX,haimian.com,GlobalAI
 HOST-SUFFIX,haimianyinyue.com,GlobalAI
 HOST-SUFFIX,happyhorse.cn,GlobalAI
+HOST-SUFFIX,happyhorse.com,GlobalAI
 HOST-SUFFIX,happyshrimp.cn,GlobalAI
+HOST-SUFFIX,happywan.cn,GlobalAI
+HOST-SUFFIX,happywan.com,GlobalAI
 HOST-SUFFIX,heygen.ai,GlobalAI
 HOST-SUFFIX,heygen.com,GlobalAI
 HOST-SUFFIX,hf.co,GlobalAI
@@ -576,6 +593,7 @@ HOST-SUFFIX,lpsnmedia.net,GlobalAI
 HOST-SUFFIX,ltx.io,GlobalAI
 HOST-SUFFIX,ltx.studio,GlobalAI
 HOST-SUFFIX,lumalabs.ai,GlobalAI
+HOST-SUFFIX,magnific.ai,GlobalAI
 HOST-SUFFIX,magnific.com,GlobalAI
 HOST-SUFFIX,makersuite.google.com,GlobalAI
 HOST-SUFFIX,manus.im,GlobalAI
@@ -634,6 +652,7 @@ HOST-SUFFIX,notebook.google.com,GlobalAI
 HOST-SUFFIX,notebooklm.google,GlobalAI
 HOST-SUFFIX,notebooklm.google.com,GlobalAI
 HOST-SUFFIX,notegpt.io,GlobalAI
+HOST-SUFFIX,notegpt.jp,GlobalAI
 HOST-SUFFIX,nousresearch.com,GlobalAI
 HOST-SUFFIX,novelai.net,GlobalAI
 HOST-SUFFIX,novita.ai,GlobalAI
@@ -715,6 +734,7 @@ HOST-SUFFIX,seaart.me,GlobalAI
 HOST-SUFFIX,searchgpt.com,GlobalAI
 HOST-SUFFIX,seko.sensetime.com,GlobalAI
 HOST-SUFFIX,senseaudio.cn,GlobalAI
+HOST-SUFFIX,senseavatar.ai,GlobalAI
 HOST-SUFFIX,senseavatar.com,GlobalAI
 HOST-SUFFIX,sensecore.cn,GlobalAI
 HOST-SUFFIX,sensefoundry.cn,GlobalAI
@@ -728,6 +748,7 @@ HOST-SUFFIX,sillylittleguy.org,GlobalAI
 HOST-SUFFIX,skillhub.cn,GlobalAI
 HOST-SUFFIX,skyreels.ai,GlobalAI
 HOST-SUFFIX,sleeplesshorizon.cn,GlobalAI
+HOST-SUFFIX,soiawork.cn,GlobalAI
 HOST-SUFFIX,sonauto.ai,GlobalAI
 HOST-SUFFIX,sora.com,GlobalAI
 HOST-SUFFIX,soundraw.io,GlobalAI

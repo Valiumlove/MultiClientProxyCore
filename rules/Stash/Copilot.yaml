@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-22 06:49:35
+# UPDATED: 2026-12-23 06:11:17
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
 # BEHAVIOR: classical
-# DOMAIN: 278
-# DOMAIN-SUFFIX: 520
+# DOMAIN: 292
+# DOMAIN-SUFFIX: 527
 # DOMAIN-KEYWORD: 5
 # IP-CIDR: 4
 # IP-CIDR6: 2
@@ -74,6 +74,9 @@ payload:
 - 'DOMAIN,cdn.wanxai.com'
 - 'DOMAIN,cdn.workos.com'
 - 'DOMAIN,challenges.cloudflare.com'
+- 'DOMAIN,chatterfly.gtimg.com'
+- 'DOMAIN,chatterfly.tencent.com'
+- 'DOMAIN,clawhub.com'
 - 'DOMAIN,client-api.arkoselabs.com'
 - 'DOMAIN,client-telemetry.us-east-1.amazonaws.com'
 - 'DOMAIN,cloudaicompanion.googleapis.com'
@@ -113,6 +116,7 @@ payload:
 - 'DOMAIN,default.exp-tas.com'
 - 'DOMAIN,developer.meta.com'
 - 'DOMAIN,dnznrvs05pmza.cloudfront.net'
+- 'DOMAIN,dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com'
 - 'DOMAIN,edgeservices.bing.com'
 - 'DOMAIN,edit-api-sg.capcut.com'
 - 'DOMAIN,ernie.baidu.com'
@@ -147,6 +151,8 @@ payload:
 - 'DOMAIN,maas-token-api-lac.xf-yun.com'
 - 'DOMAIN,maas-token-api.cn-huabei-1.xf-yun.com'
 - 'DOMAIN,maas.xfyun.cn'
+- 'DOMAIN,mcpworld.bdstatic.com'
+- 'DOMAIN,mirror-cn.clawhub.com'
 - 'DOMAIN,nie.res.netease.com'
 - 'DOMAIN,nls-gateway-cn-beijing.aliyuncs.com'
 - 'DOMAIN,nls-gateway-cn-shanghai.aliyuncs.com'
@@ -199,15 +205,22 @@ payload:
 - 'DOMAIN,q-developer-integration.us-east-1.api.aws'
 - 'DOMAIN,qanything.ai'
 - 'DOMAIN,qanything.youdao.com'
+- 'DOMAIN,qcdn.zhaomi.cn'
 - 'DOMAIN,qianfan.baidubce.com'
+- 'DOMAIN,qncdn-file.zhaomi.cn'
 - 'DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com'
 - 'DOMAIN,rum.browser-intake-datadoghq.com'
 - 'DOMAIN,runway-static-assets.s3.amazonaws.com'
 - 'DOMAIN,seko-resource.sensetime.com'
+- 'DOMAIN,senseavatar.sensetime.com'
 - 'DOMAIN,servd-anthropic-website.b-cdn.net'
 - 'DOMAIN,setup.workos.com'
 - 'DOMAIN,sf16-web-login-neutral.capcutstatic.com'
 - 'DOMAIN,sf16-web-tos-buz.capcutstatic.com'
+- 'DOMAIN,shunjingai.oss-cn-chengdu.aliyuncs.com'
+- 'DOMAIN,skillhub-1388575217.cos.accelerate.myqcloud.com'
+- 'DOMAIN,skillhub-1388575217.cos.ap-guangzhou.myqcloud.com'
+- 'DOMAIN,skillhub.tencent.com'
 - 'DOMAIN,spark-api-open.xf-yun.com'
 - 'DOMAIN,spark-api.xf-yun.com'
 - 'DOMAIN,spark-openapi-n.cn-huabei-1.xf-yun.com'
@@ -289,6 +302,7 @@ payload:
 - 'DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com'
 - 'DOMAIN,wenxin.baidu.com'
 - 'DOMAIN,workos.imgix.net'
+- 'DOMAIN,www.clawhub.com'
 - 'DOMAIN,xingchen-api.xf-yun.com'
 - 'DOMAIN,xinghuo.xfyun.cn'
 - 'DOMAIN,yiyan.baidu.com'
@@ -505,7 +519,10 @@ payload:
 - 'DOMAIN-SUFFIX,haimian.com'
 - 'DOMAIN-SUFFIX,haimianyinyue.com'
 - 'DOMAIN-SUFFIX,happyhorse.cn'
+- 'DOMAIN-SUFFIX,happyhorse.com'
 - 'DOMAIN-SUFFIX,happyshrimp.cn'
+- 'DOMAIN-SUFFIX,happywan.cn'
+- 'DOMAIN-SUFFIX,happywan.com'
 - 'DOMAIN-SUFFIX,hermes-agent.nousresearch.com'
 - 'DOMAIN-SUFFIX,heygen.ai'
 - 'DOMAIN-SUFFIX,heygen.com'
@@ -567,6 +584,7 @@ payload:
 - 'DOMAIN-SUFFIX,ltx.io'
 - 'DOMAIN-SUFFIX,ltx.studio'
 - 'DOMAIN-SUFFIX,lumalabs.ai'
+- 'DOMAIN-SUFFIX,magnific.ai'
 - 'DOMAIN-SUFFIX,magnific.com'
 - 'DOMAIN-SUFFIX,makersuite.google.com'
 - 'DOMAIN-SUFFIX,manus.im'
@@ -625,6 +643,7 @@ payload:
 - 'DOMAIN-SUFFIX,notebooklm.google'
 - 'DOMAIN-SUFFIX,notebooklm.google.com'
 - 'DOMAIN-SUFFIX,notegpt.io'
+- 'DOMAIN-SUFFIX,notegpt.jp'
 - 'DOMAIN-SUFFIX,novelai.net'
 - 'DOMAIN-SUFFIX,novita.ai'
 - 'DOMAIN-SUFFIX,oaistatic.com'
@@ -705,6 +724,7 @@ payload:
 - 'DOMAIN-SUFFIX,searchgpt.com'
 - 'DOMAIN-SUFFIX,seko.sensetime.com'
 - 'DOMAIN-SUFFIX,senseaudio.cn'
+- 'DOMAIN-SUFFIX,senseavatar.ai'
 - 'DOMAIN-SUFFIX,senseavatar.com'
 - 'DOMAIN-SUFFIX,sensecore.cn'
 - 'DOMAIN-SUFFIX,sensefoundry.cn'
@@ -718,6 +738,7 @@ payload:
 - 'DOMAIN-SUFFIX,skillhub.cn'
 - 'DOMAIN-SUFFIX,skyreels.ai'
 - 'DOMAIN-SUFFIX,sleeplesshorizon.cn'
+- 'DOMAIN-SUFFIX,soiawork.cn'
 - 'DOMAIN-SUFFIX,sonauto.ai'
 - 'DOMAIN-SUFFIX,sora.com'
 - 'DOMAIN-SUFFIX,soundraw.io'

@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-22 06:49:36
+# UPDATED: 2026-12-23 06:11:18
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
 no_resolve: true
@@ -68,6 +68,9 @@ domain_set:
   - cdn.wanxai.com
   - cdn.workos.com
   - challenges.cloudflare.com
+  - chatterfly.gtimg.com
+  - chatterfly.tencent.com
+  - clawhub.com
   - client-api.arkoselabs.com
   - client-telemetry.us-east-1.amazonaws.com
   - cloudaicompanion.googleapis.com
@@ -107,6 +110,7 @@ domain_set:
   - default.exp-tas.com
   - developer.meta.com
   - dnznrvs05pmza.cloudfront.net
+  - dwg-aigc-paas.oss-cn-hangzhou.aliyuncs.com
   - edgeservices.bing.com
   - edit-api-sg.capcut.com
   - ernie.baidu.com
@@ -142,6 +146,8 @@ domain_set:
   - maas-token-api-lac.xf-yun.com
   - maas-token-api.cn-huabei-1.xf-yun.com
   - maas.xfyun.cn
+  - mcpworld.bdstatic.com
+  - mirror-cn.clawhub.com
   - nie.res.netease.com
   - nls-gateway-cn-beijing.aliyuncs.com
   - nls-gateway-cn-shanghai.aliyuncs.com
@@ -195,15 +201,22 @@ domain_set:
   - q-developer-integration.us-east-1.api.aws
   - qanything.ai
   - qanything.youdao.com
+  - qcdn.zhaomi.cn
   - qianfan.baidubce.com
+  - qncdn-file.zhaomi.cn
   - qodercn-jb.oss-cn-hangzhou.aliyuncs.com
   - rum.browser-intake-datadoghq.com
   - runway-static-assets.s3.amazonaws.com
   - seko-resource.sensetime.com
+  - senseavatar.sensetime.com
   - servd-anthropic-website.b-cdn.net
   - setup.workos.com
   - sf16-web-login-neutral.capcutstatic.com
   - sf16-web-tos-buz.capcutstatic.com
+  - shunjingai.oss-cn-chengdu.aliyuncs.com
+  - skillhub-1388575217.cos.accelerate.myqcloud.com
+  - skillhub-1388575217.cos.ap-guangzhou.myqcloud.com
+  - skillhub.tencent.com
   - spark-api-open.xf-yun.com
   - spark-api.xf-yun.com
   - spark-openapi-n.cn-huabei-1.xf-yun.com
@@ -285,6 +298,7 @@ domain_set:
   - webchannel-alkalimakersuite-pa.clients6.google.com
   - wenxin.baidu.com
   - workos.imgix.net
+  - www.clawhub.com
   - xingchen-api.xf-yun.com
   - xinghuo.xfyun.cn
   - yiyan.baidu.com
@@ -507,7 +521,10 @@ domain_suffix_set:
   - haimian.com
   - haimianyinyue.com
   - happyhorse.cn
+  - happyhorse.com
   - happyshrimp.cn
+  - happywan.cn
+  - happywan.com
   - heygen.ai
   - heygen.com
   - hf.co
@@ -572,6 +589,7 @@ domain_suffix_set:
   - ltx.io
   - ltx.studio
   - lumalabs.ai
+  - magnific.ai
   - magnific.com
   - makersuite.google.com
   - manus.im
@@ -630,6 +648,7 @@ domain_suffix_set:
   - notebooklm.google
   - notebooklm.google.com
   - notegpt.io
+  - notegpt.jp
   - nousresearch.com
   - novelai.net
   - novita.ai
@@ -711,6 +730,7 @@ domain_suffix_set:
   - searchgpt.com
   - seko.sensetime.com
   - senseaudio.cn
+  - senseavatar.ai
   - senseavatar.com
   - sensecore.cn
   - sensefoundry.cn
@@ -724,6 +744,7 @@ domain_suffix_set:
   - skillhub.cn
   - skyreels.ai
   - sleeplesshorizon.cn
+  - soiawork.cn
   - sonauto.ai
   - sora.com
   - soundraw.io
