@@ -2,11 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:10
+# UPDATED: 2026-12-24 06:18:36
+# SOURCES: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/AmazonPrimeVideo.list
+# LICENSE: 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN: 5
-# DOMAIN-SUFFIX: 19
-# DOMAIN-KEYWORD: 1
+# DOMAIN: 11
+# DOMAIN-SUFFIX: 18
 # USER-AGENT: 2
 
 payload:
@@ -15,6 +16,12 @@ payload:
 - 'DOMAIN,d25xi40x97liuc.cloudfront.net'
 - 'DOMAIN,d27xxe7juh1us6.cloudfront.net'
 - 'DOMAIN,dmqdd6hw24ucf.cloudfront.net'
+- 'DOMAIN,images-eu.ssl-images-amazon.com'
+- 'DOMAIN,images-fe.ssl-images-amazon.com'
+- 'DOMAIN,images-na.ssl-images-amazon.com'
+- 'DOMAIN,msh.amazon.co.uk'
+- 'DOMAIN,prod.service.minerva.devices.a2z.com'
+- 'DOMAIN,static.siege-amazon.com'
 - 'DOMAIN-SUFFIX,aiv-cdn.net'
 - 'DOMAIN-SUFFIX,aiv-delivery.net'
 - 'DOMAIN-SUFFIX,amazonprimevideo.cn'
@@ -25,7 +32,6 @@ payload:
 - 'DOMAIN-SUFFIX,atv-ps.amazon.com'
 - 'DOMAIN-SUFFIX,avodmp4s3ww-a.akamaihd.net'
 - 'DOMAIN-SUFFIX,fls-na.amazon.com'
-- 'DOMAIN-SUFFIX,llnwd.net'
 - 'DOMAIN-SUFFIX,media-amazon.com'
 - 'DOMAIN-SUFFIX,prime-video.com'
 - 'DOMAIN-SUFFIX,primevideo.cc'
@@ -34,6 +40,5 @@ payload:
 - 'DOMAIN-SUFFIX,primevideo.org'
 - 'DOMAIN-SUFFIX,primevideo.tv'
 - 'DOMAIN-SUFFIX,pv-cdn.net'
-- 'DOMAIN-KEYWORD,avoddashs'
 - 'USER-AGENT,InstantVideo.US*'
 - 'USER-AGENT,Prime%20Video*'

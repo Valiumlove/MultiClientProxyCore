@@ -2,13 +2,21 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 09:57:58
+# UPDATED: 2026-12-24 06:18:37
+# SOURCES: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/AmazonPrimeVideo.list
+# LICENSE: 未声明许可证
 domain_set:
   - d1v5ir2lpwr8os.cloudfront.net
   - d22qjgkvxw22r6.cloudfront.net
   - d25xi40x97liuc.cloudfront.net
   - d27xxe7juh1us6.cloudfront.net
   - dmqdd6hw24ucf.cloudfront.net
+  - images-eu.ssl-images-amazon.com
+  - images-fe.ssl-images-amazon.com
+  - images-na.ssl-images-amazon.com
+  - msh.amazon.co.uk
+  - prod.service.minerva.devices.a2z.com
+  - static.siege-amazon.com
 domain_suffix_set:
   - aiv-cdn.net
   - aiv-delivery.net
@@ -20,7 +28,6 @@ domain_suffix_set:
   - atv-ps.amazon.com
   - avodmp4s3ww-a.akamaihd.net
   - fls-na.amazon.com
-  - llnwd.net
   - media-amazon.com
   - prime-video.com
   - primevideo.cc
@@ -29,8 +36,6 @@ domain_suffix_set:
   - primevideo.org
   - primevideo.tv
   - pv-cdn.net
-domain_keyword_set:
-  - avoddashs
 user_agent_set:
   - "InstantVideo.US*"
   - "Prime%20Video*"

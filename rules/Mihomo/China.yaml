@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-23 06:11:12
+# UPDATED: 2026-12-24 06:18:32
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 # BEHAVIOR: classical
 # DOMAIN: 20
-# DOMAIN-SUFFIX: 6566
+# DOMAIN-SUFFIX: 6567
 # DOMAIN-KEYWORD: 10
 # DOMAIN-WILDCARD: 2
 # DOMAIN-REGEX: 3
@@ -366,6 +366,7 @@ payload:
 - 'DOMAIN-SUFFIX,71acg.com'
 - 'DOMAIN-SUFFIX,71acg.net'
 - 'DOMAIN-SUFFIX,71edge.com'
+- 'DOMAIN-SUFFIX,71edge.net'
 - 'DOMAIN-SUFFIX,71shi.net'
 - 'DOMAIN-SUFFIX,7230.com'
 - 'DOMAIN-SUFFIX,72byte.com'

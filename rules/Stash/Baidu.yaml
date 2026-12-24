@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:28
+# UPDATED: 2026-12-24 06:18:36
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Baidu.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/BaiDu.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 287
+# DOMAIN-SUFFIX: 291
 
 payload:
 - 'DOMAIN-SUFFIX,17swan.com'
@@ -14,6 +14,7 @@ payload:
 - 'DOMAIN-SUFFIX,91.com'
 - 'DOMAIN-SUFFIX,911dns.cn'
 - 'DOMAIN-SUFFIX,911dns.com.cn'
+- 'DOMAIN-SUFFIX,91q.com'
 - 'DOMAIN-SUFFIX,aicdn.work'
 - 'DOMAIN-SUFFIX,aipage.com'
 - 'DOMAIN-SUFFIX,aiqicha.cn'
@@ -225,11 +226,14 @@ payload:
 - 'DOMAIN-SUFFIX,searchcraft.cn'
 - 'DOMAIN-SUFFIX,sg.work'
 - 'DOMAIN-SUFFIX,shifen.com'
+- 'DOMAIN-SUFFIX,showstart.com'
 - 'DOMAIN-SUFFIX,siteapp-static.com'
 - 'DOMAIN-SUFFIX,smartapps.cn'
 - 'DOMAIN-SUFFIX,submusic.cn'
 - 'DOMAIN-SUFFIX,swan366.com'
 - 'DOMAIN-SUFFIX,taihe.com'
+- 'DOMAIN-SUFFIX,taihemusic.cn'
+- 'DOMAIN-SUFFIX,th-music.com'
 - 'DOMAIN-SUFFIX,tieba.com'
 - 'DOMAIN-SUFFIX,tiebaimg.com'
 - 'DOMAIN-SUFFIX,tradaquan.com'

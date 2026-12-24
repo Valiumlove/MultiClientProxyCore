@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-21 05:50:33
+# UPDATED: 2026-12-24 06:18:38
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/eBay.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/eBay.list
 # LICENSE: MIT; 未声明许可证
 domain_set:
@@ -270,8 +270,10 @@ domain_suffix_set:
   - fairmarket.com
   - fragrancebay.com
   - francemail.com
+  - g9.co.kr
   - gittigidiyor.net
   - gittigidiyorsikayet.com
+  - gmarket.co.kr
   - gumtree.sg
   - half.com
   - half.com.cn

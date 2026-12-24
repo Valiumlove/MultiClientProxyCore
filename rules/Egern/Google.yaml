@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-21 05:50:33
+# UPDATED: 2026-12-24 06:18:37
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Google.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Google.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Google.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/google.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Google.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证; GPL-3.0
 no_resolve: true
@@ -31,10 +31,6 @@ domain_suffix_set:
   - adwords.com
   - adwordsexpress.com
   - ai.studio
-  - amp.dev
-  - ampproject.com
-  - ampproject.net
-  - ampproject.org
   - and
   - android
   - android.com
@@ -141,6 +137,7 @@ domain_suffix_set:
   - bumptop.net
   - bumptop.org
   - bumptunes.com
+  - calicolabs.com
   - campuslondon.com
   - capitalg.com
   - certificate-transparency.dev
@@ -255,6 +252,7 @@ domain_suffix_set:
   - getbumptop.com
   - getmdl.io
   - getoutline.org
+  - gfiber.com
   - ggoogle.com
   - ggpht.cn
   - ggpht.com
@@ -555,6 +553,7 @@ domain_suffix_set:
   - idx.dev
   - igoogle.com
   - impermium.com
+  - isomorphiclabs.com
   - itasoftware.com
   - j2objc.org
   - jibemobile.com
@@ -702,12 +701,14 @@ domain_suffix_set:
   - web.dev
   - webappfieldguide.com
   - webmproject.org
+  - webpass.net
   - webpkgcache.com
   - webrtc.org
   - weltweitwachsen.de
   - whatbrowser.org
   - whats.new
   - widevine.com
+  - wing.com
   - withgoogle.com
   - withyoutube.com
   - womenwill.com

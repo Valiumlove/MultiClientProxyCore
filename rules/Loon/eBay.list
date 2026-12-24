@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-21 05:50:30
+# UPDATED: 2026-12-24 06:18:34
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/eBay.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/eBay.list
 # LICENSE: MIT; 未声明许可证
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 367
+# DOMAIN-SUFFIX: 369
 
 DOMAIN,ebay-25-assets.s3-us-west-1.amazonaws.com
 DOMAIN-SUFFIX,21centuryaccess.com
@@ -271,8 +271,10 @@ DOMAIN-SUFFIX,expertmaker.com
 DOMAIN-SUFFIX,fairmarket.com
 DOMAIN-SUFFIX,fragrancebay.com
 DOMAIN-SUFFIX,francemail.com
+DOMAIN-SUFFIX,g9.co.kr
 DOMAIN-SUFFIX,gittigidiyor.net
 DOMAIN-SUFFIX,gittigidiyorsikayet.com
+DOMAIN-SUFFIX,gmarket.co.kr
 DOMAIN-SUFFIX,gumtree.sg
 DOMAIN-SUFFIX,half.com
 DOMAIN-SUFFIX,half.com.cn
