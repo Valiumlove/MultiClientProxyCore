@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-22 06:49:36
+# UPDATED: 2026-12-25 06:19:25
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 no_resolve: true
@@ -345,6 +345,7 @@ domain_set:
   - cdn.cliqz.com
   - cdn.cloudcraft.co
   - cdn.cmcmarkets.com
+  - cdn.cnstrc.com
   - cdn.cnx-software.com
   - cdn.codeblackbelt.com
   - cdn.concert.io
@@ -4914,6 +4915,7 @@ domain_suffix_set:
   - binance.vision
   - binanceapi.com
   - binancecnt.com
+  - binancefuture.com
   - binanceru.net
   - binancezh.biz
   - binancezh.cc
@@ -7383,6 +7385,7 @@ domain_suffix_set:
   - delltechnologies.com
   - delltechnologiescapital.com
   - delltechnologiesworld.com
+  - delta-dubbing.online
   - delvenetworks.com
   - demandware.com
   - demdex.net
@@ -18565,6 +18568,7 @@ domain_suffix_set:
   - redditspace.com
   - redditstatic.com
   - redditstatus.com
+  - reddituploads.com
   - redfaptube.com
   - redgifs.com
   - redhat.com
@@ -22012,6 +22016,7 @@ domain_suffix_set:
   - veporn.com
   - vepornhd.club
   - veporno.net
+  - vercel-analytics.com
   - vercel-dns.com
   - vercel-insights.com
   - vercel-status.com
@@ -22021,6 +22026,7 @@ domain_suffix_set:
   - vercel.com
   - vercel.dev
   - vercel.events
+  - vercel.link
   - vercel.live
   - vercel.pub
   - vercel.store

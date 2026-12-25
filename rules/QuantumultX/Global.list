@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-22 06:49:31
+# UPDATED: 2026-12-25 06:19:20
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
-# HOST: 1826
-# HOST-SUFFIX: 22566
+# HOST: 1827
+# HOST-SUFFIX: 22571
 # HOST-WILDCARD: 61
 # HOST-KEYWORD: 44
 # USER-AGENT: 2
@@ -350,6 +350,7 @@ HOST,cdn.clever-cloud.com,Global
 HOST,cdn.cliqz.com,Global
 HOST,cdn.cloudcraft.co,Global
 HOST,cdn.cmcmarkets.com,Global
+HOST,cdn.cnstrc.com,Global
 HOST,cdn.cnx-software.com,Global
 HOST,cdn.codeblackbelt.com,Global
 HOST,cdn.concert.io,Global
@@ -4918,6 +4919,7 @@ HOST-SUFFIX,binance.org,Global
 HOST-SUFFIX,binance.vision,Global
 HOST-SUFFIX,binanceapi.com,Global
 HOST-SUFFIX,binancecnt.com,Global
+HOST-SUFFIX,binancefuture.com,Global
 HOST-SUFFIX,binanceru.net,Global
 HOST-SUFFIX,binancezh.biz,Global
 HOST-SUFFIX,binancezh.cc,Global
@@ -7387,6 +7389,7 @@ HOST-SUFFIX,delltechcenter.com,Global
 HOST-SUFFIX,delltechnologies.com,Global
 HOST-SUFFIX,delltechnologiescapital.com,Global
 HOST-SUFFIX,delltechnologiesworld.com,Global
+HOST-SUFFIX,delta-dubbing.online,Global
 HOST-SUFFIX,delvenetworks.com,Global
 HOST-SUFFIX,demandware.com,Global
 HOST-SUFFIX,demdex.net,Global
@@ -18569,6 +18572,7 @@ HOST-SUFFIX,redditmedia.com,Global
 HOST-SUFFIX,redditspace.com,Global
 HOST-SUFFIX,redditstatic.com,Global
 HOST-SUFFIX,redditstatus.com,Global
+HOST-SUFFIX,reddituploads.com,Global
 HOST-SUFFIX,redfaptube.com,Global
 HOST-SUFFIX,redgifs.com,Global
 HOST-SUFFIX,redhat.com,Global
@@ -22016,6 +22020,7 @@ HOST-SUFFIX,veoh.com,Global
 HOST-SUFFIX,veporn.com,Global
 HOST-SUFFIX,vepornhd.club,Global
 HOST-SUFFIX,veporno.net,Global
+HOST-SUFFIX,vercel-analytics.com,Global
 HOST-SUFFIX,vercel-dns.com,Global
 HOST-SUFFIX,vercel-insights.com,Global
 HOST-SUFFIX,vercel-status.com,Global
@@ -22025,6 +22030,7 @@ HOST-SUFFIX,vercel.blog,Global
 HOST-SUFFIX,vercel.com,Global
 HOST-SUFFIX,vercel.dev,Global
 HOST-SUFFIX,vercel.events,Global
+HOST-SUFFIX,vercel.link,Global
 HOST-SUFFIX,vercel.live,Global
 HOST-SUFFIX,vercel.pub,Global
 HOST-SUFFIX,vercel.store,Global

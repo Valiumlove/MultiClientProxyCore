@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-19 05:24:00
+# UPDATED: 2026-12-25 06:19:20
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Developer.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Developer.list
 # LICENSE: MIT; CC BY-SA 4.0
 # HOST: 75
-# HOST-SUFFIX: 643
+# HOST-SUFFIX: 645
 
 HOST,amp.akamaized.net,Developer
 HOST,android.googlesource.com,Developer
@@ -648,6 +648,7 @@ HOST-SUFFIX,v8project.org,Developer
 HOST-SUFFIX,vagrantcloud.com,Developer
 HOST-SUFFIX,vagrantup.com,Developer
 HOST-SUFFIX,vaultproject.io,Developer
+HOST-SUFFIX,vercel-analytics.com,Developer
 HOST-SUFFIX,vercel-dns.com,Developer
 HOST-SUFFIX,vercel-insights.com,Developer
 HOST-SUFFIX,vercel-status.com,Developer
@@ -657,6 +658,7 @@ HOST-SUFFIX,vercel.blog,Developer
 HOST-SUFFIX,vercel.com,Developer
 HOST-SUFFIX,vercel.dev,Developer
 HOST-SUFFIX,vercel.events,Developer
+HOST-SUFFIX,vercel.link,Developer
 HOST-SUFFIX,vercel.live,Developer
 HOST-SUFFIX,vercel.pub,Developer
 HOST-SUFFIX,vercel.sh,Developer

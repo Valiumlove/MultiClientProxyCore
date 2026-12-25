@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-23 06:11:13
+# UPDATED: 2026-12-25 06:19:20
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
-# HOST: 292
-# HOST-SUFFIX: 527
+# HOST: 294
+# HOST-SUFFIX: 528
 # HOST-KEYWORD: 5
 # IP-CIDR: 4
 # IP6-CIDR: 2
@@ -27,6 +27,8 @@ HOST,alkalicore-pa.clients.google.com,Copilot
 HOST,alkalicore-pa.clients6.google.com,Copilot
 HOST,alkalimakersuite-pa.clients.google.com,Copilot
 HOST,alkalimakersuite-pa.clients6.google.com,Copilot
+HOST,alkalimakersuiteapplets.pa.clients.google.com,Copilot
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,Copilot
 HOST,anthropic-com.ghost.io,Copilot
 HOST,anthropic.auth0.com,Copilot
 HOST,anthropic.com.cdn.cloudflare.net,Copilot
@@ -310,6 +312,7 @@ HOST-SUFFIX,agentclientprotocol.com,Copilot
 HOST-SUFFIX,ai-indeed.com,Copilot
 HOST-SUFFIX,ai.cloudflare.com,Copilot
 HOST-SUFFIX,ai.com,Copilot
+HOST-SUFFIX,ai.dev,Copilot
 HOST-SUFFIX,ai.google.dev,Copilot
 HOST-SUFFIX,ai.meta.com,Copilot
 HOST-SUFFIX,ai.studio,Copilot

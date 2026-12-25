@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-19 05:23:59
+# UPDATED: 2026-12-25 06:19:19
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Developer.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Developer.list
 # LICENSE: MIT; CC BY-SA 4.0
 # BEHAVIOR: classical
 # DOMAIN: 75
-# DOMAIN-SUFFIX: 643
+# DOMAIN-SUFFIX: 645
 # DOMAIN-REGEX: 1
 
 payload:
@@ -651,6 +651,7 @@ payload:
 - 'DOMAIN-SUFFIX,vagrantcloud.com'
 - 'DOMAIN-SUFFIX,vagrantup.com'
 - 'DOMAIN-SUFFIX,vaultproject.io'
+- 'DOMAIN-SUFFIX,vercel-analytics.com'
 - 'DOMAIN-SUFFIX,vercel-dns.com'
 - 'DOMAIN-SUFFIX,vercel-insights.com'
 - 'DOMAIN-SUFFIX,vercel-status.com'
@@ -660,6 +661,7 @@ payload:
 - 'DOMAIN-SUFFIX,vercel.com'
 - 'DOMAIN-SUFFIX,vercel.dev'
 - 'DOMAIN-SUFFIX,vercel.events'
+- 'DOMAIN-SUFFIX,vercel.link'
 - 'DOMAIN-SUFFIX,vercel.live'
 - 'DOMAIN-SUFFIX,vercel.pub'
 - 'DOMAIN-SUFFIX,vercel.sh'

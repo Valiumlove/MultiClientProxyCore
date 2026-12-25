@@ -2,10 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-12 19:43:13
+# UPDATED: 2026-12-25 06:19:19
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Binance.list
+# LICENSE: MIT; CC BY-SA 4.0
 # BEHAVIOR: classical
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 46
+# DOMAIN-SUFFIX: 47
 
 payload:
 - 'DOMAIN,zftksc.cdn-settings.appsflyersdk.com'
@@ -24,6 +26,7 @@ payload:
 - 'DOMAIN-SUFFIX,binance.vision'
 - 'DOMAIN-SUFFIX,binanceapi.com'
 - 'DOMAIN-SUFFIX,binancecnt.com'
+- 'DOMAIN-SUFFIX,binancefuture.com'
 - 'DOMAIN-SUFFIX,binanceru.net'
 - 'DOMAIN-SUFFIX,binancezh.be'
 - 'DOMAIN-SUFFIX,binancezh.biz'
