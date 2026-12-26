@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-25 06:19:20
+# UPDATED: 2026-12-26 06:06:59
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
-# HOST: 297
-# HOST-SUFFIX: 538
+# HOST: 301
+# HOST-SUFFIX: 534
 # HOST-KEYWORD: 6
 # IP-CIDR: 4
 # IP6-CIDR: 2
@@ -20,6 +20,8 @@ HOST,ai.zhaomi.cn,GlobalAI
 HOST,aicloud-fe.ydstatic.com,GlobalAI
 HOST,aicode.clients.google.com,GlobalAI
 HOST,aicode.clients6.google.com,GlobalAI
+HOST,aicode.googleapis.com,GlobalAI
+HOST,aida.googleapis.com,GlobalAI
 HOST,aigc.s3.amazonaws.com,GlobalAI
 HOST,aip.baidubce.com,GlobalAI
 HOST,aisandbox-pa-webchannel.clients6.google.com,GlobalAI
@@ -143,6 +145,7 @@ HOST,img-1336283408.cos.accelerate.myqcloud.com,GlobalAI
 HOST,integrate.api.nvidia.com,GlobalAI
 HOST,js.stripe.com,GlobalAI
 HOST,kieai.redpandaai.co,GlobalAI
+HOST,labstailwind.pa.googleapis.com,GlobalAI
 HOST,lf3-lv-buz.vlabstatic.com,GlobalAI
 HOST,liblibai-online.liblib.cloud,GlobalAI
 HOST,liblibai-web-static.liblib.cloud,GlobalAI
@@ -212,6 +215,7 @@ HOST,qcdn.zhaomi.cn,GlobalAI
 HOST,qianfan.baidubce.com,GlobalAI
 HOST,qncdn-file.zhaomi.cn,GlobalAI
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,GlobalAI
+HOST,robinfrontend-pa.googleapis.com,GlobalAI
 HOST,rum.browser-intake-datadoghq.com,GlobalAI
 HOST,runway-static-assets.s3.amazonaws.com,GlobalAI
 HOST,seko-resource.sensetime.com,GlobalAI
@@ -319,8 +323,6 @@ HOST-SUFFIX,ai.dev,GlobalAI
 HOST-SUFFIX,ai.google.dev,GlobalAI
 HOST-SUFFIX,ai.meta.com,GlobalAI
 HOST-SUFFIX,ai.studio,GlobalAI
-HOST-SUFFIX,aicode.googleapis.com,GlobalAI
-HOST-SUFFIX,aida.googleapis.com,GlobalAI
 HOST-SUFFIX,aidemos.meta.com,GlobalAI
 HOST-SUFFIX,aihubmix.com,GlobalAI
 HOST-SUFFIX,aisandbox-pa.googleapis.com,GlobalAI
@@ -568,7 +570,6 @@ HOST-SUFFIX,klingai.com,GlobalAI
 HOST-SUFFIX,krea.ai,GlobalAI
 HOST-SUFFIX,labs.google,GlobalAI
 HOST-SUFFIX,labs.google.com,GlobalAI
-HOST-SUFFIX,labstailwind.pa.googleapis.com,GlobalAI
 HOST-SUFFIX,langchain.com,GlobalAI
 HOST-SUFFIX,lcicat.org,GlobalAI
 HOST-SUFFIX,lcicollections.org,GlobalAI
@@ -726,7 +727,6 @@ HOST-SUFFIX,replit.app,GlobalAI
 HOST-SUFFIX,replit.com,GlobalAI
 HOST-SUFFIX,replit.dev,GlobalAI
 HOST-SUFFIX,riffusion.com,GlobalAI
-HOST-SUFFIX,robinfrontend-pa.googleapis.com,GlobalAI
 HOST-SUFFIX,runway.com,GlobalAI
 HOST-SUFFIX,runwayml.com,GlobalAI
 HOST-SUFFIX,rwkv.cn,GlobalAI

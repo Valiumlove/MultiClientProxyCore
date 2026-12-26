@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-25 06:19:20
+# UPDATED: 2026-12-26 06:06:59
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/GeoIP2-CN/release/CN-ip-cidr.txt https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/cncidr.txt https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic%20IPs.yaml https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/ChinaIP.list
 # LICENSE: GPL-3.0; 未声明许可证; CC BY-SA 4.0; MIT
-# IP-CIDR: 12287
+# IP-CIDR: 12290
 # IP6-CIDR: 4968
 
 IP-CIDR,1.0.1.0/24,ChinaIPs
@@ -6162,7 +6162,6 @@ IP-CIDR,139.198.116.0/22,ChinaIPs
 IP-CIDR,139.198.122.0/23,ChinaIPs
 IP-CIDR,139.198.124.0/22,ChinaIPs
 IP-CIDR,139.198.128.0/17,ChinaIPs
-IP-CIDR,139.198.255.0/24,ChinaIPs
 IP-CIDR,139.198.66.0/23,ChinaIPs
 IP-CIDR,139.198.68.0/22,ChinaIPs
 IP-CIDR,139.198.72.0/21,ChinaIPs
@@ -6673,6 +6672,7 @@ IP-CIDR,160.22.244.0/22,ChinaIPs
 IP-CIDR,160.22.244.0/23,ChinaIPs
 IP-CIDR,160.22.58.0/23,ChinaIPs
 IP-CIDR,160.22.82.0/23,ChinaIPs
+IP-CIDR,160.222.168.0/21,ChinaIPs
 IP-CIDR,160.238.64.0/22,ChinaIPs
 IP-CIDR,160.25.10.0/23,ChinaIPs
 IP-CIDR,160.25.12.0/23,ChinaIPs
@@ -7964,6 +7964,7 @@ IP-CIDR,202.66.169.0/24,ChinaIPs
 IP-CIDR,202.66.170.0/23,ChinaIPs
 IP-CIDR,202.67.0.0/22,ChinaIPs
 IP-CIDR,202.67.3.0/24,ChinaIPs
+IP-CIDR,202.68.96.0/21,ChinaIPs
 IP-CIDR,202.69.16.0/20,ChinaIPs
 IP-CIDR,202.69.4.0/22,ChinaIPs
 IP-CIDR,202.69.4.0/23,ChinaIPs
@@ -9324,6 +9325,7 @@ IP-CIDR,203.99.28.0/22,ChinaIPs
 IP-CIDR,203.99.30.0/23,ChinaIPs
 IP-CIDR,203.99.8.0/21,ChinaIPs
 IP-CIDR,203.99.80.0/20,ChinaIPs
+IP-CIDR,204.10.96.0/21,ChinaIPs
 IP-CIDR,204.217.160.0/23,ChinaIPs
 IP-CIDR,204.217.163.0/24,ChinaIPs
 IP-CIDR,204.44.111.103/32,ChinaIPs
@@ -10487,6 +10489,7 @@ IP-CIDR,27.0.164.0/22,ChinaIPs
 IP-CIDR,27.0.188.0/22,ChinaIPs
 IP-CIDR,27.0.204.0/22,ChinaIPs
 IP-CIDR,27.0.208.0/21,ChinaIPs
+IP-CIDR,27.0.80.0/21,ChinaIPs
 IP-CIDR,27.103.0.0/16,ChinaIPs
 IP-CIDR,27.106.128.0/18,ChinaIPs
 IP-CIDR,27.106.204.0/22,ChinaIPs

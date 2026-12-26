@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-25 06:19:25
+# UPDATED: 2026-12-26 06:07:03
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 no_resolve: true
@@ -2455,6 +2455,7 @@ domain_suffix_set:
   - geektool.top
   - geely.com
   - geetest.com
+  - geevisit.com
   - gei6.com
   - geilicdn.com
   - gelaiyun.net
@@ -2544,6 +2545,7 @@ domain_suffix_set:
   - grzq.com
   - gsadds.com
   - gseen.com
+  - gsensebot.com
   - gslbdns.com
   - gslbdns.net
   - gszq.com
@@ -8477,7 +8479,6 @@ ip_cidr_set:
   - 133.226.32.0/20
   - 134.175.0.0/16
   - 138.113.127.0/24
-  - 138.113.17.0/24
   - 138.113.30.0/24
   - 138.113.40.0/24
   - 138.113.59.0/24
@@ -8500,7 +8501,6 @@ ip_cidr_set:
   - 139.186.0.0/16
   - 139.189.0.0/16
   - 139.196.0.0/16
-  - 139.198.255.0/24
   - 139.199.0.0/16
   - 139.200.0.0/13
   - 139.208.0.0/13
@@ -8660,6 +8660,7 @@ ip_cidr_set:
   - 160.202.212.0/22
   - 160.202.224.0/19
   - 160.22.188.0/24
+  - 160.222.168.0/21
   - 160.25.194.0/23
   - 160.250.102.0/23
   - 160.250.14.0/23
@@ -8971,6 +8972,7 @@ ip_cidr_set:
   - 202.62.112.0/22
   - 202.63.160.0/20
   - 202.65.96.0/24
+  - 202.68.96.0/21
   - 202.69.16.0/20
   - 202.69.4.0/23
   - 202.72.112.0/20
@@ -9266,6 +9268,7 @@ ip_cidr_set:
   - 203.99.22.0/23
   - 203.99.26.0/23
   - 203.99.30.0/23
+  - 204.10.96.0/21
   - 204.77.130.0/24
   - 205.198.19.0/24
   - 210.12.0.0/16
@@ -9867,6 +9870,7 @@ ip_cidr_set:
   - 27.0.164.0/22
   - 27.0.204.0/22
   - 27.0.208.0/21
+  - 27.0.80.0/21
   - 27.106.204.0/22
   - 27.109.124.0/22
   - 27.112.0.0/21
@@ -10240,6 +10244,7 @@ ip_cidr_set:
   - 49.112.0.0/13
   - 49.120.0.0/14
   - 49.140.0.0/15
+  - 49.155.0.0/16
   - 49.208.0.0/14
   - 49.221.128.0/19
   - 49.221.26.0/23

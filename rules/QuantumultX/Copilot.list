@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-25 06:19:20
+# UPDATED: 2026-12-26 06:06:59
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
-# HOST: 294
-# HOST-SUFFIX: 528
+# HOST: 300
+# HOST-SUFFIX: 522
 # HOST-KEYWORD: 5
 # IP-CIDR: 4
 # IP6-CIDR: 2
@@ -20,6 +20,8 @@ HOST,ai.zhaomi.cn,Copilot
 HOST,aicloud-fe.ydstatic.com,Copilot
 HOST,aicode.clients.google.com,Copilot
 HOST,aicode.clients6.google.com,Copilot
+HOST,aicode.googleapis.com,Copilot
+HOST,aida.googleapis.com,Copilot
 HOST,aigc.s3.amazonaws.com,Copilot
 HOST,aip.baidubce.com,Copilot
 HOST,aisandbox-pa-webchannel.clients6.google.com,Copilot
@@ -129,6 +131,7 @@ HOST,frontier-sg.capcut.com,Copilot
 HOST,frontier.jianying.com,Copilot
 HOST,gateway.bingviz.microsoft.net,Copilot
 HOST,gateway.bingviz.microsoftapp.net,Copilot
+HOST,geller-pa.googleapis.com,Copilot
 HOST,geminiweb-pa.clients.google.com,Copilot
 HOST,geminiweb-pa.clients6.google.com,Copilot
 HOST,hunyuan.tencentcloudapi.com,Copilot
@@ -141,6 +144,7 @@ HOST,img-1336283408.cos.accelerate.myqcloud.com,Copilot
 HOST,integrate.api.nvidia.com,Copilot
 HOST,js.stripe.com,Copilot
 HOST,kieai.redpandaai.co,Copilot
+HOST,labstailwind.pa.googleapis.com,Copilot
 HOST,lf3-lv-buz.vlabstatic.com,Copilot
 HOST,liblibai-online.liblib.cloud,Copilot
 HOST,liblibai-web-static.liblib.cloud,Copilot
@@ -193,6 +197,7 @@ HOST,peiyin.xunfei.cn,Copilot
 HOST,peiyinshenqi-1254161078.file.myqcloud.com,Copilot
 HOST,ppl-ai-file-upload.s3.amazonaws.com,Copilot
 HOST,pplx-res.cloudinary.com,Copilot
+HOST,proactivebackend-pa.googleapis.com,Copilot
 HOST,production-copilot-host-austriaeast.webpubsub.azure.com,Copilot
 HOST,production-copilot-host-centralus-02.webpubsub.azure.com,Copilot
 HOST,production-copilot-host-centralus.webpubsub.azure.com,Copilot
@@ -209,6 +214,7 @@ HOST,qcdn.zhaomi.cn,Copilot
 HOST,qianfan.baidubce.com,Copilot
 HOST,qncdn-file.zhaomi.cn,Copilot
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,Copilot
+HOST,robinfrontend-pa.googleapis.com,Copilot
 HOST,rum.browser-intake-datadoghq.com,Copilot
 HOST,runway-static-assets.s3.amazonaws.com,Copilot
 HOST,seko-resource.sensetime.com,Copilot
@@ -316,8 +322,6 @@ HOST-SUFFIX,ai.dev,Copilot
 HOST-SUFFIX,ai.google.dev,Copilot
 HOST-SUFFIX,ai.meta.com,Copilot
 HOST-SUFFIX,ai.studio,Copilot
-HOST-SUFFIX,aicode.googleapis.com,Copilot
-HOST-SUFFIX,aida.googleapis.com,Copilot
 HOST-SUFFIX,aidemos.meta.com,Copilot
 HOST-SUFFIX,aihubmix.com,Copilot
 HOST-SUFFIX,aisandbox-pa.googleapis.com,Copilot
@@ -496,7 +500,6 @@ HOST-SUFFIX,flow.google.com,Copilot
 HOST-SUFFIX,flowmusic.app,Copilot
 HOST-SUFFIX,g.ai,Copilot
 HOST-SUFFIX,gamma.app,Copilot
-HOST-SUFFIX,geller-pa.googleapis.com,Copilot
 HOST-SUFFIX,gemini.google,Copilot
 HOST-SUFFIX,gemini.google.com,Copilot
 HOST-SUFFIX,gemini.gstatic.com,Copilot
@@ -561,7 +564,6 @@ HOST-SUFFIX,klingai.com,Copilot
 HOST-SUFFIX,krea.ai,Copilot
 HOST-SUFFIX,labs.google,Copilot
 HOST-SUFFIX,labs.google.com,Copilot
-HOST-SUFFIX,labstailwind.pa.googleapis.com,Copilot
 HOST-SUFFIX,langchain.com,Copilot
 HOST-SUFFIX,lcicat.org,Copilot
 HOST-SUFFIX,lcicollections.org,Copilot
@@ -690,7 +692,6 @@ HOST-SUFFIX,poecdn.net,Copilot
 HOST-SUFFIX,ppio.cn,Copilot
 HOST-SUFFIX,ppio.com,Copilot
 HOST-SUFFIX,pplx.ai,Copilot
-HOST-SUFFIX,proactivebackend-pa.googleapis.com,Copilot
 HOST-SUFFIX,producer.ai,Copilot
 HOST-SUFFIX,q.eu-central-1.amazonaws.com,Copilot
 HOST-SUFFIX,q.us-east-1.amazonaws.com,Copilot
@@ -714,7 +715,6 @@ HOST-SUFFIX,replit.app,Copilot
 HOST-SUFFIX,replit.com,Copilot
 HOST-SUFFIX,replit.dev,Copilot
 HOST-SUFFIX,riffusion.com,Copilot
-HOST-SUFFIX,robinfrontend-pa.googleapis.com,Copilot
 HOST-SUFFIX,runway.com,Copilot
 HOST-SUFFIX,runwayml.com,Copilot
 HOST-SUFFIX,rwkv.cn,Copilot

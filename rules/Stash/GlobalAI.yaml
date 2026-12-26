@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-25 06:19:23
+# UPDATED: 2026-12-26 06:07:02
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
 # BEHAVIOR: classical
-# DOMAIN: 297
-# DOMAIN-SUFFIX: 538
+# DOMAIN: 301
+# DOMAIN-SUFFIX: 534
 # DOMAIN-KEYWORD: 6
 # IP-CIDR: 4
 # IP-CIDR6: 2
@@ -22,6 +22,8 @@ payload:
 - 'DOMAIN,aicloud-fe.ydstatic.com'
 - 'DOMAIN,aicode.clients.google.com'
 - 'DOMAIN,aicode.clients6.google.com'
+- 'DOMAIN,aicode.googleapis.com'
+- 'DOMAIN,aida.googleapis.com'
 - 'DOMAIN,aigc.s3.amazonaws.com'
 - 'DOMAIN,aip.baidubce.com'
 - 'DOMAIN,aisandbox-pa-webchannel.clients6.google.com'
@@ -145,6 +147,7 @@ payload:
 - 'DOMAIN,integrate.api.nvidia.com'
 - 'DOMAIN,js.stripe.com'
 - 'DOMAIN,kieai.redpandaai.co'
+- 'DOMAIN,labstailwind.pa.googleapis.com'
 - 'DOMAIN,lf3-lv-buz.vlabstatic.com'
 - 'DOMAIN,liblibai-online.liblib.cloud'
 - 'DOMAIN,liblibai-web-static.liblib.cloud'
@@ -214,6 +217,7 @@ payload:
 - 'DOMAIN,qianfan.baidubce.com'
 - 'DOMAIN,qncdn-file.zhaomi.cn'
 - 'DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com'
+- 'DOMAIN,robinfrontend-pa.googleapis.com'
 - 'DOMAIN,rum.browser-intake-datadoghq.com'
 - 'DOMAIN,runway-static-assets.s3.amazonaws.com'
 - 'DOMAIN,seko-resource.sensetime.com'
@@ -321,8 +325,6 @@ payload:
 - 'DOMAIN-SUFFIX,ai.google.dev'
 - 'DOMAIN-SUFFIX,ai.meta.com'
 - 'DOMAIN-SUFFIX,ai.studio'
-- 'DOMAIN-SUFFIX,aicode.googleapis.com'
-- 'DOMAIN-SUFFIX,aida.googleapis.com'
 - 'DOMAIN-SUFFIX,aidemos.meta.com'
 - 'DOMAIN-SUFFIX,aihubmix.com'
 - 'DOMAIN-SUFFIX,aisandbox-pa.googleapis.com'
@@ -570,7 +572,6 @@ payload:
 - 'DOMAIN-SUFFIX,krea.ai'
 - 'DOMAIN-SUFFIX,labs.google'
 - 'DOMAIN-SUFFIX,labs.google.com'
-- 'DOMAIN-SUFFIX,labstailwind.pa.googleapis.com'
 - 'DOMAIN-SUFFIX,langchain.com'
 - 'DOMAIN-SUFFIX,lcicat.org'
 - 'DOMAIN-SUFFIX,lcicollections.org'
@@ -728,7 +729,6 @@ payload:
 - 'DOMAIN-SUFFIX,replit.com'
 - 'DOMAIN-SUFFIX,replit.dev'
 - 'DOMAIN-SUFFIX,riffusion.com'
-- 'DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com'
 - 'DOMAIN-SUFFIX,runway.com'
 - 'DOMAIN-SUFFIX,runwayml.com'
 - 'DOMAIN-SUFFIX,rwkv.cn'
