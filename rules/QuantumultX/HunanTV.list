@@ -1,0 +1,19 @@
+# NAME: HunanTV
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:25
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/HunanTV.list
+# LICENSE: MIT; 未声明许可证
+# HOST-SUFFIX: 8
+# USER-AGENT: 1
+
+HOST-SUFFIX,hifuntv.com,HunanTV
+HOST-SUFFIX,hitv.com,HunanTV
+HOST-SUFFIX,hnbntv.com,HunanTV
+HOST-SUFFIX,hunaniptv.com,HunanTV
+HOST-SUFFIX,hunantv.com,HunanTV
+HOST-SUFFIX,imgo.tv,HunanTV
+HOST-SUFFIX,mgtv.com,HunanTV
+HOST-SUFFIX,tazai.com,HunanTV
+USER-AGENT,MGTV*,HunanTV

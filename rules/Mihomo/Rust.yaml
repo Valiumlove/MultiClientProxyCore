@@ -1,0 +1,13 @@
+# NAME: Rust
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-11-12 19:46:37
+# BEHAVIOR: classical
+# DOMAIN-SUFFIX: 4
+
+payload:
+- 'DOMAIN-SUFFIX,crates.io'
+- 'DOMAIN-SUFFIX,docs.rs'
+- 'DOMAIN-SUFFIX,rust-lang.org'
+- 'DOMAIN-SUFFIX,rustup.rs'

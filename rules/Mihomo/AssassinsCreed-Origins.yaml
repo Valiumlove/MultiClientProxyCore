@@ -1,0 +1,27 @@
+# NAME: AssassinsCreed-Origins
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://raw.githubusercontent.com/FQrabbit/SSTap-Rule/master/rules/Assassin's-Creed-Origins.rules
+# LICENSE: Apache-2.0
+# BEHAVIOR: classical
+# IP-CIDR: 16
+
+payload:
+- 'IP-CIDR,104.92.145.0/24,no-resolve'
+- 'IP-CIDR,216.98.48.0/24,no-resolve'
+- 'IP-CIDR,216.98.54.0/24,no-resolve'
+- 'IP-CIDR,216.98.62.0/24,no-resolve'
+- 'IP-CIDR,23.2.16.0/24,no-resolve'
+- 'IP-CIDR,23.46.222.0/24,no-resolve'
+- 'IP-CIDR,34.224.248.0/24,no-resolve'
+- 'IP-CIDR,34.236.89.0/24,no-resolve'
+- 'IP-CIDR,34.238.66.0/24,no-resolve'
+- 'IP-CIDR,52.2.79.0/24,no-resolve'
+- 'IP-CIDR,52.216.16.0/24,no-resolve'
+- 'IP-CIDR,52.229.171.0/24,no-resolve'
+- 'IP-CIDR,52.5.27.0/24,no-resolve'
+- 'IP-CIDR,65.200.22.202/32,no-resolve'
+- 'IP-CIDR,65.200.22.234/32,no-resolve'
+- 'IP-CIDR,67.228.235.91/32,no-resolve'
