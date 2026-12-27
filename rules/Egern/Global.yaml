@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-25 06:19:25
+# UPDATED: 2026-12-27 05:55:54
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 no_resolve: true
@@ -1190,6 +1190,7 @@ domain_set:
   - media.graphassets.com
   - media.hachyderm.io
   - media.invisioncic.com
+  - media.jewelfeed.com
   - media.karousell.com
   - media.kit.com
   - media.letsdeel.com
@@ -3275,6 +3276,7 @@ domain_suffix_set:
   - ankiweb.net
   - annamilk.com
   - annas-archive.org
+  - anntw.com
   - annualpelvicexam.com
   - annualreviews.org
   - anobii.com
@@ -3719,6 +3721,7 @@ domain_suffix_set:
   - asianxxxvideos.cc
   - asiaone.com
   - asiasociety.org
+  - asiatimes.com
   - asjmapihost.cc
   - ask.com
   - askfacebook.net
@@ -6337,6 +6340,7 @@ domain_suffix_set:
   - chess.com
   - chesscomfiles.com
   - chhongbi.org
+  - chiangraitimes.com
   - chianxv.buzz
   - chicagolandbmw.com
   - chicksonblackdicks.com
@@ -8384,6 +8388,7 @@ domain_suffix_set:
   - elevenlabs.com
   - elevenlabs.io
   - elevenlabsusercontent.com
+  - elfsightcdn.com
   - elgaronline.com
   - elgoog.im
   - elifesciences.org
@@ -10974,6 +10979,7 @@ domain_suffix_set:
   - guifw.xyz
   - guishan.org
   - gumroad.com
+  - gunosy.com
   - gunsamerica.com
   - guo.media
   - guochantube.com
@@ -12026,6 +12032,7 @@ domain_suffix_set:
   - i-book.net
   - i-cable.com
   - i-cablecomm.com
+  - i-meihua.com
   - i-o-u.info
   - i-scmp.com
   - i.111666.best
@@ -12997,6 +13004,7 @@ domain_suffix_set:
   - iyouport.com
   - iyouport.org
   - izmirautodeskegitimleri.com
+  - j-cast.com
   - j.mp
   - j2objc.org
   - jabcomix.com
@@ -15989,6 +15997,7 @@ domain_suffix_set:
   - newpipe.net
   - newpppp.com
   - newrepublic.com
+  - news.livedoor.com
   - news.seehua.com
   - news18.com
   - news24.com
@@ -16006,6 +16015,7 @@ domain_suffix_set:
   - newsmax.com
   - newsmaxtv.com
   - newsnowfox.com
+  - newspicks.com
   - newssyndication.com
   - newstamago.com
   - newstapa.org
@@ -16095,6 +16105,7 @@ domain_suffix_set:
   - nico
   - nicolepeters.com
   - niconico.com
+  - nifty.com
   - night.livedoor.biz
   - nights.fun
   - nightswatch.top
@@ -19751,6 +19762,7 @@ domain_suffix_set:
   - slinginternational.com
   - slobodnaevropa.mk
   - slotbitches.com
+  - slownews.com
   - slutload.com
   - slutmoonbeam.com
   - sluts.xyz
@@ -19774,6 +19786,7 @@ domain_suffix_set:
   - smartfea.com
   - smartmailcloud.com
   - smartnastran.com
+  - smartnews.com
   - smartone.com
   - smartoneholdings.com
   - smartonerobotics.com
@@ -20798,9 +20811,12 @@ domain_suffix_set:
   - thai69.com
   - thaichix.com
   - thaicuties.com
+  - thaiexaminer.com
   - thaigirls.net
   - thaigirls100.net
   - thaiheadlines.com
+  - thaipbsworld.com
+  - thaipublica.org
   - thanksloyalty.com
   - thawte.com
   - thdh.cc

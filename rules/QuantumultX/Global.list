@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-25 06:19:20
+# UPDATED: 2026-12-27 05:55:51
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
-# HOST: 1827
-# HOST-SUFFIX: 22571
+# HOST: 1828
+# HOST-SUFFIX: 22586
 # HOST-WILDCARD: 61
 # HOST-KEYWORD: 44
 # USER-AGENT: 2
@@ -1195,6 +1195,7 @@ HOST,media.glassdoor.com,Global
 HOST,media.graphassets.com,Global
 HOST,media.hachyderm.io,Global
 HOST,media.invisioncic.com,Global
+HOST,media.jewelfeed.com,Global
 HOST,media.karousell.com,Global
 HOST,media.kit.com,Global
 HOST,media.letsdeel.com,Global
@@ -3279,6 +3280,7 @@ HOST-SUFFIX,ankiuser.net,Global
 HOST-SUFFIX,ankiweb.net,Global
 HOST-SUFFIX,annamilk.com,Global
 HOST-SUFFIX,annas-archive.org,Global
+HOST-SUFFIX,anntw.com,Global
 HOST-SUFFIX,annualpelvicexam.com,Global
 HOST-SUFFIX,annualreviews.org,Global
 HOST-SUFFIX,anobii.com,Global
@@ -3723,6 +3725,7 @@ HOST-SUFFIX,asianwifeporn.com,Global
 HOST-SUFFIX,asianxxxvideos.cc,Global
 HOST-SUFFIX,asiaone.com,Global
 HOST-SUFFIX,asiasociety.org,Global
+HOST-SUFFIX,asiatimes.com,Global
 HOST-SUFFIX,asjmapihost.cc,Global
 HOST-SUFFIX,ask.com,Global
 HOST-SUFFIX,askfacebook.net,Global
@@ -6341,6 +6344,7 @@ HOST-SUFFIX,cherrysave.com,Global
 HOST-SUFFIX,chess.com,Global
 HOST-SUFFIX,chesscomfiles.com,Global
 HOST-SUFFIX,chhongbi.org,Global
+HOST-SUFFIX,chiangraitimes.com,Global
 HOST-SUFFIX,chianxv.buzz,Global
 HOST-SUFFIX,chicagolandbmw.com,Global
 HOST-SUFFIX,chicksonblackdicks.com,Global
@@ -8388,6 +8392,7 @@ HOST-SUFFIX,elephanttubenew.com,Global
 HOST-SUFFIX,elevenlabs.com,Global
 HOST-SUFFIX,elevenlabs.io,Global
 HOST-SUFFIX,elevenlabsusercontent.com,Global
+HOST-SUFFIX,elfsightcdn.com,Global
 HOST-SUFFIX,elgaronline.com,Global
 HOST-SUFFIX,elgoog.im,Global
 HOST-SUFFIX,elifesciences.org,Global
@@ -10978,6 +10983,7 @@ HOST-SUFFIX,guge,Global
 HOST-SUFFIX,guifw.xyz,Global
 HOST-SUFFIX,guishan.org,Global
 HOST-SUFFIX,gumroad.com,Global
+HOST-SUFFIX,gunosy.com,Global
 HOST-SUFFIX,gunsamerica.com,Global
 HOST-SUFFIX,guo.media,Global
 HOST-SUFFIX,guochantube.com,Global
@@ -12030,6 +12036,7 @@ HOST-SUFFIX,i-book.com,Global
 HOST-SUFFIX,i-book.net,Global
 HOST-SUFFIX,i-cable.com,Global
 HOST-SUFFIX,i-cablecomm.com,Global
+HOST-SUFFIX,i-meihua.com,Global
 HOST-SUFFIX,i-o-u.info,Global
 HOST-SUFFIX,i-scmp.com,Global
 HOST-SUFFIX,i.111666.best,Global
@@ -13001,6 +13008,7 @@ HOST-SUFFIX,iyf.tv,Global
 HOST-SUFFIX,iyouport.com,Global
 HOST-SUFFIX,iyouport.org,Global
 HOST-SUFFIX,izmirautodeskegitimleri.com,Global
+HOST-SUFFIX,j-cast.com,Global
 HOST-SUFFIX,j.mp,Global
 HOST-SUFFIX,j2objc.org,Global
 HOST-SUFFIX,jabcomix.com,Global
@@ -15993,6 +16001,7 @@ HOST-SUFFIX,newmonsterbeatsheadphones.com,Global
 HOST-SUFFIX,newpipe.net,Global
 HOST-SUFFIX,newpppp.com,Global
 HOST-SUFFIX,newrepublic.com,Global
+HOST-SUFFIX,news.livedoor.com,Global
 HOST-SUFFIX,news.seehua.com,Global
 HOST-SUFFIX,news18.com,Global
 HOST-SUFFIX,news24.com,Global
@@ -16010,6 +16019,7 @@ HOST-SUFFIX,newsgawakaru.com,Global
 HOST-SUFFIX,newsmax.com,Global
 HOST-SUFFIX,newsmaxtv.com,Global
 HOST-SUFFIX,newsnowfox.com,Global
+HOST-SUFFIX,newspicks.com,Global
 HOST-SUFFIX,newssyndication.com,Global
 HOST-SUFFIX,newstamago.com,Global
 HOST-SUFFIX,newstapa.org,Global
@@ -16099,6 +16109,7 @@ HOST-SUFFIX,nickscipio.com,Global
 HOST-SUFFIX,nico,Global
 HOST-SUFFIX,nicolepeters.com,Global
 HOST-SUFFIX,niconico.com,Global
+HOST-SUFFIX,nifty.com,Global
 HOST-SUFFIX,night.livedoor.biz,Global
 HOST-SUFFIX,nights.fun,Global
 HOST-SUFFIX,nightswatch.top,Global
@@ -19755,6 +19766,7 @@ HOST-SUFFIX,sling.com,Global
 HOST-SUFFIX,slinginternational.com,Global
 HOST-SUFFIX,slobodnaevropa.mk,Global
 HOST-SUFFIX,slotbitches.com,Global
+HOST-SUFFIX,slownews.com,Global
 HOST-SUFFIX,slutload.com,Global
 HOST-SUFFIX,slutmoonbeam.com,Global
 HOST-SUFFIX,sluts.xyz,Global
@@ -19778,6 +19790,7 @@ HOST-SUFFIX,smartexpos.com,Global
 HOST-SUFFIX,smartfea.com,Global
 HOST-SUFFIX,smartmailcloud.com,Global
 HOST-SUFFIX,smartnastran.com,Global
+HOST-SUFFIX,smartnews.com,Global
 HOST-SUFFIX,smartone.com,Global
 HOST-SUFFIX,smartoneholdings.com,Global
 HOST-SUFFIX,smartonerobotics.com,Global
@@ -20802,9 +20815,12 @@ HOST-SUFFIX,thai-xxx.com,Global
 HOST-SUFFIX,thai69.com,Global
 HOST-SUFFIX,thaichix.com,Global
 HOST-SUFFIX,thaicuties.com,Global
+HOST-SUFFIX,thaiexaminer.com,Global
 HOST-SUFFIX,thaigirls.net,Global
 HOST-SUFFIX,thaigirls100.net,Global
 HOST-SUFFIX,thaiheadlines.com,Global
+HOST-SUFFIX,thaipbsworld.com,Global
+HOST-SUFFIX,thaipublica.org,Global
 HOST-SUFFIX,thanksloyalty.com,Global
 HOST-SUFFIX,thawte.com,Global
 HOST-SUFFIX,thdh.cc,Global
