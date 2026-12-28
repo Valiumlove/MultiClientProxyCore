@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-25 06:19:25
+# UPDATED: 2026-12-28 06:51:31
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Google.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Google.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Google.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/google.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Google.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证; GPL-3.0
 no_resolve: true
@@ -756,11 +756,15 @@ domain_suffix_set:
   - youtube.co.id
   - youtube.co.il
   - youtube.co.in
+  - youtube.co.it
   - youtube.co.jp
   - youtube.co.ke
   - youtube.co.kr
   - youtube.co.ma
+  - youtube.co.me
+  - youtube.co.nl
   - youtube.co.nz
+  - youtube.co.rs
   - youtube.co.th
   - youtube.co.tz
   - youtube.co.ug
@@ -773,6 +777,7 @@ domain_suffix_set:
   - youtube.com.bd
   - youtube.com.bh
   - youtube.com.by
+  - youtube.com.cy
   - youtube.com.ee
   - youtube.com.es
   - youtube.com.gh
@@ -781,6 +786,7 @@ domain_suffix_set:
   - youtube.com.hr
   - youtube.com.jm
   - youtube.com.jo
+  - youtube.com.kh
   - youtube.com.kw
   - youtube.com.lb
   - youtube.com.lv
@@ -804,8 +810,10 @@ domain_suffix_set:
   - youtube.fr
   - youtube.ge
   - youtube.gr
+  - youtube.hn
   - youtube.hr
   - youtube.hu
+  - youtube.id
   - youtube.ie
   - youtube.in
   - youtube.iq
@@ -816,6 +824,7 @@ domain_suffix_set:
   - youtube.kr
   - youtube.kz
   - youtube.la
+  - youtube.li
   - youtube.lk
   - youtube.lt
   - youtube.lu
@@ -843,6 +852,7 @@ domain_suffix_set:
   - youtube.tn
   - youtube.tv
   - youtube.ug
+  - youtubebrandcast.com
   - youtubeeducation.com
   - youtubefanfest.com
   - youtubegaming.com
@@ -853,6 +863,8 @@ domain_suffix_set:
   - youtubego.in
   - youtubekids.com
   - youtubemobilesupport.com
+  - youtubemusic.com
+  - youtubetv.com
   - yt.be
   - ytimg.com
   - zukunftswerkstatt.de

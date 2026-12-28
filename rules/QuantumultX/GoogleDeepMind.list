@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-25 06:19:20
+# UPDATED: 2026-12-28 06:51:27
 # SOURCES: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# HOST: 31
-# HOST-SUFFIX: 30
+# HOST: 32
+# HOST-SUFFIX: 31
 
 HOST,aicode.clients.google.com,GoogleDeepMind
 HOST,aicode.clients6.google.com,GoogleDeepMind
@@ -37,6 +37,7 @@ HOST,notebooklm-pa.googleapis.com,GoogleDeepMind
 HOST,notebooklm.googleapis.com,GoogleDeepMind
 HOST,proactivebackend-pa.googleapis.com,GoogleDeepMind
 HOST,robinfrontend-pa.googleapis.com,GoogleDeepMind
+HOST,stitch.googleapis.com,GoogleDeepMind
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,GoogleDeepMind
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,GoogleDeepMind
 HOST-SUFFIX,ai.dev,GoogleDeepMind
@@ -68,4 +69,5 @@ HOST-SUFFIX,notebooklm.google,GoogleDeepMind
 HOST-SUFFIX,notebooklm.google.com,GoogleDeepMind
 HOST-SUFFIX,opal.google,GoogleDeepMind
 HOST-SUFFIX,opal.google.com,GoogleDeepMind
+HOST-SUFFIX,stitch.google.com,GoogleDeepMind
 HOST-SUFFIX,stitch.withgoogle.com,GoogleDeepMind

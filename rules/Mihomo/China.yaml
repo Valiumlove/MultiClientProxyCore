@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-27 05:55:50
+# UPDATED: 2026-12-28 06:51:27
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 # BEHAVIOR: classical
 # DOMAIN: 20
-# DOMAIN-SUFFIX: 6570
+# DOMAIN-SUFFIX: 6595
 # DOMAIN-KEYWORD: 10
 # DOMAIN-WILDCARD: 2
 # DOMAIN-REGEX: 3
@@ -77,8 +77,10 @@ payload:
 - 'DOMAIN-SUFFIX,123624.com'
 - 'DOMAIN-SUFFIX,123641.com'
 - 'DOMAIN-SUFFIX,12365auto.com'
+- 'DOMAIN-SUFFIX,123684.com'
 - 'DOMAIN-SUFFIX,123842.com'
 - 'DOMAIN-SUFFIX,123860.com'
+- 'DOMAIN-SUFFIX,123865.com'
 - 'DOMAIN-SUFFIX,123912.com'
 - 'DOMAIN-SUFFIX,123952.com'
 - 'DOMAIN-SUFFIX,123957.com'
@@ -482,6 +484,7 @@ payload:
 - 'DOMAIN-SUFFIX,acwing.com'
 - 'DOMAIN-SUFFIX,adacpp.com'
 - 'DOMAIN-SUFFIX,adbkwai.com'
+- 'DOMAIN-SUFFIX,adcdownload.apple.com'
 - 'DOMAIN-SUFFIX,adhuanxiao.com'
 - 'DOMAIN-SUFFIX,adkwai.com'
 - 'DOMAIN-SUFFIX,admin5.com'
@@ -687,6 +690,7 @@ payload:
 - 'DOMAIN-SUFFIX,anytocopy.com'
 - 'DOMAIN-SUFFIX,anywlan.com'
 - 'DOMAIN-SUFFIX,aocde.com'
+- 'DOMAIN-SUFFIX,aod.itunes.apple.com'
 - 'DOMAIN-SUFFIX,aoshu.com'
 - 'DOMAIN-SUFFIX,aotrip.net'
 - 'DOMAIN-SUFFIX,aoyou.com'
@@ -709,6 +713,8 @@ payload:
 - 'DOMAIN-SUFFIX,appeeres.com'
 - 'DOMAIN-SUFFIX,appinn.com'
 - 'DOMAIN-SUFFIX,appjiagu.com'
+- 'DOMAIN-SUFFIX,appldnld.apple.com'
+- 'DOMAIN-SUFFIX,appldnld.g.aaplimg.com'
 - 'DOMAIN-SUFFIX,applogcdn.com'
 - 'DOMAIN-SUFFIX,applysquare.com'
 - 'DOMAIN-SUFFIX,applysquare.net'
@@ -1280,6 +1286,9 @@ payload:
 - 'DOMAIN-SUFFIX,cdntips.net'
 - 'DOMAIN-SUFFIX,cdrcb.com'
 - 'DOMAIN-SUFFIX,cdrcbank.com'
+- 'DOMAIN-SUFFIX,cds-cdn.v.aaplimg.com'
+- 'DOMAIN-SUFFIX,cds.apple.com'
+- 'DOMAIN-SUFFIX,cdsassets.apple.com'
 - 'DOMAIN-SUFFIX,cdut.top'
 - 'DOMAIN-SUFFIX,ceair.com'
 - 'DOMAIN-SUFFIX,cebbank.com'
@@ -1832,6 +1841,7 @@ payload:
 - 'DOMAIN-SUFFIX,dengguobi.com'
 - 'DOMAIN-SUFFIX,deppon.com'
 - 'DOMAIN-SUFFIX,develenv.com'
+- 'DOMAIN-SUFFIX,devstreaming-cdn.apple.com'
 - 'DOMAIN-SUFFIX,devui.design'
 - 'DOMAIN-SUFFIX,dewu-inc.com'
 - 'DOMAIN-SUFFIX,dewu-inner.com'
@@ -1988,6 +1998,8 @@ payload:
 - 'DOMAIN-SUFFIX,douyuscdn.com'
 - 'DOMAIN-SUFFIX,douyutv.com'
 - 'DOMAIN-SUFFIX,downcc.com'
+- 'DOMAIN-SUFFIX,download.developer.apple.com'
+- 'DOMAIN-SUFFIX,download.windowsupdate.com'
 - 'DOMAIN-SUFFIX,downxia.com'
 - 'DOMAIN-SUFFIX,downyi.com'
 - 'DOMAIN-SUFFIX,dpfile.com'
@@ -3043,6 +3055,8 @@ payload:
 - 'DOMAIN-SUFFIX,intsig.com'
 - 'DOMAIN-SUFFIX,intsig.net'
 - 'DOMAIN-SUFFIX,ioppo.net'
+- 'DOMAIN-SUFFIX,iosapps.itunes.apple.com'
+- 'DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com'
 - 'DOMAIN-SUFFIX,iot-tencent.com'
 - 'DOMAIN-SUFFIX,iotronic.tech'
 - 'DOMAIN-SUFFIX,ip138.com'
@@ -3951,6 +3965,7 @@ payload:
 - 'DOMAIN-SUFFIX,meloong.com'
 - 'DOMAIN-SUFFIX,mengtuoshi.wang'
 - 'DOMAIN-SUFFIX,merach.com'
+- 'DOMAIN-SUFFIX,mesu.apple.com'
 - 'DOMAIN-SUFFIX,meta.law'
 - 'DOMAIN-SUFFIX,metalrevolution.com'
 - 'DOMAIN-SUFFIX,metatrader4.com'
@@ -4114,6 +4129,7 @@ payload:
 - 'DOMAIN-SUFFIX,muyewx.com'
 - 'DOMAIN-SUFFIX,muzhiwan.com'
 - 'DOMAIN-SUFFIX,mvad.com'
+- 'DOMAIN-SUFFIX,mvod.itunes.apple.com'
 - 'DOMAIN-SUFFIX,mwcdns.com'
 - 'DOMAIN-SUFFIX,mwcloudcdn.com'
 - 'DOMAIN-SUFFIX,mxbc.com'
@@ -4330,8 +4346,11 @@ payload:
 - 'DOMAIN-SUFFIX,originalstatic.com'
 - 'DOMAIN-SUFFIX,originalvod.com'
 - 'DOMAIN-SUFFIX,osbdf.com'
+- 'DOMAIN-SUFFIX,oscdn.apple.com'
 - 'DOMAIN-SUFFIX,oschina.net'
 - 'DOMAIN-SUFFIX,oshwhub.com'
+- 'DOMAIN-SUFFIX,osxapps.itunes.apple.com'
+- 'DOMAIN-SUFFIX,osxapps.itunes.g.aaplimg.com'
 - 'DOMAIN-SUFFIX,ottcn.com'
 - 'DOMAIN-SUFFIX,oupeng.com'
 - 'DOMAIN-SUFFIX,ourbits.club'
@@ -5011,6 +5030,7 @@ payload:
 - 'DOMAIN-SUFFIX,stockstar.com'
 - 'DOMAIN-SUFFIX,stointl.com'
 - 'DOMAIN-SUFFIX,stosolution.com'
+- 'DOMAIN-SUFFIX,streamingaudio.itunes.apple.com'
 - 'DOMAIN-SUFFIX,stzy.com'
 - 'DOMAIN-SUFFIX,suanya.com'
 - 'DOMAIN-SUFFIX,sui.com'
@@ -5037,6 +5057,9 @@ payload:
 - 'DOMAIN-SUFFIX,suu-fun.com'
 - 'DOMAIN-SUFFIX,suufun.com'
 - 'DOMAIN-SUFFIX,suzuki-china.com'
+- 'DOMAIN-SUFFIX,swcdn.apple.com'
+- 'DOMAIN-SUFFIX,swcdn.g.aaplimg.com'
+- 'DOMAIN-SUFFIX,swdist.apple.com'
 - 'DOMAIN-SUFFIX,swhysc.com'
 - 'DOMAIN-SUFFIX,swsmu.com'
 - 'DOMAIN-SUFFIX,sxcxldjy.com'
@@ -5536,6 +5559,8 @@ payload:
 - 'DOMAIN-SUFFIX,upai.com'
 - 'DOMAIN-SUFFIX,upaiyun.com'
 - 'DOMAIN-SUFFIX,upcdn.net'
+- 'DOMAIN-SUFFIX,updates-http.cdn-apple.com'
+- 'DOMAIN-SUFFIX,updates.cdn-apple.com'
 - 'DOMAIN-SUFFIX,upe.net'
 - 'DOMAIN-SUFFIX,upfos.com'
 - 'DOMAIN-SUFFIX,upsort.com'

@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-27 05:55:54
+# UPDATED: 2026-12-28 06:51:30
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 no_resolve: true
@@ -439,6 +439,7 @@ domain_set:
   - cdn.jetboost.io
   - cdn.jetphotos.com
   - cdn.jitbit.com
+  - cdn.jjdsn.site
   - cdn.joincommunity.xyz
   - cdn.joinhoney.com
   - cdn.jolipage.co
@@ -1030,6 +1031,7 @@ domain_set:
   - img.fastcybers.com
   - img.foresightnews.pro
   - img.fzf404.art
+  - img.gurenla.com
   - img.hellofresh.com
   - img.helpnetsecurity.com
   - img.ifunny.co
@@ -1832,6 +1834,7 @@ domain_set:
   - www.pngmart.com
   - www.tbstat.com
   - www.typescriptlang.org
+  - wwwfile.realtek.com
   - y.yarn.co
   - yangzhi.app
   - zod.dev
@@ -4807,6 +4810,7 @@ domain_suffix_set:
   - bftuvip.com
   - bfzypic.com
   - bg
+  - bgbstatic.com
   - bgicdn.com
   - bgm.tv
   - bgme.me
