@@ -2,16 +2,16 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-28 06:51:27
+# UPDATED: 2026-12-29 07:19:38
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 # BEHAVIOR: classical
 # DOMAIN: 20
-# DOMAIN-SUFFIX: 6595
+# DOMAIN-SUFFIX: 6615
 # DOMAIN-KEYWORD: 10
 # DOMAIN-WILDCARD: 2
 # DOMAIN-REGEX: 3
-# IP-CIDR: 3874
+# IP-CIDR: 3871
 # IP-CIDR6: 4
 
 payload:
@@ -643,6 +643,11 @@ payload:
 - 'DOMAIN-SUFFIX,allday.work'
 - 'DOMAIN-SUFFIX,allhistory.com'
 - 'DOMAIN-SUFFIX,alloyteam.com'
+- 'DOMAIN-SUFFIX,allsaints.group'
+- 'DOMAIN-SUFFIX,allsaints.site'
+- 'DOMAIN-SUFFIX,allsaints.tv'
+- 'DOMAIN-SUFFIX,allsaintsm.com'
+- 'DOMAIN-SUFFIX,allsaintsmusic.com'
 - 'DOMAIN-SUFFIX,allwinnertech.com'
 - 'DOMAIN-SUFFIX,allyes.com'
 - 'DOMAIN-SUFFIX,alookweb.com'
@@ -734,6 +739,9 @@ payload:
 - 'DOMAIN-SUFFIX,asklib.com'
 - 'DOMAIN-SUFFIX,asklink.com'
 - 'DOMAIN-SUFFIX,asktug.com'
+- 'DOMAIN-SUFFIX,asofme.com'
+- 'DOMAIN-SUFFIX,asofone.com'
+- 'DOMAIN-SUFFIX,asofone.xyz'
 - 'DOMAIN-SUFFIX,astral-vector.com'
 - 'DOMAIN-SUFFIX,atatech.org'
 - 'DOMAIN-SUFFIX,atianqi.com'
@@ -790,6 +798,7 @@ payload:
 - 'DOMAIN-SUFFIX,baidupan.com'
 - 'DOMAIN-SUFFIX,baidupcs.com'
 - 'DOMAIN-SUFFIX,baidustatic.com'
+- 'DOMAIN-SUFFIX,baiduyijian.com'
 - 'DOMAIN-SUFFIX,baiduyuncdn.com'
 - 'DOMAIN-SUFFIX,baiduyuncdn.net'
 - 'DOMAIN-SUFFIX,baifae.com'
@@ -840,6 +849,7 @@ payload:
 - 'DOMAIN-SUFFIX,bce-cdn.com'
 - 'DOMAIN-SUFFIX,bce-cdn.net'
 - 'DOMAIN-SUFFIX,bcebos.com'
+- 'DOMAIN-SUFFIX,bcehost.com'
 - 'DOMAIN-SUFFIX,bcelive.com'
 - 'DOMAIN-SUFFIX,bcfmglobal.com'
 - 'DOMAIN-SUFFIX,bcvbw.com'
@@ -1207,6 +1217,7 @@ payload:
 - 'DOMAIN-SUFFIX,cczq.net'
 - 'DOMAIN-SUFFIX,cd120.com'
 - 'DOMAIN-SUFFIX,cd120.info'
+- 'DOMAIN-SUFFIX,cddyjy.com'
 - 'DOMAIN-SUFFIX,cdkeynogap.com'
 - 'DOMAIN-SUFFIX,cdn20.com'
 - 'DOMAIN-SUFFIX,cdn30.org'
@@ -1312,6 +1323,7 @@ payload:
 - 'DOMAIN-SUFFIX,cfzq.com'
 - 'DOMAIN-SUFFIX,cg3da.com'
 - 'DOMAIN-SUFFIX,cgames.com'
+- 'DOMAIN-SUFFIX,cgsan.com'
 - 'DOMAIN-SUFFIX,cgws.com'
 - 'DOMAIN-SUFFIX,cgyouxi.com'
 - 'DOMAIN-SUFFIX,ch.com'
@@ -1750,6 +1762,7 @@ payload:
 - 'DOMAIN-SUFFIX,cydiabc.top'
 - 'DOMAIN-SUFFIX,cyol.com'
 - 'DOMAIN-SUFFIX,cyol.net'
+- 'DOMAIN-SUFFIX,cysuo.com'
 - 'DOMAIN-SUFFIX,cyts.com'
 - 'DOMAIN-SUFFIX,cz88.net'
 - 'DOMAIN-SUFFIX,cztv.com'
@@ -1971,6 +1984,7 @@ payload:
 - 'DOMAIN-SUFFIX,doubanio.com'
 - 'DOMAIN-SUFFIX,doubao-dev.com'
 - 'DOMAIN-SUFFIX,doubao.com'
+- 'DOMAIN-SUFFIX,doubao.link'
 - 'DOMAIN-SUFFIX,doubaoapps.com'
 - 'DOMAIN-SUFFIX,doubaocdn.com'
 - 'DOMAIN-SUFFIX,doubo03.com'
@@ -3446,6 +3460,7 @@ payload:
 - 'DOMAIN-SUFFIX,kcdnvip.com'
 - 'DOMAIN-SUFFIX,kcttpa.com'
 - 'DOMAIN-SUFFIX,kd100.com'
+- 'DOMAIN-SUFFIX,kdgalaxy.com'
 - 'DOMAIN-SUFFIX,kdslife.com'
 - 'DOMAIN-SUFFIX,ke.com'
 - 'DOMAIN-SUFFIX,keboyunxiao.com'
@@ -4549,6 +4564,7 @@ payload:
 - 'DOMAIN-SUFFIX,qianuni.com'
 - 'DOMAIN-SUFFIX,qianwen.com'
 - 'DOMAIN-SUFFIX,qianwenai.com'
+- 'DOMAIN-SUFFIX,qianwenaiapi.com'
 - 'DOMAIN-SUFFIX,qianxin.com'
 - 'DOMAIN-SUFFIX,qianxincdn.com'
 - 'DOMAIN-SUFFIX,qianxuecloud.com'
@@ -5227,6 +5243,7 @@ payload:
 - 'DOMAIN-SUFFIX,tencentcloudapi.com'
 - 'DOMAIN-SUFFIX,tencentcloudclub.com'
 - 'DOMAIN-SUFFIX,tencentcloudcr.com'
+- 'DOMAIN-SUFFIX,tencentcloudmaas.com'
 - 'DOMAIN-SUFFIX,tencentcloudmarket.com'
 - 'DOMAIN-SUFFIX,tencentcloudns.com'
 - 'DOMAIN-SUFFIX,tencentcloudsec.com'
@@ -5242,6 +5259,7 @@ payload:
 - 'DOMAIN-SUFFIX,tencentelasticsearch.com'
 - 'DOMAIN-SUFFIX,tencentid.com'
 - 'DOMAIN-SUFFIX,tencentidentity.com'
+- 'DOMAIN-SUFFIX,tencentmaas.com'
 - 'DOMAIN-SUFFIX,tencentmiying.com'
 - 'DOMAIN-SUFFIX,tencentmusic.com'
 - 'DOMAIN-SUFFIX,tencentproxy.com'
@@ -6262,6 +6280,7 @@ payload:
 - 'DOMAIN-SUFFIX,yinxiang.com'
 - 'DOMAIN-SUFFIX,yinyuetai.com'
 - 'DOMAIN-SUFFIX,yinzhaowang.com'
+- 'DOMAIN-SUFFIX,yiqiaigc.com'
 - 'DOMAIN-SUFFIX,yiqianbao.com'
 - 'DOMAIN-SUFFIX,yiqifa.com'
 - 'DOMAIN-SUFFIX,yiqifa.org'
@@ -6564,6 +6583,7 @@ payload:
 - 'DOMAIN-SUFFIX,zjshulong.com'
 - 'DOMAIN-SUFFIX,zjstv.com'
 - 'DOMAIN-SUFFIX,zjxhedu.com'
+- 'DOMAIN-SUFFIX,zjxingyun.xin'
 - 'DOMAIN-SUFFIX,zjzs.net'
 - 'DOMAIN-SUFFIX,zjzsa.com'
 - 'DOMAIN-SUFFIX,zllinks.com'
@@ -9521,13 +9541,10 @@ payload:
 - 'IP-CIDR,211.90.192.0/20,no-resolve'
 - 'IP-CIDR,211.90.216.0/21,no-resolve'
 - 'IP-CIDR,211.90.224.0/19,no-resolve'
-- 'IP-CIDR,211.91.0.0/18,no-resolve'
-- 'IP-CIDR,211.91.120.0/21,no-resolve'
+- 'IP-CIDR,211.91.0.0/17,no-resolve'
 - 'IP-CIDR,211.91.128.0/18,no-resolve'
 - 'IP-CIDR,211.91.216.0/21,no-resolve'
 - 'IP-CIDR,211.91.224.0/19,no-resolve'
-- 'IP-CIDR,211.91.64.0/19,no-resolve'
-- 'IP-CIDR,211.91.96.0/20,no-resolve'
 - 'IP-CIDR,211.92.0.0/17,no-resolve'
 - 'IP-CIDR,211.92.128.0/18,no-resolve'
 - 'IP-CIDR,211.92.192.0/19,no-resolve'

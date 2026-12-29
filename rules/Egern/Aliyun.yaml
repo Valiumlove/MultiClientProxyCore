@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-15 19:38:39
+# UPDATED: 2026-12-29 07:19:44
 # SOURCES: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
 domain_suffix_set:
@@ -27,11 +27,13 @@ domain_suffix_set:
   - ap-southeast-1.aliyuncs.com
   - cdngslb.com
   - cn-beijing.aliyuncs.com
+  - cn-beijing.maas.aliyuncs.com
   - cn-chengdu.aliyuncs.com
   - cn-guangzhou.aliyuncs.com
   - cn-hangzhou.aliyuncs.com
   - cn-hongkong.aliyuncs.com
   - cn-shanghai.aliyuncs.com
+  - dashscope.aliyuncs.com
   - fcapp.run
   - hichina.com
   - hotfix-api.aliyuncs.com

@@ -2,9 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-10-29 10:56:28
+# UPDATED: 2026-12-29 07:19:39
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 # HOST: 2
-# HOST-SUFFIX: 158
+# HOST-SUFFIX: 159
 
 HOST,discord-attachments-uploads-prd.storage.googleapis.com,Communication
 HOST,hammerandchisel.ssl.zendesk.com,Communication
@@ -126,6 +128,7 @@ HOST-SUFFIX,slackb.com,Communication
 HOST-SUFFIX,slackcertified.com,Communication
 HOST-SUFFIX,slackdemo.com,Communication
 HOST-SUFFIX,slackhq.com,Communication
+HOST-SUFFIX,stel.com,Communication
 HOST-SUFFIX,t.me,Communication
 HOST-SUFFIX,tdesktop.com,Communication
 HOST-SUFFIX,teamspeak-services.com,Communication

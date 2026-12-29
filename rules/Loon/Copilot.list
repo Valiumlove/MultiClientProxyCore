@@ -2,16 +2,16 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-26 06:07:00
+# UPDATED: 2026-12-29 07:19:40
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
-# DOMAIN: 300
-# DOMAIN-SUFFIX: 522
+# DOMAIN: 304
+# DOMAIN-SUFFIX: 525
 # DOMAIN-KEYWORD: 5
 # IP-CIDR: 4
 # IP-CIDR6: 2
 # IP-ASN: 2
-# PROCESS-NAME: 23
+# PROCESS-NAME: 25
 
 DOMAIN,agent.xfyun.cn
 DOMAIN,ai-gateway.vercel.sh
@@ -35,6 +35,7 @@ DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity.googleapis.com
 DOMAIN,antigravity.static.usercontent.goog
@@ -143,10 +144,12 @@ DOMAIN,images.higgs.ai
 DOMAIN,images.workoscdn.com
 DOMAIN,img-1336283408.cos.accelerate.myqcloud.com
 DOMAIN,integrate.api.nvidia.com
+DOMAIN,jetski-webchannel.googleapis.com
 DOMAIN,js.stripe.com
 DOMAIN,kieai.redpandaai.co
 DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,lf3-lv-buz.vlabstatic.com
+DOMAIN,lh3.googleusercontent.com
 DOMAIN,liblibai-online.liblib.cloud
 DOMAIN,liblibai-web-static.liblib.cloud
 DOMAIN,llama.developer.meta.com
@@ -238,6 +241,7 @@ DOMAIN,sso.xfyun.cn
 DOMAIN,static-oiioii-sg.hogiai.cn
 DOMAIN,static-openstorage.xfyousheng.com
 DOMAIN,static.aiquickdraw.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,storage.googleapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
@@ -465,6 +469,7 @@ DOMAIN-SUFFIX,domoai.app
 DOMAIN-SUFFIX,domoai.com
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,doudou.com
@@ -509,6 +514,7 @@ DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,genspark.ai
 DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,grammarly.com
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net
@@ -756,6 +762,7 @@ DOMAIN-SUFFIX,starling.zijieapi.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,stepfun.ai
 DOMAIN-SUFFIX,stepfun.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com
@@ -862,6 +869,8 @@ PROCESS-NAME,Cursor
 PROCESS-NAME,Cursor.exe
 PROCESS-NAME,Windsurf
 PROCESS-NAME,Windsurf.exe
+PROCESS-NAME,agy
+PROCESS-NAME,agy.exe
 PROCESS-NAME,antigravity
 PROCESS-NAME,augment
 PROCESS-NAME,chatgpt

@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-15 19:38:34
+# UPDATED: 2026-12-29 07:19:38
 # SOURCES: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 82
+# DOMAIN-SUFFIX: 84
 
 payload:
 - 'DOMAIN-SUFFIX,adash.man.aliyuncs.com'
@@ -30,11 +30,13 @@ payload:
 - 'DOMAIN-SUFFIX,ap-southeast-1.aliyuncs.com'
 - 'DOMAIN-SUFFIX,cdngslb.com'
 - 'DOMAIN-SUFFIX,cn-beijing.aliyuncs.com'
+- 'DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com'
 - 'DOMAIN-SUFFIX,cn-chengdu.aliyuncs.com'
 - 'DOMAIN-SUFFIX,cn-guangzhou.aliyuncs.com'
 - 'DOMAIN-SUFFIX,cn-hangzhou.aliyuncs.com'
 - 'DOMAIN-SUFFIX,cn-hongkong.aliyuncs.com'
 - 'DOMAIN-SUFFIX,cn-shanghai.aliyuncs.com'
+- 'DOMAIN-SUFFIX,dashscope.aliyuncs.com'
 - 'DOMAIN-SUFFIX,fcapp.run'
 - 'DOMAIN-SUFFIX,hichina.com'
 - 'DOMAIN-SUFFIX,hotfix-api.aliyuncs.com'

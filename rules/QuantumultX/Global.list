@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-28 06:51:27
+# UPDATED: 2026-12-29 07:19:39
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 # HOST: 1831
-# HOST-SUFFIX: 22587
+# HOST-SUFFIX: 22597
 # HOST-WILDCARD: 61
 # HOST-KEYWORD: 44
 # USER-AGENT: 2
@@ -20290,6 +20290,7 @@ HOST-SUFFIX,steemit.com,Global
 HOST-SUFFIX,steemitimages.com,Global
 HOST-SUFFIX,steezylist.com,Global
 HOST-SUFFIX,steganos.com,Global
+HOST-SUFFIX,stel.com,Global
 HOST-SUFFIX,stellasora.global,Global
 HOST-SUFFIX,stepdaughter.love,Global
 HOST-SUFFIX,stepfamilyporn.com,Global
@@ -21928,6 +21929,7 @@ HOST-SUFFIX,v0.dev,Global
 HOST-SUFFIX,v2.help,Global
 HOST-SUFFIX,v2ex.co,Global
 HOST-SUFFIX,v2ex.com,Global
+HOST-SUFFIX,v2ex.pro,Global
 HOST-SUFFIX,v2fly.org,Global
 HOST-SUFFIX,v2ph.com,Global
 HOST-SUFFIX,v2ray.com,Global
@@ -24099,6 +24101,8 @@ HOST-SUFFIX,youtube.co.ae,Global
 HOST-SUFFIX,youtube.co.hu,Global
 HOST-SUFFIX,youtube.co.ke,Global
 HOST-SUFFIX,youtube.co.ma,Global
+HOST-SUFFIX,youtube.co.me,Global
+HOST-SUFFIX,youtube.co.ni,Global
 HOST-SUFFIX,youtube.co.th,Global
 HOST-SUFFIX,youtube.co.tz,Global
 HOST-SUFFIX,youtube.co.ug,Global
@@ -24122,6 +24126,7 @@ HOST-SUFFIX,youtube.com.hn,Global
 HOST-SUFFIX,youtube.com.hr,Global
 HOST-SUFFIX,youtube.com.jm,Global
 HOST-SUFFIX,youtube.com.jo,Global
+HOST-SUFFIX,youtube.com.kh,Global
 HOST-SUFFIX,youtube.com.kw,Global
 HOST-SUFFIX,youtube.com.lb,Global
 HOST-SUFFIX,youtube.com.lv,Global
@@ -24143,12 +24148,14 @@ HOST-SUFFIX,youtube.fi,Global
 HOST-SUFFIX,youtube.ge,Global
 HOST-SUFFIX,youtube.gr,Global
 HOST-SUFFIX,youtube.gt,Global
+HOST-SUFFIX,youtube.hn,Global
 HOST-SUFFIX,youtube.hr,Global
 HOST-SUFFIX,youtube.hu,Global
 HOST-SUFFIX,youtube.iq,Global
 HOST-SUFFIX,youtube.jo,Global
 HOST-SUFFIX,youtube.kz,Global
 HOST-SUFFIX,youtube.la,Global
+HOST-SUFFIX,youtube.li,Global
 HOST-SUFFIX,youtube.lk,Global
 HOST-SUFFIX,youtube.lt,Global
 HOST-SUFFIX,youtube.lu,Global
@@ -24170,6 +24177,7 @@ HOST-SUFFIX,youtube.tv,Global
 HOST-SUFFIX,youtube.ua,Global
 HOST-SUFFIX,youtube.ug,Global
 HOST-SUFFIX,youtube.uy,Global
+HOST-SUFFIX,youtubebrandcast.com,Global
 HOST-SUFFIX,youtubecisco.com,Global
 HOST-SUFFIX,youtubeeducation.com,Global
 HOST-SUFFIX,youtubefanfest.com,Global
@@ -24178,6 +24186,8 @@ HOST-SUFFIX,youtubego.com,Global
 HOST-SUFFIX,youtubego.com.br,Global
 HOST-SUFFIX,youtubekids.com,Global
 HOST-SUFFIX,youtubemobilesupport.com,Global
+HOST-SUFFIX,youtubemusic.com,Global
+HOST-SUFFIX,youtubetv.com,Global
 HOST-SUFFIX,youversion.com,Global
 HOST-SUFFIX,youversionapi.com,Global
 HOST-SUFFIX,youwin.com,Global

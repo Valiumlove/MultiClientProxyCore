@@ -2,12 +2,15 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 11:21:43
+# UPDATED: 2026-12-29 07:19:38
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 9
+# DOMAIN-SUFFIX: 10
 # DOMAIN-REGEX: 1
 
 payload:
+- 'DOMAIN-SUFFIX,azurecr.cn'
 - 'DOMAIN-SUFFIX,azurecr.io'
 - 'DOMAIN-SUFFIX,docker.io'
 - 'DOMAIN-SUFFIX,ecr.aws'

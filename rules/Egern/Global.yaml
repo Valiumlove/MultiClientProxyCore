@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-28 06:51:30
+# UPDATED: 2026-12-29 07:19:44
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 no_resolve: true
@@ -20286,6 +20286,7 @@ domain_suffix_set:
   - steemitimages.com
   - steezylist.com
   - steganos.com
+  - stel.com
   - stellasora.global
   - stepdaughter.love
   - stepfamilyporn.com
@@ -21924,6 +21925,7 @@ domain_suffix_set:
   - v2.help
   - v2ex.co
   - v2ex.com
+  - v2ex.pro
   - v2fly.org
   - v2ph.com
   - v2ray.com
@@ -24095,6 +24097,8 @@ domain_suffix_set:
   - youtube.co.hu
   - youtube.co.ke
   - youtube.co.ma
+  - youtube.co.me
+  - youtube.co.ni
   - youtube.co.th
   - youtube.co.tz
   - youtube.co.ug
@@ -24118,6 +24122,7 @@ domain_suffix_set:
   - youtube.com.hr
   - youtube.com.jm
   - youtube.com.jo
+  - youtube.com.kh
   - youtube.com.kw
   - youtube.com.lb
   - youtube.com.lv
@@ -24139,12 +24144,14 @@ domain_suffix_set:
   - youtube.ge
   - youtube.gr
   - youtube.gt
+  - youtube.hn
   - youtube.hr
   - youtube.hu
   - youtube.iq
   - youtube.jo
   - youtube.kz
   - youtube.la
+  - youtube.li
   - youtube.lk
   - youtube.lt
   - youtube.lu
@@ -24166,6 +24173,7 @@ domain_suffix_set:
   - youtube.ua
   - youtube.ug
   - youtube.uy
+  - youtubebrandcast.com
   - youtubecisco.com
   - youtubeeducation.com
   - youtubefanfest.com
@@ -24174,6 +24182,8 @@ domain_suffix_set:
   - youtubego.com.br
   - youtubekids.com
   - youtubemobilesupport.com
+  - youtubemusic.com
+  - youtubetv.com
   - youversion.com
   - youversionapi.com
   - youwin.com

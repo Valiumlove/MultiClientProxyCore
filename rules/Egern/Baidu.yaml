@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-24 06:18:37
+# UPDATED: 2026-12-29 07:19:44
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Baidu.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/BaiDu.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 domain_suffix_set:
@@ -13,6 +13,7 @@ domain_suffix_set:
   - 911dns.com.cn
   - 91q.com
   - aicdn.work
+  - aipage.cn
   - aipage.com
   - aiqicha.cn
   - aiqicha.com
@@ -63,6 +64,7 @@ domain_suffix_set:
   - baiduxiaodai.cn
   - baiduxiaodai.com
   - baiduyangguang.org
+  - baiduyijian.com
   - baiduyuncdn.cn
   - baiduyuncdn.com
   - baiduyuncdn.net
@@ -124,6 +126,7 @@ domain_suffix_set:
   - cloudajs.org
   - combofin.com
   - content4ads.com
+  - cysuo.com
   - daoru.in
   - data-schema.org.cn
   - dlnel.com

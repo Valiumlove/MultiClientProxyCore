@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:25
+# UPDATED: 2026-12-29 07:19:39
 # SOURCES: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
 # HOST: 2
-# HOST-SUFFIX: 149
+# HOST-SUFFIX: 151
 
 HOST,azure.microsoft.com,Azure
 HOST,azuremarketplace.microsoft.com,Azure
@@ -84,6 +84,7 @@ HOST-SUFFIX,azurecosmosdb.info,Azure
 HOST-SUFFIX,azurecosmosdb.net,Azure
 HOST-SUFFIX,azurecr-test.cn,Azure
 HOST-SUFFIX,azurecr.cn,Azure
+HOST-SUFFIX,azurecr.io,Azure
 HOST-SUFFIX,azuredatabricks.net,Azure
 HOST-SUFFIX,azuredevopslaunch.com,Azure
 HOST-SUFFIX,azuredigitaltwin.com,Azure
@@ -126,6 +127,7 @@ HOST-SUFFIX,cosmosdb.net,Azure
 HOST-SUFFIX,devopsms.com,Azure
 HOST-SUFFIX,gotcosmos.com,Azure
 HOST-SUFFIX,hdinsightservices.cn,Azure
+HOST-SUFFIX,int-azure-api.net,Azure
 HOST-SUFFIX,management-azure-devices-int.net,Azure
 HOST-SUFFIX,management-azure-devices-provisioning.cn,Azure
 HOST-SUFFIX,management-azure-devices.cn,Azure

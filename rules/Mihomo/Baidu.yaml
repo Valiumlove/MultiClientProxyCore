@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-24 06:18:32
+# UPDATED: 2026-12-29 07:19:38
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Baidu.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/BaiDu.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 291
+# DOMAIN-SUFFIX: 294
 
 payload:
 - 'DOMAIN-SUFFIX,17swan.com'
@@ -16,6 +16,7 @@ payload:
 - 'DOMAIN-SUFFIX,911dns.com.cn'
 - 'DOMAIN-SUFFIX,91q.com'
 - 'DOMAIN-SUFFIX,aicdn.work'
+- 'DOMAIN-SUFFIX,aipage.cn'
 - 'DOMAIN-SUFFIX,aipage.com'
 - 'DOMAIN-SUFFIX,aiqicha.cn'
 - 'DOMAIN-SUFFIX,aiqicha.com'
@@ -66,6 +67,7 @@ payload:
 - 'DOMAIN-SUFFIX,baiduxiaodai.cn'
 - 'DOMAIN-SUFFIX,baiduxiaodai.com'
 - 'DOMAIN-SUFFIX,baiduyangguang.org'
+- 'DOMAIN-SUFFIX,baiduyijian.com'
 - 'DOMAIN-SUFFIX,baiduyuncdn.cn'
 - 'DOMAIN-SUFFIX,baiduyuncdn.com'
 - 'DOMAIN-SUFFIX,baiduyuncdn.net'
@@ -127,6 +129,7 @@ payload:
 - 'DOMAIN-SUFFIX,cloudajs.org'
 - 'DOMAIN-SUFFIX,combofin.com'
 - 'DOMAIN-SUFFIX,content4ads.com'
+- 'DOMAIN-SUFFIX,cysuo.com'
 - 'DOMAIN-SUFFIX,daoru.in'
 - 'DOMAIN-SUFFIX,data-schema.org.cn'
 - 'DOMAIN-SUFFIX,dlnel.com'

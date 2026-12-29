@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-28 06:51:30
+# UPDATED: 2026-12-29 07:19:44
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
 no_resolve: true
@@ -29,6 +29,7 @@ domain_set:
   - anthropic-com.ghost.io
   - anthropic.auth0.com
   - anthropic.com.cdn.cloudflare.net
+  - antigravity-cli-auto-updater-974169037036.us-central1.run.app
   - antigravity-pa.googleapis.com
   - antigravity.googleapis.com
   - antigravity.static.usercontent.goog
@@ -138,10 +139,12 @@ domain_set:
   - images.workoscdn.com
   - img-1336283408.cos.accelerate.myqcloud.com
   - integrate.api.nvidia.com
+  - jetski-webchannel.googleapis.com
   - js.stripe.com
   - kieai.redpandaai.co
   - labstailwind.pa.googleapis.com
   - lf3-lv-buz.vlabstatic.com
+  - lh3.googleusercontent.com
   - liblibai-online.liblib.cloud
   - liblibai-web-static.liblib.cloud
   - llama.developer.meta.com
@@ -464,6 +467,7 @@ domain_suffix_set:
   - domoai.com
   - doubao-dev.com
   - doubao.com
+  - doubao.link
   - doubaoapps.com
   - doubaocdn.com
   - doudou.com
@@ -512,6 +516,7 @@ domain_suffix_set:
   - generativelanguage.googleapis.com
   - genspark.ai
   - githubcopilot.com
+  - google.ai
   - grammarly.com
   - grazie.ai
   - grazie.aws.intellij.net

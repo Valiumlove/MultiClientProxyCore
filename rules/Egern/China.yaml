@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-28 06:51:30
+# UPDATED: 2026-12-29 07:19:44
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/China.list https://ruleset.skk.moe/List/ip/china_ip.conf https://ruleset.skk.moe/List/ip/domestic.conf https://ruleset.skk.moe/List/non_ip/domestic.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 no_resolve: true
@@ -636,6 +636,11 @@ domain_suffix_set:
   - allday.work
   - allhistory.com
   - alloyteam.com
+  - allsaints.group
+  - allsaints.site
+  - allsaints.tv
+  - allsaintsm.com
+  - allsaintsmusic.com
   - allwinnertech.com
   - allyes.com
   - alookweb.com
@@ -727,6 +732,9 @@ domain_suffix_set:
   - asklib.com
   - asklink.com
   - asktug.com
+  - asofme.com
+  - asofone.com
+  - asofone.xyz
   - astral-vector.com
   - atatech.org
   - atianqi.com
@@ -783,6 +791,7 @@ domain_suffix_set:
   - baidupan.com
   - baidupcs.com
   - baidustatic.com
+  - baiduyijian.com
   - baiduyuncdn.com
   - baiduyuncdn.net
   - baifae.com
@@ -833,6 +842,7 @@ domain_suffix_set:
   - bce-cdn.com
   - bce-cdn.net
   - bcebos.com
+  - bcehost.com
   - bcelive.com
   - bcfmglobal.com
   - bcvbw.com
@@ -1200,6 +1210,7 @@ domain_suffix_set:
   - cczq.net
   - cd120.com
   - cd120.info
+  - cddyjy.com
   - cdkeynogap.com
   - cdn20.com
   - cdn30.org
@@ -1305,6 +1316,7 @@ domain_suffix_set:
   - cfzq.com
   - cg3da.com
   - cgames.com
+  - cgsan.com
   - cgws.com
   - cgyouxi.com
   - ch.com
@@ -1743,6 +1755,7 @@ domain_suffix_set:
   - cydiabc.top
   - cyol.com
   - cyol.net
+  - cysuo.com
   - cyts.com
   - cz88.net
   - cztv.com
@@ -1964,6 +1977,7 @@ domain_suffix_set:
   - doubanio.com
   - doubao-dev.com
   - doubao.com
+  - doubao.link
   - doubaoapps.com
   - doubaocdn.com
   - doubo03.com
@@ -3439,6 +3453,7 @@ domain_suffix_set:
   - kcdnvip.com
   - kcttpa.com
   - kd100.com
+  - kdgalaxy.com
   - kdslife.com
   - ke.com
   - keboyunxiao.com
@@ -4542,6 +4557,7 @@ domain_suffix_set:
   - qianuni.com
   - qianwen.com
   - qianwenai.com
+  - qianwenaiapi.com
   - qianxin.com
   - qianxincdn.com
   - qianxuecloud.com
@@ -5220,6 +5236,7 @@ domain_suffix_set:
   - tencentcloudapi.com
   - tencentcloudclub.com
   - tencentcloudcr.com
+  - tencentcloudmaas.com
   - tencentcloudmarket.com
   - tencentcloudns.com
   - tencentcloudsec.com
@@ -5235,6 +5252,7 @@ domain_suffix_set:
   - tencentelasticsearch.com
   - tencentid.com
   - tencentidentity.com
+  - tencentmaas.com
   - tencentmiying.com
   - tencentmusic.com
   - tencentproxy.com
@@ -6255,6 +6273,7 @@ domain_suffix_set:
   - yinxiang.com
   - yinyuetai.com
   - yinzhaowang.com
+  - yiqiaigc.com
   - yiqianbao.com
   - yiqifa.com
   - yiqifa.org
@@ -6557,6 +6576,7 @@ domain_suffix_set:
   - zjshulong.com
   - zjstv.com
   - zjxhedu.com
+  - zjxingyun.xin
   - zjzs.net
   - zjzsa.com
   - zllinks.com
@@ -9514,13 +9534,10 @@ ip_cidr_set:
   - 211.90.192.0/20
   - 211.90.216.0/21
   - 211.90.224.0/19
-  - 211.91.0.0/18
-  - 211.91.120.0/21
+  - 211.91.0.0/17
   - 211.91.128.0/18
   - 211.91.216.0/21
   - 211.91.224.0/19
-  - 211.91.64.0/19
-  - 211.91.96.0/20
   - 211.92.0.0/17
   - 211.92.128.0/18
   - 211.92.192.0/19

@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-26 06:06:58
+# UPDATED: 2026-12-29 07:19:38
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
 # BEHAVIOR: classical
-# DOMAIN: 300
-# DOMAIN-SUFFIX: 522
+# DOMAIN: 304
+# DOMAIN-SUFFIX: 525
 # DOMAIN-KEYWORD: 5
 # IP-CIDR: 4
 # IP-CIDR6: 2
@@ -36,6 +36,7 @@ payload:
 - 'DOMAIN,anthropic-com.ghost.io'
 - 'DOMAIN,anthropic.auth0.com'
 - 'DOMAIN,anthropic.com.cdn.cloudflare.net'
+- 'DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app'
 - 'DOMAIN,antigravity-pa.googleapis.com'
 - 'DOMAIN,antigravity.googleapis.com'
 - 'DOMAIN,antigravity.static.usercontent.goog'
@@ -144,10 +145,12 @@ payload:
 - 'DOMAIN,images.workoscdn.com'
 - 'DOMAIN,img-1336283408.cos.accelerate.myqcloud.com'
 - 'DOMAIN,integrate.api.nvidia.com'
+- 'DOMAIN,jetski-webchannel.googleapis.com'
 - 'DOMAIN,js.stripe.com'
 - 'DOMAIN,kieai.redpandaai.co'
 - 'DOMAIN,labstailwind.pa.googleapis.com'
 - 'DOMAIN,lf3-lv-buz.vlabstatic.com'
+- 'DOMAIN,lh3.googleusercontent.com'
 - 'DOMAIN,liblibai-online.liblib.cloud'
 - 'DOMAIN,liblibai-web-static.liblib.cloud'
 - 'DOMAIN,llama.developer.meta.com'
@@ -239,6 +242,7 @@ payload:
 - 'DOMAIN,static-oiioii-sg.hogiai.cn'
 - 'DOMAIN,static-openstorage.xfyousheng.com'
 - 'DOMAIN,static.aiquickdraw.com'
+- 'DOMAIN,stitch.googleapis.com'
 - 'DOMAIN,storage.googleapis.com'
 - 'DOMAIN,sydney.bing.com'
 - 'DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com'
@@ -466,6 +470,7 @@ payload:
 - 'DOMAIN-SUFFIX,domoai.com'
 - 'DOMAIN-SUFFIX,doubao-dev.com'
 - 'DOMAIN-SUFFIX,doubao.com'
+- 'DOMAIN-SUFFIX,doubao.link'
 - 'DOMAIN-SUFFIX,doubaoapps.com'
 - 'DOMAIN-SUFFIX,doubaocdn.com'
 - 'DOMAIN-SUFFIX,doudou.com'
@@ -510,6 +515,7 @@ payload:
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com'
 - 'DOMAIN-SUFFIX,genspark.ai'
 - 'DOMAIN-SUFFIX,githubcopilot.com'
+- 'DOMAIN-SUFFIX,google.ai'
 - 'DOMAIN-SUFFIX,grammarly.com'
 - 'DOMAIN-SUFFIX,grazie.ai'
 - 'DOMAIN-SUFFIX,grazie.aws.intellij.net'
@@ -757,6 +763,7 @@ payload:
 - 'DOMAIN-SUFFIX,statsigapi.net'
 - 'DOMAIN-SUFFIX,stepfun.ai'
 - 'DOMAIN-SUFFIX,stepfun.com'
+- 'DOMAIN-SUFFIX,stitch.google.com'
 - 'DOMAIN-SUFFIX,stitch.withgoogle.com'
 - 'DOMAIN-SUFFIX,suno.ai'
 - 'DOMAIN-SUFFIX,suno.com'

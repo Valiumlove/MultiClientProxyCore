@@ -2,8 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-28 16:51:12
+# UPDATED: 2026-12-29 07:19:44
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
 domain_suffix_set:
+  - azurecr.cn
   - azurecr.io
   - docker.io
   - ecr.aws

@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-28 06:51:27
+# UPDATED: 2026-12-29 07:19:38
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
 # BEHAVIOR: classical
-# DOMAIN: 302
-# DOMAIN-SUFFIX: 535
+# DOMAIN: 305
+# DOMAIN-SUFFIX: 537
 # DOMAIN-KEYWORD: 6
 # DOMAIN-REGEX: 1
 # IP-CIDR: 4
@@ -37,6 +37,7 @@ payload:
 - 'DOMAIN,anthropic-com.ghost.io'
 - 'DOMAIN,anthropic.auth0.com'
 - 'DOMAIN,anthropic.com.cdn.cloudflare.net'
+- 'DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app'
 - 'DOMAIN,antigravity-pa.googleapis.com'
 - 'DOMAIN,antigravity.googleapis.com'
 - 'DOMAIN,antigravity.static.usercontent.goog'
@@ -146,10 +147,12 @@ payload:
 - 'DOMAIN,images.workoscdn.com'
 - 'DOMAIN,img-1336283408.cos.accelerate.myqcloud.com'
 - 'DOMAIN,integrate.api.nvidia.com'
+- 'DOMAIN,jetski-webchannel.googleapis.com'
 - 'DOMAIN,js.stripe.com'
 - 'DOMAIN,kieai.redpandaai.co'
 - 'DOMAIN,labstailwind.pa.googleapis.com'
 - 'DOMAIN,lf3-lv-buz.vlabstatic.com'
+- 'DOMAIN,lh3.googleusercontent.com'
 - 'DOMAIN,liblibai-online.liblib.cloud'
 - 'DOMAIN,liblibai-web-static.liblib.cloud'
 - 'DOMAIN,llama.developer.meta.com'
@@ -471,6 +474,7 @@ payload:
 - 'DOMAIN-SUFFIX,domoai.com'
 - 'DOMAIN-SUFFIX,doubao-dev.com'
 - 'DOMAIN-SUFFIX,doubao.com'
+- 'DOMAIN-SUFFIX,doubao.link'
 - 'DOMAIN-SUFFIX,doubaoapps.com'
 - 'DOMAIN-SUFFIX,doubaocdn.com'
 - 'DOMAIN-SUFFIX,doudou.com'
@@ -519,6 +523,7 @@ payload:
 - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com'
 - 'DOMAIN-SUFFIX,genspark.ai'
 - 'DOMAIN-SUFFIX,githubcopilot.com'
+- 'DOMAIN-SUFFIX,google.ai'
 - 'DOMAIN-SUFFIX,grammarly.com'
 - 'DOMAIN-SUFFIX,grazie.ai'
 - 'DOMAIN-SUFFIX,grazie.aws.intellij.net'

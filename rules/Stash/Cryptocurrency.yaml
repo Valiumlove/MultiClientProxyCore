@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-25 06:19:23
+# UPDATED: 2026-12-29 07:19:42
 # SOURCES: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
 # BEHAVIOR: classical
 # DOMAIN: 8
-# DOMAIN-SUFFIX: 240
+# DOMAIN-SUFFIX: 241
 
 payload:
 - 'DOMAIN,bybit-exchange.github.io'
@@ -188,6 +188,7 @@ payload:
 - 'DOMAIN-SUFFIX,mexc.com'
 - 'DOMAIN-SUFFIX,mexcsensors.com'
 - 'DOMAIN-SUFFIX,mytokenapi.com'
+- 'DOMAIN-SUFFIX,nano.org'
 - 'DOMAIN-SUFFIX,nexo.com'
 - 'DOMAIN-SUFFIX,nexo.io'
 - 'DOMAIN-SUFFIX,nftstatic.com'

@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-26 06:06:59
+# UPDATED: 2026-12-29 07:19:39
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
-# HOST: 300
-# HOST-SUFFIX: 522
+# HOST: 304
+# HOST-SUFFIX: 525
 # HOST-KEYWORD: 5
 # IP-CIDR: 4
 # IP6-CIDR: 2
@@ -34,6 +34,7 @@ HOST,alkalimakersuiteapplets.pa.clients6.google.com,Copilot
 HOST,anthropic-com.ghost.io,Copilot
 HOST,anthropic.auth0.com,Copilot
 HOST,anthropic.com.cdn.cloudflare.net,Copilot
+HOST,antigravity-cli-auto-updater-974169037036.us-central1.run.app,Copilot
 HOST,antigravity-pa.googleapis.com,Copilot
 HOST,antigravity.googleapis.com,Copilot
 HOST,antigravity.static.usercontent.goog,Copilot
@@ -142,10 +143,12 @@ HOST,images.higgs.ai,Copilot
 HOST,images.workoscdn.com,Copilot
 HOST,img-1336283408.cos.accelerate.myqcloud.com,Copilot
 HOST,integrate.api.nvidia.com,Copilot
+HOST,jetski-webchannel.googleapis.com,Copilot
 HOST,js.stripe.com,Copilot
 HOST,kieai.redpandaai.co,Copilot
 HOST,labstailwind.pa.googleapis.com,Copilot
 HOST,lf3-lv-buz.vlabstatic.com,Copilot
+HOST,lh3.googleusercontent.com,Copilot
 HOST,liblibai-online.liblib.cloud,Copilot
 HOST,liblibai-web-static.liblib.cloud,Copilot
 HOST,llama.developer.meta.com,Copilot
@@ -237,6 +240,7 @@ HOST,sso.xfyun.cn,Copilot
 HOST,static-oiioii-sg.hogiai.cn,Copilot
 HOST,static-openstorage.xfyousheng.com,Copilot
 HOST,static.aiquickdraw.com,Copilot
+HOST,stitch.googleapis.com,Copilot
 HOST,storage.googleapis.com,Copilot
 HOST,sydney.bing.com,Copilot
 HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,Copilot
@@ -464,6 +468,7 @@ HOST-SUFFIX,domoai.app,Copilot
 HOST-SUFFIX,domoai.com,Copilot
 HOST-SUFFIX,doubao-dev.com,Copilot
 HOST-SUFFIX,doubao.com,Copilot
+HOST-SUFFIX,doubao.link,Copilot
 HOST-SUFFIX,doubaoapps.com,Copilot
 HOST-SUFFIX,doubaocdn.com,Copilot
 HOST-SUFFIX,doudou.com,Copilot
@@ -508,6 +513,7 @@ HOST-SUFFIX,generativeai.google,Copilot
 HOST-SUFFIX,generativelanguage.googleapis.com,Copilot
 HOST-SUFFIX,genspark.ai,Copilot
 HOST-SUFFIX,githubcopilot.com,Copilot
+HOST-SUFFIX,google.ai,Copilot
 HOST-SUFFIX,grammarly.com,Copilot
 HOST-SUFFIX,grazie.ai,Copilot
 HOST-SUFFIX,grazie.aws.intellij.net,Copilot
@@ -755,6 +761,7 @@ HOST-SUFFIX,starling.zijieapi.com,Copilot
 HOST-SUFFIX,statsigapi.net,Copilot
 HOST-SUFFIX,stepfun.ai,Copilot
 HOST-SUFFIX,stepfun.com,Copilot
+HOST-SUFFIX,stitch.google.com,Copilot
 HOST-SUFFIX,stitch.withgoogle.com,Copilot
 HOST-SUFFIX,suno.ai,Copilot
 HOST-SUFFIX,suno.com,Copilot
