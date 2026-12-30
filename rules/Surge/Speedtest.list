@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-29 07:19:37
+# UPDATED: 2026-12-30 06:43:42
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
-# DOMAIN: 3509
+# DOMAIN: 3511
 # DOMAIN-SUFFIX: 130
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 1
@@ -30,6 +30,7 @@ DOMAIN,adn1speedtest.turktelekom.com.tr
 DOMAIN,aftermath.allpointsbroadband.net
 DOMAIN,afyonspeedtest.fixnet.com.tr
 DOMAIN,airspeed.airwavesinternet.com
+DOMAIN,ak.dropmail.icu
 DOMAIN,akrd-speedtest.loni.org
 DOMAIN,albuquerque-speedtest.sacredwindcommunications.com
 DOMAIN,albynynp-ookla01.gonetspeed.com
@@ -1054,6 +1055,7 @@ DOMAIN,speedme.ir
 DOMAIN,speedminas.wifiguay.es
 DOMAIN,speedmum.n-tel.in
 DOMAIN,speednet-atn.brsserver.com.br
+DOMAIN,speednet-jutaitelecom.brsserver.com.br
 DOMAIN,speednet.brsserver.com.br
 DOMAIN,speednetbc.brsserver.com.br
 DOMAIN,speednld.phoenixnap.com

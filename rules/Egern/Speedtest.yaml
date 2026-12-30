@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-29 07:19:44
+# UPDATED: 2026-12-30 06:43:47
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
 domain_set:
@@ -26,6 +26,7 @@ domain_set:
   - aftermath.allpointsbroadband.net
   - afyonspeedtest.fixnet.com.tr
   - airspeed.airwavesinternet.com
+  - ak.dropmail.icu
   - akrd-speedtest.loni.org
   - albuquerque-speedtest.sacredwindcommunications.com
   - albynynp-ookla01.gonetspeed.com
@@ -1050,6 +1051,7 @@ domain_set:
   - speedminas.wifiguay.es
   - speedmum.n-tel.in
   - speednet-atn.brsserver.com.br
+  - speednet-jutaitelecom.brsserver.com.br
   - speednet.brsserver.com.br
   - speednetbc.brsserver.com.br
   - speednld.phoenixnap.com

@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-29 07:19:44
+# UPDATED: 2026-12-30 06:43:47
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 no_resolve: true
@@ -12578,6 +12578,7 @@ domain_suffix_set:
   - instituteofwar.org
   - instructables.com
   - insuyo.xyz
+  - int-azure-api.net
   - intagram.com
   - intagrm.com
   - intc.com
@@ -15794,6 +15795,7 @@ domain_suffix_set:
   - namethatpornad.com
   - namu.wiki
   - nan-net.com
+  - nano.org
   - nanopool.org
   - nanyang.com
   - nanyangpost.com
@@ -20207,6 +20209,7 @@ domain_suffix_set:
   - starott.com
   - starp2p.com
   - starplus.com
+  - starrails.com
   - starship-ent.com
   - starsze.icu
   - start.com
@@ -21870,6 +21873,7 @@ domain_suffix_set:
   - usvimosquitoproject.com
   - ut-assets.com
   - utdstc.com
+  - utopia.cool
   - utopianpal.com
   - uug22.com
   - uug23.com

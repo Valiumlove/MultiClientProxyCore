@@ -2,12 +2,14 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:25
+# UPDATED: 2026-12-30 06:43:44
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/HBO.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/HBO.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/HBO.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# HOST: 1
 # HOST-SUFFIX: 90
 # USER-AGENT: 2
 
+HOST,d1mgq2hv32qvw2.cloudfront.net,HBO
 HOST-SUFFIX,bcbolthboa-a.akamaihd.net,HBO
 HOST-SUFFIX,beforeigners.com,HBO
 HOST-SUFFIX,brightline.tv,HBO

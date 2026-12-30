@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-29 07:19:39
+# UPDATED: 2026-12-30 06:43:44
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 # HOST: 1831
-# HOST-SUFFIX: 22597
+# HOST-SUFFIX: 22601
 # HOST-WILDCARD: 61
 # HOST-KEYWORD: 44
 # USER-AGENT: 2
@@ -12582,6 +12582,7 @@ HOST-SUFFIX,institut-tibetain.org,Global
 HOST-SUFFIX,instituteofwar.org,Global
 HOST-SUFFIX,instructables.com,Global
 HOST-SUFFIX,insuyo.xyz,Global
+HOST-SUFFIX,int-azure-api.net,Global
 HOST-SUFFIX,intagram.com,Global
 HOST-SUFFIX,intagrm.com,Global
 HOST-SUFFIX,intc.com,Global
@@ -15798,6 +15799,7 @@ HOST-SUFFIX,namethatporn.com,Global
 HOST-SUFFIX,namethatpornad.com,Global
 HOST-SUFFIX,namu.wiki,Global
 HOST-SUFFIX,nan-net.com,Global
+HOST-SUFFIX,nano.org,Global
 HOST-SUFFIX,nanopool.org,Global
 HOST-SUFFIX,nanyang.com,Global
 HOST-SUFFIX,nanyangpost.com,Global
@@ -20211,6 +20213,7 @@ HOST-SUFFIX,starlink.com,Global
 HOST-SUFFIX,starott.com,Global
 HOST-SUFFIX,starp2p.com,Global
 HOST-SUFFIX,starplus.com,Global
+HOST-SUFFIX,starrails.com,Global
 HOST-SUFFIX,starship-ent.com,Global
 HOST-SUFFIX,starsze.icu,Global
 HOST-SUFFIX,start.com,Global
@@ -21874,6 +21877,7 @@ HOST-SUFFIX,usvimosquito.com,Global
 HOST-SUFFIX,usvimosquitoproject.com,Global
 HOST-SUFFIX,ut-assets.com,Global
 HOST-SUFFIX,utdstc.com,Global
+HOST-SUFFIX,utopia.cool,Global
 HOST-SUFFIX,utopianpal.com,Global
 HOST-SUFFIX,uug22.com,Global
 HOST-SUFFIX,uug23.com,Global
