@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-29 07:19:38
+# UPDATED: 2026-12-31 06:39:45
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Developer.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Developer.list
 # LICENSE: MIT; CC BY-SA 4.0
 # BEHAVIOR: classical
 # DOMAIN: 55
-# DOMAIN-SUFFIX: 646
+# DOMAIN-SUFFIX: 647
 # DOMAIN-REGEX: 2
 
 payload:
@@ -482,6 +482,7 @@ payload:
 - 'DOMAIN-SUFFIX,poshtestgallery.com'
 - 'DOMAIN-SUFFIX,postgresql.org'
 - 'DOMAIN-SUFFIX,postman.com'
+- 'DOMAIN-SUFFIX,protobuf.dev'
 - 'DOMAIN-SUFFIX,pub.dev'
 - 'DOMAIN-SUFFIX,putty.org'
 - 'DOMAIN-SUFFIX,pwabuilder.com'

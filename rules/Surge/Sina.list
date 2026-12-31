@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:23
+# UPDATED: 2026-12-31 06:39:44
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Sina.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Sina.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# DOMAIN-SUFFIX: 110
+# DOMAIN-SUFFIX: 111
 
 DOMAIN-SUFFIX,001wifi.com
 DOMAIN-SUFFIX,1kapp.com
@@ -21,6 +21,7 @@ DOMAIN-SUFFIX,appsina.com
 DOMAIN-SUFFIX,ctws.com.cn
 DOMAIN-SUFFIX,cva.com.cn
 DOMAIN-SUFFIX,dnssina.com
+DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,huoxing.com
 DOMAIN-SUFFIX,ikaola.cn
 DOMAIN-SUFFIX,ilangqu.cn

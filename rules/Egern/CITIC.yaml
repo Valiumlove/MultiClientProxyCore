@@ -2,15 +2,17 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:30
+# UPDATED: 2026-12-31 06:39:51
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/CITIC.list
 # LICENSE: MIT; 未声明许可证
 domain_suffix_set:
+  - aibank.com
   - cfc108.com
   - chinaamc.com
   - citic
   - citic-prudential.com.cn
   - citic.com
+  - citicaibank.cn
   - citicbank.cn
   - citicbank.com
   - citicbank.com.cn

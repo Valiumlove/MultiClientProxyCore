@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:25
+# UPDATED: 2026-12-31 06:39:46
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Blizzard.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Blizzard.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Blizzard.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# HOST-SUFFIX: 41
+# HOST-SUFFIX: 42
 
 HOST-SUFFIX,battle.net,Blizzard
 HOST-SUFFIX,battlenet.com,Blizzard
@@ -23,6 +23,7 @@ HOST-SUFFIX,blzddistkr1-a.akamaihd.net,Blizzard
 HOST-SUFFIX,blzmedia-a.akamaihd.net,Blizzard
 HOST-SUFFIX,blznav.akamaized.net,Blizzard
 HOST-SUFFIX,blzstatic.cn,Blizzard
+HOST-SUFFIX,blzstatic.com,Blizzard
 HOST-SUFFIX,bnet.163.com,Blizzard
 HOST-SUFFIX,bnetcmsus-a.akamaihd.net,Blizzard
 HOST-SUFFIX,bnetproduct-a.akamaihd.net,Blizzard

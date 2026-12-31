@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:10:32
+# UPDATED: 2026-12-31 06:39:51
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/MeiTuan.list
+# LICENSE: MIT; 未声明许可证
 domain_suffix_set:
   - 100.me
   - 51ping.com
@@ -20,6 +22,8 @@ domain_suffix_set:
   - maoyan.com
   - meituan.com
   - meituan.net
+  - mt.cn
   - mtyun.com
   - neixin.cn
+  - qiandai.com
   - sankuai.com

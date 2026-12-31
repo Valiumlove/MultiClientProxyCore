@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-29 07:19:39
+# UPDATED: 2026-12-31 06:39:46
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
-# HOST: 304
-# HOST-SUFFIX: 525
+# HOST: 316
+# HOST-SUFFIX: 549
 # HOST-KEYWORD: 5
 # IP-CIDR: 4
 # IP6-CIDR: 2
@@ -57,6 +57,7 @@ HOST,ark-content-generation-v2-ap-southeast-1.tos-ap-southeast-1.volces.com,Copi
 HOST,ark-content-generation-v2-cn-beijing.tos-cn-beijing.volces.com,Copilot
 HOST,ark.ap-southeast.bytepluses.com,Copilot
 HOST,ark.cn-beijing.volces.com,Copilot
+HOST,arpeggi-prod-public.s3.us-west-2.amazonaws.com,Copilot
 HOST,asia-northeast1-texttospeech.googleapis.com,Copilot
 HOST,asia-southeast1-texttospeech.googleapis.com,Copilot
 HOST,assets.msn.com,Copilot
@@ -99,6 +100,10 @@ HOST,copilot-telemetry.githubusercontent.com,Copilot
 HOST,copilot-workspace.githubnext.com,Copilot
 HOST,copilotprodattachments.blob.core.windows.net,Copilot
 HOST,cueme-api.quark.cn,Copilot
+HOST,d-id-animations-prod.s3.us-west-2.amazonaws.com,Copilot
+HOST,d-id-clips-prod.s3.us-west-2.amazonaws.com,Copilot
+HOST,d-id-public-bucket.s3.us-west-2.amazonaws.com,Copilot
+HOST,d-id-talks-prod.s3.us-west-2.amazonaws.com,Copilot
 HOST,daily-cloudcode-pa.googleapis.com,Copilot
 HOST,dashscope-a717.oss-accelerate.aliyuncs.com,Copilot
 HOST,dashscope-intl.aliyuncs.com,Copilot
@@ -217,6 +222,11 @@ HOST,qcdn.zhaomi.cn,Copilot
 HOST,qianfan.baidubce.com,Copilot
 HOST,qncdn-file.zhaomi.cn,Copilot
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,Copilot
+HOST,rh-canvas-files.xiaoyaoyou.com,Copilot
+HOST,rh-canvas-static.xiaoyaoyou.com,Copilot
+HOST,rh-hk-canvas-files.xiaoyaoyou.com,Copilot
+HOST,rh-hk-images.xiaoyaoyou.com,Copilot
+HOST,rh-images.xiaoyaoyou.com,Copilot
 HOST,robinfrontend-pa.googleapis.com,Copilot
 HOST,rum.browser-intake-datadoghq.com,Copilot
 HOST,runway-static-assets.s3.amazonaws.com,Copilot
@@ -278,6 +288,7 @@ HOST,tts.na-siliconvalley.tencentcloudapi.com,Copilot
 HOST,tts.sa-saopaulo.tencentcloudapi.com,Copilot
 HOST,tts.tencentcloudapi.com,Copilot
 HOST,txcdn.peiyinapp.com,Copilot
+HOST,updream.bilibili.com,Copilot
 HOST,us-central1-speechifymobile.cloudfunctions.net,Copilot
 HOST,us-central1-texttospeech.googleapis.com,Copilot
 HOST,us-texttospeech.googleapis.com,Copilot
@@ -307,6 +318,7 @@ HOST,vrs.sa-saopaulo.tencentcloudapi.com,Copilot
 HOST,vrs.tencentcloudapi.com,Copilot
 HOST,wanx.biz.aliyun.com,Copilot
 HOST,wanxiang.aliyun.com,Copilot
+HOST,weave.figma.com,Copilot
 HOST,web-9gikcbug35bad3a8-1304825656.tcloudbaseapp.com,Copilot
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,Copilot
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Copilot
@@ -318,6 +330,7 @@ HOST,xinghuo.xfyun.cn,Copilot
 HOST,yiyan.baidu.com,Copilot
 HOST-SUFFIX,302.ai,Copilot
 HOST-SUFFIX,abtestvm-sg.bytedance.com,Copilot
+HOST-SUFFIX,acestudio.ai,Copilot
 HOST-SUFFIX,agentclientprotocol.com,Copilot
 HOST-SUFFIX,ai-indeed.com,Copilot
 HOST-SUFFIX,ai.cloudflare.com,Copilot
@@ -331,6 +344,7 @@ HOST-SUFFIX,aihubmix.com,Copilot
 HOST-SUFFIX,aisandbox-pa.googleapis.com,Copilot
 HOST-SUFFIX,aistudio.google.com,Copilot
 HOST-SUFFIX,aiva.ai,Copilot
+HOST-SUFFIX,akool.com,Copilot
 HOST-SUFFIX,ampcode.com,Copilot
 HOST-SUFFIX,ampworkers.com,Copilot
 HOST-SUFFIX,ant.dev,Copilot
@@ -349,7 +363,9 @@ HOST-SUFFIX,ap-northeast-1.maas.aliyuncs.com,Copilot
 HOST-SUFFIX,ap-southeast-1.maas.aliyuncs.com,Copilot
 HOST-SUFFIX,api-building.fun,Copilot
 HOST-SUFFIX,appmiaoda.com,Copilot
+HOST-SUFFIX,arcads.ai,Copilot
 HOST-SUFFIX,arena.ai,Copilot
+HOST-SUFFIX,arpeggi.io,Copilot
 HOST-SUFFIX,artificialanalysis.ai,Copilot
 HOST-SUFFIX,askdiandian.com,Copilot
 HOST-SUFFIX,atmeta.com,Copilot
@@ -363,11 +379,14 @@ HOST-SUFFIX,beatoven.ai,Copilot
 HOST-SUFFIX,bfl.ai,Copilot
 HOST-SUFFIX,bigmodel.cn,Copilot
 HOST-SUFFIX,bolt.new,Copilot
+HOST-SUFFIX,boomy.com,Copilot
 HOST-SUFFIX,building.fun,Copilot
 HOST-SUFFIX,butterfly-static.cn,Copilot
 HOST-SUFFIX,butterflyai.cn,Copilot
 HOST-SUFFIX,bytegate-sg.byteintlapi.com,Copilot
 HOST-SUFFIX,byteoversea.com,Copilot
+HOST-SUFFIX,captions-cdn.xyz,Copilot
+HOST-SUFFIX,captions.ai,Copilot
 HOST-SUFFIX,cartesia.ai,Copilot
 HOST-SUFFIX,cdn-luma.com,Copilot
 HOST-SUFFIX,cerebras.ai,Copilot
@@ -439,6 +458,7 @@ HOST-SUFFIX,cozesdk.com,Copilot
 HOST-SUFFIX,cozetest.cn,Copilot
 HOST-SUFFIX,cozetest2.cn,Copilot
 HOST-SUFFIX,cozetest3.cn,Copilot
+HOST-SUFFIX,creatify.ai,Copilot
 HOST-SUFFIX,crewai.com,Copilot
 HOST-SUFFIX,crixet.com,Copilot
 HOST-SUFFIX,cueme.cn,Copilot
@@ -448,6 +468,7 @@ HOST-SUFFIX,cursor.sh,Copilot
 HOST-SUFFIX,cursorapi.com,Copilot
 HOST-SUFFIX,cursorvm.com,Copilot
 HOST-SUFFIX,customvoice.api.speech.microsoft.com,Copilot
+HOST-SUFFIX,d-id.com,Copilot
 HOST-SUFFIX,dbbuilding.fun,Copilot
 HOST-SUFFIX,deepgram.com,Copilot
 HOST-SUFFIX,deepinfra.com,Copilot
@@ -499,6 +520,8 @@ HOST-SUFFIX,firefly.adobe.com,Copilot
 HOST-SUFFIX,firefly.adobe.io,Copilot
 HOST-SUFFIX,fireworks.ai,Copilot
 HOST-SUFFIX,fish.audio,Copilot
+HOST-SUFFIX,flora.ai,Copilot
+HOST-SUFFIX,florafauna.ai,Copilot
 HOST-SUFFIX,flova.ai,Copilot
 HOST-SUFFIX,flow.google,Copilot
 HOST-SUFFIX,flow.google.com,Copilot
@@ -533,6 +556,7 @@ HOST-SUFFIX,happyhorse.com,Copilot
 HOST-SUFFIX,happyshrimp.cn,Copilot
 HOST-SUFFIX,happywan.cn,Copilot
 HOST-SUFFIX,happywan.com,Copilot
+HOST-SUFFIX,hedra.com,Copilot
 HOST-SUFFIX,hermes-agent.nousresearch.com,Copilot
 HOST-SUFFIX,heygen.ai,Copilot
 HOST-SUFFIX,heygen.com,Copilot
@@ -564,6 +588,8 @@ HOST-SUFFIX,kilo.codes,Copilot
 HOST-SUFFIX,kimi.ai,Copilot
 HOST-SUFFIX,kimi.com,Copilot
 HOST-SUFFIX,kiro.dev,Copilot
+HOST-SUFFIX,kits.ai,Copilot
+HOST-SUFFIX,kitsstorage.com,Copilot
 HOST-SUFFIX,kling-ai.com,Copilot
 HOST-SUFFIX,kling.ai,Copilot
 HOST-SUFFIX,klingai.com,Copilot
@@ -574,7 +600,6 @@ HOST-SUFFIX,langchain.com,Copilot
 HOST-SUFFIX,lcicat.org,Copilot
 HOST-SUFFIX,lcicollections.org,Copilot
 HOST-SUFFIX,leonardo.ai,Copilot
-HOST-SUFFIX,lf3-static.bytednsdoc.com,Copilot
 HOST-SUFFIX,liblib.art,Copilot
 HOST-SUFFIX,liblib.tv,Copilot
 HOST-SUFFIX,libtv.com,Copilot
@@ -622,6 +647,7 @@ HOST-SUFFIX,mimo.xiaomi.com,Copilot
 HOST-SUFFIX,minimax.cn,Copilot
 HOST-SUFFIX,minimax.io,Copilot
 HOST-SUFFIX,minimaxi.com,Copilot
+HOST-SUFFIX,mirage.app,Copilot
 HOST-SUFFIX,mistral.ai,Copilot
 HOST-SUFFIX,modelcontextprotocol.com,Copilot
 HOST-SUFFIX,modelcontextprotocol.io,Copilot
@@ -633,6 +659,7 @@ HOST-SUFFIX,moonshot.ai,Copilot
 HOST-SUFFIX,moonshot.cn,Copilot
 HOST-SUFFIX,moyin.com,Copilot
 HOST-SUFFIX,mozilla.ai,Copilot
+HOST-SUFFIX,mubert.com,Copilot
 HOST-SUFFIX,mureka.ai,Copilot
 HOST-SUFFIX,mureka.cn,Copilot
 HOST-SUFFIX,murf.ai,Copilot
@@ -679,6 +706,7 @@ HOST-SUFFIX,openclaw.ai,Copilot
 HOST-SUFFIX,opencode.ai,Copilot
 HOST-SUFFIX,openrouter.ai,Copilot
 HOST-SUFFIX,openspec.dev,Copilot
+HOST-SUFFIX,opus.pro,Copilot
 HOST-SUFFIX,otter.ai,Copilot
 HOST-SUFFIX,oystermercury.top,Copilot
 HOST-SUFFIX,peiyine.com,Copilot
@@ -695,6 +723,7 @@ HOST-SUFFIX,pixverse.ai,Copilot
 HOST-SUFFIX,plannotator.ai,Copilot
 HOST-SUFFIX,poe.com,Copilot
 HOST-SUFFIX,poecdn.net,Copilot
+HOST-SUFFIX,pollo.ai,Copilot
 HOST-SUFFIX,ppio.cn,Copilot
 HOST-SUFFIX,ppio.com,Copilot
 HOST-SUFFIX,pplx.ai,Copilot
@@ -721,6 +750,8 @@ HOST-SUFFIX,replit.app,Copilot
 HOST-SUFFIX,replit.com,Copilot
 HOST-SUFFIX,replit.dev,Copilot
 HOST-SUFFIX,riffusion.com,Copilot
+HOST-SUFFIX,runninghub.ai,Copilot
+HOST-SUFFIX,runninghub.cn,Copilot
 HOST-SUFFIX,runway.com,Copilot
 HOST-SUFFIX,runwayml.com,Copilot
 HOST-SUFFIX,rwkv.cn,Copilot
@@ -757,12 +788,13 @@ HOST-SUFFIX,spicywriter.com,Copilot
 HOST-SUFFIX,sso.amazonaws.com,Copilot
 HOST-SUFFIX,stability.ai,Copilot
 HOST-SUFFIX,stableaudio.com,Copilot
-HOST-SUFFIX,starling.zijieapi.com,Copilot
 HOST-SUFFIX,statsigapi.net,Copilot
 HOST-SUFFIX,stepfun.ai,Copilot
 HOST-SUFFIX,stepfun.com,Copilot
 HOST-SUFFIX,stitch.google.com,Copilot
 HOST-SUFFIX,stitch.withgoogle.com,Copilot
+HOST-SUFFIX,submagic.co,Copilot
+HOST-SUFFIX,submagic.pro,Copilot
 HOST-SUFFIX,suno.ai,Copilot
 HOST-SUFFIX,suno.com,Copilot
 HOST-SUFFIX,synthesia.io,Copilot
@@ -775,6 +807,7 @@ HOST-SUFFIX,tapnow.ai,Copilot
 HOST-SUFFIX,tapnow.plus,Copilot
 HOST-SUFFIX,tapnow.top,Copilot
 HOST-SUFFIX,tcwqqdy.guru,Copilot
+HOST-SUFFIX,tdacestudio.com,Copilot
 HOST-SUFFIX,tencentmusic.com,Copilot
 HOST-SUFFIX,tiangong.cn,Copilot
 HOST-SUFFIX,tianyin.163.com,Copilot
@@ -788,6 +821,7 @@ HOST-SUFFIX,trae.ai,Copilot
 HOST-SUFFIX,trae.cn,Copilot
 HOST-SUFFIX,trae.com.cn,Copilot
 HOST-SUFFIX,trae.guru,Copilot
+HOST-SUFFIX,traecdn.ai,Copilot
 HOST-SUFFIX,treblo.com,Copilot
 HOST-SUFFIX,tripo3d.ai,Copilot
 HOST-SUFFIX,tron-sg.bytelemon.com,Copilot
@@ -802,6 +836,7 @@ HOST-SUFFIX,typesafe.ai,Copilot
 HOST-SUFFIX,udio.com,Copilot
 HOST-SUFFIX,undetectable.ai,Copilot
 HOST-SUFFIX,unisound.com,Copilot
+HOST-SUFFIX,updream.cn,Copilot
 HOST-SUFFIX,us-east-1.maas.aliyuncs.com,Copilot
 HOST-SUFFIX,v0.app,Copilot
 HOST-SUFFIX,v0.dev,Copilot
@@ -816,6 +851,7 @@ HOST-SUFFIX,voice.speech.microsoft.com,Copilot
 HOST-SUFFIX,voyageai.com,Copilot
 HOST-SUFFIX,wan.video,Copilot
 HOST-SUFFIX,wavespeed.ai,Copilot
+HOST-SUFFIX,weavy.ai,Copilot
 HOST-SUFFIX,windsurf.build,Copilot
 HOST-SUFFIX,windsurf.com,Copilot
 HOST-SUFFIX,workbuddy.ai,Copilot

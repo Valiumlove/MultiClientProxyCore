@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:25
+# UPDATED: 2026-12-31 06:39:47
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/MI.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Xiaomi.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# HOST-SUFFIX: 155
+# HOST-SUFFIX: 157
 # IP-CIDR: 15
 
 HOST-SUFFIX,408399.com,XiaoMi
@@ -88,6 +88,7 @@ HOST-SUFFIX,mios.cn,XiaoMi
 HOST-SUFFIX,mios.com.cn,XiaoMi
 HOST-SUFFIX,miot-spec.org,XiaoMi
 HOST-SUFFIX,mipay.com,XiaoMi
+HOST-SUFFIX,mipay.net,XiaoMi
 HOST-SUFFIX,mipush.com,XiaoMi
 HOST-SUFFIX,miredian.com,XiaoMi
 HOST-SUFFIX,miren.cn,XiaoMi
@@ -102,6 +103,7 @@ HOST-SUFFIX,miui-fxcse.avlyun.com,XiaoMi
 HOST-SUFFIX,miui.cn,XiaoMi
 HOST-SUFFIX,miui.com,XiaoMi
 HOST-SUFFIX,miwifi.com,XiaoMi
+HOST-SUFFIX,mixiaojin.com,XiaoMi
 HOST-SUFFIX,mixinshe.com,XiaoMi
 HOST-SUFFIX,miyun.com,XiaoMi
 HOST-SUFFIX,openvela.com,XiaoMi

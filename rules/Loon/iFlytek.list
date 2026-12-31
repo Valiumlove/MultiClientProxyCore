@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-11-17 15:33:44
-# DOMAIN-SUFFIX: 152
+# UPDATED: 2026-12-31 06:39:47
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Iflytek.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/iFlytek.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# DOMAIN-SUFFIX: 155
 
 DOMAIN-SUFFIX,4006806555.com
 DOMAIN-SUFFIX,51diyring.com
@@ -63,11 +65,13 @@ DOMAIN-SUFFIX,iflyauto-solution.com
 DOMAIN-SUFFIX,iflybi.cn
 DOMAIN-SUFFIX,iflydatahub.com
 DOMAIN-SUFFIX,iflydocs.com
+DOMAIN-SUFFIX,iflyhealth.com
 DOMAIN-SUFFIX,iflyink.com
 DOMAIN-SUFFIX,iflyinsure.cn
 DOMAIN-SUFFIX,iflyiot.com
 DOMAIN-SUFFIX,iflynote.com
 DOMAIN-SUFFIX,iflyos.cn
+DOMAIN-SUFFIX,iflypix.com
 DOMAIN-SUFFIX,iflyread.cn
 DOMAIN-SUFFIX,iflyread.com
 DOMAIN-SUFFIX,iflyrec.com
@@ -144,6 +148,7 @@ DOMAIN-SUFFIX,xsmart.link
 DOMAIN-SUFFIX,xunfei.cn
 DOMAIN-SUFFIX,xunfeia.com
 DOMAIN-SUFFIX,xunfeib.com
+DOMAIN-SUFFIX,xunfeihealthcare.com
 DOMAIN-SUFFIX,xunfeixxj.com
 DOMAIN-SUFFIX,xx-sapce.com
 DOMAIN-SUFFIX,yanshiservice.cn

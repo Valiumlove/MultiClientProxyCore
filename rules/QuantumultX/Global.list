@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-30 06:43:44
+# UPDATED: 2026-12-31 06:39:46
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
-# HOST: 1831
-# HOST-SUFFIX: 22601
+# HOST: 1832
+# HOST-SUFFIX: 22606
 # HOST-WILDCARD: 61
 # HOST-KEYWORD: 44
 # USER-AGENT: 2
@@ -1795,6 +1795,7 @@ HOST,wa.arounddeal.com,Global
 HOST,wa1.aninoapps.com,Global
 HOST,waitlisted.co,Global
 HOST,wandi-6402.kxcdn.com,Global
+HOST,watch.tableplus.com,Global
 HOST,wctour-images.worldchess.com,Global
 HOST,web-assets.esetstatic.com,Global
 HOST,web-assets.otogi-frontier.com,Global
@@ -2621,6 +2622,7 @@ HOST-SUFFIX,adpornu.xyz,Global
 HOST-SUFFIX,ads-pixiv.net,Global
 HOST-SUFFIX,ads-twitter.com,Global
 HOST-SUFFIX,adsadvisor.io,Global
+HOST-SUFFIX,adsbygoogle.com,Global
 HOST-SUFFIX,adsense.com,Global
 HOST-SUFFIX,adsensecustomsearchads.com,Global
 HOST-SUFFIX,adsenseformobileapps.com,Global
@@ -5179,6 +5181,7 @@ HOST-SUFFIX,blurams.app,Global
 HOST-SUFFIX,blurams.com,Global
 HOST-SUFFIX,blylq.buzz,Global
 HOST-SUFFIX,blz-contentstack.com,Global
+HOST-SUFFIX,blzstatic.com,Global
 HOST-SUFFIX,bmdru.com,Global
 HOST-SUFFIX,bmia.org,Global
 HOST-SUFFIX,bmj.com,Global
@@ -16450,6 +16453,7 @@ HOST-SUFFIX,nudekenya.com,Global
 HOST-SUFFIX,nudelive.com,Global
 HOST-SUFFIX,nudematurewomenpics.com,Global
 HOST-SUFFIX,nudemilfporn.com,Global
+HOST-SUFFIX,nudeov.com,Global
 HOST-SUFFIX,nudes7.com,Global
 HOST-SUFFIX,nudespree.com,Global
 HOST-SUFFIX,nudeteen.org,Global
@@ -18119,6 +18123,7 @@ HOST-SUFFIX,prostoporno.net,Global
 HOST-SUFFIX,prostores.com,Global
 HOST-SUFFIX,prostudiobeatscybersale.com,Global
 HOST-SUFFIX,prothots.com,Global
+HOST-SUFFIX,protobuf.dev,Global
 HOST-SUFFIX,proton.me,Global
 HOST-SUFFIX,protondb.com,Global
 HOST-SUFFIX,protonmail.com,Global
@@ -19145,6 +19150,7 @@ HOST-SUFFIX,screenwisetrendspanel.com,Global
 HOST-SUFFIX,screw-my-wife.com,Global
 HOST-SUFFIX,scribd.com,Global
 HOST-SUFFIX,scribdassets.com,Global
+HOST-SUFFIX,scriptcat.org,Global
 HOST-SUFFIX,scripts.gatorapi.com,Global
 HOST-SUFFIX,scriptspot.com,Global
 HOST-SUFFIX,scrolller.com,Global

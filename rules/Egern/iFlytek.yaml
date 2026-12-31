@@ -2,7 +2,9 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:13:47
+# UPDATED: 2026-12-31 06:39:51
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Iflytek.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/iFlytek.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 domain_suffix_set:
   - 4006806555.com
   - 51diyring.com
@@ -62,11 +64,13 @@ domain_suffix_set:
   - iflybi.cn
   - iflydatahub.com
   - iflydocs.com
+  - iflyhealth.com
   - iflyink.com
   - iflyinsure.cn
   - iflyiot.com
   - iflynote.com
   - iflyos.cn
+  - iflypix.com
   - iflyread.cn
   - iflyread.com
   - iflyrec.com
@@ -143,6 +147,7 @@ domain_suffix_set:
   - xunfei.cn
   - xunfeia.com
   - xunfeib.com
+  - xunfeihealthcare.com
   - xunfeixxj.com
   - xx-sapce.com
   - yanshiservice.cn

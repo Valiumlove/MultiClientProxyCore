@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:25
+# UPDATED: 2026-12-31 06:39:46
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Alibaba.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Alibaba.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# HOST-SUFFIX: 1349
+# HOST-SUFFIX: 1350
 # IP-CIDR: 139
 # IP6-CIDR: 9
 
@@ -376,6 +376,7 @@ HOST-SUFFIX,duanqu.com,Alibaba
 HOST-SUFFIX,dvkors.com,Alibaba
 HOST-SUFFIX,e22a.com,Alibaba
 HOST-SUFFIX,edcfda.com,Alibaba
+HOST-SUFFIX,effirst.com,Alibaba
 HOST-SUFFIX,eghimalayanak.com,Alibaba
 HOST-SUFFIX,ejhimalayanje.com,Alibaba
 HOST-SUFFIX,ele.me,Alibaba

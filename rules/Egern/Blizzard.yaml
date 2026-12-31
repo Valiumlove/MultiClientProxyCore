@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:30
+# UPDATED: 2026-12-31 06:39:51
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Blizzard.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Blizzard.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Blizzard.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 domain_suffix_set:
@@ -22,6 +22,7 @@ domain_suffix_set:
   - blzmedia-a.akamaihd.net
   - blznav.akamaized.net
   - blzstatic.cn
+  - blzstatic.com
   - bnet.163.com
   - bnetcmsus-a.akamaihd.net
   - bnetproduct-a.akamaihd.net

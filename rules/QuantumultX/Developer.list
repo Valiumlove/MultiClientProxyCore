@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-29 07:19:39
+# UPDATED: 2026-12-31 06:39:46
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Developer.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Developer.list
 # LICENSE: MIT; CC BY-SA 4.0
 # HOST: 55
-# HOST-SUFFIX: 646
+# HOST-SUFFIX: 647
 
 HOST,amp.akamaized.net,Developer
 HOST,android.googlesource.com,Developer
@@ -479,6 +479,7 @@ HOST-SUFFIX,polymerproject.org,Developer
 HOST-SUFFIX,poshtestgallery.com,Developer
 HOST-SUFFIX,postgresql.org,Developer
 HOST-SUFFIX,postman.com,Developer
+HOST-SUFFIX,protobuf.dev,Developer
 HOST-SUFFIX,pub.dev,Developer
 HOST-SUFFIX,putty.org,Developer
 HOST-SUFFIX,pwabuilder.com,Developer

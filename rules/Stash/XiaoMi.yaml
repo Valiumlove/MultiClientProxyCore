@@ -2,11 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:29
+# UPDATED: 2026-12-31 06:39:49
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/MI.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Xiaomi.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 155
+# DOMAIN-SUFFIX: 157
 # IP-CIDR: 15
 
 payload:
@@ -90,6 +90,7 @@ payload:
 - 'DOMAIN-SUFFIX,mios.com.cn'
 - 'DOMAIN-SUFFIX,miot-spec.org'
 - 'DOMAIN-SUFFIX,mipay.com'
+- 'DOMAIN-SUFFIX,mipay.net'
 - 'DOMAIN-SUFFIX,mipush.com'
 - 'DOMAIN-SUFFIX,miredian.com'
 - 'DOMAIN-SUFFIX,miren.cn'
@@ -104,6 +105,7 @@ payload:
 - 'DOMAIN-SUFFIX,miui.cn'
 - 'DOMAIN-SUFFIX,miui.com'
 - 'DOMAIN-SUFFIX,miwifi.com'
+- 'DOMAIN-SUFFIX,mixiaojin.com'
 - 'DOMAIN-SUFFIX,mixinshe.com'
 - 'DOMAIN-SUFFIX,miyun.com'
 - 'DOMAIN-SUFFIX,openvela.com'

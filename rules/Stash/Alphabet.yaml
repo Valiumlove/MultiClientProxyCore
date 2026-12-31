@@ -2,12 +2,12 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-29 07:19:42
+# UPDATED: 2026-12-31 06:39:49
 # SOURCES: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
 # BEHAVIOR: classical
 # DOMAIN: 19
-# DOMAIN-SUFFIX: 858
+# DOMAIN-SUFFIX: 860
 
 payload:
 - 'DOMAIN,apps5.oingo.com'
@@ -42,6 +42,7 @@ payload:
 - 'DOMAIN-SUFFIX,admeld.com'
 - 'DOMAIN-SUFFIX,admob-cn.com'
 - 'DOMAIN-SUFFIX,admob.com'
+- 'DOMAIN-SUFFIX,adsbygoogle.com'
 - 'DOMAIN-SUFFIX,adsense.com'
 - 'DOMAIN-SUFFIX,adsensecustomsearchads.com'
 - 'DOMAIN-SUFFIX,adsenseformobileapps.com'
@@ -503,6 +504,7 @@ payload:
 - 'DOMAIN-SUFFIX,googlefiber.com'
 - 'DOMAIN-SUFFIX,googlefiber.net'
 - 'DOMAIN-SUFFIX,googlefinland.com'
+- 'DOMAIN-SUFFIX,googlegroups.com'
 - 'DOMAIN-SUFFIX,googlemail.com'
 - 'DOMAIN-SUFFIX,googlemaps.com'
 - 'DOMAIN-SUFFIX,googleoptimize-cn.com'

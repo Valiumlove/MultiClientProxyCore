@@ -2,16 +2,18 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-02 12:06:25
+# UPDATED: 2026-12-31 06:39:46
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/CITIC.list
 # LICENSE: MIT; 未声明许可证
-# HOST-SUFFIX: 28
+# HOST-SUFFIX: 30
 
+HOST-SUFFIX,aibank.com,CITIC
 HOST-SUFFIX,cfc108.com,CITIC
 HOST-SUFFIX,chinaamc.com,CITIC
 HOST-SUFFIX,citic,CITIC
 HOST-SUFFIX,citic-prudential.com.cn,CITIC
 HOST-SUFFIX,citic.com,CITIC
+HOST-SUFFIX,citicaibank.cn,CITIC
 HOST-SUFFIX,citicbank.cn,CITIC
 HOST-SUFFIX,citicbank.com,CITIC
 HOST-SUFFIX,citicbank.com.cn,CITIC

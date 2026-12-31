@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-30 06:43:47
+# UPDATED: 2026-12-31 06:39:51
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 no_resolve: true
@@ -1790,6 +1790,7 @@ domain_set:
   - wa1.aninoapps.com
   - waitlisted.co
   - wandi-6402.kxcdn.com
+  - watch.tableplus.com
   - wctour-images.worldchess.com
   - web-assets.esetstatic.com
   - web-assets.otogi-frontier.com
@@ -2617,6 +2618,7 @@ domain_suffix_set:
   - ads-pixiv.net
   - ads-twitter.com
   - adsadvisor.io
+  - adsbygoogle.com
   - adsense.com
   - adsensecustomsearchads.com
   - adsenseformobileapps.com
@@ -5175,6 +5177,7 @@ domain_suffix_set:
   - blurams.com
   - blylq.buzz
   - blz-contentstack.com
+  - blzstatic.com
   - bmdru.com
   - bmia.org
   - bmj.com
@@ -16446,6 +16449,7 @@ domain_suffix_set:
   - nudelive.com
   - nudematurewomenpics.com
   - nudemilfporn.com
+  - nudeov.com
   - nudes7.com
   - nudespree.com
   - nudeteen.org
@@ -18115,6 +18119,7 @@ domain_suffix_set:
   - prostores.com
   - prostudiobeatscybersale.com
   - prothots.com
+  - protobuf.dev
   - proton.me
   - protondb.com
   - protonmail.com
@@ -19141,6 +19146,7 @@ domain_suffix_set:
   - screw-my-wife.com
   - scribd.com
   - scribdassets.com
+  - scriptcat.org
   - scripts.gatorapi.com
   - scriptspot.com
   - scrolller.com

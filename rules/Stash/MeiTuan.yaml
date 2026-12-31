@@ -2,9 +2,11 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:10:34
+# UPDATED: 2026-12-31 06:39:49
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/MeiTuan.list
+# LICENSE: MIT; 未声明许可证
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 19
+# DOMAIN-SUFFIX: 21
 
 payload:
 - 'DOMAIN-SUFFIX,100.me'
@@ -23,6 +25,8 @@ payload:
 - 'DOMAIN-SUFFIX,maoyan.com'
 - 'DOMAIN-SUFFIX,meituan.com'
 - 'DOMAIN-SUFFIX,meituan.net'
+- 'DOMAIN-SUFFIX,mt.cn'
 - 'DOMAIN-SUFFIX,mtyun.com'
 - 'DOMAIN-SUFFIX,neixin.cn'
+- 'DOMAIN-SUFFIX,qiandai.com'
 - 'DOMAIN-SUFFIX,sankuai.com'

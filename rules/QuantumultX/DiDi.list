@@ -2,8 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-08-27 10:02:21
-# HOST-SUFFIX: 26
+# UPDATED: 2026-12-31 06:39:46
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/DiDi.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/DiDi.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# HOST-SUFFIX: 27
 
 HOST-SUFFIX,apptaxi.com.cn,DiDi
 HOST-SUFFIX,cxyule.com,DiDi
@@ -18,6 +20,7 @@ HOST-SUFFIX,didiglobal.com,DiDi
 HOST-SUFFIX,didimobility.co.jp,DiDi
 HOST-SUFFIX,didimobility.com,DiDi
 HOST-SUFFIX,didiopenapi.com,DiDi
+HOST-SUFFIX,didipayment.com.cn,DiDi
 HOST-SUFFIX,didiqiche.com,DiDi
 HOST-SUFFIX,didistatic.com,DiDi
 HOST-SUFFIX,diditaxi.com,DiDi
