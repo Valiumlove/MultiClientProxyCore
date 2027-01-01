@@ -2,10 +2,10 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-31 06:39:47
+# UPDATED: 2027-01-01 07:07:29
 # SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
-# HOST: 3512
+# HOST: 3515
 # HOST-SUFFIX: 130
 # HOST-KEYWORD: 1
 # USER-AGENT: 1
@@ -529,6 +529,7 @@ HOST,ookla.hk2.as6453.net,Speedtest
 HOST,ookla.idnet.net,Speedtest
 HOST,ookla.intracex.de,Speedtest
 HOST,ookla.jgainterlinktelecom.com.br,Speedtest
+HOST,ookla.kalafunga.net,Speedtest
 HOST,ookla.kernwifi.com.au,Speedtest
 HOST,ookla.kues-data.de,Speedtest
 HOST,ookla.la.ca.sharktech.net,Speedtest
@@ -1573,6 +1574,7 @@ HOST,speedtest.citynet.at,Speedtest
 HOST,speedtest.citytelecom.ru,Speedtest
 HOST,speedtest.cj2.nl,Speedtest
 HOST,speedtest.clarkson.edu,Speedtest
+HOST,speedtest.clickinformatica.net,Speedtest
 HOST,speedtest.clicknconnect.co.in,Speedtest
 HOST,speedtest.cloudinet.com.br,Speedtest
 HOST,speedtest.cloudwifi.ca,Speedtest
@@ -2934,6 +2936,7 @@ HOST,speedtestrr.vtal.net.br,Speedtest
 HOST,speedtests.ord.your.org,Speedtest
 HOST,speedtestsaha1.airtel.in,Speedtest
 HOST,speedtestsantarem.zumtelecom.com.br,Speedtest
+HOST,speedtestserver.nntitalia.it,Speedtest
 HOST,speedtestsgc.csmtelecom.net.br,Speedtest
 HOST,speedtestsgp.fpt.vn,Speedtest
 HOST,speedtestshriganganagar.777network.net,Speedtest
