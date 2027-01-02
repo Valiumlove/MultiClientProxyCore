@@ -1,0 +1,22 @@
+# NAME: DiscoveryPlus
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/DiscoveryPlus.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/DiscoveryPlus.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/DiscoveryPlus.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+domain_suffix_set:
+  - disco-api.com
+  - discovery.com
+  - discoveryplus.co.uk
+  - discoveryplus.com
+  - discoveryplus.in
+  - dnitv.com
+  - fwmrm.net
+  - getblueshift.com
+  - litix.io
+  - mobile-collector.newrelic.com
+  - uplynk.com
+user_agent_set:
+  - "DPlus*"
+  - "discovery+*"

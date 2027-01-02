@@ -1,0 +1,29 @@
+# NAME: IBM
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:22
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/IBM.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/IBM.list
+# LICENSE: MIT; 未声明许可证
+# DOMAIN-SUFFIX: 20
+
+DOMAIN-SUFFIX,appdomain.cloud
+DOMAIN-SUFFIX,bluemix.com
+DOMAIN-SUFFIX,bluemix.net
+DOMAIN-SUFFIX,consul.io
+DOMAIN-SUFFIX,hashicorp.com
+DOMAIN-SUFFIX,ibm
+DOMAIN-SUFFIX,ibm.com
+DOMAIN-SUFFIX,ibm.eu
+DOMAIN-SUFFIX,ibm.net
+DOMAIN-SUFFIX,ibm.us
+DOMAIN-SUFFIX,nomadproject.io
+DOMAIN-SUFFIX,packer.io
+DOMAIN-SUFFIX,s-bluemix.net
+DOMAIN-SUFFIX,s81c.com
+DOMAIN-SUFFIX,terraform.io
+DOMAIN-SUFFIX,vagrantcloud.com
+DOMAIN-SUFFIX,vagrantup.com
+DOMAIN-SUFFIX,vaultproject.io
+DOMAIN-SUFFIX,weather
+DOMAIN-SUFFIX,weatherchannel

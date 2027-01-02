@@ -1,0 +1,19 @@
+# NAME: Gog
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:29
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Gog.list
+# LICENSE: MIT; 未声明许可证
+# BEHAVIOR: classical
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 5
+
+payload:
+- 'DOMAIN,gog-cdn-lumen.secure2.footprint.net'
+- 'DOMAIN,gog-cdn.akamaized.net'
+- 'DOMAIN-SUFFIX,gog-services.com'
+- 'DOMAIN-SUFFIX,gog-statics.com'
+- 'DOMAIN-SUFFIX,gog.com'
+- 'DOMAIN-SUFFIX,gog.qtlglb.com'
+- 'DOMAIN-SUFFIX,gogalaxy.com'

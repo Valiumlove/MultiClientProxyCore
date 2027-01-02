@@ -1,0 +1,19 @@
+# NAME: Container
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-29 07:19:39
+# SOURCES: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# HOST-SUFFIX: 10
+
+HOST-SUFFIX,azurecr.cn,Container
+HOST-SUFFIX,azurecr.io,Container
+HOST-SUFFIX,docker.io,Container
+HOST-SUFFIX,ecr.aws,Container
+HOST-SUFFIX,gcr.io,Container
+HOST-SUFFIX,ghcr.io,Container
+HOST-SUFFIX,mcr.microsoft.com,Container
+HOST-SUFFIX,quay.io,Container
+HOST-SUFFIX,registry.gitlab.com,Container
+HOST-SUFFIX,registry.k8s.io,Container

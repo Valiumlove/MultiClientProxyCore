@@ -1,0 +1,48 @@
+# NAME: Epic
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Epic.yaml https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Epic.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Epicgames.list https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Games/Epic.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# BEHAVIOR: classical
+# DOMAIN-SUFFIX: 31
+# DOMAIN-KEYWORD: 1
+# DOMAIN-REGEX: 3
+
+payload:
+- 'DOMAIN-SUFFIX,3lateral.com'
+- 'DOMAIN-SUFFIX,artstation.com'
+- 'DOMAIN-SUFFIX,artstationmedia.com'
+- 'DOMAIN-SUFFIX,battlebreakers.com'
+- 'DOMAIN-SUFFIX,capturingreality.com'
+- 'DOMAIN-SUFFIX,cubicmotion.com'
+- 'DOMAIN-SUFFIX,eac-cdn.com'
+- 'DOMAIN-SUFFIX,easy.ac'
+- 'DOMAIN-SUFFIX,easyanticheat.net'
+- 'DOMAIN-SUFFIX,egdownload.fastly-edge.com'
+- 'DOMAIN-SUFFIX,epicgames.com'
+- 'DOMAIN-SUFFIX,epicgames.dev'
+- 'DOMAIN-SUFFIX,epicgamescdn.com'
+- 'DOMAIN-SUFFIX,fab.com'
+- 'DOMAIN-SUFFIX,fortnite-vod.akamaized.net'
+- 'DOMAIN-SUFFIX,fortnite.com'
+- 'DOMAIN-SUFFIX,helpshift.com'
+- 'DOMAIN-SUFFIX,hyprsense.com'
+- 'DOMAIN-SUFFIX,paragon.com'
+- 'DOMAIN-SUFFIX,playparagon.com'
+- 'DOMAIN-SUFFIX,quixel.com'
+- 'DOMAIN-SUFFIX,quixel.se'
+- 'DOMAIN-SUFFIX,radgametools.com'
+- 'DOMAIN-SUFFIX,realityscan.com'
+- 'DOMAIN-SUFFIX,roborecall.com'
+- 'DOMAIN-SUFFIX,shadowcomplex.com'
+- 'DOMAIN-SUFFIX,sketchfab.com'
+- 'DOMAIN-SUFFIX,spyjinx.com'
+- 'DOMAIN-SUFFIX,twinmotion.com'
+- 'DOMAIN-SUFFIX,unrealengine.com'
+- 'DOMAIN-SUFFIX,unrealtournament.com'
+- 'DOMAIN-KEYWORD,epicgames'
+- 'DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$'
+- 'DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$'
+- 'DOMAIN-REGEX,^epicgames-download\d\.akamaized\.net$'

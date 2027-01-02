@@ -1,0 +1,27 @@
+# NAME: LeTV
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:24
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/LeTV.list https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/LeTV.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# BEHAVIOR: classical
+# DOMAIN-SUFFIX: 16
+
+payload:
+- 'DOMAIN-SUFFIX,le.com'
+- 'DOMAIN-SUFFIX,leautolink.com'
+- 'DOMAIN-SUFFIX,lecloud.com'
+- 'DOMAIN-SUFFIX,lecloudapi.com'
+- 'DOMAIN-SUFFIX,lelecdn.com'
+- 'DOMAIN-SUFFIX,lemall.com'
+- 'DOMAIN-SUFFIX,leso.cn'
+- 'DOMAIN-SUFFIX,letv.com'
+- 'DOMAIN-SUFFIX,letv8.com'
+- 'DOMAIN-SUFFIX,letvcdn.com'
+- 'DOMAIN-SUFFIX,letvcloud.com'
+- 'DOMAIN-SUFFIX,letvimg.com'
+- 'DOMAIN-SUFFIX,letvlive.com'
+- 'DOMAIN-SUFFIX,letvstore.com'
+- 'DOMAIN-SUFFIX,sanguowudi.com'
+- 'DOMAIN-SUFFIX,videougc.com'

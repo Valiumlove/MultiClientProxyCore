@@ -1,0 +1,29 @@
+# NAME: GlobalSign
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Globalsign.yaml https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Globalsign.list
+# LICENSE: MIT; 未声明许可证
+domain_set:
+  - cdn.globalsigncdn.com.cdn.cloudflare.net
+domain_suffix_set:
+  - alphassl.com
+  - easy-signing.com
+  - globalsign-media.com
+  - globalsign.be
+  - globalsign.ch
+  - globalsign.cloud
+  - globalsign.cn
+  - globalsign.co.uk
+  - globalsign.com
+  - globalsign.com.au
+  - globalsign.com.br
+  - globalsign.com.hk
+  - globalsign.com.sg
+  - globalsign.es
+  - globalsign.eu
+  - globalsign.fr
+  - globalsign.net
+  - globalsign.nl
+  - globalsigncdn.com

@@ -1,0 +1,22 @@
+# NAME: HBOUSA
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 11:21:50
+domain_set:
+  - wmff.warnermediacdn.com
+domain_suffix_set:
+  - cinemax.com
+  - execute-api.ap-southeast-1.amazonaws.com
+  - execute-api.us-east-1.amazonaws.com
+  - forthethrone.com
+  - hbo.com
+  - hbogeo.cust.footprint.net
+  - hbogo.com
+  - hbomax.com
+  - hbomaxcdn.com
+  - manifest.prod.boltdns.net
+  - maxgo.com
+  - youboranqs01.com
+user_agent_set:
+  - "HBOMAX*"

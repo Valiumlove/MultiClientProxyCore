@@ -1,0 +1,24 @@
+# NAME: PikPak
+# AUTHOR: MultiClientProxyCore
+# REPO: https://github.com/Valiumlove/MultiClientProxyCore
+# SITE: https://lanxu-space.pages.dev
+# UPDATED: 2026-12-02 12:06:30
+# SOURCES: https://github.com/v2fly/domain-list-community https://raw.githubusercontent.com/tugepaopao/Image-Storage/master/rule/QuantumultX/pikpak.list
+# LICENSE: MIT; 未声明许可证
+domain_set:
+  - o4504926511693824.ingest.sentry.io
+domain_suffix_set:
+  - dlandroid.rcv.sandai.net
+  - hub5idx.v6.shub.sandai.net
+  - hub5pn.wap.sandai.net
+  - hub5pnc.sandai.net
+  - hub5pr.v6.phub.sandai.net
+  - hubciddata.sandai.net
+  - mypikpak.com
+  - mypikpak.net
+  - pickpackapp.com
+  - pikpak.io
+  - pikpak.me
+  - pikpakdrive.com
+domain_keyword_set:
+  - mypikpak
