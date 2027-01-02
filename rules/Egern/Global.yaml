@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-31 06:39:51
+# UPDATED: 2027-01-02 06:39:27
 # SOURCES: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list https://ruleset.skk.moe/List/domainset/cdn.conf https://ruleset.skk.moe/List/non_ip/apple_services.conf https://ruleset.skk.moe/List/non_ip/cdn.conf https://ruleset.skk.moe/List/non_ip/global.conf https://ruleset.skk.moe/List/non_ip/microsoft.conf
 # LICENSE: AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; MIT; AGPL-3.0
 no_resolve: true
@@ -24555,6 +24555,11 @@ domain_wildcard_set:
   - "vip-videoprem*-thumbnail?.fc2.com"
 ip_cidr_set:
   - 17.0.0.0/8
+ip_cidr6_set:
+  - "2403:300:a42::/48"
+  - "2403:300:a51::/48"
+  - "2620:149:a44::/48"
+  - "2a01:b740:a42::/48"
 user_agent_set:
   - "Roam*"
   - TwDramas

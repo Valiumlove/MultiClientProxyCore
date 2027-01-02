@@ -2,7 +2,7 @@
 # AUTHOR: MultiClientProxyCore
 # REPO: https://github.com/Valiumlove/MultiClientProxyCore
 # SITE: https://lanxu-space.pages.dev
-# UPDATED: 2026-12-18 05:32:22
+# UPDATED: 2027-01-02 06:39:27
 # SOURCES: https://raw.githubusercontent.com/Elysian-Realme/FuGfConfig/refs/heads/main/ConfigFile/Loon/Apple/no-cn-cdn-domain.list https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/Apple-proxy.list https://ruleset.skk.moe/List/non_ip/apple_services.conf
 # LICENSE: MIT; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 no_resolve: true
@@ -31,6 +31,11 @@ domain_suffix_set:
   - safebrowsing.apple
 ip_cidr_set:
   - 17.0.0.0/8
+ip_cidr6_set:
+  - "2403:300:a42::/48"
+  - "2403:300:a51::/48"
+  - "2620:149:a44::/48"
+  - "2a01:b740:a42::/48"
 user_agent_set:
   - "AppleNews*"
   - "AppleTV*"
